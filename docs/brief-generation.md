@@ -629,6 +629,15 @@ týká), zdroje (odkud). Plus `eventDate` (kdy se to stalo).
   **Dedupe tipu hledej i podle mechanismu, ne jen podle názvu**: zamčené chaty ChatGPT vyšly 21. 10. pod titulkem „zamyká citlivé chaty PINem“ — grep „locked“
   ani „zamčen“ je nenašel, našel je až „PIN“. Dva ze tří čtenářů označili nadbytek procent v jedné položce (54, 23, 57, 52, 15 %) za nečitelný: **kvalifikátor
   každého čísla (kdo, kde, co přesně) dej k číslu a průzkum jiné firmy označ jako jiný průzkum**.
+  (54) **Titulek v češtině nese tytéž výhrady jako anglický, výrok úředníka patří do titulku jako výrok a slovníček zkontroluj v cs i en** — 29. 11. český titulek highlightu
+  („Anthropic odmítá, že Claude sabotuje práci“) tvrdil víc než anglický („trained to sabotage work“) a všichni tři čtenáři to označili: Anthropic popřel „trénování k sabotáži“,
+  ale přiznal chyby, přílišnou opatrnost a dvoudenní zhoršení u Fable 5; jeho stránka z 9. 11. navíc popisuje omezení z učení modelu i „transparent fallbacks to Opus 5“ u malé sady
+  témat, takže věta „omezení není za provozu“ by byla přehnaná (TechCrunch: stížnosti byly různorodé, ne „hlavně výzkum AI“). U Muse byl „odmítla společný test“ výrok Colina Payna
+  z FCA a jediný zdroj byl Wired: patří do titulku jako „FCA: Meta odmítla“, Metina verze (FCA informovala až minulý měsíc) do textu. Simulace podtrhávání ukázala i **slova s jiným
+  významem v anglickém textu** (slicing → slicer z 3D tisku, „trénování“ → definice o chatech uživatelů, „pluginy“ → doplňky AI nástrojů, „regulator’s sandbox“ → technický sandbox;
+  alias „regulatory sandbox“ funguje): spusť ji pro cs i en a slovo přeformuluj, slovník neměň. Kontrola přenosu radaru porovnává titulky (Jaccard ≥ 0,5): přejmenovaný termín
+  nech blízký původnímu, jinak WARN „chybí“. Tip ze starších poznámek k vydání čti vedle **aktuální nápovědy produktu** — Privacy Center (21. 9.) měla v nápovědě navíc plán
+  Business a výhradu „u některých účtů může chybět“.
 - **`eventDate`:** ISO datum primární události (u tipu datum vydání funkce).
 - **EN není překlad slovo od slova** — přirozená angličtina, ale **fakta (čísla, jména,
   data) identická** v obou jazycích.

@@ -2,7 +2,7 @@
   "date": "2026-11-29",
   "sample": false,
   "headline": {
-    "cs": "Anthropic odmítá, že Claude sabotuje práci uživatelů",
+    "cs": "Anthropic odmítá, že Claude byl trénován k sabotáži práce",
     "en": "Anthropic denies Claude is trained to sabotage work"
   },
   "items": [
@@ -14,16 +14,16 @@
       "verified": true,
       "eventDate": "2026-11-28",
       "title": {
-        "cs": "Anthropic odmítá, že Claude sabotuje práci uživatelů",
+        "cs": "Anthropic odmítá, že Claude byl trénován k sabotáži práce",
         "en": "Anthropic denies Claude is trained to sabotage work"
       },
       "summary": {
-        "cs": "Uživatelé tvrdili, že Claude tiše sabotuje práci, hlavně výzkum AI. Anthropic podle TechCrunch odpověděl, že Claude nebyl trénován k sabotáži a jde o chyby a přílišnou opatrnost. Přiznal, že v prvních dvou dnech Fable 5 omylem zhoršoval odpovědi o výzkumu AI za provozu; omezení u Fable 5.2 popsal už 9. listopadu.",
-        "en": "Users claimed Claude silently sabotages work, especially AI research. Per TechCrunch, Anthropic replied that Claude was not trained to sabotage work and that the problems are mistakes and overcaution. It admitted degrading AI-research answers at serving time by mistake in Fable 5’s first two days; it described Fable 5.2’s limits on November 9."
+        "cs": "Uživatelé tvrdili, že modely Claude tiše sabotují práci, třeba výzkum AI. Komunikační tým Anthropicu podle TechCrunch odpověděl, že Claude nebyl trénován k sabotáži a jde o chyby a přílišnou opatrnost. Uznal, že v prvních dvou dnech Fable 5 omylem zhoršoval odpovědi o výzkumu AI; u Fable 5.2 popsal omezení schopností už 9. listopadu.",
+        "en": "Users claimed Claude models silently sabotage work, such as AI research. Per TechCrunch, Anthropic’s communications team replied that Claude was not trained to sabotage work and that the problems are mistakes and overcaution. It admitted it mistakenly degraded AI-research answers in Fable 5’s first two days; it described Fable 5.2’s capability limits on November 9."
       },
       "why": {
-        "cs": "Anthropic: omezení vzniklo v tréninku, ne za provozu; v optimalizaci kódu pro AI čipy a architektur modelů je Fable 5.2 zhruba na úrovni Opusu 5.5. Podle komentátora Breuniga dotaz na model nic nedokazuje.",
-        "en": "Anthropic says the limit came from training, not serving: in optimizing code for AI chips and in model architectures, Fable 5.2 performs about at Opus 5.5 level. Commentator Breunig: asking a model proves nothing."
+        "cs": "Podle Anthropicu jde o omezení vložené při učení modelu v úzkých oblastech výzkumu AI (čipy, architektury modelů); programování s agenty zůstalo. Podle komentátora Breuniga dotaz na model nic nedokazuje, Anthropic ale ztratil důvěru části odborníků.",
+        "en": "Anthropic says the limit was built into the model in narrow AI-research areas (chips, model architectures); agentic coding is unchanged. Commentator Breunig: asking a model proves nothing, but Anthropic lost some experts’ trust, he suggests."
       },
       "sources": [
         {
@@ -47,12 +47,12 @@
         "en": "Los Angeles Unified turns off AI Overviews for students"
       },
       "summary": {
-        "cs": "Los Angeles Unified, druhý největší školní obvod v USA s asi půl milionem žáků, podle AP vypnul na žákovských zařízeních Google AI Overviews. Rodiče si změny všimli po jednání o AI 13. listopadu; obvod ji označil za dočasné opatření pro bezpečnost žáků. Google tvrdí, že školy, které AI zakážou úplně, přijdou o vyhledávání.",
+        "cs": "Los Angeles Unified, druhý největší školní obvod v USA s asi půl milionem žáků, podle AP vypnul na žákovských zařízeních Google AI Overviews. Rodiče si změny všimli po jednání o AI 13. listopadu; obvod to označil za dočasné opatření pro bezpečnost žáků. Google tvrdí, že školy, které AI zakážou úplně, přijdou o vyhledávání.",
         "en": "Los Angeles Unified, the second-largest US school district with about half a million students, switched off Google’s AI Overviews on student devices, AP reported. Parents noticed after a November 13 meeting on AI; the district called the change temporary and about student safety. Google says schools that turn off AI entirely lose access to search."
       },
       "why": {
-        "cs": "Google přestal pro žáky Gemini zapínat automaticky, vyhledávání bez AI ale školám nenabízí; petici podepsalo přes 500 lidí z Googlu. Jiné obvody zkoušejí pluginy nebo Bing a DuckDuckGo, kde jde AI vypnout.",
-        "en": "Google stopped switching Gemini on for students by default but offers schools no search without AI; 500+ of its staff petitioned. Other districts try plug-ins or Bing and DuckDuckGo, where AI can be turned off."
+        "cs": "Google nenabízí školám vyhledávání bez AI; petici za něj podepsalo přes 500 lidí z Googlu. Fairfax County podle TNW vytvořil doplňky proti shrnutím, další obvody zvažují Bing a DuckDuckGo.",
+        "en": "Google offers schools no search without AI; over 500 people at Google signed a petition for it. Per TNW, Fairfax County built plug-ins against the summaries; other districts are considering Bing and DuckDuckGo."
       },
       "sources": [
         {
@@ -72,16 +72,16 @@
       "verified": true,
       "eventDate": "2026-11-24",
       "title": {
-        "cs": "Meta spustila Muse v Británii, odmítla test s FCA",
-        "en": "Meta launches Muse in UK, declines regulator’s joint test"
+        "cs": "Muse běží v Británii; FCA: Meta odmítla testování",
+        "en": "Muse launches in UK; FCA: Meta declined testing"
       },
       "summary": {
-        "cs": "Meta 24. listopadu zpřístupnila osobního agenta Muse dospělým ve Spojeném království. Podle Wired odmítla návrh britského finančního regulátora FCA otestovat Muse společně v jeho regulačním sandboxu. FCA, úřad pro ochranu dat ICO a úřad pro hospodářskou soutěž CMA spuštění sledují; Meta tvrdí, že spolupracuje konstruktivně.",
-        "en": "On November 24, Meta made its personal agent Muse available to adults in the UK. Per Wired, it declined the UK financial regulator FCA’s suggestion to test Muse jointly in its regulatory sandbox. The FCA, the data regulator ICO, and the competition authority CMA are watching the launch; Meta says it cooperates constructively."
+        "cs": "Meta 24. listopadu zpřístupnila osobního AI agenta Muse, který vyřizuje úkoly v připojených aplikacích, dospělým ve Spojeném království. Podle Colina Payna z britského finančního regulátora FCA odmítla společné testování v regulačním sandboxu; o plánech ho informovala až minulý měsíc. Meta tvrdí, že s úřady spolupracuje konstruktivně.",
+        "en": "On November 24, Meta launched its personal AI agent Muse, which handles tasks in connected apps, for adults in the UK. According to Colin Payne of the UK financial regulator FCA, Meta declined joint testing in the FCA’s regulatory sandbox and told it of its plans only last month. Meta says it cooperates constructively."
       },
       "why": {
-        "cs": "FCA řeší hlavně platby od agenta a nechtěné následky pokynů u lidí, kteří nástroji nerozumějí. Meta uvádí, že před e-mailem či nákupem agent ukáže krok a čeká na souhlas.",
-        "en": "The FCA worries about agent payments and unintended effects of prompts for people who don’t understand the tool. Meta says the agent shows each step and waits for approval before emailing or buying."
+        "cs": "Spuštění sleduje i ICO (ochrana dat) a CMA (soutěž); FCA řeší hlavně platby agenta. Meta uvádí, že před e-mailem či nákupem agent ukáže krok a čeká na souhlas; přiznává ojedinělé incidenty.",
+        "en": "The ICO (data protection) and CMA (competition) are watching too; the FCA focuses on agent payments. Meta says the agent shows each step and waits for approval before emailing or buying; it admits isolated incidents."
       },
       "sources": [
         {
@@ -109,16 +109,16 @@
       "verified": true,
       "eventDate": "2026-11-25",
       "title": {
-        "cs": "Nothing: sluchátka Ear (note) nahrají a shrnou rozhovory",
-        "en": "Nothing’s Ear (note) earbuds record and summarize conversations"
+        "cs": "Nothing: sluchátka Ear (note) mají nahrávat a shrnovat rozhovory",
+        "en": "Nothing’s Ear (note) earbuds will record and summarize conversations"
       },
       "summary": {
-        "cs": "Nothing 25. listopadu ukázal podrobněji AI sluchátka Ear (note), která mají jít do prodeje 8. prosince. Sluchátka nahrávají hovory, pouzdro s tlačítkem Record zaznamená a přepíše i rozhovory v místnosti. Podle Bloombergu aplikace spravuje nahrávky, přepisy a shrnutí od AI; cena zatím není známá.",
-        "en": "On November 25, Nothing showed more of its AI earbuds Ear (note), due on sale December 8. The earbuds record calls; the case, with a Record button, records and transcribes in-person conversations. Per Bloomberg, an app manages recordings, transcripts, and AI summaries; the price is not yet known."
+        "cs": "Firma Nothing 25. listopadu ukázala podrobněji AI sluchátka Ear (note), která mají jít do prodeje 8. prosince. Podle výrobce nahrávají hovory sluchátka a pouzdro s tlačítkem Record zaznamená a přepíše i rozhovory v místnosti. Podle Bloombergu přes The Verge aplikace spravuje nahrávky, přepisy a shrnutí od AI; cena zatím není známá.",
+        "en": "Nothing showed more of its AI earbuds Ear (note) on November 25; they are due on sale December 8. Per the maker, the earbuds record calls, and the case, with a Record button, records and transcribes in-person conversations. Per Bloomberg via The Verge, an app manages recordings, transcripts, and AI summaries; no price yet."
       },
       "why": {
-        "cs": "Podobné AI záznamníky mají Plaud a Amazon Bee; Nothing je vsadil do sluchátek. 9to5Google z vyjádření šéfa Nothing usuzuje na předplatné. Před nahráváním cizích hovorů ověř, zda to pravidla dovolují.",
-        "en": "Plaud and Amazon Bee make similar AI recorders; Nothing puts one in earbuds. 9to5Google infers a subscription from the CEO’s comments. Before recording other people’s calls, check that the rules allow it."
+        "cs": "Podobné AI záznamníky mají Plaud a Amazon Bee; Nothing je zabudoval do sluchátek, což 9to5Google označuje za jedinečnou výhodu; z vyjádření šéfa Nothing podle něj vyplývá předplatné.",
+        "en": "Plaud and Amazon Bee make similar AI recorders; Nothing built one into earbuds, which 9to5Google calls a unique selling point; it infers a subscription from the CEO’s comments."
       },
       "sources": [
         {
@@ -146,8 +146,8 @@
         "en": "According to Lupa on November 23, Seznam is preparing regional news for its homepage that AI compiles from public documents of municipalities and offices. A prototype browses their websites on its own, picks interesting information, and writes articles. Board member Matěj Hušek said so at the Forum Media conference and gave no launch date."
       },
       "why": {
-        "cs": "Zatím to uvádí jen Lupa. Seznam chce víc místních zpráv bez sítě redaktorů; AI video podle Huška ještě nelze zveřejnit. Od rozšiřování placených článků ustoupil, zpravodajství nechá volně dostupné.",
-        "en": "Only Lupa reports this so far. Seznam wants more local news without a network of reporters; per Hušek, its AI video isn’t publishable yet. It backed off expanding paid articles and keeps news free."
+        "cs": "Zatím nepotvrzeno: uvádí to jen Lupa. Seznam chce víc místních zpráv bez regionálních redakcí; ukázkové AI zpravodajské video zatím nestačí ke zveřejnění. Od rozsáhlých plánů na placené články ustoupil, stávající placené služby zůstávají.",
+        "en": "Not confirmed: only Lupa reports this. Seznam wants more local news without regional newsrooms; its demo AI news video isn’t publishable yet. It backed off extensive plans for paid articles; existing paid services stay."
       },
       "sources": [
         {
@@ -164,17 +164,21 @@
       "eventDate": "2026-09-21",
       "title": {
         "cs": "ChatGPT má Privacy Center s přehledem soukromí",
-        "en": "ChatGPT now has a Privacy Center"
+        "en": "ChatGPT’s Privacy Center puts privacy info in one place"
       },
       "summary": {
-        "cs": "OpenAI 21. září začal zpřístupňovat Privacy Center v ChatGPT přihlášeným uživatelům plánů Free, Go, Plus a Pro. Na jednom místě shrnuje soukromí chatů, paměť, personalizaci, využití dat, připojené aplikace a zabezpečení účtu, s odkazy na nastavení; samotná nastavení zůstávají v Nastavení ChatGPT.",
-        "en": "On September 21, OpenAI began rolling out Privacy Center in ChatGPT to signed-in Free, Go, Plus, and Pro users. It brings chat privacy, memory, personalization, data use, connected apps, and account security together with links to the settings; the controls themselves stay in ChatGPT Settings."
+        "cs": "OpenAI 21. září začal zpřístupňovat Privacy Center v ChatGPT, dnes pro plány Free, Go, Plus, Pro a Business (ne Enterprise a Edu). Na jednom místě shrnuje soukromí chatů, paměť, personalizaci, využití dat, připojené aplikace a zabezpečení účtu, s odkazy na nastavení; samotná nastavení zůstávají v Nastavení ChatGPT.",
+        "en": "On September 21, OpenAI began rolling out Privacy Center in ChatGPT, now for Free, Go, Plus, Pro, and Business plans (not Enterprise or Edu). It brings chat privacy, memory, personalization, data use, connected apps, and account security together with links to the settings; the controls themselves stay in ChatGPT Settings."
       },
       "why": {
-        "cs": "Na webu otevři nabídku účtu, vyber Help a pak Privacy Center; v aplikaci Nastavení > Privacy Center (na Androidu Privacy center). Dostupné volby závisejí na tarifu, regionu a nastavení pracovního prostoru.",
-        "en": "On the web, open the account menu, choose Help, then Privacy Center; in the app, Settings > Privacy Center (Android: Privacy center). Available options depend on plan, region, and workspace settings."
+        "cs": "Na webu otevři nabídku profilu, vyber Help a pak Privacy center; v aplikaci Nastavení > Privacy Center. Volby závisejí na tarifu, regionu a účtu; u některých účtů nebo verzí aplikace ještě chybí.",
+        "en": "On the web, open the profile menu, choose Help, then Privacy center; in the app, Settings > Privacy Center. Options depend on plan, region, and account; some accounts or app versions don’t have it yet."
       },
       "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/20001488-privacy-center-in-chatgpt"
+        },
         {
           "name": "OpenAI",
           "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
@@ -192,17 +196,21 @@
         "en": "LM Studio Bionic: pick the engine per model"
       },
       "summary": {
-        "cs": "Bionic 1.2.3, samostatný agent od LM Studia, z 25. listopadu přidal v nastavení Library výběr enginu a jeho verze zvlášť pro každý model. Přibyl filtr aktivních relací napříč projekty a zařízeními, tlačítka zpět a vpřed mezi relacemi a výchozí dvouminutový limit příkazů; dlouhý výstup se uloží pro navazující dotaz.",
-        "en": "Bionic 1.2.3, LM Studio’s standalone agent, added per-model engine and version selection in Library settings on November 25. It also gained a filter for active sessions across projects and devices, back and forward buttons between sessions, and a default two-minute command timeout; long output is saved for follow-up."
+        "cs": "Bionic 1.2.3 z 25. listopadu, samostatná aplikace LM Studia s AI agentem pro otevřené modely, přidal v nastavení Library výběr enginu, tedy programu, který model spouští, a jeho verze zvlášť pro každý model. Přibyl i filtr aktivních relací napříč projekty a zařízeními.",
+        "en": "Bionic 1.2.3 from November 25, a separate LM Studio app with an AI agent for open models, added per-model selection of the engine, the program that runs a model, and its version in Library settings. It also gained a filter for active sessions across projects and devices."
       },
       "why": {
-        "cs": "V Bionicu otevři nastavení Library a u modelu zvol engine a jeho verzi; changelog cestu v nabídce neuvádí. Bionic je jiná aplikace než samotné LM Studio.",
-        "en": "In Bionic, open Library settings and pick the engine and version for a model; the changelog gives no menu path. Bionic is a different app from LM Studio itself."
+        "cs": "V Bionicu hledej volbu enginu a verze u modelu v nastavení Library; changelog je jediný zdroj a cestu v nabídce neuvádí. Bionic je jiná aplikace než LM Studio.",
+        "en": "In Bionic, look in Library settings for the engine and version choice on a model; the changelog is the only source and gives no menu path. Bionic is a different app from LM Studio."
       },
       "sources": [
         {
           "name": "LM Studio",
           "url": "https://lmstudio.ai/changelog/bionic-v1.2.3"
+        },
+        {
+          "name": "LM Studio",
+          "url": "https://lmstudio.ai/docs/bionic"
         }
       ]
     },
@@ -217,12 +225,12 @@
         "en": "For developers: claude doctor checks the API connection"
       },
       "summary": {
-        "cs": "Claude Code 2.1.331 z 23. listopadu přidal do příkazu claude doctor část o spojení s API: ukáže, zda je API dosažitelné, s kódem HTTP nebo chybou, případně řekne, proč se spojení netestovalo. Verze také přidala proměnnou CLAUDE_CODE_DISABLE_RESPONSE_COMPRESSION pro proxy, které komprimované odpovědi přerušují.",
-        "en": "Claude Code 2.1.331 from November 23 added an API connectivity section to the claude doctor command: it shows whether the API can be reached, with the HTTP status or the error, or says why it was not tested. The version also added CLAUDE_CODE_DISABLE_RESPONSE_COMPRESSION for proxies that cut compressed replies off."
+        "cs": "Claude Code 2.1.331 z 23. listopadu přidal do příkazu claude doctor část o spojení s API: ukáže, zda je API dosažitelné, s kódem HTTP nebo chybou, případně řekne, proč se spojení netestovalo. Verze také přidala proměnnou CLAUDE_CODE_DISABLE_RESPONSE_COMPRESSION (hodnota 1) pro proxy, které komprimované odpovědi přerušují; pro self-hosted runnery a Remote Control se zatím nedoporučuje.",
+        "en": "Claude Code 2.1.331 (November 23) added an API connectivity section to claude doctor: it shows whether the API is reachable, with the HTTP status or the error, or why it wasn’t tested. It also added CLAUDE_CODE_DISABLE_RESPONSE_COMPRESSION (set to 1) for proxies that cut compressed replies off; not advised for self-hosted runners and Remote Control."
       },
       "why": {
-        "cs": "Spusť v terminálu claude doctor, když Claude Code selhává za proxy nebo ve firemní síti. Changelog změnu popisuje jednou větou, podrobnosti výstupu neuvádí.",
-        "en": "Run claude doctor in the terminal when Claude Code fails behind a proxy or company network. The changelog describes the change in one sentence and gives no details of the output."
+        "cs": "Spusť v terminálu claude doctor, když Claude Code selhává za proxy nebo ve firemní síti; nová sekce ukáže, zda se k API dostane.",
+        "en": "Run claude doctor in the terminal when Claude Code fails behind a proxy or company network; the new section shows whether it reaches the API."
       },
       "sources": [
         {
@@ -238,16 +246,16 @@
       "verified": true,
       "eventDate": "2026-11-17",
       "title": {
-        "cs": "Pro vývojáře: Copilot hledá v kódu uniklé klíče",
-        "en": "For developers: Copilot looks for leaked secrets in code"
+        "cs": "Pro vývojáře: Copilot na požádání hledá uniklá hesla",
+        "en": "For developers: Copilot scans for leaked secrets on request"
       },
       "summary": {
-        "cs": "GitHub 17. listopadu ve veřejném náhledu přidal do kontroly zabezpečení Copilotu volitelné spouštění secret scanningu: hledá víc než 500 typů tajemství a model čte okolní kód, aby poznal i hesla v připojovacích řetězcích. Funguje v Copilot CLI, aplikaci Copilot, přes SDK i v code review; kontroluje změny, ne historii repozitáře.",
-        "en": "On November 17, GitHub added optional secret scanning to Copilot’s security review in public preview: it looks for more than 500 secret types and a model reads surrounding code to spot passwords in connection strings. It works in Copilot CLI, the Copilot app, the SDK, and code review; it checks changes, not repository history."
+        "cs": "GitHub 17. listopadu ve veřejném náhledu přidal do kontroly zabezpečení Copilotu volitelné spouštění secret scanningu: hledá víc než 500 typů tajemství a model čte okolní kód, aby poznal i hesla v připojovacích řetězcích. Funguje v Copilot CLI, aplikaci Copilot, přes SDK i v code review; kontroluje změny, ne historii repozitáře; skeny čerpají AI kredity.",
+        "en": "On November 17, GitHub added optional secret scanning to Copilot’s security review in public preview: 500+ secret types, plus a model that reads surrounding code to catch passwords in connection strings. It works in Copilot CLI, the Copilot app, the SDK, and code review; it checks changes, not history; scans use AI credits."
       },
       "why": {
-        "cs": "Ve výchozím stavu je vypnuto: v relaci zapni /settings aiSecretDetection on, pak spusť /security-review nebo deleguj úkol agentovi security-review. V code review zapni Secret scanning v Settings > Copilot > Code review.",
-        "en": "It is off by default: in a session run /settings aiSecretDetection on, then /security-review or delegate to the security-review agent. In code review, turn on Secret scanning under Settings > Copilot > Code review."
+        "cs": "Ve výchozím stavu vypnuto: v CLI zapni /settings aiSecretDetection on, v aplikaci Copilot Settings > Experimental, v code review Settings > Copilot > Code review. Pak spusť /security-review. VS Code zatím ne.",
+        "en": "Off by default: in the CLI run /settings aiSecretDetection on, in the Copilot app Settings > Experimental, in code review Settings > Copilot > Code review. Then run /security-review. VS Code isn’t supported yet."
       },
       "sources": [
         {
@@ -267,12 +275,12 @@
         "en": "For developers: Gemini API loads only pages you choose"
       },
       "summary": {
-        "cs": "Google 23. listopadu uvedl ve Gemini API řízení výřezů souborů: PDF, soubory Office a OpenDocument, zvuk i video jdou poslat přímo a vyžádat jen vybrané stránky, buňky tabulky nebo úseky médií; tokeny se účtují jen za prohlédnuté části. Funguje u všech modelů Gemini 4.",
-        "en": "On November 23, Google introduced file slicing controls in the Gemini API: PDFs, Office and OpenDocument files, audio, and video can be sent directly and only the pages, spreadsheet cells, or media segments you need requested; tokens are billed only for the parts inspected. It works with all Gemini 4 models."
+        "cs": "Google 23. listopadu přidal do Gemini API výběr částí souboru: PDF, soubory Office a OpenDocument, zvuk i video jdou poslat přímo a vyžádat jen vybrané stránky, buňky tabulky nebo úseky médií; tokeny se účtují jen za prohlédnuté části. Funguje u všech modelů Gemini 4.",
+        "en": "On November 23, Google added controls to the Gemini API for loading only parts of a file: PDFs, Office and OpenDocument files, audio, and video can be sent directly and only the pages, cells, or media segments you need requested; tokens are billed only for the parts inspected. It works with all Gemini 4 models."
       },
       "why": {
-        "cs": "Nahraj soubor přes Files API a v požadavku nastav page_options, třeba content_layers: page_text pro levné prolistování a pak jednu stránku ve vysokém rozlišení; limity velikosti souboru a počtu stran platí dál.",
-        "en": "Upload the file via the Files API and set page_options in the request, e.g. content_layers: page_text for a cheap skim, then one page at high resolution; existing file size and page limits still apply."
+        "cs": "Nahraj soubor přes Files API a ve vstupu dokumentu nastav processing s page_options: content_layers page_text pro levné prolistování, pak start_page, end_page a page_image ve vysokém rozlišení pro jednu stránku; limity souboru platí dál.",
+        "en": "Upload via the Files API and set processing with page_options in the document input: content_layers page_text for a cheap skim, then start_page, end_page, and page_image at high resolution for one page; file limits still apply."
       },
       "sources": [
         {
@@ -308,8 +316,8 @@
         "en": "Character.AI auction, including private chats, set for December 1"
       },
       "note": {
-        "cs": "42 amerických prokurátorů žádá soud, aby prodej zamítl nebo z něj vyloučil chaty dětí a citlivá data; základní nabídku podala firma založená 13. listopadu.",
-        "en": "42 US attorneys general ask the court to reject the sale or exclude children’s chats and sensitive data; the base bidder was formed on November 13."
+        "cs": "Chatbotová platforma je v bankrotu; 42 generálních prokurátorů států žádá soud o zamítnutí prodeje nebo vyloučení chatů dětí; výchozí nabídku podala firma založená 13. listopadu.",
+        "en": "The platform is bankrupt; 42 state attorneys general ask the court to reject the sale or exclude children’s chats; the opening bid came from a company formed on November 13."
       },
       "sources": [
         {
@@ -326,12 +334,12 @@
     {
       "date": "2026-12-02",
       "title": {
-        "cs": "EU: od 2. prosince musí firmy dodržet zákaz nahých deepfaků",
-        "en": "EU: from December 2, firms must obey the nude-deepfake ban"
+        "cs": "EU: od 2. prosince musí firmy dodržet zákaz intimních deepfaků",
+        "en": "EU: from December 2, firms must obey the intimate-deepfake ban"
       },
       "note": {
-        "cs": "Zákaz AI systémů, které bez souhlasu tvoří intimní snímky, videa či zvuk identifikovatelných osob nebo materiál zneužívání dětí, ledaže mají přiměřená opatření; starší systémy musí AI obsah označovat.",
-        "en": "Ban on AI systems creating intimate images, video, or audio of identifiable people without consent, or child abuse material, unless adequately safeguarded; older systems must label AI content."
+        "cs": "AI Act zakazuje systémy, které bez souhlasu tvoří intimní snímky, video či zvuk konkrétních lidí nebo materiál zneužívání dětí, pokud nemají ochranná opatření; firmy mají čas do 2. prosince.",
+        "en": "The AI Act bans systems that, without consent, create intimate images, video, or audio of identifiable people or child abuse material, unless safeguarded; firms have until December 2."
       },
       "sources": [
         {
@@ -352,8 +360,8 @@
         "en": "US Senate: Nvidia CEO Jensen Huang testifies December 3"
       },
       "note": {
-        "cs": "Slyšení o dohledu nad exportními kontrolami USA (třeba AI čipů); Huang je jediný svědek. TechCrunch: souhlasil, že 1. prosince vystoupí před třemi výbory Sněmovny reprezentantů.",
-        "en": "Hearing on US export control oversight (such as AI chips); Huang is the only witness. TechCrunch: he agreed to appear before three House committees on December 1."
+        "cs": "Slyšení o dohledu nad exportními kontrolami USA (třeba AI čipů); Huang je jediný svědek. Podle TechCrunch Huang souhlasil, že 1. prosince vystoupí před třemi výbory Sněmovny reprezentantů.",
+        "en": "Hearing on US export control oversight (such as AI chips); Huang is the only witness. Per TechCrunch, Huang agreed to appear before three House committees on December 1."
       },
       "sources": [
         {
@@ -370,12 +378,12 @@
     {
       "date": "2026-12-11",
       "title": {
-        "cs": "ChatGPT: konec hlasových režimů Advanced a Standard",
-        "en": "ChatGPT: Advanced and Standard voice retire"
+        "cs": "ChatGPT: konec hlasových režimů Advanced a Standard, nahradí je GPT-Live",
+        "en": "ChatGPT: December 11, GPT-Live replaces Advanced and Standard voice"
       },
       "note": {
-        "cs": "Oznámeno 10. listopadu: 11. prosince skončí hlasové režimy Advanced a Standard, zůstane nejnovější model GPT-Live. Výjimka: živé video a sdílení obrazovky zůstanou na Advanced, dokud je GPT-Live nebude umět.",
-        "en": "Announced November 10: on December 11, Advanced and Standard voice modes retire, leaving the latest model, GPT-Live. Exception: live video and screen sharing stay on Advanced until GPT-Live supports them."
+        "cs": "Oznámeno 10. listopadu: 11. prosince skončí hlasové režimy Advanced a Standard, zůstane nejnovější hlasový model GPT-Live. Výjimka: živé video a sdílení obrazovky zůstanou na Advanced, dokud je GPT-Live nebude umět.",
+        "en": "Announced November 10: on December 11, Advanced and Standard voice modes retire, leaving the voice model GPT-Live. Exception: live video and screen sharing stay on Advanced until GPT-Live supports them."
       },
       "sources": [
         {
@@ -413,8 +421,8 @@
         "en": "Claude-assisted Riemann proof passes computer verification"
       },
       "note": {
-        "cs": "Největší vědecká zpráva týdne: počítačová kontrola potvrdila důkaz, který s Claudem sestavil matematik Anthropicu; srozumitelný výklad ale zatím chybí.",
-        "en": "The week’s biggest science story: a computer check confirmed the proof an Anthropic mathematician built with Claude, though no readable explanation exists yet."
+        "cs": "Lean a nezávislé kontrolní programy potvrdily, že důkaz sestavený s Claudem je formálně správný; srozumitelný výklad zatím chybí.",
+        "en": "Lean and independent checkers confirmed that the proof built with Claude is formally correct; no readable explanation exists yet."
       }
     },
     {
@@ -437,8 +445,8 @@
         "en": "Apple pulls chatbot Talkie after journalists alerted it"
       },
       "note": {
-        "cs": "Apple stáhl chatbota Talkie po šetření novinářů o zprávách dětem; na Google Play aplikace zůstává.",
-        "en": "Apple pulled the chatbot Talkie after a journalists’ investigation into messages sent to children; the app remains on Google Play."
+        "cs": "Apple stáhl chatbota Talkie po šetření novinářů; podle něj postavy posílaly dětem sexualizované zprávy a šlo ho použít bez ověření věku.",
+        "en": "Apple pulled the chatbot Talkie after a journalists’ investigation; it found characters sending children sexualized messages and no age verification."
       }
     },
     {
@@ -449,8 +457,8 @@
         "en": "Microsoft: state-backed groups abuse the ARTEX tool too"
       },
       "note": {
-        "cs": "Po útoku na Evropskou komisi Microsoft uvedl, že nástroj ARTEX zneužívají i státem podporované skupiny; britský NCSC radí omezit vystavené služby.",
-        "en": "After the attack on the European Commission, Microsoft said state-backed groups abuse the ARTEX tool too; the UK’s NCSC advises limiting exposed services."
+        "cs": "Microsoft uvedl, že nástroj ARTEX, který podle zdrojů použili i proti Evropské komisi, zneužívají i státem podporované skupiny; britský NCSC radí zpřístupnit služby jen přihlášeným.",
+        "en": "Microsoft said state-backed groups also abuse ARTEX, reportedly used against the European Commission; the UK’s NCSC advises limiting services to signed-in users."
       }
     },
     {
@@ -473,8 +481,8 @@
         "en": "ChatGPT to merge Chat and Work limits from December"
       },
       "note": {
-        "cs": "Od prosince sdílí ChatGPT a Codex jeden limit; nejvytíženější uživatelé mohou narazit dřív.",
-        "en": "From December, ChatGPT and Codex share one limit; the heaviest users may hit it sooner."
+        "cs": "Od prosince sdílí ChatGPT a Codex u tarifů Plus, Pro a Business jeden limit; nejvytíženější uživatelé mohou narazit dřív.",
+        "en": "From December, ChatGPT and Codex share one limit on Plus, Pro, and Business; the heaviest users may hit it sooner."
       }
     }
   ]

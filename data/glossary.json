@@ -2308,6 +2308,23 @@
       }
     },
     {
+      "id": "claude-models",
+      "term": {
+        "cs": "Modely Claude: Fable, Opus",
+        "en": "Claude models: Fable, Opus"
+      },
+      "aliases": [
+        "Fable",
+        "Opus",
+        "Opusu",
+        "Opusem"
+      ],
+      "short": {
+        "cs": "Fable a Opus jsou názvy řad jazykových modelů Claude od Anthropicu; číslo za názvem označuje verzi, například Fable 5.2 nebo Opus 5.5.",
+        "en": "Fable and Opus are names of Anthropic’s Claude language-model lines; the number after the name is the version, for example Fable 5.2 or Opus 5.5."
+      }
+    },
+    {
       "id": "secret-scanning",
       "term": {
         "cs": "Secret scanning (hledání uniklých tajemství v kódu)",
