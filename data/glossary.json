@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "terms": [
     {
       "id": "quantization",
@@ -2290,6 +2290,38 @@
       "short": {
         "cs": "Googlův nástroj, ve kterém AI agenti s modelem Gemini samostatně plní úkoly, od programování po vědeckou práci. Rozšiřuje se o skills a pluginy.",
         "en": "Google’s tool in which Gemini-powered AI agents carry out tasks on their own, from programming to scientific work. It is extended with skills and plugins."
+      }
+    },
+    {
+      "id": "ai-overviews",
+      "term": {
+        "cs": "AI Overviews (shrnutí od AI ve vyhledávání Googlu)",
+        "en": "AI Overviews"
+      },
+      "aliases": [
+        "AI Overviews",
+        "AI Overview"
+      ],
+      "short": {
+        "cs": "Shrnutí od umělé inteligence, které Google ukazuje nad výsledky vyhledávání. Odpověď složí z více stránek a uvede odkazy na zdroje.",
+        "en": "AI-written summaries that Google shows above search results. The answer is assembled from several pages, with links to the sources."
+      }
+    },
+    {
+      "id": "secret-scanning",
+      "term": {
+        "cs": "Secret scanning (hledání uniklých tajemství v kódu)",
+        "en": "Secret scanning"
+      },
+      "aliases": [
+        "secret scanning",
+        "secret scanningu",
+        "secret scanningem",
+        "Secret scanning"
+      ],
+      "short": {
+        "cs": "Automatická kontrola kódu, která hledá omylem vložená tajemství: hesla, přístupové klíče a tokeny. Najde je dřív, než se dostanou do sdíleného repozitáře.",
+        "en": "An automatic code check that looks for secrets pasted in by mistake: passwords, access keys, and tokens. It finds them before they reach a shared repository."
       }
     }
   ]

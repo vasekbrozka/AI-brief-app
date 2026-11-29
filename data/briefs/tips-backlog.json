@@ -28,28 +28,6 @@
       }
     },
     {
-      "slug": "tip-claude-code-startup-speedup",
-      "category": "tools",
-      "theme": "claude",
-      "verified": false,
-      "title": {
-        "cs": "Claude Code teď startuje rychleji a méně zabírá na Linuxu",
-        "en": "Claude Code now starts faster and installs smaller on Linux"
-      },
-      "summary": {
-        "cs": "Claude Code od 29. srpna startuje rychleji — příkazová řádka se spustí dřív, než se načte sandbox, takže dřív můžeš psát. Instalace na Linuxu se zmenšila na asi 75 MB. Příkazy /cost, /usage a /tasks navíc ukážou podrobnější rozpis spotřebovaných tokenů.",
-        "en": "Claude Code now starts faster as of August 29 — the CLI becomes usable before the sandbox finishes loading, instead of waiting on it. The Linux download shrank to about 75 MB. The /cost, /usage, and /tasks commands also now show more detailed token breakdowns."
-      },
-      "sources": [
-        {
-          "name": "Claude Code Docs",
-          "url": "https://code.claude.com/docs/en/changelog"
-        }
-      ],
-      "added": "2026-08-30",
-      "used": "2026-08-30"
-    },
-    {
       "slug": "tip-gemini-transcribe",
       "category": "tools",
       "theme": "gemini",
@@ -6461,33 +6439,6 @@
       "used": "2026-11-22"
     },
     {
-      "slug": "tip-github-copilot-security-review-secret-scanning",
-      "category": "tools",
-      "theme": "copilot",
-      "verified": true,
-      "eventDate": "2026-11-17",
-      "title": {
-        "cs": "Pro vývojáře: Copilot security review hledá v kódu uniklé klíče",
-        "en": "For developers: Copilot security review looks for leaked secrets in code"
-      },
-      "summary": {
-        "cs": "GitHub 17. listopadu ve veřejném náhledu přidal do kontroly zabezpečení Copilotu volitelné spouštění secret scanningu: hledá víc než 500 typů tajemství a model čte okolní kód, aby poznal i hesla v připojovacích řetězcích. Funguje v Copilot CLI, aplikaci Copilot, přes SDK i v code review; kontroluje změny, ne historii repozitáře.",
-        "en": "On November 17, GitHub added optional secret scanning to Copilot’s security review in public preview: it looks for more than 500 secret types and a model reads surrounding code to spot passwords in connection strings. It works in Copilot CLI, the Copilot app, through the SDK, and in code review; it checks changes, not repository history."
-      },
-      "why": {
-        "cs": "Ve výchozím stavu je vypnuto: v relaci zapni /settings aiSecretDetection on, pak spusť /security-review nebo deleguj úkol agentovi security-review. Kontroluje jen tvé změny, v historii repozitáře nehledá.",
-        "en": "It is off by default: in a session run /settings aiSecretDetection on, then /security-review or delegate to the security-review agent. It checks only your changes and does not search repository history."
-      },
-      "sources": [
-        {
-          "name": "GitHub",
-          "url": "https://github.blog/changelog/2026-11-17-secret-scanning-on-demand-for-developers-and-agents"
-        }
-      ],
-      "added": "2026-11-22",
-      "used": null
-    },
-    {
       "slug": "tip-chatgpt-saved-reference-photo",
       "category": "tools",
       "theme": "chatgpt",
@@ -6743,60 +6694,6 @@
       "used": "2026-11-24"
     },
     {
-      "slug": "tip-gemini-api-file-slicing",
-      "category": "tools",
-      "theme": "gemini",
-      "verified": true,
-      "eventDate": "2026-11-23",
-      "title": {
-        "cs": "Pro vývojáře: Gemini API načte jen vybrané stránky souboru",
-        "en": "For developers: the Gemini API loads only the pages of a file you pick"
-      },
-      "summary": {
-        "cs": "Google 23. listopadu uvedl ve Gemini API řízení výřezů souborů: PDF, soubory Office a OpenDocument, zvuk i video jdou poslat přímo a vyžádat jen vybrané stránky, buňky tabulky nebo úseky médií; tokeny se účtují jen za prohlédnuté části. Funguje u všech modelů Gemini 4.",
-        "en": "On November 23, Google introduced file slicing controls in the Gemini API: PDFs, Office and OpenDocument files, audio, and video can be sent directly and only the pages, spreadsheet cells, or media segments you need requested; tokens are billed only for the parts inspected. It works with all Gemini 4 models."
-      },
-      "why": {
-        "cs": "Nahraj soubor přes Files API a v požadavku nastav page_options, třeba content_layers: page_text pro levné prolistování a pak jednu stránku ve vysokém rozlišení; limity velikosti souboru a počtu stran platí dál.",
-        "en": "Upload the file through the Files API and set page_options in the request, for example content_layers: page_text for a cheap skim and then one page at high resolution; existing file size and page limits still apply."
-      },
-      "sources": [
-        {
-          "name": "Google",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/"
-        }
-      ],
-      "added": "2026-11-24",
-      "used": null
-    },
-    {
-      "slug": "tip-claude-code-doctor-api-connectivity",
-      "category": "tools",
-      "theme": "claude",
-      "verified": true,
-      "eventDate": "2026-11-23",
-      "title": {
-        "cs": "Pro vývojáře: claude doctor ověří spojení s API",
-        "en": "For developers: claude doctor checks the API connection"
-      },
-      "summary": {
-        "cs": "Claude Code 2.1.331 z 23. listopadu přidal do příkazu claude doctor část o spojení s API: ukáže, zda je API dosažitelné, s kódem HTTP nebo chybou, případně řekne, proč se spojení netestovalo. Verze také přidala proměnnou CLAUDE_CODE_DISABLE_RESPONSE_COMPRESSION pro proxy, které komprimované odpovědi přerušují.",
-        "en": "Claude Code 2.1.331 from November 23 added an API connectivity section to the claude doctor command: it shows whether the API can be reached, with the HTTP status or the error, or says why it was not tested. The version also added CLAUDE_CODE_DISABLE_RESPONSE_COMPRESSION for proxies that cut compressed replies off."
-      },
-      "why": {
-        "cs": "Spusť v terminálu claude doctor, když Claude Code nejde přes proxy nebo firemní síť. Změnu changelog popisuje jen jednou větou; před použitím tip znovu ověř v dokumentaci.",
-        "en": "Run claude doctor in the terminal when Claude Code fails behind a proxy or company network. The changelog describes the change in one sentence; re-check it in the docs before using this tip."
-      },
-      "sources": [
-        {
-          "name": "Anthropic",
-          "url": "https://code.claude.com/docs/en/changelog"
-        }
-      ],
-      "added": "2026-11-24",
-      "used": null
-    },
-    {
       "slug": "tip-gemini-notebook-flashcards-images-stopwatch",
       "category": "tools",
       "theme": "notebooklm",
@@ -7031,33 +6928,6 @@
       ],
       "added": "2026-11-26",
       "used": "2026-11-26"
-    },
-    {
-      "slug": "tip-lmstudio-bionic-1-2-3",
-      "category": "tools",
-      "theme": "local",
-      "verified": true,
-      "eventDate": "2026-11-25",
-      "title": {
-        "cs": "LM Studio Bionic 1.2.3: engine a verzi vybereš pro každý model zvlášť",
-        "en": "LM Studio Bionic 1.2.3: pick the engine and its version per model"
-      },
-      "summary": {
-        "cs": "Bionic 1.2.3 z 25. listopadu přidal v nastavení Library výběr enginu a jeho verze zvlášť pro každý model, filtr aktivních relací napříč projekty a zařízeními, tlačítka zpět a vpřed mezi relacemi a výchozí dvouminutový limit příkazů; dlouhý výstup se uloží pro navazující dotaz.",
-        "en": "Bionic 1.2.3 from November 25 added per-model engine and version selection in Library settings, a filter for active sessions across projects and devices, back and forward buttons between sessions, and a default two-minute command timeout; long output is saved for follow-up."
-      },
-      "why": {
-        "cs": "Changelog je stručný a nic nevysvětluje; před použitím tip znovu ověř v aplikaci a v dokumentaci.",
-        "en": "The changelog is terse and explains nothing; re-check the tip in the app and the docs before using it."
-      },
-      "sources": [
-        {
-          "name": "LM Studio",
-          "url": "https://lmstudio.ai/changelog/bionic-v1.2.3"
-        }
-      ],
-      "added": "2026-11-26",
-      "used": null
     },
     {
       "slug": "tip-claude-file-transfers-connectors",
@@ -7346,33 +7216,6 @@
       "used": null
     },
     {
-      "slug": "tip-chatgpt-privacy-center",
-      "category": "tools",
-      "theme": "chatgpt",
-      "verified": true,
-      "eventDate": "2026-09-21",
-      "title": {
-        "cs": "ChatGPT má Privacy Center s přehledem soukromí",
-        "en": "ChatGPT now has a Privacy Center"
-      },
-      "summary": {
-        "cs": "OpenAI 21. září začal zpřístupňovat Privacy Center v ChatGPT přihlášeným uživatelům plánů Free, Go, Plus a Pro. Na jednom místě shrnuje soukromí chatů, paměť, personalizaci, využití dat, připojené aplikace a zabezpečení účtu, s odkazy na nastavení; samotná nastavení zůstávají v Nastavení ChatGPT.",
-        "en": "On September 21, OpenAI began rolling out Privacy Center in ChatGPT to signed-in Free, Go, Plus, and Pro users. It brings chat privacy, memory, personalization, data use, connected apps, and account security together with links to the settings; the controls themselves stay in ChatGPT Settings."
-      },
-      "why": {
-        "cs": "Na webu otevři nabídku účtu, vyber Help a pak Privacy Center; v aplikaci Nastavení > Privacy Center (na Androidu Privacy center). Dostupné volby závisejí na tarifu, regionu a nastavení pracovního prostoru.",
-        "en": "On the web, open the account menu, choose Help, then Privacy Center; in the app, Settings > Privacy Center (Android: Privacy center). Available options depend on plan, region, and workspace settings."
-      },
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
-        }
-      ],
-      "added": "2026-11-28",
-      "used": null
-    },
-    {
       "slug": "tip-perplexity-teammates-calls-mobile-carplay",
       "category": "tools",
       "theme": "perplexity",
@@ -7398,6 +7241,141 @@
       ],
       "added": "2026-11-28",
       "used": null
+    },
+    {
+      "slug": "tip-chatgpt-privacy-center",
+      "category": "tools",
+      "theme": "chatgpt",
+      "verified": true,
+      "eventDate": "2026-09-21",
+      "title": {
+        "cs": "ChatGPT má Privacy Center s přehledem soukromí",
+        "en": "ChatGPT now has a Privacy Center"
+      },
+      "summary": {
+        "cs": "OpenAI 21. září začal zpřístupňovat Privacy Center v ChatGPT přihlášeným uživatelům plánů Free, Go, Plus a Pro. Na jednom místě shrnuje soukromí chatů, paměť, personalizaci, využití dat, připojené aplikace a zabezpečení účtu, s odkazy na nastavení; samotná nastavení zůstávají v Nastavení ChatGPT.",
+        "en": "On September 21, OpenAI began rolling out Privacy Center in ChatGPT to signed-in Free, Go, Plus, and Pro users. It brings chat privacy, memory, personalization, data use, connected apps, and account security together with links to the settings; the controls themselves stay in ChatGPT Settings."
+      },
+      "why": {
+        "cs": "Na webu otevři nabídku účtu, vyber Help a pak Privacy Center; v aplikaci Nastavení > Privacy Center (na Androidu Privacy center). Dostupné volby závisejí na tarifu, regionu a nastavení pracovního prostoru.",
+        "en": "On the web, open the account menu, choose Help, then Privacy Center; in the app, Settings > Privacy Center (Android: Privacy center). Available options depend on plan, region, and workspace settings."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "added": "2026-11-28",
+      "used": "2026-11-29"
+    },
+    {
+      "slug": "tip-lmstudio-bionic-1-2-3",
+      "category": "tools",
+      "theme": "local",
+      "verified": true,
+      "eventDate": "2026-11-25",
+      "title": {
+        "cs": "LM Studio Bionic: engine zvolíš zvlášť pro každý model",
+        "en": "LM Studio Bionic: pick the engine per model"
+      },
+      "summary": {
+        "cs": "Bionic 1.2.3, samostatný agent od LM Studia, z 25. listopadu přidal v nastavení Library výběr enginu a jeho verze zvlášť pro každý model. Přibyl filtr aktivních relací napříč projekty a zařízeními, tlačítka zpět a vpřed mezi relacemi a výchozí dvouminutový limit příkazů; dlouhý výstup se uloží pro navazující dotaz.",
+        "en": "Bionic 1.2.3, LM Studio’s standalone agent, added per-model engine and version selection in Library settings on November 25. It also gained a filter for active sessions across projects and devices, back and forward buttons between sessions, and a default two-minute command timeout; long output is saved for follow-up."
+      },
+      "why": {
+        "cs": "V Bionicu otevři nastavení Library a u modelu zvol engine a jeho verzi; changelog cestu v nabídce neuvádí. Bionic je jiná aplikace než samotné LM Studio.",
+        "en": "In Bionic, open Library settings and pick the engine and version for a model; the changelog gives no menu path. Bionic is a different app from LM Studio itself."
+      },
+      "sources": [
+        {
+          "name": "LM Studio",
+          "url": "https://lmstudio.ai/changelog/bionic-v1.2.3"
+        }
+      ],
+      "added": "2026-11-26",
+      "used": "2026-11-29"
+    },
+    {
+      "slug": "tip-claude-code-doctor-api-connectivity",
+      "category": "tools",
+      "theme": "claude",
+      "verified": true,
+      "eventDate": "2026-11-23",
+      "title": {
+        "cs": "Pro vývojáře: claude doctor ověří spojení s API",
+        "en": "For developers: claude doctor checks the API connection"
+      },
+      "summary": {
+        "cs": "Claude Code 2.1.331 z 23. listopadu přidal do příkazu claude doctor část o spojení s API: ukáže, zda je API dosažitelné, s kódem HTTP nebo chybou, případně řekne, proč se spojení netestovalo. Verze také přidala proměnnou CLAUDE_CODE_DISABLE_RESPONSE_COMPRESSION pro proxy, které komprimované odpovědi přerušují.",
+        "en": "Claude Code 2.1.331 from November 23 added an API connectivity section to the claude doctor command: it shows whether the API can be reached, with the HTTP status or the error, or says why it was not tested. The version also added CLAUDE_CODE_DISABLE_RESPONSE_COMPRESSION for proxies that cut compressed replies off."
+      },
+      "why": {
+        "cs": "Spusť v terminálu claude doctor, když Claude Code selhává za proxy nebo ve firemní síti. Changelog změnu popisuje jednou větou, podrobnosti výstupu neuvádí.",
+        "en": "Run claude doctor in the terminal when Claude Code fails behind a proxy or company network. The changelog describes the change in one sentence and gives no details of the output."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://code.claude.com/docs/en/changelog"
+        }
+      ],
+      "added": "2026-11-24",
+      "used": "2026-11-29"
+    },
+    {
+      "slug": "tip-github-copilot-security-review-secret-scanning",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-11-17",
+      "title": {
+        "cs": "Pro vývojáře: Copilot hledá v kódu uniklé klíče",
+        "en": "For developers: Copilot looks for leaked secrets in code"
+      },
+      "summary": {
+        "cs": "GitHub 17. listopadu ve veřejném náhledu přidal do kontroly zabezpečení Copilotu volitelné spouštění secret scanningu: hledá víc než 500 typů tajemství a model čte okolní kód, aby poznal i hesla v připojovacích řetězcích. Funguje v Copilot CLI, aplikaci Copilot, přes SDK i v code review; kontroluje změny, ne historii repozitáře.",
+        "en": "On November 17, GitHub added optional secret scanning to Copilot’s security review in public preview: it looks for more than 500 secret types and a model reads surrounding code to spot passwords in connection strings. It works in Copilot CLI, the Copilot app, the SDK, and code review; it checks changes, not repository history."
+      },
+      "why": {
+        "cs": "Ve výchozím stavu je vypnuto: v relaci zapni /settings aiSecretDetection on, pak spusť /security-review nebo deleguj úkol agentovi security-review. V code review zapni Secret scanning v Settings > Copilot > Code review.",
+        "en": "It is off by default: in a session run /settings aiSecretDetection on, then /security-review or delegate to the security-review agent. In code review, turn on Secret scanning under Settings > Copilot > Code review."
+      },
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.blog/changelog/2026-11-17-secret-scanning-on-demand-for-developers-and-agents"
+        }
+      ],
+      "added": "2026-11-22",
+      "used": "2026-11-29"
+    },
+    {
+      "slug": "tip-gemini-api-file-slicing",
+      "category": "tools",
+      "theme": "gemini",
+      "verified": true,
+      "eventDate": "2026-11-23",
+      "title": {
+        "cs": "Pro vývojáře: Gemini API načte jen vybrané stránky souboru",
+        "en": "For developers: Gemini API loads only pages you choose"
+      },
+      "summary": {
+        "cs": "Google 23. listopadu uvedl ve Gemini API řízení výřezů souborů: PDF, soubory Office a OpenDocument, zvuk i video jdou poslat přímo a vyžádat jen vybrané stránky, buňky tabulky nebo úseky médií; tokeny se účtují jen za prohlédnuté části. Funguje u všech modelů Gemini 4.",
+        "en": "On November 23, Google introduced file slicing controls in the Gemini API: PDFs, Office and OpenDocument files, audio, and video can be sent directly and only the pages, spreadsheet cells, or media segments you need requested; tokens are billed only for the parts inspected. It works with all Gemini 4 models."
+      },
+      "why": {
+        "cs": "Nahraj soubor přes Files API a v požadavku nastav page_options, třeba content_layers: page_text pro levné prolistování a pak jednu stránku ve vysokém rozlišení; limity velikosti souboru a počtu stran platí dál.",
+        "en": "Upload the file via the Files API and set page_options in the request, e.g. content_layers: page_text for a cheap skim, then one page at high resolution; existing file size and page limits still apply."
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/"
+        }
+      ],
+      "added": "2026-11-24",
+      "used": "2026-11-29"
     }
   ]
 }

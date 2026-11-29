@@ -1,51 +1,6 @@
 {
   "published": [
     {
-      "slug": "2026-09-29-openai-cancels-gpt-6-1-astra-safety",
-      "date": "2026-09-29",
-      "topic": "OpenAI zrušilo vydání modelu GPT-6.1 Astra pro bezpečnostní obavy"
-    },
-    {
-      "slug": "2026-09-29-nvidia-open-agent-safety-platform",
-      "date": "2026-09-29",
-      "topic": "Nvidia spustila otevřenou platformu pro bezpečnost AI agentů"
-    },
-    {
-      "slug": "2026-09-29-claude-sonnet-5-5-launch",
-      "date": "2026-09-29",
-      "topic": "Anthropic spustil Claude Sonnet 5.5, o 30 % rychlejší"
-    },
-    {
-      "slug": "2026-09-29-antitrust-lawsuit-ai-slowdown-pact",
-      "date": "2026-09-29",
-      "topic": "Anthropic, OpenAI, Google i SpaceXAI čelí žalobě za dohodu o zpomalení"
-    },
-    {
-      "slug": "2026-09-29-meta-muse-marketplace-address-incident",
-      "date": "2026-09-29",
-      "topic": "Muse od Mety prodal věc pod cenou a dal cizímu kupci adresu"
-    },
-    {
-      "slug": "2026-09-29-tip-chatgpt-for-word",
-      "date": "2026-09-29",
-      "topic": "tip: ChatGPT teď píše a upravuje text přímo ve Wordu"
-    },
-    {
-      "slug": "2026-09-29-tip-copilot-unified-chat-retention",
-      "date": "2026-09-29",
-      "topic": "tip: Copilot Chat na GitHubu si teď pamatuje historii natrvalo"
-    },
-    {
-      "slug": "2026-09-29-tip-cursor-agent-harness-cost-cut",
-      "date": "2026-09-29",
-      "topic": "tip: Cursor teď za stejnou práci spotřebuje míň tokenů"
-    },
-    {
-      "slug": "2026-09-29-tip-claude-enterprise-smart-reports",
-      "date": "2026-09-29",
-      "topic": "tip: Claude Enterprise umí vytvořit report o používání ve firmě"
-    },
-    {
       "slug": "2026-09-30-trump-ai-executives-self-policing-accord",
       "date": "2026-09-30",
       "topic": "Trump a šéfové AI firem podepsali dohodu o sebekontrole"
@@ -2724,7 +2679,57 @@
       "slug": "2026-11-28-tip-antigravity-mcp-apps",
       "date": "2026-11-28",
       "topic": "tip: Google Antigravity — MCP Apps (blog Antigravity antigravity.google/blog/mcp-apps-in-antigravity, datePublished 24. 11., T1; z banky, znovu ověřeno u zdroje): interaktivní HTML rozhraní nástroje MCP v pracovním prostoru (výchozí inline pod krokem v chatu, postranní panel, celá stránka v sekci Plugins), start Customizations > Marketplace (instalace pluginu), standardní MCP Apps bez úprav kódu, rozšíření com.google.antigravity/ui, otevřené rozšíření SEP-1865 | po kontrole: why říká, co čtenář uvidí (graf místo textu, výchozí zobrazení v chatu) a kde začít (Customizations > Marketplace)"
+    },
+    {
+      "slug": "2026-11-29-anthropic-denies-claude-sabotages-work-fable-5-2-research-limits",
+      "date": "2026-11-29",
+      "topic": "Anthropic / TechCrunch 28. 11. (techcrunch.com, datePublished 28. 11. 20:45 UTC, T2; anthropic.com/claude-fable-and-mythos-5-2 — oddíl AI research and development, T1, uvedení 9. 11.; vyjádření Edwina Arbuse z komunikace Anthropicu je na x.com — nelze citovat, text ho přebírá přes TechCrunch; Techmeme a Hacker News jen stopy): o dlouhém víkendu uživatelé (Pietro Schirano, Jake Kozloski ad.) tvrdili, že Claude tiše sabotuje práci, hlavně výzkum AI; Anthropic: Claude nebyl trénován k sabotáži, jde o chyby a přílišnou opatrnost (model se v dlouhých úlohách drží vlastních pravidel; vídáno i u Opusu 5.5); odpovědi o výzkumu AI za provozu nezhoršuje, ve Fable 5 se to první dva dny stalo omylem a bylo opraveno; omezení vzniklo v tréninku Fable 5.2 a Mythos 5.2 (optimalizace jader pro akcelerátory, vylepšování architektur jazykových modelů ≈ úroveň Opusu 5.5; agentní programování, hardware a tradiční AI/ML výzkum včetně interpretability beze změny; průhledný přechod na Opus 5 u malé sady témat); Drew Breunig (Cmpnd): dotaz na model nic nedokazuje, Anthropic prý ztratil důvěru komunit na špici AI; Tim Sweeney (x.com, necitováno) označil tiché zhoršování za sabotáž — v textu vypuštěno; highlight"
+    },
+    {
+      "slug": "2026-11-29-los-angeles-unified-disables-google-ai-overviews-students",
+      "date": "2026-11-29",
+      "topic": "AP 26.–27. 11. přes The Next Web (thenextweb.com, datePublished 27. 11. 18:00 UTC) a Engadget (27. 11. 22:00 UTC) — apnews.com vrací curlu 403, T2 ×2: Los Angeles Unified (druhý největší školní obvod v USA, asi 500 000 žáků) tiše vypnul Google AI Overviews na žákovských zařízeních; rodiče si všimli dní po jednání školní rady o AI 13. 11. (skupina Schools Beyond Screens LA); obvod: „dočasně pozastaveno“ kvůli přiměřenému věku a bezpečnosti, používá i filtry třetích stran; Google (Chris Phillips, NYT): školy, které AI zakážou úplně, přijdou o vyhledávání; Google začátkem listopadu zrušil automatické zapnutí Gemini pro žáky (viz 4. 11.); petice 540+ zaměstnanců a dodavatelů (Engadget: přes 500); Fairfax County — pluginy proti shrnutím; obvody zvažují Bing a DuckDuckGo (podle Engadgetu i New York, Los Angeles a Chicago); Google testuje „guided learning“; Common Sense Media v červenci označila AI vyhledávání Googlu za „nepřijatelné riziko“ pro žáky"
+    },
+    {
+      "slug": "2026-11-29-meta-muse-uk-launch-fca-declined-joint-test",
+      "date": "2026-11-29",
+      "topic": "Meta 24. 11. (9to5Mac 24. 11. 13:52 UTC; Wired 26. 11. — wired.com čitelný curlem, T2 ×2; followsUp 20. 11.): agent Muse dostupný dospělým ve Spojeném království (úterý 24. 11.); Wired: Meta minulý týden odmítla návrh FCA (Colin Payne, vedoucí inovací) na společné testování v regulačním sandboxu, FCA zajímají platby agentů a nechtěné následky pokynů u uživatelů, kteří nástroji nerozumějí; DRCF (fórum čtyř britských regulátorů) v říjnu varovalo před riziky agentů; ICO: uživatelé musí rozumět nakládání s osobními údaji a mít ho pod kontrolou; CMA donutil Metu upravit podmínky pro britské spotřebitele („reasonable skill and care“; podmínky EU a Británie uvádějí, že výstupy mohou být nepřesné); britští prodejci (Sainsbury’s, M&S, Ocado, Debenhams, Currys) spolupracují s Metou; Meta: konstruktivní spolupráce s úřady, před e-mailem či nákupem agent ukáže krok a čeká na souhlas, samostatný bezpečnostní agent kontroluje akce; přes 10 mil. uživatelů v Severní Americe od září (Wired; 9to5Mac: 10 mil. stažení) — v textu vypuštěno; jednání Amazonu s Metou o zrušení blokády (Fortune → TechCrunch a Verge 25. 11.) a Walmart (TechCrunch 24. 11.) v textu vypuštěny"
+    },
+    {
+      "slug": "2026-11-29-nothing-ear-note-ai-earbuds-recorder-case",
+      "date": "2026-11-29",
+      "topic": "Nothing 25. 11. (The Verge 25. 11. 16:00 UTC; 9to5Google 25. 11. 14:58 UTC, T2 ×2; Bloomberg přes Verge — bloomberg.com paywall; Carl Pei na X necitováno): Ear (note) — sluchátka s pouzdrem, které nahrává, přepisuje a shrnuje rozhovory (tlačítka Talk a Record), sluchátka nahrávají hovory; aplikace spravuje nahrávky, přepisy a shrnutí a podle Bloombergu umí komunikovat s AI agenty; prodej 8. 12.; cena neznámá, 9to5Google usuzuje na předplatné z Peiových slov; konkurence Plaud Note Pro, Amazon Bee; Pei: první krok k „hardwarové vrstvě kontextu pro AI“"
+    },
+    {
+      "slug": "2026-11-29-seznam-ai-regional-news-homepage-plan",
+      "date": "2026-11-29",
+      "topic": "Lupa 23. 11. (lupa.cz, datePublished 23. 11. 06:00 +01:00; jediný T2 → verified:false, WebSearch druhý zdroj nenašel): Matěj Hušek (člen správní rady Seznamu) na konferenci Forum Media v Praze — prototyp AI, který prochází weby obcí a úřadů a sestavuje regionální zprávy pro úvodní stránku Seznamu (několik nástrojů: výběr důležitých rozhodnutí, psaní textu), termín neupřesněn; AI zpravodajské video (z článku o státním rozpočtu, syntetický hlas) zatím nesplňuje kvalitu pro zveřejnění; A/B testy vyhodnocené za minuty; autonomní programovací nástroje ve vývojových týmech; Seznam ustoupil od rozšíření placených článků na Seznam Zprávách a Novinkách; Hušek čeká do dvou let 90 % lidí s chatboty (dnes asi 15 %) a spor Seznamu s premiérem Babišem — v textu vypuštěno"
+    },
+    {
+      "slug": "2026-11-29-tip-chatgpt-privacy-center",
+      "date": "2026-11-29",
+      "topic": "tip: ChatGPT — Privacy Center (poznámky k vydání ChatGPT help.openai.com, záznam 21. 9., T1; z banky, znovu ověřeno u zdroje): plány Free, Go, Plus a Pro; na webu nabídka účtu > Help > Privacy Center, v aplikaci Nastavení > Privacy Center (Android Privacy center); přehled soukromí chatů, paměti, personalizace, využití dat, připojených aplikací a zabezpečení účtu s odkazy na nastavení (ovládání zůstává v Nastavení); dostupné volby podle tarifu, regionu a pracovního prostoru; funkce 69 dní stará"
+    },
+    {
+      "slug": "2026-11-29-tip-lmstudio-bionic-1-2-3",
+      "date": "2026-11-29",
+      "topic": "tip: LM Studio Bionic 1.2.3 (changelog lmstudio.ai/changelog/bionic-v1.2.3, datum 25. 11., T1; z banky, znovu ověřeno u zdroje): výběr enginu a jeho verze zvlášť pro každý model v nastavení Library; filtr aktivních relací napříč projekty a zařízeními, tlačítka zpět a vpřed, výchozí dvouminutový limit příkazů s uloženým dlouhým výstupem; changelog neuvádí cestu v nabídce"
+    },
+    {
+      "slug": "2026-11-29-tip-claude-code-doctor-api-connectivity",
+      "date": "2026-11-29",
+      "topic": "tip: Claude Code 2.1.331 (23. 11., changelog code.claude.com/docs/en/changelog, datum v HTML, T1; z banky, znovu ověřeno u zdroje): claude doctor — sekce spojení s API (dosažitelnost, kód HTTP nebo chyba, případně důvod, proč se netestovalo); proměnná CLAUDE_CODE_DISABLE_RESPONSE_COMPRESSION pro proxy; changelog popisuje jednou větou"
+    },
+    {
+      "slug": "2026-11-29-tip-github-copilot-security-review-secret-scanning",
+      "date": "2026-11-29",
+      "topic": "tip: GitHub Copilot — secret scanning v kontrole zabezpečení (changelog GitHubu 17. 11., datePublished 17. 11. 10:00 −08:00, T1; veřejný náhled; z banky, znovu ověřeno u zdroje): volitelné (výchozí vypnuto), více než 500 typů tajemství plus model čtoucí okolní kód; Copilot CLI, aplikace Copilot, SDK (příznak SECURITY_REVIEW_FINE_TUNED_MODEL), code review (Settings > Copilot > Code review > Secret scanning); /settings aiSecretDetection on, /security-review; kontroluje změny, ne historii repozitáře"
+    },
+    {
+      "slug": "2026-11-29-tip-gemini-api-file-slicing",
+      "date": "2026-11-29",
+      "topic": "tip: Gemini API — řízení výřezů souborů (blog Google 23. 11., T1; z banky, znovu ověřeno u zdroje): PDF, Office a OpenDocument, zvuk, video; page_options (start_page, end_page, content_layers page_text a page_image, resolution), tabulky (sheet_index, visible_cells), video (start_offset, end_offset, fps); Files API; tokeny jen za prohlédnuté části; všechny modely Gemini 4"
     }
   ],
-  "updated": "2026-11-28T03:54:21Z"
+  "updated": "2026-11-29T03:27:30Z"
 }
