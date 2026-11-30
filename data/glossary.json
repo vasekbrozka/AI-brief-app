@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "terms": [
     {
       "id": "quantization",
@@ -2339,6 +2339,43 @@
       "short": {
         "cs": "Automatická kontrola kódu, která hledá omylem vložená tajemství: hesla, přístupové klíče a tokeny. Najde je dřív, než se dostanou do sdíleného repozitáře.",
         "en": "An automatic code check that looks for secrets pasted in by mistake: passwords, access keys, and tokens. It finds them before they reach a shared repository."
+      }
+    },
+    {
+      "id": "entity-list",
+      "term": {
+        "cs": "Entity List (americký seznam firem s omezeným vývozem)",
+        "en": "Entity List"
+      },
+      "aliases": [
+        "Entity List",
+        "Entity Listu",
+        "Entity Listem"
+      ],
+      "short": {
+        "cs": "Seznam firem, které USA považují za riziko pro národní bezpečnost nebo zahraniční politiku. Vývoz amerického zboží a technologií k nim vyžaduje zvláštní licenci, kterou úřady často zamítají.",
+        "en": "A US list of companies seen as a risk to national security or foreign policy. Exporting American goods and technology to them needs a special license, which authorities often deny."
+      }
+    },
+    {
+      "id": "cloud-agent",
+      "term": {
+        "cs": "Cloudový agent (agent běžící na serveru)",
+        "en": "Cloud agent"
+      },
+      "aliases": [
+        "cloudový agent",
+        "cloudového agenta",
+        "cloudových agentů",
+        "cloudoví agenti",
+        "cloudovým agentům",
+        "cloud agent",
+        "cloud agents",
+        "Cloud Agents"
+      ],
+      "short": {
+        "cs": "AI agent, který pracuje na serveru poskytovatele, ne na tvém počítači. Úkol zadáš a agent běží dál sám; výsledek, například hotovou změnu v kódu, si pak prohlédneš.",
+        "en": "An AI agent that works on the provider’s server, not your computer. You hand it a task, it runs on its own, and you then review the result, such as a finished code change."
       }
     }
   ]

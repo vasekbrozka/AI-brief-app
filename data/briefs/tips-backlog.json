@@ -28,32 +28,6 @@
       }
     },
     {
-      "slug": "tip-gemini-transcribe",
-      "category": "tools",
-      "theme": "gemini",
-      "verified": true,
-      "title": {
-        "cs": "Gemini 3.5 Transcribe přepisuje řeč v 85 jazycích",
-        "en": "Gemini 3.5 Transcribe handles speech in 85+ languages"
-      },
-      "summary": {
-        "cs": "Google 26. srpna spustilo Gemini 3.5 Transcribe — nový model na převod řeči na text, zatím ve veřejné preview verzi pro vývojáře. Zvládá přes 85 jazyků, pozná jednotlivé mluvčí, umí vlastní slovník i odstranit vycpávková slova jako „ehm“. Pohání i diktování Rambler v Gboardu a míří i do Chromu.",
-        "en": "Google launched Gemini 3.5 Transcribe on August 26 — a new speech-to-text model, currently in public preview for developers. It handles more than 85 languages, tells speakers apart, supports a custom vocabulary, and strips out filler words like “um.” It already powers Gboard's Rambler dictation and is coming to Chrome."
-      },
-      "sources": [
-        {
-          "name": "9to5Google",
-          "url": "https://9to5google.com/2026/08/26/gemini-3-5-transcribe/"
-        },
-        {
-          "name": "Google AI for Developers",
-          "url": "https://ai.google.dev/gemini-api/docs/changelog"
-        }
-      ],
-      "added": "2026-08-31",
-      "used": "2026-08-31"
-    },
-    {
       "slug": "tip-alexa-fire-tv-free",
       "category": "tools",
       "theme": "other",
@@ -5967,33 +5941,6 @@
       "used": "2026-11-19"
     },
     {
-      "slug": "tip-claude-code-mcp-add-json-stdin",
-      "category": "tools",
-      "theme": "claude",
-      "verified": true,
-      "eventDate": "2026-11-17",
-      "title": {
-        "cs": "Pro vývojáře: Claude Code přidá server MCP z JSON na vstupu",
-        "en": "For developers: Claude Code adds an MCP server from JSON on stdin"
-      },
-      "summary": {
-        "cs": "Anthropic 17. listopadu vydala Claude Code 2.1.327 s příkazem claude mcp add-json <název> -, který přečte JSON serveru MCP ze standardního vstupu, takže tokeny nemusí zůstat na příkazové řádce. Uvnitř relace Claude Code nejde použít. Verze také přidala do /status seznam rozbitých souborů agentů, dovedností a příkazů.",
-        "en": "On November 17, Anthropic released Claude Code 2.1.327 with claude mcp add-json <name> -, which reads an MCP server’s JSON from standard input so tokens can stay off the command line. It cannot be used inside a Claude Code session. The release also added a list of broken agent, skill, and command files to /status."
-      },
-      "why": {
-        "cs": "Spusť příkaz v terminálu mimo relaci Claude Code a JSON mu pošli rourou (pipe). Changelog nic dalšího k postupu neuvádí; před použitím tip znovu ověř v dokumentaci.",
-        "en": "Run it in a terminal outside a Claude Code session and pipe the JSON in. The changelog gives no further steps; re-check the docs before using this tip."
-      },
-      "sources": [
-        {
-          "name": "Anthropic",
-          "url": "https://code.claude.com/docs/en/changelog"
-        }
-      ],
-      "added": "2026-11-19",
-      "used": null
-    },
-    {
       "slug": "tip-chatgpt-live-dictation",
       "category": "tools",
       "theme": "chatgpt",
@@ -7189,60 +7136,6 @@
       "used": "2026-11-28"
     },
     {
-      "slug": "tip-chatgpt-security-history",
-      "category": "tools",
-      "theme": "chatgpt",
-      "verified": true,
-      "eventDate": "2026-09-25",
-      "title": {
-        "cs": "ChatGPT ukáže, odkud a kdy ses přihlásil",
-        "en": "ChatGPT shows where and when you signed in"
-      },
-      "summary": {
-        "cs": "OpenAI 25. září přidal do ChatGPT historii zabezpečení účtu: uvidíš přihlášení, odhlášení a změny vícefaktorového ověření, přístupových klíčů a dalších bezpečnostních nastavení, každou s časem, místem a údaji o zařízení. Některé údaje mohou být přibližné nebo chybět.",
-        "en": "On September 25, OpenAI added security history to ChatGPT: you can review sign-ins, sign-outs, and changes to multi-factor authentication, passkeys, and other security settings, each with time, location, and device details. Some details may be approximate or unavailable."
-      },
-      "why": {
-        "cs": "Na webu otevři Settings > Security and login a vyber Security history. Hodí se, když nevíš, kdo se do účtu přihlásil; při podezřelé aktivitě postupuj podle nápovědy OpenAI k zabezpečení účtu.",
-        "en": "On the web, open Settings > Security and login and choose Security history. Handy when you are unsure who signed in; for suspicious activity follow OpenAI’s account security help."
-      },
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
-        }
-      ],
-      "added": "2026-11-28",
-      "used": null
-    },
-    {
-      "slug": "tip-perplexity-teammates-calls-mobile-carplay",
-      "category": "tools",
-      "theme": "perplexity",
-      "verified": true,
-      "eventDate": "2026-11-24",
-      "title": {
-        "cs": "Perplexity: teammates zavoláš z telefonu i CarPlay",
-        "en": "Perplexity: call your teammates from phone or CarPlay"
-      },
-      "summary": {
-        "cs": "Perplexity 24. listopadu přidala hlasová volání teammates z iOS, Androidu a CarPlay a jejich správu v aplikaci pro Mac: klepneš na tlačítko hovoru v chatu teammate, zadáš práci, zjistíš stav a schválíš další kroky. Potřebuje-li teammate rozhodnutí, pošle upozornění.",
-        "en": "On November 24, Perplexity added voice calls to teammates from iOS, Android, and CarPlay, and managing them in the Mac app: tap the call button in a teammate chat to assign work, check progress, and approve next steps. A teammate sends a notification when it needs a decision."
-      },
-      "why": {
-        "cs": "Jen pro předplatitele Max; v betě i pro vybrané firemní tarify (Enterprise Pro a Max u organizací White Glove). Správce nastavuje volání podle rolí v Organization settings > Computer.",
-        "en": "For Max subscribers only; in beta also for selected enterprise plans (Enterprise Pro and Max in White Glove organizations). Admins configure calling by role under Organization settings > Computer."
-      },
-      "sources": [
-        {
-          "name": "Perplexity",
-          "url": "https://www.perplexity.ai/changelog/multiagent-teammates-on-mobile-and-chrome-extension"
-        }
-      ],
-      "added": "2026-11-28",
-      "used": null
-    },
-    {
       "slug": "tip-chatgpt-privacy-center",
       "category": "tools",
       "theme": "chatgpt",
@@ -7384,6 +7277,280 @@
       ],
       "added": "2026-11-24",
       "used": "2026-11-29"
+    },
+    {
+      "slug": "tip-cursor-cloud-agents-always-create-prs",
+      "category": "tools",
+      "theme": "cursor",
+      "verified": true,
+      "eventDate": "2026-11-09",
+      "title": {
+        "cs": "Pro vývojáře: cloudový agent Cursoru vždy otevře pull request",
+        "en": "For developers: Cursor’s cloud agents default to opening PRs"
+      },
+      "summary": {
+        "cs": "Cursor v týdnu od 9. listopadu změnil výchozí chování cloudových agentů: pull request (žádost o začlenění změn) otevřou při každém běhu, i když běh porovnává více modelů, pokud tvorbu PR nevypneš. Volba Create PRs v osobních i týmových předvolbách je nově jediný přepínač Always create PRs.",
+        "en": "In the week of November 9, Cursor changed the default for cloud agents: they open a pull request on every run, even when a run compares several models, unless you turn PR creation off. The Create PRs option in personal and team preferences is now a single Always create PRs switch."
+      },
+      "why": {
+        "cs": "Přepínač Always create PRs najdeš v osobních i týmových předvolbách Cloud Agents; stará volba For Single Model Runs se nově chová jako zapnutá. Cestu v nabídce poznámky nepopisují.",
+        "en": "Find the Always create PRs switch in personal and team Cloud Agents preferences; the old For Single Model Runs option now behaves as always on. The notes don’t describe the menu path."
+      },
+      "sources": [
+        {
+          "name": "Cursor",
+          "url": "https://cursor.com/docs/release-notes/cloud-agents"
+        }
+      ],
+      "added": "2026-11-30",
+      "used": "2026-11-30"
+    },
+    {
+      "slug": "tip-chatgpt-security-history",
+      "category": "tools",
+      "theme": "chatgpt",
+      "verified": true,
+      "eventDate": "2026-09-25",
+      "title": {
+        "cs": "ChatGPT ukáže, odkud a kdy ses přihlásil",
+        "en": "ChatGPT shows where and when you signed in"
+      },
+      "summary": {
+        "cs": "OpenAI 25. září přidala do ChatGPT historii zabezpečení účtu: uvidíš přihlášení, odhlášení a změny vícefaktorového ověření, přístupových klíčů a dalších bezpečnostních nastavení, každou s časem, místem a údaji o zařízení. Některé údaje mohou být přibližné nebo chybět.",
+        "en": "On September 25, OpenAI added security history to ChatGPT: you can see sign-ins, sign-outs, and changes to multi-factor authentication, passkeys, and other security settings, each with time, location, and device details. Some details may be approximate or unavailable."
+      },
+      "why": {
+        "cs": "Na webu otevři Settings > Security and login a vyber Security history. Hodí se, když nevíš, kdo se do účtu přihlásil; při podezřelé aktivitě postupuj podle nápovědy OpenAI k zabezpečení účtu.",
+        "en": "On the web, open Settings > Security and login and select Security history. It helps when you’re unsure who signed in; for suspicious activity, follow OpenAI’s help on securing your account."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "added": "2026-11-28",
+      "used": "2026-11-30"
+    },
+    {
+      "slug": "tip-perplexity-teammates-calls-mobile-carplay",
+      "category": "tools",
+      "theme": "perplexity",
+      "verified": true,
+      "eventDate": "2026-11-24",
+      "title": {
+        "cs": "Perplexity: teammates zavoláš z telefonu i CarPlay",
+        "en": "Perplexity: call your teammates from phone or CarPlay"
+      },
+      "summary": {
+        "cs": "Perplexity 24. listopadu přidala hlasová volání teammates, trvalých AI pomocníků v Computeru, z iOS, Androidu a CarPlay a jejich správu v aplikaci pro Mac. Klepneš na tlačítko hovoru v chatu teammate, zadáš práci, zjistíš stav a schválíš další kroky; potřebuje-li teammate rozhodnutí, pošle upozornění.",
+        "en": "On November 24, Perplexity added voice calls to teammates, persistent AI helpers in Computer, from iOS, Android, and CarPlay, plus managing them in the Mac app. You tap the call button in a teammate’s chat, assign work, check status, and approve next steps; if a teammate needs a decision, it sends a notification."
+      },
+      "why": {
+        "cs": "Jen pro předplatitele Max; v betě i pro vybrané firemní tarify (Enterprise Pro a Max u organizací White Glove, samoobslužná sedadla Enterprise Max). Správce nastavuje volání podle rolí v Organization settings > Computer.",
+        "en": "Only for Max subscribers; in beta also for select enterprise plans (Enterprise Pro and Max in White Glove organizations, self-serve Enterprise Max seats). Admins set calls by role in Organization settings > Computer."
+      },
+      "sources": [
+        {
+          "name": "Perplexity",
+          "url": "https://www.perplexity.ai/changelog/multiagent-teammates-on-mobile-and-chrome-extension"
+        }
+      ],
+      "added": "2026-11-28",
+      "used": "2026-11-30"
+    },
+    {
+      "slug": "tip-m365-copilot-teams-ai-workflows",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-11-04",
+      "title": {
+        "cs": "Teams: AI Workflows spouští plánované prompty Copilotu",
+        "en": "Teams: AI Workflows run Copilot prompts on a schedule"
+      },
+      "summary": {
+        "cs": "Podle poznámek k vydání Microsoft 365 Copilot z 4. listopadu (změny z 28. 10. až 3. 11.) přibyly do aplikace Workflows v Microsoft Teams (Windows, Mac) AI Workflows: šablony plánovaných promptů Copilotu, které automatizují složitější úkoly. Správce je řídí v nastavení aplikací Teams a bez zapnuté aplikace Workflows jsou vypnuté.",
+        "en": "Per the Microsoft 365 Copilot release notes of November 4 (changes from October 28 to November 3), the Workflows app in Microsoft Teams (Windows, Mac) gained AI Workflows: templates of scheduled Copilot prompts that automate more complex tasks. Admins manage them in Teams app settings, and they are off unless the Workflows app is enabled."
+      },
+      "why": {
+        "cs": "V Teams otevři Workflows, vyber šablonu AI Workflow a uprav ji; když ji nevidíš, požádej správce o zapnutí. Poznámky neuvádějí licenci Copilotu, tarify ani přesné datum zavedení.",
+        "en": "In Teams, open Workflows, pick an AI Workflow template, and adapt it; if it’s missing, ask your admin to enable it. The notes don’t state the Copilot license, plans, or exact rollout date."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes"
+        }
+      ],
+      "added": "2026-11-30",
+      "used": "2026-11-30"
+    },
+    {
+      "slug": "tip-claude-code-mcp-add-json-stdin",
+      "category": "tools",
+      "theme": "claude",
+      "verified": true,
+      "eventDate": "2026-11-17",
+      "title": {
+        "cs": "Pro vývojáře: claude mcp add-json přijme JSON ze vstupu",
+        "en": "For developers: claude mcp add-json reads JSON from stdin"
+      },
+      "summary": {
+        "cs": "Claude Code 2.1.327 z 17. listopadu umí přečíst nastavení serveru MCP ze standardního vstupu: příkazu claude mcp add-json stačí předat místo JSONu znak - a přihlašovací údaje nemusí zůstat na příkazové řádce. Uvnitř relace Claude Code to nejde. Verze také přidala do /status seznam rozbitých souborů agentů, skillů a příkazů.",
+        "en": "Claude Code 2.1.327 (November 17) can read an MCP server’s configuration from standard input: pass - instead of the JSON to claude mcp add-json, keeping credentials off the command line. It doesn’t work inside a Claude Code session. The release also added broken agent, skill, and command files to the /status list."
+      },
+      "why": {
+        "cs": "Ulož nastavení serveru MCP do souboru JSON a mimo relaci Claude Code spusť cat server.json | claude mcp add-json název - a ověř příkazem claude mcp get název. Vyžaduje verzi 2.1.327 nebo novější.",
+        "en": "Save the MCP server’s configuration as a JSON file and, outside a Claude Code session, run cat server.json | claude mcp add-json name - and verify with claude mcp get name. Needs 2.1.327 or later."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://code.claude.com/docs/en/mcp"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://code.claude.com/docs/en/changelog"
+        }
+      ],
+      "added": "2026-11-19",
+      "used": "2026-11-30"
+    },
+    {
+      "slug": "tip-m365-copilot-edge-new-tab-page",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-11-04",
+      "title": {
+        "cs": "Edge: karta s Copilotem spojí hledání, chat a akce",
+        "en": "Edge: Copilot’s new tab joins search, chat, and actions"
+      },
+      "summary": {
+        "cs": "Podle poznámek k vydání Microsoft 365 Copilot z 4. listopadu (změny z 28. 10. až 3. 11.) má Microsoft Edge obnovenou novou kartu s Copilotem: jedno pole pro hledání, chat a procházení webu, návrhy akcí od Copilota, firemní obsah, personalizované zprávy a aktivity.",
+        "en": "Per the Microsoft 365 Copilot release notes of November 4 (changes from October 28 to November 3), Microsoft Edge has a refreshed Copilot New Tab Page: one box for search, chat, and web browsing, Copilot-suggested actions, work content, personalized news, and activities."
+      },
+      "why": {
+        "cs": "Otevři v Edgi novou kartu, začni hledat nebo chatovat a vyber navrženou akci. Poznámky označují funkci jen pro web a neuvádějí licenci, přesné datum zavedení ani to, zda platí pro osobní účty.",
+        "en": "Open a new tab in Edge, start a search or chat, and pick a suggested action. The notes mark it web-only and don’t state the license, exact rollout date, or whether personal accounts get it."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes"
+        }
+      ],
+      "added": "2026-11-30",
+      "used": null
+    },
+    {
+      "slug": "tip-m365-copilot-studio-agent-node",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-11-17",
+      "title": {
+        "cs": "Pro tvůrce: Copilot Studio vloží agenta do workflow",
+        "en": "For builders: Copilot Studio adds agent nodes to workflows"
+      },
+      "summary": {
+        "cs": "Podle poznámek k vydání Microsoft 365 Copilot z 17. listopadu (změny z 3. 11. až 17. 11.) mohou workflows v Copilot Studiu obsahovat agent node: jeden krok, který nad daty uvažuje, volá nástroje a vrací odpověď, místo několika ručně provázaných kroků. Jen web.",
+        "en": "Per the Microsoft 365 Copilot release notes of November 17 (changes from November 3 to 17), workflows in Copilot Studio can include an agent node: one step that reasons over data, calls tools, and returns a response instead of several manually linked steps. Web only."
+      },
+      "why": {
+        "cs": "V Copilot Studiu přidej do workflow agent node, nastav mu nástroje a data a workflow spusť. Poznámky neuvádějí licenci ani přesné datum zavedení.",
+        "en": "In Copilot Studio, add an agent node to a workflow, give it tools and data, and run the workflow. The notes don’t state the license or the exact rollout date."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes"
+        }
+      ],
+      "added": "2026-11-30",
+      "used": null
+    },
+    {
+      "slug": "tip-cursor-environment-mcp-limits",
+      "category": "tools",
+      "theme": "cursor",
+      "verified": true,
+      "eventDate": "2026-11-09",
+      "title": {
+        "cs": "Pro správce týmů: Cursor omezí servery MCP podle prostředí",
+        "en": "For team admins: Cursor limits MCP servers per environment"
+      },
+      "summary": {
+        "cs": "Cursor v týdnu od 9. listopadu přidal na stránky prostředí Cloud Agents část MCP servers: u prostředí lze vypnout všechny servery MCP, nebo vypsat povolené (URL, vzor názvu hostitele či příkaz, jeden na řádek). Prázdný seznam povolí všechny servery, které povoluje tým.",
+        "en": "In the week of November 9, Cursor added an MCP servers section to Cloud Agents environment pages: you can turn off every MCP server for an environment or list the allowed ones (URL, host-name pattern, or command, one per line). An empty list allows every server your team allows."
+      },
+      "why": {
+        "cs": "Otevři stránku prostředí v Cloud Agents a najdi část MCP servers. Záznam nese značku Admin; kdo smí prostředí upravovat, určuje nastavení týmu.",
+        "en": "Open an environment’s page in Cloud Agents and find the MCP servers section. The entry carries an Admin label; who may edit environments depends on the team’s settings."
+      },
+      "sources": [
+        {
+          "name": "Cursor",
+          "url": "https://cursor.com/docs/release-notes/cloud-agents"
+        }
+      ],
+      "added": "2026-11-30",
+      "used": null
+    },
+    {
+      "slug": "tip-cursor-slack-reply-mode",
+      "category": "tools",
+      "theme": "cursor",
+      "verified": true,
+      "eventDate": "2026-11-09",
+      "title": {
+        "cs": "Pro správce týmů: kdy Cursor v Slacku odpovídá",
+        "en": "For team admins: choose when Cursor replies in Slack"
+      },
+      "summary": {
+        "cs": "Správci týmu mohou v nastavení Cloud Agents zvolit Reply mode Slack bota Cursoru: Follow threads (výchozí) odpovídá i na prosté odpovědi ve vláknech, Mentions only jen na zmínky @Cursor nebo odpovědi na otázku agenta. @Cursor bez textu ve vlákně s běžícím agentem ho nechá vlákno přečíst a pokračovat.",
+        "en": "Team admins can set the Cursor Slack bot’s Reply mode in Cloud Agents settings: Follow threads (default) also picks up plain replies in threads, while Mentions only limits it to @Cursor mentions or answers to an agent’s question. A bare @Cursor in a thread with a running agent makes it read the thread and continue."
+      },
+      "why": {
+        "cs": "Volbu mění správce týmu v nastavení Cloud Agents u integrace Slack. Poznámky neuvádějí přesnou cestu v nabídce; funkce je podle nich dostupná v týdnu od 9. listopadu.",
+        "en": "A team admin changes the option in Cloud Agents settings under the Slack integration. The notes give no exact menu path; they date the feature to the week of November 9."
+      },
+      "sources": [
+        {
+          "name": "Cursor",
+          "url": "https://cursor.com/docs/release-notes/cloud-agents"
+        }
+      ],
+      "added": "2026-11-30",
+      "used": null
+    },
+    {
+      "slug": "tip-chatgpt-remix-site",
+      "category": "tools",
+      "theme": "chatgpt",
+      "verified": true,
+      "eventDate": "2026-10-20",
+      "title": {
+        "cs": "ChatGPT umí vytvořit remix publikovaného webu (Site)",
+        "en": "ChatGPT can remix a published Site"
+      },
+      "summary": {
+        "cs": "OpenAI 20. října přidala do ChatGPT remix publikovaného Site: uživatelé workspace požádají v chatu o úpravu Site, který mohou ve workspace zobrazit, a vznikne samostatná kopie; originál se nemění. Kopie obsahuje obsah zabalený se Site, ne nastavení běhu, tajemství, záznamy databáze ani soubory v úložišti.",
+        "en": "On October 20, OpenAI added remixing of a published Site to ChatGPT: workspace users ask in chat to change a Site they can view in their workspace and a separate copy is made; the original stays unchanged. The copy includes content bundled with the Site, not runtime settings, secrets, database records, or storage files."
+      },
+      "why": {
+        "cs": "V chatu sdílej URL Site nebo ho zmiň a popiš změny; chceš-li kopii nejdřív zkontrolovat, požádej, aby ji ChatGPT zatím nepublikoval. Tarify poznámky neuvádějí; funkce je pro uživatele workspace.",
+        "en": "In chat, share the Site’s URL or mention it and describe the changes; to review the copy first, ask ChatGPT not to publish it yet. The notes don’t name plans; it’s for workspace users."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "added": "2026-11-30",
+      "used": null
     }
   ]
 }

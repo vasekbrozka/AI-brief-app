@@ -83,6 +83,9 @@ CANONICAL_NAMES = {
     "openclaw.ai": "OpenClaw", "jetbrains.com": "JetBrains", "commonsensemedia.org": "Common Sense Media",
     "prismml.com": "PrismML", "fcc.gov": "FCC", "ncsc.gov.uk": "UK NCSC", "ec.europa.eu": "European Commission",
     "thebureauinvestigates.com": "The Bureau of Investigative Journalism",
+    "cyberscoop.com": "CyberScoop", "cirg.org": "Cryptography Incident Review Group",
+    "govinfo.gov": "Federal Register", "federalregister.gov": "Federal Register",
+    "miti.gov.my": "Malaysia MITI", "cursor.com": "Cursor",
 }
 
 # --- zdroje: tiery důvěryhodnosti (viz recept, sekce Zdroje) ------------------
@@ -122,6 +125,9 @@ T1_DOMAINS = [
     "openclaw.ai", "jetbrains.com", "commonsensemedia.org",
     # 27. 11.: primární zdroj subjektu zprávy — vlastní newsroom PrismML (model Ternary Bonsai 2.5)
     "prismml.com",
+    # 30. 11.: primární zdroje subjektů zpráv — web skupiny CIRG (kryptografové, členové a poslání skupiny) a tisková zpráva
+    # malajsijského ministerstva MITI (reakce na zařazení Megaspeed na Entity List); americký Federal Register (.gov) už pokrývá přípona
+    "cirg.org", "miti.gov.my",
 ]
 T1_SUFFIXES = [".gov", ".gov.uk", "europa.eu"]
 # Tier 2 = reputabilní média.
@@ -144,6 +150,7 @@ T2_DOMAINS = [
     "billboard.com", "rollingstone.com", "hollywoodreporter.com",
     "dutchnews.nl", "csoonline.com", "helpnetsecurity.com",
     "thebureauinvestigates.com",  # investigativní redakce (šetření Talkie 24. 11. 2026); T2 jako ostatní média
+    "cyberscoop.com",  # specializované médium o kybernetické bezpečnosti (Scoop News Group; 30. 11. 2026 — zpráva o skupině CIRG); T2 jako ostatní média
 ]
 # Paywall: smí být citován jen v páru s volně čitelným zdrojem.
 PAYWALLED_DOMAINS = ["bloomberg.com", "ft.com", "wsj.com", "theinformation.com",

@@ -1,36 +1,6 @@
 {
   "published": [
     {
-      "slug": "2026-09-30-trump-ai-executives-self-policing-accord",
-      "date": "2026-09-30",
-      "topic": "Trump a šéfové AI firem podepsali dohodu o sebekontrole"
-    },
-    {
-      "slug": "2026-09-30-openai-gpt-6-1-sol-devday",
-      "date": "2026-09-30",
-      "topic": "OpenAI na DevDay ukázal GPT-6.1 Sol místo zrušené Astry"
-    },
-    {
-      "slug": "2026-09-30-anthropic-ipo-518-billion-infrastructure",
-      "date": "2026-09-30",
-      "topic": "Prospekt IPO odhalil, že Anthropic slíbil 518 miliard dolarů"
-    },
-    {
-      "slug": "2026-09-30-chatgpt-space-dots-devday",
-      "date": "2026-09-30",
-      "topic": "ChatGPT dostal sdílený prostor Space a AI kolegy zvané Dots"
-    },
-    {
-      "slug": "2026-09-30-tip-copilot-gpt-6-1-sol",
-      "date": "2026-09-30",
-      "topic": "tip: Model GPT-6.1 Sol dorazil i do GitHub Copilota"
-    },
-    {
-      "slug": "2026-09-30-tip-codex-cli-voice-control",
-      "date": "2026-09-30",
-      "topic": "tip: Codex CLI teď umí ovládat úkoly i hlasem"
-    },
-    {
       "slug": "2026-10-01-google-gemini-4-argon",
       "date": "2026-10-01",
       "topic": "Google vydal Gemini 4 Argon, svůj nejsilnější model"
@@ -2729,7 +2699,57 @@
       "slug": "2026-11-29-tip-gemini-api-file-slicing",
       "date": "2026-11-29",
       "topic": "tip: Gemini API — řízení výřezů souborů (blog Google 23. 11., T1; z banky, znovu ověřeno u zdroje): PDF, Office a OpenDocument, zvuk, video; page_options (start_page, end_page, content_layers page_text a page_image, resolution), tabulky (sheet_index, visible_cells), video (start_offset, end_offset, fps); Files API; tokeny jen za prohlédnuté části; všechny modely Gemini 4 | po kontrole: EN bez „slicing“ (podtržení mělo definici slicerů z 3D tisku), why upřesňuje zanoření (processing > page_options; start_page a end_page; page_image; resolution high), CS „výběr částí souboru“"
+    },
+    {
+      "slug": "2026-11-30-cryptographers-form-incident-review-group-encryption-rumors",
+      "date": "2026-11-30",
+      "topic": "CIRG (Cryptography Incident Review Group) / CyberScoop 29. 11. (cyberscoop.com, datePublished 29. 11. 18:49 UTC, T2; cirg.org — web skupiny, T1, členové a poslání; Lupa 29. 11. — týdenní přehled „EU má kvantový zákon, šifrování možná v ohrožení kvůli AI“, T2; Techmeme a Hacker News jen stopy, The Guardian a Coinbase blog 403 — citováno jen přes CyberScoop): 21 kryptografů (Boneh, Green, Kalai, Peikert, Heninger ad.; univerzity, výzkumné ústavy a průmysl v USA, Evropě a Asii; členové sloužící v osobním postavení) založilo skupinu posuzující pokroky v kryptoanalýze (poradenství k oznámení průlomu, komunikaci s dotčenými a plánování kryptografické odolnosti); oznámil ji Steve Weis (pracuje v Anthropicu), který v nedělním příspěvku na X (necitováno) uvedl, že jde o nezávislou skupinu, ne skupinu Anthropicu; prohlášení skupiny označené „Forthcoming“ nevyšlo; CyberScoop: žádný veřejný důkaz praktického průlomu, Anthropic na dotaz nereagoval, skupina nespecifikovala výběr případů ani formální pravomoc; Coinbase (blog, přes CyberScoop): žádná konkrétní využitelná informace o hrozbě; zvěsti o polynomiální faktorizaci / RSA, o OpenAI či Anthropic jako zdroji (Aaronson, přes Lupu: neověřené, výroky zveličené) a o útocích na eliptické křivky či Ring-LWE v textu vypuštěny nebo jen obecně; highlight (verified: T1 + T2 ×2; rumor sám je neověřený a tak je podán)"
+    },
+    {
+      "slug": "2026-11-30-bis-entity-list-megaspeed-seven-firms-malaysia-notice",
+      "date": "2026-11-30",
+      "topic": "BIS / Ministerstvo obchodu USA, konečné pravidlo „Additions to the Entity List“ (Federal Register 91 FR 76148, publikováno 25. 11., účinné 23. 11., dokument 2026-23999; govinfo.gov PDF, T1; federalregister.gov API potvrdilo metadata, HTML stránka vyžaduje ověření prohlížeče); malajsijské MITI 24. 11. (tisková zpráva PDF, T1: pravidlo vydáno 23. 11.; v Malajsii zařazeni Speedmatrix Sdn Bhd a MSFusion Sdn. Bhd.; Speedmatrix je dceřiná firma Megaspeed International Pte. Ltd.; PT Megaspeed International podle záznamů MIDA není v Malajsii ani provozovatelem či nájemcem datového centra; MIDA vydá provozovatelům datových center oznámení, aby těch sedm subjektů nehostili, nepronajímali jim prostor ani neposkytovali služby); The Register 24. 11. (T2; followsUp 17. 11.): 7 subjektů — MSFusion Sdn. Bhd., PT Megaspeed International, Speedmatrix Sdn Bhd (Malajsie); Apex Enterprise Solutions (Singapore) Private Limited, Megaspeed International Pte. Ltd, Swiftdata Pte. Ltd. (Singapur); Megaspeed (Thailand) Co., Ltd. (Thajsko); důvod: významné riziko přesměrování pokročilých výpočetních komodit k nepovolaným koncovým uživatelům; licence na všechny položky podléhající EAR, přezkum s presumpcí zamítnutí; Register: Apex je podle něj dceřiná firma Alibaby, DOJ a Commerce potvrdily šetření Megaspeed od 2024, Megaspeed tvrdí, že jedná zákonně; osobní údaje a spekulace o bývalé šéfce Megaspeed v textu vypuštěny; WSJ přes TechCrunch 26. 11. (Nvidia prý pozastavila dodávky serverů do Malajsie, Singapuru, Thajska a Indonésie; potvrzení Nvidie nebylo) a Engadget (FT) v textu vypuštěny"
+    },
+    {
+      "slug": "2026-11-30-google-data-centers-halted-belgium-virginia",
+      "date": "2026-11-30",
+      "topic": "Fortune 29. 11. (fortune.com, datePublished 29. 11. 19:09 UTC) a BBC 29. 11. (bbc.com/news/articles/c9m2jz4vnmreo, datePublished 29. 11. 02:28 UTC, T2 ×2; Cardinal News 23. 11. — T3, citováno jen přes Fortune): Belgie — inspektoři valonské vlády ve čtvrtek 26. 11. nařídili asi 300 dělníkům zastavit práce na datacentru Googlu ve Farciennes u Charleroi; změněné povolení (sloučení dvou ze tří vzduchem chlazených budov do jedné chlazené vodou z Sambry) valonský ministr plánování Desquesnes zrušil v srpnu, Google se odvolal a stavěl dál, Greenpeace Belgium podal naléhavou stížnost se satelitními snímky; mluvčí Yernaux: „major offence“; Google: pozastaveno „pending additional guidance“, původní povolení platí, soud v novém roce; Virginie — soudce Michael Doucette 23. 11. nařídil zastavit stavbu datacentra v Botetourt County, protože zastupitelstvo při schvalování dohody (24. 6. 2025, 5–0 bez diskuse, bod přidán za jednání) porušilo virginský FOIA; kroky okresu od té doby zrušeny, nové veřejné slyšení; žalobce Robert Dallas (žaloba 2. 11.); Fortune: střet AI výstavby s místními limity (referenda 3. 11., Morgan Stanley „split the country“, EU Cloud and AI Development Act — ministři 1. 12.) v textu jen obecně"
+    },
+    {
+      "slug": "2026-11-30-openai-astra-for-law-enterprise-access",
+      "date": "2026-11-30",
+      "topic": "OpenAI 17. 11. (openai.com/index/astra-law-6-2 — čitelné curlem, T1; followsUp 18. 11. GPT-6.2 Astra a Sol): aktualizovaný Astra for Law (konfigurace GPT-6.2 Astra s rozšířeným právním vyhledávacím indexem — o třetinu — a pokyny k rešerši; poprvé v září pro malou skupinu firem, např. Cooley, Ropes & Gray, Sullivan & Cromwell); podle OpenAI nejlepší na Harvey LAB-AA (120 úloh z 24 oborů; plné body téměř o 40 % častěji než druhý GPT-6.2 Astra) a Vals AI Legal Research Bench (odpovědi splňující všechny kontroly z asi 46 % na 53,8 % za méně než dva měsíce); Harvey (Julio Pereyra) model chválí; všichni zákazníci ChatGPT Enterprise mohou požádat o přístup přes Trusted Access Program v administraci, model gpt-6.2-astra-law, API přes formulář; čísla jsou vlastní tvrzení OpenAI"
+    },
+    {
+      "slug": "2026-11-30-ai2-scientists-interviews-ai-agents-trust",
+      "date": "2026-11-30",
+      "topic": "Ai2 / Allen Institute for AI 25. 11. (blog na Hugging Face huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents, datePublished 25. 11., T1): rozhovory se 17 vědci z přírodních, aplikovaných a společenských věd o odpovědném vývoji AI agentů; pět rozměrů důvěry (validation, privacy, objectivity, accountability, transparency); vědci mají spolurozhodovat o úkolech agentů; rozdělení mezi nadšením a existenčními obavami; navrhované (zatím neexistující) participativní benchmarky — rešerše literatury s protichůdnými důkazy, kód a soubory mimo oprávnění; citáty vědců (biolog odmítající AI nápady, politolog „I don’t know what was AI and what was me“) v textu vypuštěny"
+    },
+    {
+      "slug": "2026-11-30-tip-cursor-cloud-agents-always-create-prs",
+      "date": "2026-11-30",
+      "topic": "tip: Cursor Cloud Agents — vždy otevřít pull request (poznámky k vydání cursor.com/docs/release-notes/cloud-agents, týden od 9. 11., T1; značka Admin u záznamu): každý běh (i multi-model) otevře PR, pokud ho nevypneš; nastavení Create PRs v osobních a týmových předvolbách je jediný přepínač Always create PRs, stará volba For Single Model Runs se chová jako zapnutá; přesné datum v týdnu a cesta v nabídce neuvedeny"
+    },
+    {
+      "slug": "2026-11-30-tip-chatgpt-security-history",
+      "date": "2026-11-30",
+      "topic": "tip: ChatGPT — historie zabezpečení účtu (poznámky k vydání ChatGPT help.openai.com, záznam 25. 9., T1; z banky, znovu ověřeno u zdroje; funkce 66 dní stará): přehled přihlášení, odhlášení a změn vícefaktorového ověření, přístupových klíčů a dalších bezpečnostních nastavení s časem, místem a údaji o zařízení (údaje mohou být přibližné nebo chybět); na webu Settings > Security and login > Security history; tarify neuvedeny; navazuje volně na Privacy Center z 29. 11. (jiná funkce)"
+    },
+    {
+      "slug": "2026-11-30-tip-perplexity-teammates-calls-mobile-carplay",
+      "date": "2026-11-30",
+      "topic": "tip: Perplexity — hlasová volání teammates z iOS, Androidu a CarPlay a správa v aplikaci pro Mac (changelog perplexity.ai 24. 11., T1; z banky, znovu ověřeno u zdroje; třetí tip ze stejného záznamu changelogu po Chrome extension 25. 11. a Multiagent 28. 11.): jen Max, beta pro Enterprise Pro a Max ve White Glove organizacích a samoobslužná sedadla Enterprise Max; správce podle rolí v Organization settings > Computer"
+    },
+    {
+      "slug": "2026-11-30-tip-m365-copilot-teams-ai-workflows",
+      "date": "2026-11-30",
+      "topic": "tip: Microsoft Teams — AI Workflows v aplikaci Workflows (poznámky k vydání Microsoft 365 Copilot, blok 4. 11. = změny 28. 10.–3. 11., přesný den neuveden; Roadmap ID 500379; Windows a Mac; Microsoft Learn T1): šablony plánovaných promptů Copilotu; správce řídí přes správu aplikací Teams; vypnuto, dokud není zapnutá aplikace Workflows; licence, tarify a země neuvedeny"
+    },
+    {
+      "slug": "2026-11-30-tip-claude-code-mcp-add-json-stdin",
+      "date": "2026-11-30",
+      "topic": "tip: Claude Code 2.1.327 (17. 11. — npm registr: publikováno 17. 11. 20:33 UTC; changelog a dokumentace code.claude.com/docs/en/mcp, oddíl Add MCP servers from JSON configuration, T1; z banky, znovu ověřeno u zdroje): claude mcp add-json <název> - čte JSON ze standardního vstupu (cat server.json | claude mcp add-json <název> -), tokeny mimo příkazovou řádku; mimo relaci Claude Code; vyžaduje 2.1.327+; ověření claude mcp get <název>; verze přidala i seznam rozbitých souborů v /status"
     }
   ],
-  "updated": "2026-11-29T03:49:14Z"
+  "updated": "2026-11-30T03:37:33Z"
 }

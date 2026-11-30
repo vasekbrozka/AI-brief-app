@@ -1,0 +1,423 @@
+{
+  "date": "2026-11-30",
+  "sample": false,
+  "headline": {
+    "cs": "Kryptografové založili skupinu; žádný průlom v šifrování nepotvrzen",
+    "en": "Cryptographers form a group; no encryption break confirmed"
+  },
+  "items": [
+    {
+      "id": "2026-11-30-cryptographers-form-incident-review-group-encryption-rumors",
+      "kind": "news",
+      "category": "research",
+      "highlight": true,
+      "verified": true,
+      "eventDate": "2026-11-29",
+      "title": {
+        "cs": "Kryptografové založili skupinu; žádný průlom v šifrování nepotvrzen",
+        "en": "Cryptographers form a group; no encryption break confirmed"
+      },
+      "summary": {
+        "cs": "Skupina 21 kryptografů z akademické sféry i průmyslu v USA, Evropě a Asii založila Cryptography Incident Review Group. Má posuzovat pokroky v prolamování šifer a radit, jak průlom oznámit, informovat dotčené a připravit se. Vznikla uprostřed spekulací o objevech AI laboratoří; podle CyberScoop z 29. listopadu zatím žádný veřejný důkaz praktického průlomu neexistuje.",
+        "en": "Twenty-one cryptographers from academia and industry in the US, Europe, and Asia founded the Cryptography Incident Review Group. It will assess advances in cryptanalysis and advise on disclosing a break, informing those affected, and preparing. It formed amid speculation about AI-lab discoveries; per CyberScoop on November 29, no public evidence of a practical break exists."
+      },
+      "why": {
+        "cs": "Skupinu oznámil Steve Weis z Anthropicu; zdůraznil, že je nezávislá, ne firemní. Podle Lupy Scott Aaronson upozornil, že zvěsti o rozkladu čísel jsou neověřené. Skupina nevysvětlila, zda s nimi souvisí; Anthropic CyberScoop neodpověděl.",
+        "en": "Steve Weis of Anthropic announced the group, stressing it is independent. Per Lupa, Scott Aaronson cautioned that factoring-breakthrough rumors are unverified. The group didn’t say whether it relates to them; Anthropic didn’t answer CyberScoop."
+      },
+      "sources": [
+        {
+          "name": "Cryptography Incident Review Group",
+          "url": "https://cirg.org/"
+        },
+        {
+          "name": "CyberScoop",
+          "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/"
+        },
+        {
+          "name": "Lupa",
+          "url": "https://www.lupa.cz/clanky/eu-ma-kvantovy-zakon-sifrovani-mozna-v-ohrozeni-kvuli-ai-nova-simulace-molekul-z-evropy/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-bis-entity-list-megaspeed-seven-firms-malaysia-notice",
+      "kind": "news",
+      "category": "policy",
+      "verified": true,
+      "eventDate": "2026-11-23",
+      "title": {
+        "cs": "USA zařadily na Entity List sedm firem včetně Megaspeed",
+        "en": "US adds seven firms including Megaspeed to Entity List"
+      },
+      "summary": {
+        "cs": "Americký úřad BIS (ministerstvo obchodu) zařadil sedm firem z Malajsie, Singapuru a Thajska na Entity List kvůli riziku, že pokročilá výpočetní technika skončí u neschválených uživatelů. Vývoz amerického zboží k nim vyžaduje licenci, která se v zásadě zamítá. Malajsie 24. listopadu oznámila, že provozovatelům datových center doporučí jim neposkytovat hostování ani prostor.",
+        "en": "The US export regulator BIS added seven firms from Malaysia, Singapore, and Thailand to the Entity List over the risk that advanced computing hardware reaches unauthorized users. Exports of US goods to them need a license, presumed denied. On November 24, Malaysia said it would advise data center operators not to host or serve them."
+      },
+      "why": {
+        "cs": "Navazuje na pravidlo z 17. listopadu o vývozu čipů do center sloužících Číně. Podle The Register je mezi sedmi firmami i singapurská dceřiná společnost Alibaby; Megaspeed tvrdí, že jedná zákonně.",
+        "en": "It follows the November 17 rule on chip exports to data centers serving China. Per The Register, the seven include a Singapore subsidiary of Alibaba; Megaspeed says it acts lawfully."
+      },
+      "sources": [
+        {
+          "name": "Federal Register",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-23999.pdf"
+        },
+        {
+          "name": "Malaysia MITI",
+          "url": "https://www.miti.gov.my/miti/resources/Media%20Release/THE_ADDITION_OF_MALAYSIAN_ENTITIES_TO_THE_US_ENTITY_LIST_-_UNDER_BUREAU_OF_INDUSTRY_AND_SECURITY_OF_THE_US_DEPARTMENT_OF_COMMERCE.pdf"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/systems/2026/11/24/us-blacklists-megaspeed-hours-after-jensen-huang-returns-to-nvidia/5311901"
+        }
+      ],
+      "followsUp": {
+        "date": "2026-11-17",
+        "id": "2026-11-17-bis-rule-remote-access-ai-chips",
+        "title": {
+          "cs": "USA zpřísní vývoz AI čipů do center sloužících Číně",
+          "en": "US to curb AI chips for China-serving data centers"
+        }
+      }
+    },
+    {
+      "id": "2026-11-30-google-data-centers-halted-belgium-virginia",
+      "kind": "news",
+      "category": "policy",
+      "verified": true,
+      "eventDate": "2026-11-26",
+      "title": {
+        "cs": "Belgický úřad a virginský soud zastavily datacentra Googlu",
+        "en": "Belgian authority, Virginia court halt Google data centers"
+      },
+      "summary": {
+        "cs": "Inspektoři valonské vlády 26. listopadu nařídili asi 300 dělníkům zastavit práce na datacentru Googlu ve Farciennes; podle úřadů se staví bez platného povolení, Google tvrdí, že původní povolení platí, a práce pozastavil. Soud ve Virginii 23. listopadu nařídil zastavit stavbu jiného datacentra Googlu, protože okres při schvalování porušil státní zákon o otevřenosti úřadů.",
+        "en": "Wallonia’s inspectors on November 26 ordered about 300 workers to stop at Google’s data center in Farciennes; officials say it lacks a valid permit, Google says its original permit stands and paused work. A Virginia court on November 23 halted construction of another Google data center, finding the county broke the state’s open-government law."
+      },
+      "why": {
+        "cs": "Podle Fortune jde o střet výstavby pro AI s místními limity. Případ ve Farciennes řeší soud v novém roce; okres ve Virginii musí uspořádat nové veřejné slyšení.",
+        "en": "Per Fortune, this pits AI buildout against local limits. The Farciennes case goes to court in the new year; the Virginia county must hold a new public hearing."
+      },
+      "sources": [
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/11/29/google-belgium-data-center-halt-us-europe-ai-policy"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/c9m2jz4vnmreo"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-openai-astra-for-law-enterprise-access",
+      "kind": "news",
+      "category": "models",
+      "verified": true,
+      "eventDate": "2026-11-17",
+      "title": {
+        "cs": "OpenAI: Astra for Law si mohou vyžádat zákazníci Enterprise",
+        "en": "OpenAI: Enterprise customers can request Astra for Law"
+      },
+      "summary": {
+        "cs": "OpenAI 17. listopadu vydala aktualizovaný Astra for Law, konfiguraci modelu GPT-6.2 Astra s rozšířeným indexem právních zdrojů. Podle OpenAI vede v testu Harvey LAB-AA a v Legal Research Bench firmy Vals AI vzrostl podíl odpovědí splňujících všechny kontroly z asi 46 na 53,8 %. Zákazníci ChatGPT Enterprise o přístup mohou požádat.",
+        "en": "On November 17, OpenAI released an updated Astra for Law, a configuration of GPT-6.2 Astra with an expanded legal search index. Per OpenAI, it leads Harvey’s LAB-AA test, and on Vals AI’s Legal Research Bench the share of answers passing every check rose from about 46% to 53.8%. ChatGPT Enterprise customers can request access."
+      },
+      "why": {
+        "cs": "Čísla uvádí OpenAI; testy pocházejí od Harvey a Vals AI. Přístup se žádá v administraci ChatGPT Enterprise nebo přes formulář pro API; kdo ho už má, vybere model v ChatGPT.",
+        "en": "The figures are OpenAI’s; the tests come from Harvey and Vals AI. Access is requested in the ChatGPT Enterprise admin console or via an API form; if you have access, pick the model in ChatGPT."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/astra-law-6-2"
+        }
+      ],
+      "followsUp": {
+        "date": "2026-11-18",
+        "id": "2026-11-18-openai-gpt-6-2-astra-sol",
+        "title": {
+          "cs": "OpenAI uvedla GPT-6.2 Astra a Sol",
+          "en": "OpenAI releases GPT-6.2 Astra and Sol"
+        }
+      }
+    },
+    {
+      "id": "2026-11-30-ai2-scientists-interviews-ai-agents-trust",
+      "kind": "news",
+      "category": "research",
+      "verified": true,
+      "eventDate": "2026-11-25",
+      "title": {
+        "cs": "Ai2: vědci chtějí u AI agentů ověřování a odpovědnost",
+        "en": "Ai2: scientists want verification and accountability from AI agents"
+      },
+      "summary": {
+        "cs": "Výzkumný ústav Ai2 25. listopadu zveřejnil rozhovory se 17 vědci napříč přírodními, aplikovanými a společenskými vědami o odpovědném vývoji AI agentů. Z rozhovorů vyšlo pět rozměrů důvěry: ověřování, soukromí, objektivita, odpovědnost a průhlednost. Vědci chtějí spolurozhodovat, které úkoly agenti převezmou; k budoucnosti vědy se stavěli rozděleně, od nadšení po obavy.",
+        "en": "On November 25, the research institute Ai2 published interviews with 17 scientists across natural, applied, and social sciences about responsible development of AI agents. Five dimensions of trust emerged: validation, privacy, objectivity, accountability, and transparency. Scientists want a say in which tasks agents take on; on science’s future they were split between excitement and worry."
+      },
+      "why": {
+        "cs": "Jde o rozhovory se 17 lidmi, ne o reprezentativní průzkum. Ai2 navrhuje testy, které by měřily i to, zda agent přehlíží protichůdné důkazy nebo sahá na soubory mimo zadání; zatím jen jako návrhy.",
+        "en": "These are interviews with 17 people, not a representative survey. Ai2 proposes tests that would also measure whether an agent overlooks contradictory evidence or touches files beyond its brief; so far only as proposals."
+      },
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-tip-cursor-cloud-agents-always-create-prs",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-11-09",
+      "title": {
+        "cs": "Pro vývojáře: cloudový agent Cursoru vždy otevře pull request",
+        "en": "For developers: Cursor’s cloud agents default to opening PRs"
+      },
+      "summary": {
+        "cs": "Cursor v týdnu od 9. listopadu změnil výchozí chování cloudových agentů: pull request (žádost o začlenění změn) otevřou při každém běhu, i když běh porovnává více modelů, pokud tvorbu PR nevypneš. Volba Create PRs v osobních i týmových předvolbách je nově jediný přepínač Always create PRs.",
+        "en": "In the week of November 9, Cursor changed the default for cloud agents: they open a pull request on every run, even when a run compares several models, unless you turn PR creation off. The Create PRs option in personal and team preferences is now a single Always create PRs switch."
+      },
+      "why": {
+        "cs": "Přepínač Always create PRs najdeš v osobních i týmových předvolbách Cloud Agents; stará volba For Single Model Runs se nově chová jako zapnutá. Cestu v nabídce poznámky nepopisují.",
+        "en": "Find the Always create PRs switch in personal and team Cloud Agents preferences; the old For Single Model Runs option now behaves as always on. The notes don’t describe the menu path."
+      },
+      "sources": [
+        {
+          "name": "Cursor",
+          "url": "https://cursor.com/docs/release-notes/cloud-agents"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-tip-chatgpt-security-history",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-09-25",
+      "title": {
+        "cs": "ChatGPT ukáže, odkud a kdy ses přihlásil",
+        "en": "ChatGPT shows where and when you signed in"
+      },
+      "summary": {
+        "cs": "OpenAI 25. září přidala do ChatGPT historii zabezpečení účtu: uvidíš přihlášení, odhlášení a změny vícefaktorového ověření, přístupových klíčů a dalších bezpečnostních nastavení, každou s časem, místem a údaji o zařízení. Některé údaje mohou být přibližné nebo chybět.",
+        "en": "On September 25, OpenAI added security history to ChatGPT: you can see sign-ins, sign-outs, and changes to multi-factor authentication, passkeys, and other security settings, each with time, location, and device details. Some details may be approximate or unavailable."
+      },
+      "why": {
+        "cs": "Na webu otevři Settings > Security and login a vyber Security history. Hodí se, když nevíš, kdo se do účtu přihlásil; při podezřelé aktivitě postupuj podle nápovědy OpenAI k zabezpečení účtu.",
+        "en": "On the web, open Settings > Security and login and select Security history. It helps when you’re unsure who signed in; for suspicious activity, follow OpenAI’s help on securing your account."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-tip-perplexity-teammates-calls-mobile-carplay",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-11-24",
+      "title": {
+        "cs": "Perplexity: teammates zavoláš z telefonu i CarPlay",
+        "en": "Perplexity: call your teammates from phone or CarPlay"
+      },
+      "summary": {
+        "cs": "Perplexity 24. listopadu přidala hlasová volání teammates, trvalých AI pomocníků v Computeru, z iOS, Androidu a CarPlay a jejich správu v aplikaci pro Mac. Klepneš na tlačítko hovoru v chatu teammate, zadáš práci, zjistíš stav a schválíš další kroky; potřebuje-li teammate rozhodnutí, pošle upozornění.",
+        "en": "On November 24, Perplexity added voice calls to teammates, persistent AI helpers in Computer, from iOS, Android, and CarPlay, plus managing them in the Mac app. You tap the call button in a teammate’s chat, assign work, check status, and approve next steps; if a teammate needs a decision, it sends a notification."
+      },
+      "why": {
+        "cs": "Jen pro předplatitele Max; v betě i pro vybrané firemní tarify (Enterprise Pro a Max u organizací White Glove, samoobslužná sedadla Enterprise Max). Správce nastavuje volání podle rolí v Organization settings > Computer.",
+        "en": "Only for Max subscribers; in beta also for select enterprise plans (Enterprise Pro and Max in White Glove organizations, self-serve Enterprise Max seats). Admins set calls by role in Organization settings > Computer."
+      },
+      "sources": [
+        {
+          "name": "Perplexity",
+          "url": "https://www.perplexity.ai/changelog/multiagent-teammates-on-mobile-and-chrome-extension"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-tip-m365-copilot-teams-ai-workflows",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-11-04",
+      "title": {
+        "cs": "Teams: AI Workflows spouští plánované prompty Copilotu",
+        "en": "Teams: AI Workflows run Copilot prompts on a schedule"
+      },
+      "summary": {
+        "cs": "Podle poznámek k vydání Microsoft 365 Copilot z 4. listopadu (změny z 28. 10. až 3. 11.) přibyly do aplikace Workflows v Microsoft Teams (Windows, Mac) AI Workflows: šablony plánovaných promptů Copilotu, které automatizují složitější úkoly. Správce je řídí v nastavení aplikací Teams a bez zapnuté aplikace Workflows jsou vypnuté.",
+        "en": "Per the Microsoft 365 Copilot release notes of November 4 (changes from October 28 to November 3), the Workflows app in Microsoft Teams (Windows, Mac) gained AI Workflows: templates of scheduled Copilot prompts that automate more complex tasks. Admins manage them in Teams app settings, and they are off unless the Workflows app is enabled."
+      },
+      "why": {
+        "cs": "V Teams otevři Workflows, vyber šablonu AI Workflow a uprav ji; když ji nevidíš, požádej správce o zapnutí. Poznámky neuvádějí licenci Copilotu, tarify ani přesné datum zavedení.",
+        "en": "In Teams, open Workflows, pick an AI Workflow template, and adapt it; if it’s missing, ask your admin to enable it. The notes don’t state the Copilot license, plans, or exact rollout date."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-tip-claude-code-mcp-add-json-stdin",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-11-17",
+      "title": {
+        "cs": "Pro vývojáře: claude mcp add-json přijme JSON ze vstupu",
+        "en": "For developers: claude mcp add-json reads JSON from stdin"
+      },
+      "summary": {
+        "cs": "Claude Code 2.1.327 z 17. listopadu umí přečíst nastavení serveru MCP ze standardního vstupu: příkazu claude mcp add-json stačí předat místo JSONu znak - a přihlašovací údaje nemusí zůstat na příkazové řádce. Uvnitř relace Claude Code to nejde. Verze také přidala do /status seznam rozbitých souborů agentů, skillů a příkazů.",
+        "en": "Claude Code 2.1.327 (November 17) can read an MCP server’s configuration from standard input: pass - instead of the JSON to claude mcp add-json, keeping credentials off the command line. It doesn’t work inside a Claude Code session. The release also added broken agent, skill, and command files to the /status list."
+      },
+      "why": {
+        "cs": "Ulož nastavení serveru MCP do souboru JSON a mimo relaci Claude Code spusť cat server.json | claude mcp add-json název - a ověř příkazem claude mcp get název. Vyžaduje verzi 2.1.327 nebo novější.",
+        "en": "Save the MCP server’s configuration as a JSON file and, outside a Claude Code session, run cat server.json | claude mcp add-json name - and verify with claude mcp get name. Needs 2.1.327 or later."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://code.claude.com/docs/en/mcp"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://code.claude.com/docs/en/changelog"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "date": "2026-11-30",
+      "title": {
+        "cs": "Pro vývojáře: Claude Code ruší rychlý režim pro Opus 4.8",
+        "en": "For developers: Claude Code drops fast mode for Opus 4.8"
+      },
+      "note": {
+        "cs": "Podle poznámek k vydání Claude Code zanikne 30. listopadu rychlý režim Opusu 4.8; požadavek v něm skončí chybou, nepřepne se na běžný Opus 4.8. Rychlost zachováš přechodem na Opus 5.5.",
+        "en": "Per the Claude Code changelog, Opus 4.8 fast mode ends November 30; requests then error instead of using standard Opus 4.8. To keep the speed, move to Opus 5.5."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://code.claude.com/docs/en/changelog"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-01",
+      "title": {
+        "cs": "Character.AI: 1. prosince dražba včetně soukromých chatů",
+        "en": "Character.AI auction, including private chats, set for December 1"
+      },
+      "note": {
+        "cs": "Chatbotová platforma je v bankrotu; 42 generálních prokurátorů států žádá soud o zamítnutí prodeje nebo vyloučení chatů dětí; výchozí nabídku podala firma založená 13. listopadu.",
+        "en": "The platform is bankrupt; 42 state attorneys general ask the court to reject the sale or exclude children’s chats; the opening bid came from a company formed on November 13."
+      },
+      "sources": [
+        {
+          "name": "California Attorney General",
+          "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-02",
+      "title": {
+        "cs": "EU: od 2. prosince musí firmy dodržet zákaz intimních deepfaků",
+        "en": "EU: from December 2, firms must obey the intimate-deepfake ban"
+      },
+      "note": {
+        "cs": "AI Act zakazuje systémy, které bez souhlasu tvoří intimní snímky, video či zvuk konkrétních lidí nebo materiál zneužívání dětí, pokud nemají ochranná opatření; firmy mají čas do 2. prosince.",
+        "en": "The AI Act bans systems that, without consent, create intimate images, video, or audio of identifiable people or child abuse material, unless safeguarded; firms have until December 2."
+      },
+      "sources": [
+        {
+          "name": "EUR-Lex",
+          "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng"
+        },
+        {
+          "name": "European Parliament",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20260611IPR45207/ai-act-ep-approves-simplification-measures-and-nudifier-app-ban"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-03",
+      "title": {
+        "cs": "Senát USA: 3. prosince vypovídá šéf Nvidie Jensen Huang",
+        "en": "US Senate: Nvidia CEO Jensen Huang testifies December 3"
+      },
+      "note": {
+        "cs": "Slyšení o dohledu nad exportními kontrolami USA (třeba AI čipů); Huang je jediný svědek. Podle TechCrunch Huang souhlasil, že 1. prosince vystoupí před třemi výbory Sněmovny reprezentantů.",
+        "en": "Hearing on US export control oversight (such as AI chips); Huang is the only witness. Per TechCrunch, Huang agreed to appear before three House committees on December 1."
+      },
+      "sources": [
+        {
+          "name": "U.S. Senate Banking Committee",
+          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-11",
+      "title": {
+        "cs": "ChatGPT: konec hlasových režimů Advanced a Standard, nahradí je GPT-Live",
+        "en": "ChatGPT: December 11, GPT-Live replaces Advanced and Standard voice"
+      },
+      "note": {
+        "cs": "Oznámeno 10. listopadu: 11. prosince skončí hlasové režimy Advanced a Standard, zůstane nejnovější hlasový model GPT-Live. Výjimka: živé video a sdílení obrazovky zůstanou na Advanced, dokud je GPT-Live nebude umět.",
+        "en": "Announced November 10: on December 11, Advanced and Standard voice modes retire, leaving the voice model GPT-Live. Exception: live video and screen sharing stay on Advanced until GPT-Live supports them."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-14",
+      "title": {
+        "cs": "Pro vývojáře: 14. prosince skončí v GitHub Copilotu šest modelů",
+        "en": "For developers: six GitHub Copilot models end on December 14"
+      },
+      "note": {
+        "cs": "GitHub 13. listopadu oznámil konec šesti modelů 14. prosince, mj. Claude Fable 5, Gemini 4 Argon a Haiku 4.5 (ten zůstane ročním individuálním předplatitelům); pro Kimi K3 zatím není náhrada.",
+        "en": "GitHub announced November 13 six models end December 14, including Claude Fable 5, Gemini 4 Argon, and Haiku 4.5 (kept for annual individual subscribers); Kimi K3 has no replacement yet."
+      },
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december"
+        }
+      ],
+      "tentative": false
+    }
+  ]
+}
