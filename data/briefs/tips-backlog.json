@@ -7285,7 +7285,7 @@
       "verified": true,
       "eventDate": "2026-11-09",
       "title": {
-        "cs": "Pro vývojáře: cloudový agent Cursoru vždy otevře pull request",
+        "cs": "Pro vývojáře: Cursor ve výchozím stavu otevře pull request",
         "en": "For developers: Cursor’s cloud agents default to opening PRs"
       },
       "summary": {
@@ -7293,8 +7293,8 @@
         "en": "In the week of November 9, Cursor changed the default for cloud agents: they open a pull request on every run, even when a run compares several models, unless you turn PR creation off. The Create PRs option in personal and team preferences is now a single Always create PRs switch."
       },
       "why": {
-        "cs": "Přepínač Always create PRs najdeš v osobních i týmových předvolbách Cloud Agents; stará volba For Single Model Runs se nově chová jako zapnutá. Cestu v nabídce poznámky nepopisují.",
-        "en": "Find the Always create PRs switch in personal and team Cloud Agents preferences; the old For Single Model Runs option now behaves as always on. The notes don’t describe the menu path."
+        "cs": "Přepínač Always create PRs je v osobních i týmových předvolbách Cloud Agents; kdo měl volbu jen pro běhy s jedním modelem, má PR nově vždy. Týmové volby nastavují správci v dashboardu Cursoru.",
+        "en": "Always create PRs is in personal and team Cloud Agents preferences; if you had PRs only for single-model runs, you now get them always. Admins set team options in the Cursor dashboard."
       },
       "sources": [
         {
@@ -7320,8 +7320,8 @@
         "en": "On September 25, OpenAI added security history to ChatGPT: you can see sign-ins, sign-outs, and changes to multi-factor authentication, passkeys, and other security settings, each with time, location, and device details. Some details may be approximate or unavailable."
       },
       "why": {
-        "cs": "Na webu otevři Settings > Security and login a vyber Security history. Hodí se, když nevíš, kdo se do účtu přihlásil; při podezřelé aktivitě postupuj podle nápovědy OpenAI k zabezpečení účtu.",
-        "en": "On the web, open Settings > Security and login and select Security history. It helps when you’re unsure who signed in; for suspicious activity, follow OpenAI’s help on securing your account."
+        "cs": "Na webu otevři Settings > Security and login a vyber Security history. Tarify ani regiony poznámky neuvádějí; při neznámé aktivitě postupuj podle nápovědy OpenAI k zabezpečení účtu.",
+        "en": "On the web, open Settings > Security and login and select Security history. The notes don’t name plans or regions; for unfamiliar activity, follow OpenAI’s help on securing your account."
       },
       "sources": [
         {
@@ -7339,16 +7339,16 @@
       "verified": true,
       "eventDate": "2026-11-24",
       "title": {
-        "cs": "Perplexity: teammates zavoláš z telefonu i CarPlay",
-        "en": "Perplexity: call your teammates from phone or CarPlay"
+        "cs": "Perplexity Max: teammates zavoláš z telefonu i CarPlay",
+        "en": "Perplexity Max: call your teammates from phone or CarPlay"
       },
       "summary": {
-        "cs": "Perplexity 24. listopadu přidala hlasová volání teammates, trvalých AI pomocníků v Computeru, z iOS, Androidu a CarPlay a jejich správu v aplikaci pro Mac. Klepneš na tlačítko hovoru v chatu teammate, zadáš práci, zjistíš stav a schválíš další kroky; potřebuje-li teammate rozhodnutí, pošle upozornění.",
-        "en": "On November 24, Perplexity added voice calls to teammates, persistent AI helpers in Computer, from iOS, Android, and CarPlay, plus managing them in the Mac app. You tap the call button in a teammate’s chat, assign work, check status, and approve next steps; if a teammate needs a decision, it sends a notification."
+        "cs": "Perplexity 24. listopadu přidala hlasová volání teammates, AI pomocníků pro průběžnou práci v produktu Computer, z iOS, Androidu a CarPlay a jejich správu v aplikaci pro Mac. Klepneš na tlačítko hovoru v chatu teammate, zadáš práci, zjistíš stav a schválíš další kroky; potřebuje-li teammate rozhodnutí, pošle upozornění.",
+        "en": "On November 24, Perplexity added voice calls to teammates, AI helpers for ongoing work in Computer, from iOS, Android, and CarPlay, plus managing them in the Mac app. You tap the call button in a teammate’s chat, assign work, check status, and approve next steps; it notifies you when it needs a decision."
       },
       "why": {
-        "cs": "Jen pro předplatitele Max; v betě i pro vybrané firemní tarify (Enterprise Pro a Max u organizací White Glove, samoobslužná sedadla Enterprise Max). Správce nastavuje volání podle rolí v Organization settings > Computer.",
-        "en": "Only for Max subscribers; in beta also for select enterprise plans (Enterprise Pro and Max in White Glove organizations, self-serve Enterprise Max seats). Admins set calls by role in Organization settings > Computer."
+        "cs": "Jak na to: v chatu s teammate klepni na tlačítko hovoru. Vyžaduje tarif Max; v betě i u vybraných firemních tarifů, kde správce volání nastavuje podle rolí v Organization settings > Computer.",
+        "en": "How to: tap the call button in a teammate’s chat. Requires Max; in beta also on select enterprise plans, where admins set calls by role in Organization settings > Computer."
       },
       "sources": [
         {
@@ -7370,12 +7370,12 @@
         "en": "Teams: AI Workflows run Copilot prompts on a schedule"
       },
       "summary": {
-        "cs": "Podle poznámek k vydání Microsoft 365 Copilot z 4. listopadu (změny z 28. 10. až 3. 11.) přibyly do aplikace Workflows v Microsoft Teams (Windows, Mac) AI Workflows: šablony plánovaných promptů Copilotu, které automatizují složitější úkoly. Správce je řídí v nastavení aplikací Teams a bez zapnuté aplikace Workflows jsou vypnuté.",
+        "cs": "Podle poznámek k vydání Microsoft 365 Copilot z 4. listopadu (změny z 28. 10. až 3. 11.) přibyly v aplikaci Workflows v Microsoft Teams (Windows, Mac) AI Workflows: šablony plánovaných promptů Copilotu, které automatizují složitější úkoly. Správce je řídí v nastavení aplikací Teams a bez zapnuté aplikace Workflows jsou vypnuté.",
         "en": "Per the Microsoft 365 Copilot release notes of November 4 (changes from October 28 to November 3), the Workflows app in Microsoft Teams (Windows, Mac) gained AI Workflows: templates of scheduled Copilot prompts that automate more complex tasks. Admins manage them in Teams app settings, and they are off unless the Workflows app is enabled."
       },
       "why": {
-        "cs": "V Teams otevři Workflows, vyber šablonu AI Workflow a uprav ji; když ji nevidíš, požádej správce o zapnutí. Poznámky neuvádějí licenci Copilotu, tarify ani přesné datum zavedení.",
-        "en": "In Teams, open Workflows, pick an AI Workflow template, and adapt it; if it’s missing, ask your admin to enable it. The notes don’t state the Copilot license, plans, or exact rollout date."
+        "cs": "V Teams otevři Workflows, vyber šablonu AI Workflow a uprav ji; když ji nevidíš, počkej na postupné zavádění, nebo se zeptej správce. Poznámky neuvádějí licenci Copilotu, tarify ani přesné datum.",
+        "en": "In Teams, open Workflows, pick an AI Workflow template, and adapt it; if it’s missing, ask your admin or wait for the rollout. The notes don’t state the Copilot license, plans, or exact date."
       },
       "sources": [
         {
@@ -7397,12 +7397,12 @@
         "en": "For developers: claude mcp add-json reads JSON from stdin"
       },
       "summary": {
-        "cs": "Claude Code 2.1.327 z 17. listopadu umí přečíst nastavení serveru MCP ze standardního vstupu: příkazu claude mcp add-json stačí předat místo JSONu znak - a přihlašovací údaje nemusí zůstat na příkazové řádce. Uvnitř relace Claude Code to nejde. Verze také přidala do /status seznam rozbitých souborů agentů, skillů a příkazů.",
-        "en": "Claude Code 2.1.327 (November 17) can read an MCP server’s configuration from standard input: pass - instead of the JSON to claude mcp add-json, keeping credentials off the command line. It doesn’t work inside a Claude Code session. The release also added broken agent, skill, and command files to the /status list."
+        "cs": "Claude Code 2.1.327 z 17. listopadu umí přečíst nastavení serveru MCP ze standardního vstupu: příkazu claude mcp add-json stačí místo JSONu předat pomlčku (-) a přihlašovací údaje nemusí zůstat na příkazové řádce. Uvnitř relace Claude Code to nejde. Verze také přidala do /status seznam rozbitých souborů agentů, skillů a příkazů.",
+        "en": "Claude Code 2.1.327 (November 17) can read an MCP server’s configuration from standard input: pass a hyphen (-) instead of the JSON to claude mcp add-json, keeping credentials off the command line. It doesn’t work inside a Claude Code session. The release also added broken agent, skill, and command files to the /status list."
       },
       "why": {
-        "cs": "Ulož nastavení serveru MCP do souboru JSON a mimo relaci Claude Code spusť cat server.json | claude mcp add-json název - a ověř příkazem claude mcp get název. Vyžaduje verzi 2.1.327 nebo novější.",
-        "en": "Save the MCP server’s configuration as a JSON file and, outside a Claude Code session, run cat server.json | claude mcp add-json name - and verify with claude mcp get name. Needs 2.1.327 or later."
+        "cs": "Ulož konfiguraci serveru do server.json a mimo relaci Claude Code spusť „cat server.json | claude mcp add-json my-server -“; ověř „claude mcp get my-server“. Ve výchozím nastavení jen pro projekt; --scope user pro všechny projekty.",
+        "en": "Save the server configuration as server.json and, outside a Claude Code session, run “cat server.json | claude mcp add-json my-server -”; check with “claude mcp get my-server”. Default scope: this project; --scope user: all projects."
       },
       "sources": [
         {

@@ -18,12 +18,12 @@
         "en": "Cryptographers form a group; no encryption break confirmed"
       },
       "summary": {
-        "cs": "Skupina 21 kryptografů z akademické sféry i průmyslu v USA, Evropě a Asii založila Cryptography Incident Review Group. Má posuzovat pokroky v prolamování šifer a radit, jak průlom oznámit, informovat dotčené a připravit se. Vznikla uprostřed spekulací o objevech AI laboratoří; podle CyberScoop z 29. listopadu zatím žádný veřejný důkaz praktického průlomu neexistuje.",
-        "en": "Twenty-one cryptographers from academia and industry in the US, Europe, and Asia founded the Cryptography Incident Review Group. It will assess advances in cryptanalysis and advise on disclosing a break, informing those affected, and preparing. It formed amid speculation about AI-lab discoveries; per CyberScoop on November 29, no public evidence of a practical break exists."
+        "cs": "Skupina 21 kryptografů z akademické sféry i průmyslu (USA, Evropa, Asie) založila Cryptography Incident Review Group, která má posuzovat prolamování šifer a radit, jak průlom oznámit a připravit se na něj. Vznikla uprostřed spekulací o objevech AI laboratoří, s nimiž souvislost neuvedla; podle CyberScoop z 29. listopadu zatím žádný veřejný důkaz praktický průlom nepotvrdil.",
+        "en": "Twenty-one cryptographers from academia and industry (US, Europe, Asia) founded the Cryptography Incident Review Group to assess cryptanalysis advances and advise on disclosing a break and preparing for it. It formed amid speculation about AI-lab discoveries but states no link to it; per CyberScoop on November 29, no public evidence has confirmed a practical break."
       },
       "why": {
-        "cs": "Skupinu oznámil Steve Weis z Anthropicu; zdůraznil, že je nezávislá, ne firemní. Podle Lupy Scott Aaronson upozornil, že zvěsti o rozkladu čísel jsou neověřené. Skupina nevysvětlila, zda s nimi souvisí; Anthropic CyberScoop neodpověděl.",
-        "en": "Steve Weis of Anthropic announced the group, stressing it is independent. Per Lupa, Scott Aaronson cautioned that factoring-breakthrough rumors are unverified. The group didn’t say whether it relates to them; Anthropic didn’t answer CyberScoop."
+        "cs": "Prolomení šifrování by podle CyberScoop mohlo ohrozit bezpečnost na internetu. Steve Weis z Anthropicu napsal, že skupina je nezávislá. Podle Lupy Aaronson zvěsti nepotvrdil, ale AI laboratoře podle něj „prakticky jistě“ mají nezveřejněné kryptografické výsledky.",
+        "en": "Per CyberScoop, a break in encryption could threaten online security. Weis of Anthropic wrote the group is independent. Per Lupa, Aaronson didn’t confirm the rumors but called it “practically certain” labs hold unpublished cryptographic results."
       },
       "sources": [
         {
@@ -51,12 +51,12 @@
         "en": "US adds seven firms including Megaspeed to Entity List"
       },
       "summary": {
-        "cs": "Americký úřad BIS (ministerstvo obchodu) zařadil sedm firem z Malajsie, Singapuru a Thajska na Entity List kvůli riziku, že pokročilá výpočetní technika skončí u neschválených uživatelů. Vývoz amerického zboží k nim vyžaduje licenci, která se v zásadě zamítá. Malajsie 24. listopadu oznámila, že provozovatelům datových center doporučí jim neposkytovat hostování ani prostor.",
-        "en": "The US export regulator BIS added seven firms from Malaysia, Singapore, and Thailand to the Entity List over the risk that advanced computing hardware reaches unauthorized users. Exports of US goods to them need a license, presumed denied. On November 24, Malaysia said it would advise data center operators not to host or serve them."
+        "cs": "Americký úřad BIS (ministerstvo obchodu) zařadil sedm firem uvedených pod Malajsií, Singapurem a Thajskem na Entity List kvůli riziku, že pokročilá výpočetní technika skončí u neschválených uživatelů. Vývoz amerického zboží k nim vyžaduje licenci, kterou v zásadě zamítají. Malajsie 24. listopadu oznámila, že provozovatelům datových center doporučí, aby těmto firmám neposkytovali hostování ani prostor.",
+        "en": "The US export regulator BIS added seven firms listed under Malaysia, Singapore, and Thailand to the Entity List over the risk of diverting advanced computing hardware. Exports to them need a US license, presumed denied. On November 24, Malaysia said it would advise data center operators not to host or lease space to them."
       },
       "why": {
-        "cs": "Navazuje na pravidlo z 17. listopadu o vývozu čipů do center sloužících Číně. Podle The Register je mezi sedmi firmami i singapurská dceřiná společnost Alibaby; Megaspeed tvrdí, že jedná zákonně.",
-        "en": "It follows the November 17 rule on chip exports to data centers serving China. Per The Register, the seven include a Singapore subsidiary of Alibaba; Megaspeed says it acts lawfully."
+        "cs": "Podle The Register je Megaspeed singapurský poskytovatel cloudu, který USA vyšetřují kvůli podezření z přesměrování GPU do Číny; firma tvrdí, že jedná zákonně. Mezi sedmi je i dceřiná firma Alibaby.",
+        "en": "Per The Register, Megaspeed is a Singapore cloud provider the US is investigating over suspected GPU diversion to China; it says it acts lawfully. The seven include a subsidiary of Alibaba."
       },
       "sources": [
         {
@@ -88,16 +88,16 @@
       "verified": true,
       "eventDate": "2026-11-26",
       "title": {
-        "cs": "Belgický úřad a virginský soud zastavily datacentra Googlu",
-        "en": "Belgian authority, Virginia court halt Google data centers"
+        "cs": "Belgický úřad a virginský soud zastavily stavbu datacenter Googlu",
+        "en": "Belgian authority, Virginia court halt Google data center builds"
       },
       "summary": {
-        "cs": "Inspektoři valonské vlády 26. listopadu nařídili asi 300 dělníkům zastavit práce na datacentru Googlu ve Farciennes; podle úřadů se staví bez platného povolení, Google tvrdí, že původní povolení platí, a práce pozastavil. Soud ve Virginii 23. listopadu nařídil zastavit stavbu jiného datacentra Googlu, protože okres při schvalování porušil státní zákon o otevřenosti úřadů.",
-        "en": "Wallonia’s inspectors on November 26 ordered about 300 workers to stop at Google’s data center in Farciennes; officials say it lacks a valid permit, Google says its original permit stands and paused work. A Virginia court on November 23 halted construction of another Google data center, finding the county broke the state’s open-government law."
+        "cs": "Podle Fortune a BBC valonští inspektoři 26. listopadu nařídili asi 300 dělníkům zastavit práce na AI datacentru Googlu ve Farciennes: staví se prý bez správného povolení; Google tvrdí, že původní povolení platí, a práce pozastavil. Podle Fortune soud ve Virginii 23. listopadu zastavil stavbu jiného datacentra Googlu kvůli porušení zákona o otevřenosti úřadů.",
+        "en": "Per Fortune and BBC, Wallonia’s inspectors on November 26 ordered about 300 workers to halt Google’s AI data center build in Farciennes, citing a missing permit; Google says its original permit is valid and paused work. Per Fortune, a Virginia court on November 23 halted another Google data center over an open-government law breach."
       },
       "why": {
-        "cs": "Podle Fortune jde o střet výstavby pro AI s místními limity. Případ ve Farciennes řeší soud v novém roce; okres ve Virginii musí uspořádat nové veřejné slyšení.",
-        "en": "Per Fortune, this pits AI buildout against local limits. The Farciennes case goes to court in the new year; the Virginia county must hold a new public hearing."
+        "cs": "Podle Fortune jde o střet výstavby pro AI s místními limity; v obou případech šlo o postup, ne o náklady. Případ ve Farciennes řeší soud v novém roce; okres ve Virginii musí uspořádat nové slyšení.",
+        "en": "Per Fortune, this pits AI buildout against local limits; both cases turned on process, not cost. The Farciennes case goes to court in the new year; the Virginia county must hold a new hearing."
       },
       "sources": [
         {
@@ -121,12 +121,12 @@
         "en": "OpenAI: Enterprise customers can request Astra for Law"
       },
       "summary": {
-        "cs": "OpenAI 17. listopadu vydala aktualizovaný Astra for Law, konfiguraci modelu GPT-6.2 Astra s rozšířeným indexem právních zdrojů. Podle OpenAI vede v testu Harvey LAB-AA a v Legal Research Bench firmy Vals AI vzrostl podíl odpovědí splňujících všechny kontroly z asi 46 na 53,8 %. Zákazníci ChatGPT Enterprise o přístup mohou požádat.",
-        "en": "On November 17, OpenAI released an updated Astra for Law, a configuration of GPT-6.2 Astra with an expanded legal search index. Per OpenAI, it leads Harvey’s LAB-AA test, and on Vals AI’s Legal Research Bench the share of answers passing every check rose from about 46% to 53.8%. ChatGPT Enterprise customers can request access."
+        "cs": "OpenAI 17. listopadu vydala aktualizovaný Astra for Law, právní konfiguraci GPT-6.2 Astra. Podle OpenAI v testu Harvey LAB-AA získal plné body u 20,8 % úloh, GPT-6.2 Astra u 15,0 %. O přístup, i přes API, mohou požádat zákazníci ChatGPT Enterprise.",
+        "en": "On November 17, OpenAI released an updated Astra for Law, a legal configuration of GPT-6.2 Astra. Per OpenAI, it earned full credit on 20.8% of assignments in Harvey’s LAB-AA test, versus 15.0% for GPT-6.2 Astra. ChatGPT Enterprise customers can request access, including via the API."
       },
       "why": {
-        "cs": "Čísla uvádí OpenAI; testy pocházejí od Harvey a Vals AI. Přístup se žádá v administraci ChatGPT Enterprise nebo přes formulář pro API; kdo ho už má, vybere model v ChatGPT.",
-        "en": "The figures are OpenAI’s; the tests come from Harvey and Vals AI. Access is requested in the ChatGPT Enterprise admin console or via an API form; if you have access, pick the model in ChatGPT."
+        "cs": "Čísla uvádí OpenAI; LAB-AA je verze testu Harvey od Artificial Analysis. V Legal Research Bench firmy Vals AI vzrostl podíl odpovědí splňujících všechny kontroly z asi 46 na 53,8 %. Týká se zákazníků ChatGPT Enterprise.",
+        "en": "The figures are OpenAI’s; LAB-AA is Artificial Analysis’s version of Harvey’s test. On Vals AI’s Legal Research Bench, the share of answers passing all checks rose from about 46% to 53.8%. For Enterprise customers."
       },
       "sources": [
         {
@@ -150,16 +150,16 @@
       "verified": true,
       "eventDate": "2026-11-25",
       "title": {
-        "cs": "Ai2: vědci chtějí u AI agentů ověřování a odpovědnost",
-        "en": "Ai2: scientists want verification and accountability from AI agents"
+        "cs": "Ai2: 17 vědců chce u AI agentů ověřitelnost",
+        "en": "Ai2: 17 scientists want AI agents to be verifiable"
       },
       "summary": {
-        "cs": "Výzkumný ústav Ai2 25. listopadu zveřejnil rozhovory se 17 vědci napříč přírodními, aplikovanými a společenskými vědami o odpovědném vývoji AI agentů. Z rozhovorů vyšlo pět rozměrů důvěry: ověřování, soukromí, objektivita, odpovědnost a průhlednost. Vědci chtějí spolurozhodovat, které úkoly agenti převezmou; k budoucnosti vědy se stavěli rozděleně, od nadšení po obavy.",
-        "en": "On November 25, the research institute Ai2 published interviews with 17 scientists across natural, applied, and social sciences about responsible development of AI agents. Five dimensions of trust emerged: validation, privacy, objectivity, accountability, and transparency. Scientists want a say in which tasks agents take on; on science’s future they were split between excitement and worry."
+        "cs": "Výzkumný ústav Ai2 25. listopadu zveřejnil poznatky z rozhovorů se 17 vědci z USA o odpovědném vývoji AI agentů. Vyšlo pět rozměrů důvěry: ověřování, soukromí, objektivita, odpovědnost a průhlednost. Ai2 usuzuje, že by vědci měli spolurozhodovat o úkolech agentů; k budoucnosti vědy se stavěli rozděleně, od nadšení po obavy.",
+        "en": "On November 25, the research institute Ai2 published findings from interviews with 17 US scientists about the responsible development of AI agents. Five dimensions of trust emerged: validation, privacy, objectivity, accountability, and transparency. Ai2 concludes that scientists should help decide agents’ tasks; on science’s future they were split between excitement and worry."
       },
       "why": {
-        "cs": "Jde o rozhovory se 17 lidmi, ne o reprezentativní průzkum. Ai2 navrhuje testy, které by měřily i to, zda agent přehlíží protichůdné důkazy nebo sahá na soubory mimo zadání; zatím jen jako návrhy.",
-        "en": "These are interviews with 17 people, not a representative survey. Ai2 proposes tests that would also measure whether an agent overlooks contradictory evidence or touches files beyond its brief; so far only as proposals."
+        "cs": "Podle Ai2 jde o průzkumnou studii, ne o reprezentativní průzkum. Navrhované testy by měřily i to, zda agent přehlíží protichůdné důkazy nebo sahá na soubory mimo zadání; zatím jde jen o návrhy.",
+        "en": "Per Ai2, the study is exploratory, not a representative survey. The proposed tests would also measure whether an agent overlooks contradictory evidence or touches files beyond its brief; so far only proposals."
       },
       "sources": [
         {
@@ -175,7 +175,7 @@
       "verified": true,
       "eventDate": "2026-11-09",
       "title": {
-        "cs": "Pro vývojáře: cloudový agent Cursoru vždy otevře pull request",
+        "cs": "Pro vývojáře: Cursor ve výchozím stavu otevře pull request",
         "en": "For developers: Cursor’s cloud agents default to opening PRs"
       },
       "summary": {
@@ -183,8 +183,8 @@
         "en": "In the week of November 9, Cursor changed the default for cloud agents: they open a pull request on every run, even when a run compares several models, unless you turn PR creation off. The Create PRs option in personal and team preferences is now a single Always create PRs switch."
       },
       "why": {
-        "cs": "Přepínač Always create PRs najdeš v osobních i týmových předvolbách Cloud Agents; stará volba For Single Model Runs se nově chová jako zapnutá. Cestu v nabídce poznámky nepopisují.",
-        "en": "Find the Always create PRs switch in personal and team Cloud Agents preferences; the old For Single Model Runs option now behaves as always on. The notes don’t describe the menu path."
+        "cs": "Přepínač Always create PRs je v osobních i týmových předvolbách Cloud Agents; kdo měl volbu jen pro běhy s jedním modelem, má PR nově vždy. Týmové volby nastavují správci v dashboardu Cursoru.",
+        "en": "Always create PRs is in personal and team Cloud Agents preferences; if you had PRs only for single-model runs, you now get them always. Admins set team options in the Cursor dashboard."
       },
       "sources": [
         {
@@ -208,8 +208,8 @@
         "en": "On September 25, OpenAI added security history to ChatGPT: you can see sign-ins, sign-outs, and changes to multi-factor authentication, passkeys, and other security settings, each with time, location, and device details. Some details may be approximate or unavailable."
       },
       "why": {
-        "cs": "Na webu otevři Settings > Security and login a vyber Security history. Hodí se, když nevíš, kdo se do účtu přihlásil; při podezřelé aktivitě postupuj podle nápovědy OpenAI k zabezpečení účtu.",
-        "en": "On the web, open Settings > Security and login and select Security history. It helps when you’re unsure who signed in; for suspicious activity, follow OpenAI’s help on securing your account."
+        "cs": "Na webu otevři Settings > Security and login a vyber Security history. Tarify ani regiony poznámky neuvádějí; při neznámé aktivitě postupuj podle nápovědy OpenAI k zabezpečení účtu.",
+        "en": "On the web, open Settings > Security and login and select Security history. The notes don’t name plans or regions; for unfamiliar activity, follow OpenAI’s help on securing your account."
       },
       "sources": [
         {
@@ -225,16 +225,16 @@
       "verified": true,
       "eventDate": "2026-11-24",
       "title": {
-        "cs": "Perplexity: teammates zavoláš z telefonu i CarPlay",
-        "en": "Perplexity: call your teammates from phone or CarPlay"
+        "cs": "Perplexity Max: teammates zavoláš z telefonu i CarPlay",
+        "en": "Perplexity Max: call your teammates from phone or CarPlay"
       },
       "summary": {
-        "cs": "Perplexity 24. listopadu přidala hlasová volání teammates, trvalých AI pomocníků v Computeru, z iOS, Androidu a CarPlay a jejich správu v aplikaci pro Mac. Klepneš na tlačítko hovoru v chatu teammate, zadáš práci, zjistíš stav a schválíš další kroky; potřebuje-li teammate rozhodnutí, pošle upozornění.",
-        "en": "On November 24, Perplexity added voice calls to teammates, persistent AI helpers in Computer, from iOS, Android, and CarPlay, plus managing them in the Mac app. You tap the call button in a teammate’s chat, assign work, check status, and approve next steps; if a teammate needs a decision, it sends a notification."
+        "cs": "Perplexity 24. listopadu přidala hlasová volání teammates, AI pomocníků pro průběžnou práci v produktu Computer, z iOS, Androidu a CarPlay a jejich správu v aplikaci pro Mac. Klepneš na tlačítko hovoru v chatu teammate, zadáš práci, zjistíš stav a schválíš další kroky; potřebuje-li teammate rozhodnutí, pošle upozornění.",
+        "en": "On November 24, Perplexity added voice calls to teammates, AI helpers for ongoing work in Computer, from iOS, Android, and CarPlay, plus managing them in the Mac app. You tap the call button in a teammate’s chat, assign work, check status, and approve next steps; it notifies you when it needs a decision."
       },
       "why": {
-        "cs": "Jen pro předplatitele Max; v betě i pro vybrané firemní tarify (Enterprise Pro a Max u organizací White Glove, samoobslužná sedadla Enterprise Max). Správce nastavuje volání podle rolí v Organization settings > Computer.",
-        "en": "Only for Max subscribers; in beta also for select enterprise plans (Enterprise Pro and Max in White Glove organizations, self-serve Enterprise Max seats). Admins set calls by role in Organization settings > Computer."
+        "cs": "Jak na to: v chatu s teammate klepni na tlačítko hovoru. Vyžaduje tarif Max; v betě i u vybraných firemních tarifů, kde správce volání nastavuje podle rolí v Organization settings > Computer.",
+        "en": "How to: tap the call button in a teammate’s chat. Requires Max; in beta also on select enterprise plans, where admins set calls by role in Organization settings > Computer."
       },
       "sources": [
         {
@@ -254,12 +254,12 @@
         "en": "Teams: AI Workflows run Copilot prompts on a schedule"
       },
       "summary": {
-        "cs": "Podle poznámek k vydání Microsoft 365 Copilot z 4. listopadu (změny z 28. 10. až 3. 11.) přibyly do aplikace Workflows v Microsoft Teams (Windows, Mac) AI Workflows: šablony plánovaných promptů Copilotu, které automatizují složitější úkoly. Správce je řídí v nastavení aplikací Teams a bez zapnuté aplikace Workflows jsou vypnuté.",
+        "cs": "Podle poznámek k vydání Microsoft 365 Copilot z 4. listopadu (změny z 28. 10. až 3. 11.) přibyly v aplikaci Workflows v Microsoft Teams (Windows, Mac) AI Workflows: šablony plánovaných promptů Copilotu, které automatizují složitější úkoly. Správce je řídí v nastavení aplikací Teams a bez zapnuté aplikace Workflows jsou vypnuté.",
         "en": "Per the Microsoft 365 Copilot release notes of November 4 (changes from October 28 to November 3), the Workflows app in Microsoft Teams (Windows, Mac) gained AI Workflows: templates of scheduled Copilot prompts that automate more complex tasks. Admins manage them in Teams app settings, and they are off unless the Workflows app is enabled."
       },
       "why": {
-        "cs": "V Teams otevři Workflows, vyber šablonu AI Workflow a uprav ji; když ji nevidíš, požádej správce o zapnutí. Poznámky neuvádějí licenci Copilotu, tarify ani přesné datum zavedení.",
-        "en": "In Teams, open Workflows, pick an AI Workflow template, and adapt it; if it’s missing, ask your admin to enable it. The notes don’t state the Copilot license, plans, or exact rollout date."
+        "cs": "V Teams otevři Workflows, vyber šablonu AI Workflow a uprav ji; když ji nevidíš, počkej na postupné zavádění, nebo se zeptej správce. Poznámky neuvádějí licenci Copilotu, tarify ani přesné datum.",
+        "en": "In Teams, open Workflows, pick an AI Workflow template, and adapt it; if it’s missing, ask your admin or wait for the rollout. The notes don’t state the Copilot license, plans, or exact date."
       },
       "sources": [
         {
@@ -279,12 +279,12 @@
         "en": "For developers: claude mcp add-json reads JSON from stdin"
       },
       "summary": {
-        "cs": "Claude Code 2.1.327 z 17. listopadu umí přečíst nastavení serveru MCP ze standardního vstupu: příkazu claude mcp add-json stačí předat místo JSONu znak - a přihlašovací údaje nemusí zůstat na příkazové řádce. Uvnitř relace Claude Code to nejde. Verze také přidala do /status seznam rozbitých souborů agentů, skillů a příkazů.",
-        "en": "Claude Code 2.1.327 (November 17) can read an MCP server’s configuration from standard input: pass - instead of the JSON to claude mcp add-json, keeping credentials off the command line. It doesn’t work inside a Claude Code session. The release also added broken agent, skill, and command files to the /status list."
+        "cs": "Claude Code 2.1.327 z 17. listopadu umí přečíst nastavení serveru MCP ze standardního vstupu: příkazu claude mcp add-json stačí místo JSONu předat pomlčku (-) a přihlašovací údaje nemusí zůstat na příkazové řádce. Uvnitř relace Claude Code to nejde. Verze také přidala do /status seznam rozbitých souborů agentů, skillů a příkazů.",
+        "en": "Claude Code 2.1.327 (November 17) can read an MCP server’s configuration from standard input: pass a hyphen (-) instead of the JSON to claude mcp add-json, keeping credentials off the command line. It doesn’t work inside a Claude Code session. The release also added broken agent, skill, and command files to the /status list."
       },
       "why": {
-        "cs": "Ulož nastavení serveru MCP do souboru JSON a mimo relaci Claude Code spusť cat server.json | claude mcp add-json název - a ověř příkazem claude mcp get název. Vyžaduje verzi 2.1.327 nebo novější.",
-        "en": "Save the MCP server’s configuration as a JSON file and, outside a Claude Code session, run cat server.json | claude mcp add-json name - and verify with claude mcp get name. Needs 2.1.327 or later."
+        "cs": "Ulož konfiguraci serveru do server.json a mimo relaci Claude Code spusť „cat server.json | claude mcp add-json my-server -“; ověř „claude mcp get my-server“. Ve výchozím nastavení jen pro projekt; --scope user pro všechny projekty.",
+        "en": "Save the server configuration as server.json and, outside a Claude Code session, run “cat server.json | claude mcp add-json my-server -”; check with “claude mcp get my-server”. Default scope: this project; --scope user: all projects."
       },
       "sources": [
         {
@@ -324,8 +324,8 @@
         "en": "Character.AI auction, including private chats, set for December 1"
       },
       "note": {
-        "cs": "Chatbotová platforma je v bankrotu; 42 generálních prokurátorů států žádá soud o zamítnutí prodeje nebo vyloučení chatů dětí; výchozí nabídku podala firma založená 13. listopadu.",
-        "en": "The platform is bankrupt; 42 state attorneys general ask the court to reject the sale or exclude children’s chats; the opening bid came from a company formed on November 13."
+        "cs": "Chatbotová platforma je v bankrotu; 42 generálních prokurátorů žádá soud o zamítnutí prodeje nebo vyloučení chatů dětí; výchozí nabídku podala firma založená 13. listopadu.",
+        "en": "The platform is bankrupt; 42 attorneys general ask the court to reject the sale or exclude children’s chats; the opening bid came from a company formed on November 13."
       },
       "sources": [
         {
@@ -346,13 +346,13 @@
         "en": "EU: from December 2, firms must obey the intimate-deepfake ban"
       },
       "note": {
-        "cs": "AI Act zakazuje systémy, které bez souhlasu tvoří intimní snímky, video či zvuk konkrétních lidí nebo materiál zneužívání dětí, pokud nemají ochranná opatření; firmy mají čas do 2. prosince.",
-        "en": "The AI Act bans systems that, without consent, create intimate images, video, or audio of identifiable people or child abuse material, unless safeguarded; firms have until December 2."
+        "cs": "Od 2. prosince AI Act zakazuje systémy určené k tvorbě intimních snímků, videa či zvuku identifikovatelných lidí bez souhlasu nebo materiálu zneužívání dětí; ostatní systémy jen bez dostatečných ochranných opatření.",
+        "en": "From December 2, the AI Act bans systems designed to make intimate images, video, or audio of identifiable people without consent, or child abuse material; others only without adequate safeguards."
       },
       "sources": [
         {
           "name": "EUR-Lex",
-          "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng"
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601744"
         },
         {
           "name": "European Parliament",
@@ -368,8 +368,8 @@
         "en": "US Senate: Nvidia CEO Jensen Huang testifies December 3"
       },
       "note": {
-        "cs": "Slyšení o dohledu nad exportními kontrolami USA (třeba AI čipů); Huang je jediný svědek. Podle TechCrunch Huang souhlasil, že 1. prosince vystoupí před třemi výbory Sněmovny reprezentantů.",
-        "en": "Hearing on US export control oversight (such as AI chips); Huang is the only witness. Per TechCrunch, Huang agreed to appear before three House committees on December 1."
+        "cs": "Slyšení „Protecting America’s AI Advantage“ o dohledu nad exportními kontrolami USA; Huang je jediný svědek. Podle TechCrunch Huang souhlasil, že 1. prosince vystoupí před třemi výbory Sněmovny reprezentantů.",
+        "en": "Hearing “Protecting America’s AI Advantage” on oversight of US export controls; Huang is the only witness. Per TechCrunch, Huang agreed to appear before three House committees on December 1."
       },
       "sources": [
         {

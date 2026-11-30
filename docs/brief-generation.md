@@ -638,6 +638,16 @@ týká), zdroje (odkud). Plus `eventDate` (kdy se to stalo).
   alias „regulatory sandbox“ funguje): spusť ji pro cs i en a slovo přeformuluj, slovník neměň. Kontrola přenosu radaru porovnává titulky (Jaccard ≥ 0,5): přejmenovaný termín
   nech blízký původnímu, jinak WARN „chybí“. Tip ze starších poznámek k vydání čti vedle **aktuální nápovědy produktu** — Privacy Center (21. 9.) měla v nápovědě navíc plán
   Business a výhradu „u některých účtů může chybět“.
+  (55) **Dedupe grep nikdy neořezávej a ledger skript nesmí přepsat použitý záznam banky** — 30. 11. jsem do briefu zařadil tip ChatGPT Space pro Plus (poznámky z 20. 11.),
+  protože můj grep „Space“ byl uříznutý přes `head` a `sed -n 2,5p` a k položce z 21. 11. nedošel; zachytil to až checker (FAIL „tip už vyšel“). Skript ledgerů mezitím přepsal
+  záznam banky se stejným slugem (použitý 21. 11.) novým textem a `used` — záznamy použitých tipů se nikdy nepřepisují: před zápisem ověř (assert), že u slugu z dnešních tipů
+  není v bance záznam s `used` ≠ null, a po chybě soubory obnov přes `git checkout` a skript pusť znovu. Výpis grepu čti celý, i když je dlouhý (WARN checkeru to připomíná).
+  Další nálezy: slovo „tokeny“ v bezpečnostním významu (přihlašovací údaje) podtrhne definici o tokenech modelu — přeformuluj; ID modelu uvnitř názvu a příkazy v textu dostávají
+  podtržení (tooltip přes `mcp` v příkazu, `Astra` v `gpt-6.2-astra-law`) — vyhni se jim nebo příkaz dej do uvozovek; textová verze stránky spolkne `<name>` jako značku HTML,
+  proto příkaz čti i v HTML; tip s příkazem musí jít zkopírovat (příklad názvu, uvozovky kolem příkazu, rozsah platnosti, osamělé „-“ vysvětli jako pomlčku). Výrok osoby, kterou
+  cituje jen médium, patří médiu („podle CyberScoop“); u zvěstí cituj obě poloviny výroku (Aaronson zvěsti nepotvrdil, ale AI laboratoře prý mají nezveřejněné výsledky).
+  U „potvrzují dva zdroje“ ověř, co který říká (BBC řešila jen Belgii, Virginie stála na Fortune — atribuce „podle Fortune“), a datum odkazovaného dílu ber z události,
+  ne z data briefu (pravidlo BIS z 16. 11., ne 17. 11.).
 - **`eventDate`:** ISO datum primární události (u tipu datum vydání funkce).
 - **EN není překlad slovo od slova** — přirozená angličtina, ale **fakta (čísla, jména,
   data) identická** v obou jazycích.
