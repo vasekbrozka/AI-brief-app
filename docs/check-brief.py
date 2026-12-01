@@ -85,7 +85,7 @@ CANONICAL_NAMES = {
     "thebureauinvestigates.com": "The Bureau of Investigative Journalism",
     "cyberscoop.com": "CyberScoop", "cirg.org": "Cryptography Incident Review Group",
     "govinfo.gov": "Federal Register", "federalregister.gov": "Federal Register",
-    "miti.gov.my": "Malaysia MITI", "cursor.com": "Cursor",
+    "miti.gov.my": "Malaysia MITI", "cursor.com": "Cursor", "grok.com": "Grok",
 }
 
 # --- zdroje: tiery důvěryhodnosti (viz recept, sekce Zdroje) ------------------
@@ -128,6 +128,8 @@ T1_DOMAINS = [
     # 30. 11.: primární zdroje subjektů zpráv — web skupiny CIRG (kryptografové, členové a poslání skupiny) a tisková zpráva
     # malajsijského ministerstva MITI (reakce na zařazení Megaspeed na Entity List); americký Federal Register (.gov) už pokrývá přípona
     "cirg.org", "miti.gov.my",
+    # 1. 12.: primární zdroj subjektu zprávy — vlastní newsroom Groku (přejmenování Cursoru na Grok Build)
+    "grok.com",
 ]
 T1_SUFFIXES = [".gov", ".gov.uk", "europa.eu"]
 # Tier 2 = reputabilní média.

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "terms": [
     {
       "id": "quantization",
@@ -2376,6 +2376,65 @@
       "short": {
         "cs": "AI agent, který pracuje na serveru poskytovatele, ne na tvém počítači. Úkol zadáš a agent běží dál sám; výsledek, například hotovou změnu v kódu, si pak prohlédneš.",
         "en": "An AI agent that works on the provider’s server, not your computer. You hand it a task, it runs on its own, and you then review the result, such as a finished code change."
+      }
+    },
+    {
+      "id": "lattice-cryptography",
+      "term": {
+        "cs": "Mřížková kryptografie (lattice)",
+        "en": "Lattice cryptography"
+      },
+      "aliases": [
+        "mřížková kryptografie",
+        "mřížkové kryptografie",
+        "mřížkové kryptografii",
+        "mřížkovou kryptografií",
+        "mřížkové kryptografií",
+        "lattice cryptography",
+        "lattice-based cryptography"
+      ],
+      "short": {
+        "cs": "Šifrování postavené na obtížných úlohách v matematických mřížkách. Patří mezi hlavní kandidáty na ochranu dat před budoucími kvantovými počítači, proto na něm stojí standardy ML-KEM a ML-DSA.",
+        "en": "Encryption built on hard problems in mathematical lattices. It is a leading candidate for protecting data against future quantum computers, which is why the ML-KEM and ML-DSA standards are built on it."
+      }
+    },
+    {
+      "id": "post-quantum-cryptography",
+      "term": {
+        "cs": "Post-kvantová kryptografie",
+        "en": "Post-quantum cryptography"
+      },
+      "aliases": [
+        "post-kvantová kryptografie",
+        "post-kvantové kryptografie",
+        "post-kvantovou kryptografii",
+        "post-kvantové šifry",
+        "post-kvantových šifer",
+        "post-quantum cryptography",
+        "post-quantum",
+        "PQC"
+      ],
+      "short": {
+        "cs": "Šifry navržené tak, aby je neprolomil ani budoucí kvantový počítač. Dnešní běžné šifry, například RSA, by kvantový počítač dokázal rozbít, proto se na nové standardy postupně přechází.",
+        "en": "Ciphers designed to withstand even a future quantum computer. Common ciphers today, such as RSA, could be broken by one, so systems are gradually moving to new standards."
+      }
+    },
+    {
+      "id": "pretraining",
+      "term": {
+        "cs": "Předtrénink (pretraining)",
+        "en": "Pretraining"
+      },
+      "aliases": [
+        "předtrénink",
+        "předtréninku",
+        "předtréninkem",
+        "pretraining",
+        "pre-training"
+      ],
+      "short": {
+        "cs": "První a nejnáročnější fáze tréninku modelu: učí se předpovídat text z obrovských dat. Teprve potom následuje doladění a ověřování bezpečnosti.",
+        "en": "The first and most demanding stage of training a model: it learns to predict text from huge datasets. Fine-tuning and safety checks only follow afterwards."
       }
     }
   ]

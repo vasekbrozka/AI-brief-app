@@ -28,28 +28,6 @@
       }
     },
     {
-      "slug": "tip-alexa-fire-tv-free",
-      "category": "tools",
-      "theme": "other",
-      "verified": false,
-      "title": {
-        "cs": "Alexa+ je teď zdarma na všech Fire TV bez Prime",
-        "en": "Alexa+ is now free on all Fire TVs, no Prime required"
-      },
-      "summary": {
-        "cs": "Amazon od 19. srpna zdarma nasazuje Alexa+ na všechna kompatibilní zařízení Fire TV v USA — bez ohledu na to, jestli máš Prime. Aktualizace přináší konverzační vyhledávání, ovládání chytré domácnosti a AI doporučení. Přechod na Alexa+ proběhne automaticky, nemusíš nic instalovat ani se nikam přihlašovat.",
-        "en": "Amazon started rolling out Alexa+ for free on all compatible Fire TV devices in the US on August 19, Prime subscription or not. The update brings conversational search, smart home controls, and AI-powered recommendations. Everyone gets upgraded automatically — no app to download, no sign-up needed."
-      },
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/08/19/amazon-makes-its-ai-powered-alexa-free-on-fire-tv-no-prime-required/"
-        }
-      ],
-      "added": "2026-09-01",
-      "used": "2026-09-01"
-    },
-    {
       "slug": "tip-chatgpt-live-lock-screen",
       "category": "tools",
       "theme": "chatgpt",
@@ -6069,33 +6047,6 @@
       "used": "2026-11-20"
     },
     {
-      "slug": "tip-gemini-tool-retrieval-api",
-      "category": "tools",
-      "theme": "gemini",
-      "verified": true,
-      "eventDate": "2026-11-19",
-      "title": {
-        "cs": "Pro vývojáře: Gemini API načítá schémata nástrojů na požádání",
-        "en": "For developers: Gemini API loads tool schemas on demand"
-      },
-      "summary": {
-        "cs": "Google 19. listopadu uvedl v Gemini Interactions API funkci Tool Retrieval (náhled, preview): agent drží celou knihovnu nástrojů v záloze a parametry nástroje se načtou, až když je úloha potřebuje, což má snížit počet vstupních tokenů a zpoždění. Funguje s modely Gemini 3.6 a novějšími, včetně všech modelů Gemini 4.",
-        "en": "On November 19, Google launched Tool Retrieval (preview) in the Gemini Interactions API: an agent keeps its full tool library on standby and a tool’s parameter schema loads only when a task needs it, which should cut input tokens and latency. It works with Gemini 3.6 and later models, including all Gemini 4 models."
-      },
-      "why": {
-        "cs": "Do požadavku přidej nástroj tool_search a u nástrojů, které chceš držet v záloze, nastav defer_loading: true; model vidí jejich názvy a popisy. Bez zvláštního poplatku; načtená schémata se účtují jako vstupní tokeny.",
-        "en": "Add a tool_search tool to the request and set defer_loading: true on the tools you want held back; the model still sees their names and descriptions. No separate charge; loaded schemas are billed as input tokens."
-      },
-      "sources": [
-        {
-          "name": "Google",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/"
-        }
-      ],
-      "added": "2026-11-20",
-      "used": null
-    },
-    {
       "slug": "tip-github-copilot-team-customizations",
       "category": "tools",
       "theme": "copilot",
@@ -7550,6 +7501,222 @@
         }
       ],
       "added": "2026-11-30",
+      "used": null
+    },
+    {
+      "slug": "tip-m365-copilot-outlook-triage-actions",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-09-23",
+      "title": {
+        "cs": "Copilot v Outlooku třídí e-maily podle zadání v chatu",
+        "en": "Outlook’s Copilot chat deletes, moves, and sorts email"
+      },
+      "summary": {
+        "cs": "Podle poznámek k vydání Microsoft 365 Copilot z 23. září (změny z 26. 8. až 22. 9.) umí chat s pracovními daty v Outlooku e-maily mazat, přesouvat, kopírovat a kategorizovat a také vytvářet pravidla a složky. Před akcí s více než pěti e-maily nebo změnou pravidel se Copilot zeptá na potvrzení.",
+        "en": "Per the Microsoft 365 Copilot release notes of September 23 (changes from August 26 to September 22), chat with work data in Outlook can delete, move, copy, and categorize emails and create rules and folders. Copilot asks for confirmation before acting on more than five emails or changing inbox rules."
+      },
+      "why": {
+        "cs": "Do chatu v Outlooku zkus napsat „Přesuň e-maily od Contoso o fakturách do složky Finance“. Funguje v klasickém i novém Outlooku, na webu, Macu i mobilu; poznámky neuvádějí licenci ani země.",
+        "en": "In Outlook chat, try “Move emails from Contoso about invoices to my Finance folder.” It works in classic and new Outlook, on the web, Mac, and mobile; the notes name no license or countries."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes"
+        }
+      ],
+      "added": "2026-12-01",
+      "used": "2026-12-01"
+    },
+    {
+      "slug": "tip-raycast-ai-browser-use",
+      "category": "tools",
+      "theme": "other",
+      "verified": true,
+      "eventDate": "2026-11-27",
+      "title": {
+        "cs": "Raycast AI umí ovládat tvůj prohlížeč",
+        "en": "Raycast AI can now use your browser"
+      },
+      "summary": {
+        "cs": "Raycast 2.14 pro Mac z 27. listopadu učí AI ovládat prohlížeč: otevře stránku, vyplní formulář nebo vezme informace z karet, záložek a historie a udělá to na pozadí. Browser Use funguje v Chromu, Firefoxu a Safari s rozšířením Raycast ve verzi 2.0.",
+        "en": "Raycast 2.14 for Mac, released November 27, lets Raycast AI use your browser: it opens a page, fills in a form, or pulls information from your tabs, bookmarks, and history, working in the background. Browser Use works in Chrome, Firefox, and Safari with version 2.0 of the Raycast browser extension."
+      },
+      "why": {
+        "cs": "Weby, které AI nemá číst ani ovládat, zablokuješ v Settings → Extensions → Browser → Blocked Websites. Poznámky neuvádějí, jaký tarif Browser Use vyžaduje; vyzkoušej ho nejdřív na nezávazných stránkách.",
+        "en": "Block sites the AI must not read or control in Settings → Extensions → Browser → Blocked Websites. The notes don’t say which plan Browser Use needs; try it first on low-stakes pages."
+      },
+      "sources": [
+        {
+          "name": "Raycast",
+          "url": "https://www.raycast.com/changelog"
+        }
+      ],
+      "added": "2026-12-01",
+      "used": "2026-12-01"
+    },
+    {
+      "slug": "tip-gemini-notebook-play-books-expert-intelligence",
+      "category": "tools",
+      "theme": "notebooklm",
+      "verified": true,
+      "eventDate": "2026-09-17",
+      "title": {
+        "cs": "Gemini Notebook umí pracovat s e-knihami z Google Play",
+        "en": "Gemini Notebook can work with Google Play ebooks"
+      },
+      "summary": {
+        "cs": "Google 17. září zavedl Expert Intelligence: do Gemini Notebooku lze přidat e-knihy koupené v Google Play Books, ptát se na jejich text a nechat si z nich dělat infografiky, zvukové přehledy nebo kvízy. Zapojeno je přes 100 000 titulů od velkých nakladatelů.",
+        "en": "On September 17, Google introduced Expert Intelligence: you can add ebooks bought in Google Play Books to Gemini Notebook, ask questions about their text, and generate infographics, audio overviews, or quizzes from them. More than 100,000 titles from major publishers take part."
+      },
+      "why": {
+        "cs": "V Google Play Books otevři detail knihy, klepni na Tools a vyber Gemini Notebook; jde to jen u způsobilých titulů. Příjemce sdíleného notebooku musí mít knihu také koupenou; zdroj neuvádí země.",
+        "en": "In Google Play Books, open a book’s page, tap Tools, and choose Gemini Notebook; only eligible titles work. A shared notebook’s recipient must also have bought the book; the source names no countries."
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://workspaceupdates.googleblog.com/2026/09/introducing-expert-intelligence-in-Gemini-Notebook.html"
+        }
+      ],
+      "added": "2026-12-01",
+      "used": "2026-12-01"
+    },
+    {
+      "slug": "tip-gemini-tool-retrieval-api",
+      "category": "tools",
+      "theme": "gemini",
+      "verified": true,
+      "eventDate": "2026-11-19",
+      "title": {
+        "cs": "Pro vývojáře: Gemini API načítá schémata nástrojů na požádání",
+        "en": "For developers: Gemini API loads tool schemas on demand"
+      },
+      "summary": {
+        "cs": "Google 19. listopadu uvedl v Gemini Interactions API funkci Tool Retrieval (náhled, preview): agent drží celou knihovnu nástrojů v záloze a parametry nástroje se načtou, až když je úloha potřebuje, což má snížit počet vstupních tokenů a zpoždění. Funguje s modely Gemini 3.6 a novějšími, včetně všech modelů Gemini 4.",
+        "en": "On November 19, Google launched Tool Retrieval (preview) in the Gemini Interactions API: an agent keeps its full tool library on standby and a tool’s parameter schema loads only when a task needs it, which should cut input tokens and latency. It works with Gemini 3.6 and later models, including all Gemini 4 models."
+      },
+      "why": {
+        "cs": "Do požadavku přidej nástroj tool_search a u nástrojů, které chceš držet v záloze, nastav defer_loading: true; model vidí jejich názvy a popisy. Bez zvláštního poplatku; načtená schémata se účtují jako vstupní tokeny.",
+        "en": "Add a tool_search tool to the request and set defer_loading: true on tools you want held back; the model still sees their names and descriptions. No extra charge; loaded schemas are billed as input tokens."
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/"
+        }
+      ],
+      "added": "2026-11-20",
+      "used": "2026-12-01"
+    },
+    {
+      "slug": "tip-github-copilot-jetbrains-automation",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-11-30",
+      "title": {
+        "cs": "Pro vývojáře: Copilot v JetBrains spouští úlohy podle rozvrhu",
+        "en": "For developers: JetBrains Copilot runs scheduled tasks"
+      },
+      "summary": {
+        "cs": "GitHub 30. listopadu vydal novou verzi pluginu Copilot pro JetBrains: ve funkci Automation (náhled) lze vytvořit automatizované úlohy a spouštět je pravidelně. Agent navíc umí modely z Microsoft Foundry a Azure OpenAI s volbou úsilí a relaci z aplikace Copilot otevřeš rovnou v IntelliJ IDEA.",
+        "en": "On November 30, GitHub released a new Copilot plugin for JetBrains: in the Automation feature (preview), you can create automated tasks and run them on a regular schedule. The agent also supports Microsoft Foundry and Azure OpenAI models with a thinking-effort choice, and a Copilot app session opens directly in IntelliJ IDEA."
+      },
+      "why": {
+        "cs": "Aktualizuj plugin GitHub Copilot. Changelog neuvádí, kde se úlohy zakládají ani které tarify Automation zahrnuje, hledej ji proto v nastavení pluginu. Copilot už nepodporuje IDE 2025.2; potřebuješ verzi 2025.3 nebo novější.",
+        "en": "Update the GitHub Copilot plugin. The changelog doesn’t say where tasks are created or which plans include Automation, so look in the plugin’s settings. Copilot no longer supports IDE 2025.2; you need 2025.3 or later."
+      },
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains"
+        }
+      ],
+      "added": "2026-12-01",
+      "used": null
+    },
+    {
+      "slug": "tip-perplexity-filing-citations",
+      "category": "tools",
+      "theme": "perplexity",
+      "verified": true,
+      "eventDate": "2026-11-24",
+      "title": {
+        "cs": "Perplexity: klik na číslo z výkazu otevře zdrojový dokument",
+        "en": "Perplexity: click a figure to open the source filing"
+      },
+      "summary": {
+        "cs": "Perplexity 24. listopadu přidala citace čísel z účetních výkazů: když Computer nebo teammate uvede číslo z výkazu zisku a ztráty, rozvahy či cash flow, klepnutí na citaci otevře zdrojový dokument rovnou na zvýrazněném řádku. Funkce je na webu pro všechny.",
+        "en": "On November 24, Perplexity added citations for financial-statement figures: when Computer or a teammate cites a number from an income statement, balance sheet, or cash flow statement, clicking the citation opens the source filing at the highlighted line. It is available on the web for everyone."
+      },
+      "why": {
+        "cs": "Zkus dotaz na čísla z posledních tří výročních zpráv firmy a citaci rozklikni. Poznámky neuvádějí, které firmy a země funkce pokrývá; příklady v nich jsou americké firmy a formuláře 10-K a 10-Q.",
+        "en": "Try asking for figures from a company’s last three annual reports and click a citation. The notes don’t say which companies or countries are covered; their examples are US companies and 10-K and 10-Q filings."
+      },
+      "sources": [
+        {
+          "name": "Perplexity",
+          "url": "https://www.perplexity.ai/changelog/multiagent-teammates-on-mobile-and-chrome-extension"
+        }
+      ],
+      "added": "2026-12-01",
+      "used": null
+    },
+    {
+      "slug": "tip-perplexity-cloud-desktop-take-control",
+      "category": "tools",
+      "theme": "perplexity",
+      "verified": true,
+      "eventDate": "2026-11-24",
+      "title": {
+        "cs": "Perplexity: u přihlášení převezmeš ovládání agenta v Cloud Desktopu",
+        "en": "Perplexity: take control of Cloud Desktop to sign in"
+      },
+      "summary": {
+        "cs": "Perplexity 24. listopadu přidala Cloud Desktop: v pravém panelu sleduješ, jak Computer a teammates pracují, a kdykoli klepneš na Take control, třeba u přihlášení či dvoufázového kódu, a pak na Return control. Přihlášení lze uložit do šifrovaného trezoru; funguje na webu, iOS i Androidu.",
+        "en": "On November 24, Perplexity added Cloud Desktop: in the right-hand panel you watch Computer and teammates work and can click Take control, for example at a sign-in or two-factor code, then Return control. Logins can be saved to an encrypted vault; it works on the web, iOS, and Android."
+      },
+      "why": {
+        "cs": "Zadej třeba „Každé pondělí zkontroluj zásilky na portálu dodavatele; nejdřív se pozastav, ať se přihlásím a uložím přihlášení.“ Použití uložených přihlášení potřebuje tvé schválení; tarify poznámky neuvádějí.",
+        "en": "Try “Check our shipments on the supplier portal every Monday; pause so I can sign in the first time and save the login.” Using saved logins needs your approval; the notes name no plans."
+      },
+      "sources": [
+        {
+          "name": "Perplexity",
+          "url": "https://www.perplexity.ai/changelog/multiagent-teammates-on-mobile-and-chrome-extension"
+        }
+      ],
+      "added": "2026-12-01",
+      "used": null
+    },
+    {
+      "slug": "tip-raycast-mcp-server",
+      "category": "tools",
+      "theme": "other",
+      "verified": true,
+      "eventDate": "2026-11-18",
+      "title": {
+        "cs": "Raycast MCP pustí agenty do Raycastu na tvém Macu",
+        "en": "Raycast MCP lets agents use Raycast on your Mac"
+      },
+      "summary": {
+        "cs": "Raycast 2.13 z 18. listopadu přidal lokální server MCP: agenti jako Claude, Codex či Cursor pak umějí hledat ve schránce, vytvářet snippety a quicklinky, spravovat aplikace, pracovat s kartami prohlížeče a spouštět sezení Focus. Sdílení rozšíření řídíš ty; vše běží na tvém Macu.",
+        "en": "Raycast 2.13, released November 18, added a local MCP server: agents such as Claude, Codex, or Cursor can then search your clipboard history, create snippets and quicklinks, manage apps, work with browser tabs, and start Focus sessions. You choose which extensions to share; everything runs on your Mac."
+      },
+      "why": {
+        "cs": "Zapni ho v Settings → MCP → Raycast MCP Server a přidej do své AI aplikace; ukázkové prompty jsou v nastavení MCP. Poznámky neuvádějí tarif; zvaž, jaká rozšíření agentům sdílíš.",
+        "en": "Turn it on in Settings → MCP → Raycast MCP Server and add it to your AI app; example prompts are in the MCP settings. The notes name no plan; choose carefully what you share."
+      },
+      "sources": [
+        {
+          "name": "Raycast",
+          "url": "https://www.raycast.com/changelog"
+        }
+      ],
+      "added": "2026-12-01",
       "used": null
     }
   ]

@@ -1,0 +1,460 @@
+{
+  "date": "2026-12-01",
+  "sample": false,
+  "headline": {
+    "cs": "Anthropic i kryptografové: nové články dnešní šifrování neohrožují",
+    "en": "Anthropic and cryptographers: new papers don’t threaten today’s encryption"
+  },
+  "items": [
+    {
+      "id": "2026-12-01-anthropic-lattice-cryptography-papers-cirg-assessment",
+      "kind": "news",
+      "category": "research",
+      "highlight": true,
+      "verified": true,
+      "eventDate": "2026-11-30",
+      "title": {
+        "cs": "Anthropic i kryptografové: nové články dnešní šifrování neohrožují",
+        "en": "Anthropic and cryptographers: new papers don’t threaten today’s encryption"
+      },
+      "summary": {
+        "cs": "Anthropic 30. listopadu zveřejnila čtyři teoretické články o mřížkové kryptografii, metodě odolné vůči kvantovým počítačům. Hlavním nálezem je kvantový algoritmus útoku na některé úlohy nad modulovými mřížkami; podle skupiny CIRG by na standardy ML-KEM a ML-DSA potřeboval velký kvantový počítač a nesrovnatelně víc výpočtů než dosavadní útoky, ale může se zlepšit.",
+        "en": "On November 30, Anthropic published four theoretical papers on lattice cryptography, a quantum-resistant method. Its main finding is a quantum algorithm for attacking some module-lattice problems; per the group CIRG, against ML-KEM and ML-DSA it would need a large quantum computer and vastly more computation than earlier attacks, though it may improve."
+      },
+      "why": {
+        "cs": "Podle Anthropicu nemají výsledky praktické dopady na dnešní systémy. CIRG čeká, že se útok zlepší, přesto radí pokračovat v přechodu na post-kvantové šifry, kombinovat různé metody a umět šifru rychle vyměnit.",
+        "en": "Per Anthropic, the results have no practical consequences for today’s systems. CIRG expects the attack to improve, yet advises continuing the move to post-quantum cryptography, mixing methods, and keeping ciphers swappable."
+      },
+      "sources": [
+        {
+          "name": "Cryptography Incident Review Group",
+          "url": "https://cirg.org/statements/1/"
+        },
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+        }
+      ],
+      "followsUp": {
+        "date": "2026-11-30",
+        "id": "2026-11-30-cryptographers-form-incident-review-group-encryption-rumors",
+        "title": {
+          "cs": "Kryptografové založili skupinu; žádný průlom v šifrování nepotvrzen",
+          "en": "Cryptographers form a group; no encryption break confirmed"
+        }
+      }
+    },
+    {
+      "id": "2026-12-01-anthropic-delays-next-model-training-openai-limits",
+      "kind": "news",
+      "category": "policy",
+      "verified": true,
+      "eventDate": "2026-11-30",
+      "title": {
+        "cs": "Anthropic odkládá trénink dalšího modelu; OpenAI navrhuje limity",
+        "en": "Anthropic delays its next model’s training; OpenAI proposes limits"
+      },
+      "summary": {
+        "cs": "Šéf Anthropicu Dario Amodei 30. listopadu oznámil, že firma posunula předtrénink dalšího modelu z listopadu nejméně na leden, aby zlepšila ochranu vah modelu a jeho sladění s lidskými cíli. Navrhuje zákon s povinnými testy a čekací lhůtou zhruba 60–90 dnů, než výrazně schopnější model smí pomáhat vyvíjet další. OpenAI týž den navrhl limity bez vymáhání.",
+        "en": "Anthropic CEO Dario Amodei said on November 30 it moved pretraining of its next model from November to at least January to improve weight security and alignment. He proposes a law with mandatory testing and a roughly 60–90 day wait before a far more capable model may help build its successor. OpenAI proposed unenforced limits."
+      },
+      "why": {
+        "cs": "Zatím jde o rozhodnutí Anthropicu a návrhy, ne o zákon; sama zavedla jen 14denní čekání. Podle Amodeiho nešlo o reakci na incident; zářijová pauza OpenAI podle TechCrunch následovala po sérii incidentů.",
+        "en": "These are Anthropic’s own decision and proposals, not law; it adopted just a 14-day wait. Per Amodei, the delay wasn’t a response to an incident; per TechCrunch, OpenAI’s September pause followed a string of incidents."
+      },
+      "sources": [
+        {
+          "name": "Dario Amodei",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+        }
+      ],
+      "followsUp": {
+        "date": "2026-11-23",
+        "id": "2026-11-23-openai-pachocki-perplexity-limits-ai-development",
+        "title": {
+          "cs": "Hlavní vědec OpenAI navrhuje limity vývoje AI podle perplexity",
+          "en": "OpenAI’s chief scientist proposes AI development limits by perplexity"
+        }
+      }
+    },
+    {
+      "id": "2026-12-01-google-search-history-ai-training-opt-out",
+      "kind": "news",
+      "category": "policy",
+      "verified": true,
+      "eventDate": "2026-11-30",
+      "title": {
+        "cs": "Google oddělí historii hledání od trénování AI",
+        "en": "Google decouples search history from AI training"
+      },
+      "summary": {
+        "cs": "Google 30. listopadu oznámil nové nastavení Search Services History: půjde ponechat historii zapnutou a přitom odmítnout, aby se budoucí aktivita ve službách vyhledávání, třeba ve Vyhledávání, Mapách a Shoppingu, používala k trénování generativních modelů. Dosud šlo trénování odmítnout jen vypnutím celé historie. Zavádět se má celosvětově během několika měsíců.",
+        "en": "On November 30, Google announced a new Search Services History setting: you can keep history on while opting out of having future activity in Search, Maps, and Shopping used to train generative AI models. Until now, declining meant turning history off entirely. The setting is to roll out globally over the coming months."
+      },
+      "why": {
+        "cs": "Důvod změny Google neuvedl; dřívější pravidlo kritizovaly mj. Electronic Frontier Foundation a Consumer Federation of America (TechCrunch). Až nastavení dorazí, najdeš ho na stránce Search Services History ve svém účtu Google.",
+        "en": "Google gave no reason; the Electronic Frontier Foundation and Consumer Federation of America had criticized the earlier policy (TechCrunch). When it arrives, find it on the Search Services History page of your Google account."
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2331512/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-cursor-renamed-grok-build",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-11-30",
+      "title": {
+        "cs": "Cursor se přejmenoval na Grok Build",
+        "en": "Cursor is now Grok Build"
+      },
+      "summary": {
+        "cs": "SpaceXSI 30. listopadu sloučila programovací nástroje Cursor a Grok Build pod jméno Grok Build: Cursor je nově desktopová aplikace Grok Build, terminálová verze využívá agentní harness Cursoru a modely Anthropicu, Googlu i otevřené. Přepsané okno agentů je podle SpaceXSI třikrát svižnější a je v otevřené betě.",
+        "en": "On November 30, SpaceXSI merged its coding tools Cursor and Grok Build under the Grok Build name: Cursor is now the Grok Build desktop app, and the terminal version runs Cursor’s agent harness with Anthropic, Google, and open models. SpaceXSI says the rewritten Agents Window is three times more responsive and is in open beta."
+      },
+      "why": {
+        "cs": "Od 7. prosince označuj v Slacku, GitHubu, Linearu či Jiře @Build místo @Cursor; automatizace přes příkazový řádek a API podle SpaceXSI fungují beze změny. Terminálová verze umí převzít nastavení Claude Code příkazem /import-claude.",
+        "en": "From December 7, tag @Build instead of @Cursor in Slack, GitHub, Linear, or Jira; per SpaceXSI, command-line and API automations keep working unchanged. The terminal version can import Claude Code settings with /import-claude."
+      },
+      "sources": [
+        {
+          "name": "Grok",
+          "url": "https://grok.com/news/cursor-is-now-grok-build"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-claude-projects-beta-team-enterprise",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-11-30",
+      "title": {
+        "cs": "Claude projects: nová beta pro Team a Enterprise",
+        "en": "Claude projects: new beta for Team and Enterprise plans"
+      },
+      "summary": {
+        "cs": "Anthropic 30. listopadu spustila v betě novou verzi projektů pro tarify Team a Enterprise: v jedné konverzaci Claude rozdělí práci do vláken, která běží souběžně. Vlastník organizace ji zapíná v nastavení; u způsobilých týmů se od 9. prosince zapne sama, pokud ji vlastník nevypne.",
+        "en": "On November 30, Anthropic launched a new version of projects in beta for Team and Enterprise plans: in one conversation, Claude splits the work into threads that run in parallel. An owner enables it in organization settings; for eligible Team organizations it turns on by default from December 9 unless an owner keeps it disabled."
+      },
+      "why": {
+        "cs": "Projekty čerpají limity rychleji než běžný chat, ceny se nemění. Dosavadní projekty se stanou „klasickými“, upgrade je dobrovolný; nové projekty nejsou dostupné např. u nulového uchování dat nebo přístupu přes Amazon Bedrock.",
+        "en": "Projects use plan limits faster than a single chat; prices don’t change. Existing projects become “classic” ones, and upgrading is optional; new projects are unavailable with, for example, zero data retention or Amazon Bedrock access."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/12138966-release-notes"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-mistral-multimodal-embed-clipstral-open-weights",
+      "kind": "news",
+      "category": "opensource",
+      "verified": true,
+      "eventDate": "2026-11-30",
+      "title": {
+        "cs": "Mistral: otevřený Clipstral hledá v obrázcích, videích i textu",
+        "en": "Mistral’s open Clipstral searches images, video, and text"
+      },
+      "summary": {
+        "cs": "Mistral 30. listopadu zveřejnil Multimodal Embed, přezdívaný Clipstral: model s 1,2 miliardy parametrů a licencí Apache 2.0, který převádí obrázky, videa a text v mnoha jazycích do společného prostoru embeddingů. Podle Mistralu je v hledání obrázků a videí nejlepší mezi otevřenými modely do 4 miliard parametrů.",
+        "en": "On November 30, Mistral released Multimodal Embed, nicknamed Clipstral: a 1.2-billion-parameter model under the Apache 2.0 license that maps images, video, and multilingual text into one shared embedding space. Per Mistral, it is the best at image and video retrieval among open models up to 4 billion parameters."
+      },
+      "why": {
+        "cs": "Hodí se k prohledávání velkých sbírek médií textem nebo obrázkem. Čísla pocházejí z testů Mistralu (37 testů, 14 srovnávaných modelů); váhy a kód jsou na Hugging Face.",
+        "en": "Useful for searching large media collections by text or by image. The figures come from Mistral’s own tests (37 benchmarks, 14 compared models); weights and code are on Hugging Face."
+      },
+      "sources": [
+        {
+          "name": "Mistral",
+          "url": "https://mistral.ai/news/mistral-multimodal-embed/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-amazon-quick-docs-sheets-slides-preview",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-11-30",
+      "title": {
+        "cs": "Amazon představil AI kancelářské aplikace Quick",
+        "en": "Amazon unveils Quick, its AI office apps"
+      },
+      "summary": {
+        "cs": "Amazon Web Services 30. listopadu představila v AWS Quick dokumenty, tabulky a prezentace Quick Docs, Quick Sheets a Quick Slides pro společnou práci lidí a AI agentů, kteří v souborech komentují a dělají sledované úpravy. Quick Docs bude v náhledu od prosince, Sheets a Slides od ledna 2027.",
+        "en": "On November 30, Amazon Web Services introduced Quick Docs, Quick Sheets, and Quick Slides in AWS Quick: documents, spreadsheets, and presentations for people and AI agents to work together, where agents comment and make tracked edits. Quick Docs enters preview in December, Sheets and Slides in January 2027."
+      },
+      "why": {
+        "cs": "Podle The Verge Amazon tvrdí, že aplikace vznikly s pomocí AI programovacích agentů. Zda budou jen pro zákazníky AWS, Verge zatím nezjistila; Amazon se jí dosud nevyjádřil.",
+        "en": "Per The Verge, Amazon says it built the apps with AI coding agents. Whether they will be limited to AWS customers, The Verge has not yet learned; Amazon hasn’t replied."
+      },
+      "sources": [
+        {
+          "name": "Amazon",
+          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-tip-m365-copilot-outlook-triage-actions",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-09-23",
+      "title": {
+        "cs": "Copilot v Outlooku třídí e-maily podle zadání v chatu",
+        "en": "Outlook’s Copilot chat deletes, moves, and sorts email"
+      },
+      "summary": {
+        "cs": "Podle poznámek k vydání Microsoft 365 Copilot z 23. září (změny z 26. 8. až 22. 9.) umí chat s pracovními daty v Outlooku e-maily mazat, přesouvat, kopírovat a kategorizovat a také vytvářet pravidla a složky. Před akcí s více než pěti e-maily nebo změnou pravidel se Copilot zeptá na potvrzení.",
+        "en": "Per the Microsoft 365 Copilot release notes of September 23 (changes from August 26 to September 22), chat with work data in Outlook can delete, move, copy, and categorize emails and create rules and folders. Copilot asks for confirmation before acting on more than five emails or changing inbox rules."
+      },
+      "why": {
+        "cs": "Do chatu v Outlooku zkus napsat „Přesuň e-maily od Contoso o fakturách do složky Finance“. Funguje v klasickém i novém Outlooku, na webu, Macu i mobilu; poznámky neuvádějí licenci ani země.",
+        "en": "In Outlook chat, try “Move emails from Contoso about invoices to my Finance folder.” It works in classic and new Outlook, on the web, Mac, and mobile; the notes name no license or countries."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-tip-raycast-ai-browser-use",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-11-27",
+      "title": {
+        "cs": "Raycast AI umí ovládat tvůj prohlížeč",
+        "en": "Raycast AI can now use your browser"
+      },
+      "summary": {
+        "cs": "Raycast 2.14 pro Mac z 27. listopadu učí AI ovládat prohlížeč: otevře stránku, vyplní formulář nebo vezme informace z karet, záložek a historie a udělá to na pozadí. Browser Use funguje v Chromu, Firefoxu a Safari s rozšířením Raycast ve verzi 2.0.",
+        "en": "Raycast 2.14 for Mac, released November 27, lets Raycast AI use your browser: it opens a page, fills in a form, or pulls information from your tabs, bookmarks, and history, working in the background. Browser Use works in Chrome, Firefox, and Safari with version 2.0 of the Raycast browser extension."
+      },
+      "why": {
+        "cs": "Weby, které AI nemá číst ani ovládat, zablokuješ v Settings → Extensions → Browser → Blocked Websites. Poznámky neuvádějí, jaký tarif Browser Use vyžaduje; vyzkoušej ho nejdřív na nezávazných stránkách.",
+        "en": "Block sites the AI must not read or control in Settings → Extensions → Browser → Blocked Websites. The notes don’t say which plan Browser Use needs; try it first on low-stakes pages."
+      },
+      "sources": [
+        {
+          "name": "Raycast",
+          "url": "https://www.raycast.com/changelog"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-tip-gemini-notebook-play-books-expert-intelligence",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-09-17",
+      "title": {
+        "cs": "Gemini Notebook umí pracovat s e-knihami z Google Play",
+        "en": "Gemini Notebook can work with Google Play ebooks"
+      },
+      "summary": {
+        "cs": "Google 17. září zavedl Expert Intelligence: do Gemini Notebooku lze přidat e-knihy koupené v Google Play Books, ptát se na jejich text a nechat si z nich dělat infografiky, zvukové přehledy nebo kvízy. Zapojeno je přes 100 000 titulů od velkých nakladatelů.",
+        "en": "On September 17, Google introduced Expert Intelligence: you can add ebooks bought in Google Play Books to Gemini Notebook, ask questions about their text, and generate infographics, audio overviews, or quizzes from them. More than 100,000 titles from major publishers take part."
+      },
+      "why": {
+        "cs": "V Google Play Books otevři detail knihy, klepni na Tools a vyber Gemini Notebook; jde to jen u způsobilých titulů. Příjemce sdíleného notebooku musí mít knihu také koupenou; zdroj neuvádí země.",
+        "en": "In Google Play Books, open a book’s page, tap Tools, and choose Gemini Notebook; only eligible titles work. A shared notebook’s recipient must also have bought the book; the source names no countries."
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://workspaceupdates.googleblog.com/2026/09/introducing-expert-intelligence-in-Gemini-Notebook.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-tip-gemini-tool-retrieval-api",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-11-19",
+      "title": {
+        "cs": "Pro vývojáře: Gemini API načítá schémata nástrojů na požádání",
+        "en": "For developers: Gemini API loads tool schemas on demand"
+      },
+      "summary": {
+        "cs": "Google 19. listopadu uvedl v Gemini Interactions API funkci Tool Retrieval (náhled, preview): agent drží celou knihovnu nástrojů v záloze a parametry nástroje se načtou, až když je úloha potřebuje, což má snížit počet vstupních tokenů a zpoždění. Funguje s modely Gemini 3.6 a novějšími, včetně všech modelů Gemini 4.",
+        "en": "On November 19, Google launched Tool Retrieval (preview) in the Gemini Interactions API: an agent keeps its full tool library on standby and a tool’s parameter schema loads only when a task needs it, which should cut input tokens and latency. It works with Gemini 3.6 and later models, including all Gemini 4 models."
+      },
+      "why": {
+        "cs": "Do požadavku přidej nástroj tool_search a u nástrojů, které chceš držet v záloze, nastav defer_loading: true; model vidí jejich názvy a popisy. Bez zvláštního poplatku; načtená schémata se účtují jako vstupní tokeny.",
+        "en": "Add a tool_search tool to the request and set defer_loading: true on tools you want held back; the model still sees their names and descriptions. No extra charge; loaded schemas are billed as input tokens."
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "date": "2026-12-01",
+      "title": {
+        "cs": "Character.AI: 1. prosince dražba včetně soukromých chatů",
+        "en": "Character.AI auction, including private chats, set for December 1"
+      },
+      "note": {
+        "cs": "Chatbotová platforma je v bankrotu; 42 generálních prokurátorů žádá soud o zamítnutí prodeje nebo vyloučení chatů dětí; výchozí nabídku podala firma založená 13. listopadu.",
+        "en": "The platform is bankrupt; 42 attorneys general ask the court to reject the sale or exclude children’s chats; the opening bid came from a company formed on November 13."
+      },
+      "sources": [
+        {
+          "name": "California Attorney General",
+          "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-02",
+      "title": {
+        "cs": "EU: od 2. prosince musí firmy dodržet zákaz intimních deepfaků",
+        "en": "EU: from December 2, firms must obey the intimate-deepfake ban"
+      },
+      "note": {
+        "cs": "Od 2. prosince AI Act zakazuje systémy určené k tvorbě intimních snímků, videa či zvuku identifikovatelných lidí bez souhlasu nebo materiálu zneužívání dětí; ostatní systémy jen bez dostatečných ochranných opatření.",
+        "en": "From December 2, the AI Act bans systems designed to make intimate images, video, or audio of identifiable people without consent, or child abuse material; others only without adequate safeguards."
+      },
+      "sources": [
+        {
+          "name": "EUR-Lex",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601744"
+        },
+        {
+          "name": "European Parliament",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20260611IPR45207/ai-act-ep-approves-simplification-measures-and-nudifier-app-ban"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-03",
+      "title": {
+        "cs": "Senát USA: 3. prosince vypovídá šéf Nvidie Jensen Huang",
+        "en": "US Senate: Nvidia CEO Jensen Huang testifies December 3"
+      },
+      "note": {
+        "cs": "Slyšení „Protecting America’s AI Advantage“ o dohledu nad exportními kontrolami USA; Huang je jediný svědek. Podle TechCrunch Huang souhlasil, že 1. prosince vystoupí před třemi výbory Sněmovny reprezentantů.",
+        "en": "Hearing “Protecting America’s AI Advantage” on oversight of US export controls; Huang is the only witness. Per TechCrunch, Huang agreed to appear before three House committees on December 1."
+      },
+      "sources": [
+        {
+          "name": "U.S. Senate Banking Committee",
+          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-07",
+      "title": {
+        "cs": "Grok Build: od 7. prosince místo @Cursor označuj @Build",
+        "en": "Grok Build: from December 7, tag @Build instead of @Cursor"
+      },
+      "note": {
+        "cs": "Kdo označuje @Cursor v Slacku, GitHubu, Linearu, Jiře či jiných aplikacích, má od 7. prosince přejít na @Build; automatizace přes příkazový řádek a API podle SpaceXSI fungují dál beze změn.",
+        "en": "If you tag @Cursor in Slack, GitHub, Linear, Jira, or other apps, switch to @Build from December 7; per SpaceXSI, command-line and API automations keep working unchanged."
+      },
+      "sources": [
+        {
+          "name": "Grok",
+          "url": "https://grok.com/news/cursor-is-now-grok-build"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-11",
+      "title": {
+        "cs": "ChatGPT: konec hlasových režimů Advanced a Standard, nahradí je GPT-Live",
+        "en": "ChatGPT: December 11, GPT-Live replaces Advanced and Standard voice"
+      },
+      "note": {
+        "cs": "Oznámeno 10. listopadu: 11. prosince skončí hlasové režimy Advanced a Standard, zůstane nejnovější hlasový model GPT-Live. Výjimka: živé video a sdílení obrazovky zůstanou na Advanced, dokud je GPT-Live nebude umět.",
+        "en": "Announced November 10: on December 11, Advanced and Standard voice modes retire, leaving the voice model GPT-Live. Exception: live video and screen sharing stay on Advanced until GPT-Live supports them."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-14",
+      "title": {
+        "cs": "Pro vývojáře: 14. prosince skončí v GitHub Copilotu šest modelů",
+        "en": "For developers: six GitHub Copilot models end on December 14"
+      },
+      "note": {
+        "cs": "GitHub 13. listopadu oznámil konec šesti modelů 14. prosince, mj. Claude Fable 5, Gemini 4 Argon a Haiku 4.5 (ten zůstane ročním individuálním předplatitelům); pro Kimi K3 zatím není náhrada.",
+        "en": "GitHub announced November 13 six models end December 14, including Claude Fable 5, Gemini 4 Argon, and Haiku 4.5 (kept for annual individual subscribers); Kimi K3 has no replacement yet."
+      },
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december"
+        }
+      ],
+      "tentative": false
+    }
+  ]
+}
