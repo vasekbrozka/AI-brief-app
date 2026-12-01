@@ -7514,12 +7514,12 @@
         "en": "Outlook’s Copilot chat deletes, moves, and sorts email"
       },
       "summary": {
-        "cs": "Podle poznámek k vydání Microsoft 365 Copilot z 23. září (změny z 26. 8. až 22. 9.) umí chat s pracovními daty v Outlooku e-maily mazat, přesouvat, kopírovat a kategorizovat a také vytvářet pravidla a složky. Před akcí s více než pěti e-maily nebo změnou pravidel se Copilot zeptá na potvrzení.",
-        "en": "Per the Microsoft 365 Copilot release notes of September 23 (changes from August 26 to September 22), chat with work data in Outlook can delete, move, copy, and categorize emails and create rules and folders. Copilot asks for confirmation before acting on more than five emails or changing inbox rules."
+        "cs": "Podle poznámek k vydání Microsoft 365 Copilot z 23. září umí Copilot v Outlooku na pokyn v chatu e-maily mazat, přesouvat, kopírovat a kategorizovat a vytvářet pravidla a složky. Potvrzení chce před zásahem do více než pěti e-mailů nebo změnou pravidel; u pěti a méně ho zdroj neuvádí.",
+        "en": "Per the Microsoft 365 Copilot release notes of September 23, Copilot in Outlook can delete, move, copy, and categorize emails and create rules and folders on a chat command. It asks for confirmation before acting on more than five emails or changing rules; for five or fewer, the notes say nothing."
       },
       "why": {
-        "cs": "Do chatu v Outlooku zkus napsat „Přesuň e-maily od Contoso o fakturách do složky Finance“. Funguje v klasickém i novém Outlooku, na webu, Macu i mobilu; poznámky neuvádějí licenci ani země.",
-        "en": "In Outlook chat, try “Move emails from Contoso about invoices to my Finance folder.” It works in classic and new Outlook, on the web, Mac, and mobile; the notes name no license or countries."
+        "cs": "Potřebuješ Microsoft 365 Copilot. V chatu s ním v Outlooku zkus „Přesuň e-maily od Contoso o fakturách do složky Finance“; funguje i na webu, Macu a mobilu. Poznámky neuvádějí cestu k chatu, licenci ani země.",
+        "en": "You need Microsoft 365 Copilot. In its Outlook chat, try “Move emails from Contoso about invoices to my Finance folder.” It works on web, Mac, and mobile; the notes give no path, license, or countries."
       },
       "sources": [
         {
@@ -7541,12 +7541,12 @@
         "en": "Raycast AI can now use your browser"
       },
       "summary": {
-        "cs": "Raycast 2.14 pro Mac z 27. listopadu učí AI ovládat prohlížeč: otevře stránku, vyplní formulář nebo vezme informace z karet, záložek a historie a udělá to na pozadí. Browser Use funguje v Chromu, Firefoxu a Safari s rozšířením Raycast ve verzi 2.0.",
-        "en": "Raycast 2.14 for Mac, released November 27, lets Raycast AI use your browser: it opens a page, fills in a form, or pulls information from your tabs, bookmarks, and history, working in the background. Browser Use works in Chrome, Firefox, and Safari with version 2.0 of the Raycast browser extension."
+        "cs": "Raycast, spouštěč s AI pro Mac, ve verzi 2.14 z 27. listopadu umí ovládat prohlížeč: otevře stránku, vyplní formulář nebo vezme informace z karet, záložek a historie a udělá to na pozadí. Browser Use funguje v Chromu, Firefoxu a Safari s rozšířením Raycast verze 2.0.",
+        "en": "Raycast, a Mac launcher with AI, lets its AI use your browser in version 2.14 (November 27): it opens a page, fills in a form, or pulls information from your tabs, bookmarks, and history, working in the background. Browser Use works in Chrome, Firefox, and Safari with version 2.0 of the Raycast browser extension."
       },
       "why": {
-        "cs": "Weby, které AI nemá číst ani ovládat, zablokuješ v Settings → Extensions → Browser → Blocked Websites. Poznámky neuvádějí, jaký tarif Browser Use vyžaduje; vyzkoušej ho nejdřív na nezávazných stránkách.",
-        "en": "Block sites the AI must not read or control in Settings → Extensions → Browser → Blocked Websites. The notes don’t say which plan Browser Use needs; try it first on low-stakes pages."
+        "cs": "Aktualizuj Raycast na 2.14 a nainstaluj jeho rozšíření 2.0 do prohlížeče. Weby, které AI nemá používat, zablokuješ v Settings → Extensions → Browser → Blocked Websites. Poznámky neuvádějí tarif.",
+        "en": "Update Raycast to 2.14 and install its 2.0 browser extension. Block sites the AI must not use in Settings → Extensions → Browser → Blocked Websites. The notes name no plan."
       },
       "sources": [
         {
@@ -7568,12 +7568,12 @@
         "en": "Gemini Notebook can work with Google Play ebooks"
       },
       "summary": {
-        "cs": "Google 17. září zavedl Expert Intelligence: do Gemini Notebooku lze přidat e-knihy koupené v Google Play Books, ptát se na jejich text a nechat si z nich dělat infografiky, zvukové přehledy nebo kvízy. Zapojeno je přes 100 000 titulů od velkých nakladatelů.",
-        "en": "On September 17, Google introduced Expert Intelligence: you can add ebooks bought in Google Play Books to Gemini Notebook, ask questions about their text, and generate infographics, audio overviews, or quizzes from them. More than 100,000 titles from major publishers take part."
+        "cs": "Google 17. září zavedl Expert Intelligence: do Gemini Notebooku lze přidat e-knihy koupené v Google Play Books, ptát se na jejich text a nechat si z nich dělat infografiky, zvukové přehledy nebo kvízy. Zapojeno je podle Googlu přes 100 000 titulů od velkých nakladatelů.",
+        "en": "On September 17, Google introduced Expert Intelligence: you can add ebooks bought in Google Play Books to Gemini Notebook, ask questions about their text, and generate infographics, audio overviews, or quizzes from them. Per Google, more than 100,000 titles from major publishers take part."
       },
       "why": {
-        "cs": "V Google Play Books otevři detail knihy, klepni na Tools a vyber Gemini Notebook; jde to jen u způsobilých titulů. Příjemce sdíleného notebooku musí mít knihu také koupenou; zdroj neuvádí země.",
-        "en": "In Google Play Books, open a book’s page, tap Tools, and choose Gemini Notebook; only eligible titles work. A shared notebook’s recipient must also have bought the book; the source names no countries."
+        "cs": "V Google Play Books u způsobilé knihy uvidíš pod odznakem Tools Gemini Notebook; ve Workspace to musí zapnout správce. Příjemce sdíleného notebooku musí mít knihu také koupenou; zdroj neuvádí země.",
+        "en": "In Google Play Books, an eligible book shows Gemini Notebook under the Tools badge; in Workspace, an admin must enable it. A shared notebook’s recipient must also have bought the book; no countries are named."
       },
       "sources": [
         {
@@ -7595,12 +7595,12 @@
         "en": "For developers: Gemini API loads tool schemas on demand"
       },
       "summary": {
-        "cs": "Google 19. listopadu uvedl v Gemini Interactions API funkci Tool Retrieval (náhled, preview): agent drží celou knihovnu nástrojů v záloze a parametry nástroje se načtou, až když je úloha potřebuje, což má snížit počet vstupních tokenů a zpoždění. Funguje s modely Gemini 3.6 a novějšími, včetně všech modelů Gemini 4.",
-        "en": "On November 19, Google launched Tool Retrieval (preview) in the Gemini Interactions API: an agent keeps its full tool library on standby and a tool’s parameter schema loads only when a task needs it, which should cut input tokens and latency. It works with Gemini 3.6 and later models, including all Gemini 4 models."
+        "cs": "Google 19. listopadu uvedl v Gemini Interactions API funkci Tool Retrieval (náhled, preview): agent drží celou knihovnu nástrojů v záloze a schéma nástroje, tedy popis jeho vstupů, se načte, až když je úloha potřebuje, což má snížit počet vstupních tokenů a zpoždění. Funguje s modely Gemini 3.6 a novějšími, včetně všech modelů Gemini 4.",
+        "en": "On November 19, Google launched Tool Retrieval (preview) in the Gemini Interactions API: an agent keeps its full tool library on standby and a tool’s input schema loads only when a task needs it, which should cut input tokens and latency. It works with Gemini 3.6 and later models, including all Gemini 4 models."
       },
       "why": {
-        "cs": "Do požadavku přidej nástroj tool_search a u nástrojů, které chceš držet v záloze, nastav defer_loading: true; model vidí jejich názvy a popisy. Bez zvláštního poplatku; načtená schémata se účtují jako vstupní tokeny.",
-        "en": "Add a tool_search tool to the request and set defer_loading: true on tools you want held back; the model still sees their names and descriptions. No extra charge; loaded schemas are billed as input tokens."
+        "cs": "Do požadavku přidej nástroj tool_search a u odkládaných nástrojů nastav defer_loading: true; model vidí jejich názvy a popisy. Poplatek navíc není, úsporu u velkých knihoven změř na vlastním provozu.",
+        "en": "Add a tool_search tool to the request and set defer_loading: true on deferred tools; the model still sees their names and descriptions. No extra charge; measure savings for large libraries on your own traffic."
       },
       "sources": [
         {

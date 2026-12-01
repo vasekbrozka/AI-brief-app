@@ -648,6 +648,14 @@ týká), zdroje (odkud). Plus `eventDate` (kdy se to stalo).
   cituje jen médium, patří médiu („podle CyberScoop“); u zvěstí cituj obě poloviny výroku (Aaronson zvěsti nepotvrdil, ale AI laboratoře prý mají nezveřejněné výsledky).
   U „potvrzují dva zdroje“ ověř, co který říká (BBC řešila jen Belgii, Virginie stála na Fortune — atribuce „podle Fortune“), a datum odkazovaného dílu ber z události,
   ne z data briefu (pravidlo BIS z 16. 11., ne 17. 11.).
+  (56) **Změnu z changelogu, kterou dokumentace téže funkce popírá, jako tip nezakládej; tvrzení firmy podej jako tvrzení; název firmy a produktu vysvětli; `why` říká, co z toho čtenář má** —
+  1. 12. jsem měl hotový tip na Claude Code 2.1.333 („lokální `/code-review` čte REVIEW.md“), ale dokumentace téže funkce (`code.claude.com/docs/en/code-review-local`) píše, že lokální
+  kontrola REVIEW.md nečte; tip jsem nepublikoval (changelog bez potvrzení v dokumentaci patří do banky, ne do briefu). GitHub Copilot a Microsoft 365 Copilot jsou v rotaci jedno téma
+  „copilot“ — druhý tip jde do banky. Čtenáři dnes opakovaně našli tři věci: (a) výsledek, který firma jen tvrdí, podaný jako holý fakt („hlavní nález“ → „hlavním tvrzením je“; „podle Amazonu“,
+  „podle Googlu“) a skupinu, která výsledky dostala od firmy předem, podanou jako nezávislou (CIRG: „Anthropic shared with several of us“); (b) název bez vysvětlení (SpaceXSI, Raycast, AWS Quick,
+  „limity“ bez toho, co omezují); (c) `why`, které říká, co se neví, ne co z toho čtenář má (pro laika „nic se nemění, útok by potřeboval velký kvantový počítač“). Větu, kterou čtenáři
+  neumějí otevřít (TechCrunch vrací 403), ale autor ji ověřil, napiš s atribucí; když nepřidává hodnotu (zářijová pauza OpenAI po sérii incidentů), radši ji vypusť. Build i ledger skript musí jít pustit dvakrát v témž dni (záznam banky s `used` = dnes není chyba,
+  použitý záznam z dřívějšího dne ano).
 - **`eventDate`:** ISO datum primární události (u tipu datum vydání funkce).
 - **EN není překlad slovo od slova** — přirozená angličtina, ale **fakta (čísla, jména,
   data) identická** v obou jazycích.

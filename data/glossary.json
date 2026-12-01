@@ -251,7 +251,8 @@
         "benchmarky",
         "benchmarků",
         "benchmarcích",
-        "srovnávací test"
+        "srovnávací test",
+        "benchmarks"
       ],
       "short": {
         "cs": "Standardizovaný test, kterým se měří a porovnává schopnost modelů — třeba v matematice nebo programování.",
@@ -295,7 +296,8 @@
         "otevřené modely",
         "otevřených modelů",
         "otevřeným modelem",
-        "open weights"
+        "open weights",
+        "otevřenými modely"
       ],
       "short": {
         "cs": "Model, jehož „váhy“ (naučené parametry) jsou volně ke stažení, takže si ho lze provozovat i upravovat samostatně.",
@@ -452,7 +454,9 @@
         "generativní AI",
         "generativní umělá inteligence",
         "generative AI",
-        "genAI"
+        "genAI",
+        "generativních modelů",
+        "generativní modely"
       ],
       "short": {
         "cs": "AI, která tvoří nový obsah — text, obrázky, kód, hudbu — místo aby jen třídila hotová data.",
@@ -943,7 +947,10 @@
         "váhy modelů",
         "váhy modelu",
         "model weights",
-        "weights"
+        "weights",
+        "vah modelu",
+        "váhách modelu",
+        "váhami modelu"
       ],
       "short": {
         "cs": "Čísla uvnitř modelu, která se nastavují při tréninku; čím víc jich je, tím větší a obvykle schopnější (a dražší) model bývá. U směsi expertů se v každém kroku použije jen jejich část (aktivní parametry).",
@@ -1306,7 +1313,10 @@
       },
       "aliases": [
         "CLI",
-        "CLIs"
+        "CLIs",
+        "příkazový řádek",
+        "příkazového řádku",
+        "příkazovém řádku"
       ],
       "short": {
         "cs": "Příkazový řádek: program, který ovládáš psaním příkazů v terminálu místo klikání. Vývojáři v něm spouštějí i AI agenty, třeba Claude Code, Codex nebo Antigravity.",
@@ -1496,7 +1506,9 @@
         "nulové retence dat",
         "nulovou retencí dat",
         "nulové retence",
-        "nulovou retencí"
+        "nulovou retencí",
+        "nulovém uchování dat",
+        "nulovém uchování"
       ],
       "short": {
         "cs": "Zero data retention: poskytovatel AI po vyřízení požadavku neukládá tvoje zadání ani odpovědi, kromě případů, kdy to vyžaduje zákon. Část služeb ho nabízí jen vybraným podnikovým zákazníkům.",
@@ -1837,7 +1849,14 @@
         "veřejné betě",
         "veřejnou betu",
         "veřejné beta",
-        "veřejnou betou"
+        "veřejnou betou",
+        "betě",
+        "beta",
+        "betu",
+        "betou",
+        "náhledu",
+        "náhled",
+        "preview"
       ],
       "short": {
         "cs": "Raná, veřejně dostupná fáze nové funkce: můžeš ji vyzkoušet, ale může se ještě měnit a nemusí mít plnou podporu.",
@@ -2415,8 +2434,8 @@
         "PQC"
       ],
       "short": {
-        "cs": "Šifry navržené tak, aby je neprolomil ani budoucí kvantový počítač. Dnešní běžné šifry, například RSA, by kvantový počítač dokázal rozbít, proto se na nové standardy postupně přechází.",
-        "en": "Ciphers designed to withstand even a future quantum computer. Common ciphers today, such as RSA, could be broken by one, so systems are gradually moving to new standards."
+        "cs": "Šifry navržené tak, aby je neprolomil ani budoucí kvantový počítač. Dnešní běžné šifry, například RSA, by rozbil až dostatečně velký kvantový počítač; proto se na nové standardy postupně přechází.",
+        "en": "Ciphers designed to withstand even a future quantum computer. Common ciphers today, such as RSA, would fall only to a sufficiently large quantum computer, so systems are gradually moving to new standards."
       }
     },
     {
