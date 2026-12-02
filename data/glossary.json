@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "terms": [
     {
       "id": "quantization",
@@ -2454,6 +2454,21 @@
       "short": {
         "cs": "První a nejnáročnější fáze tréninku modelu: učí se předpovídat text z obrovských dat. Teprve potom následuje doladění a ověřování bezpečnosti.",
         "en": "The first and most demanding stage of training a model: it learns to predict text from huge datasets. Fine-tuning and safety checks only follow afterwards."
+      }
+    },
+    {
+      "id": "car-t",
+      "term": {
+        "cs": "CAR T buňky",
+        "en": "CAR T cells"
+      },
+      "aliases": [
+        "CAR T",
+        "CAR-T"
+      ],
+      "short": {
+        "cs": "CAR T buňky jsou imunitní buňky pacienta, které se v laboratoři upraví, aby podle určité značky na povrchu rozpoznaly a ničily rakovinné buňky. Léčba zatím nejvíc pomáhá u rakovin krve.",
+        "en": "CAR T cells are a patient’s own immune cells, modified in a lab to recognize and destroy cancer cells by a marker on their surface. The therapy has helped most against blood cancers so far."
       }
     }
   ]

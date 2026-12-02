@@ -86,6 +86,11 @@ CANONICAL_NAMES = {
     "cyberscoop.com": "CyberScoop", "cirg.org": "Cryptography Incident Review Group",
     "govinfo.gov": "Federal Register", "federalregister.gov": "Federal Register",
     "miti.gov.my": "Malaysia MITI", "cursor.com": "Cursor", "grok.com": "Grok",
+    # 2. 12.: primární zdroje subjektů zpráv (CISA, vláda Kanady, britská vláda a AISI, Gray Swan) a doplnění jmen, která se dosud psala volně
+    "cisa.gov": "CISA", "canada.ca": "Government of Canada", "gov.uk": "UK Government", "aisi.gov.uk": "UK AI Security Institute",
+    "grayswan.ai": "Gray Swan", "aboutamazon.com": "Amazon", "9to5google.com": "9to5Google", "9to5mac.com": "9to5Mac",
+    "engadget.com": "Engadget", "perplexity.ai": "Perplexity", "github.blog": "GitHub", "raycast.com": "Raycast",
+    "darioamodei.com": "Dario Amodei",
 }
 
 # --- zdroje: tiery důvěryhodnosti (viz recept, sekce Zdroje) ------------------
@@ -130,6 +135,8 @@ T1_DOMAINS = [
     "cirg.org", "miti.gov.my",
     # 1. 12.: primární zdroj subjektu zprávy — vlastní newsroom Groku (přejmenování Cursoru na Grok Build)
     "grok.com",
+    # 2. 12.: primární zdroje subjektů zpráv — oznámení vlády Kanady (canada.ca) a veřejný Frontier Hazard Tracker firmy Gray Swan (vlastní měření)
+    "canada.ca", "grayswan.ai",
 ]
 T1_SUFFIXES = [".gov", ".gov.uk", "europa.eu"]
 # Tier 2 = reputabilní média.

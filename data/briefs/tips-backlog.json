@@ -28,28 +28,6 @@
       }
     },
     {
-      "slug": "tip-chatgpt-live-lock-screen",
-      "category": "tools",
-      "theme": "chatgpt",
-      "verified": false,
-      "title": {
-        "cs": "Hlasový rozhovor s ChatGPT teď uvidíš na uzamčené obrazovce",
-        "en": "ChatGPT voice chats now show on your lock screen"
-      },
-      "summary": {
-        "cs": "ChatGPT od začátku září umí ukázat probíhající hlasový rozhovor přímo na uzamčené obrazovce iPhonu a v Dynamic Islandu. V nastavení hlasu stačí zapnout Background Conversations a povídat si s ChatGPT dál i s vypnutou obrazovkou nebo v jiné appce, konverzace zůstane vidět a dostupná.",
-        "en": "Since early September, ChatGPT can show an ongoing voice conversation right on your iPhone's lock screen and in the Dynamic Island. Turn on Background Conversations in Voice settings, and you can keep talking to ChatGPT with the screen off or another app open — the conversation stays visible and accessible."
-      },
-      "sources": [
-        {
-          "name": "OpenAI Help Center",
-          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
-        }
-      ],
-      "added": "2026-09-02",
-      "used": "2026-09-02"
-    },
-    {
       "slug": "tip-gemini-interactive-visualizations",
       "category": "tools",
       "theme": "gemini",
@@ -7666,33 +7644,6 @@
       "used": null
     },
     {
-      "slug": "tip-perplexity-cloud-desktop-take-control",
-      "category": "tools",
-      "theme": "perplexity",
-      "verified": true,
-      "eventDate": "2026-11-24",
-      "title": {
-        "cs": "Perplexity: u přihlášení převezmeš ovládání agenta v Cloud Desktopu",
-        "en": "Perplexity: take control of Cloud Desktop to sign in"
-      },
-      "summary": {
-        "cs": "Perplexity 24. listopadu přidala Cloud Desktop: v pravém panelu sleduješ, jak Computer a teammates pracují, a kdykoli klepneš na Take control, třeba u přihlášení či dvoufázového kódu, a pak na Return control. Přihlášení lze uložit do šifrovaného trezoru; funguje na webu, iOS i Androidu.",
-        "en": "On November 24, Perplexity added Cloud Desktop: in the right-hand panel you watch Computer and teammates work and can click Take control, for example at a sign-in or two-factor code, then Return control. Logins can be saved to an encrypted vault; it works on the web, iOS, and Android."
-      },
-      "why": {
-        "cs": "Zadej třeba „Každé pondělí zkontroluj zásilky na portálu dodavatele; nejdřív se pozastav, ať se přihlásím a uložím přihlášení.“ Použití uložených přihlášení potřebuje tvé schválení; tarify poznámky neuvádějí.",
-        "en": "Try “Check our shipments on the supplier portal every Monday; pause so I can sign in the first time and save the login.” Using saved logins needs your approval; the notes name no plans."
-      },
-      "sources": [
-        {
-          "name": "Perplexity",
-          "url": "https://www.perplexity.ai/changelog/multiagent-teammates-on-mobile-and-chrome-extension"
-        }
-      ],
-      "added": "2026-12-01",
-      "used": null
-    },
-    {
       "slug": "tip-raycast-mcp-server",
       "category": "tools",
       "theme": "other",
@@ -7717,6 +7668,180 @@
         }
       ],
       "added": "2026-12-01",
+      "used": null
+    },
+    {
+      "slug": "tip-claude-apple-watch-voice",
+      "category": "tools",
+      "theme": "claude",
+      "verified": true,
+      "eventDate": "2026-12-01",
+      "title": {
+        "cs": "Claude funguje hlasem i na Apple Watch",
+        "en": "Claude now works by voice on Apple Watch"
+      },
+      "summary": {
+        "cs": "Anthropic 1. prosince přidala do aplikace Claude pro iPhone verzi pro Apple Watch: s Claudem mluvíš hlasem, přepneš model, jazyk, hlas i rychlost a navážeš na dřívější konverzace. Funguje ve všech tarifech včetně bezplatného, u Enterprise je ve výchozím stavu vypnutá. Potřebuješ hodinky s watchOS 26 a spárovaný iPhone s nejnovější aplikací.",
+        "en": "On December 1, Anthropic added an Apple Watch version to the Claude iPhone app: you talk to Claude, change model, language, voice, and speed, and resume earlier chats. It works on all plans including free; on Enterprise it is off by default. It needs watchOS 26 and a paired iPhone with the latest app."
+      },
+      "why": {
+        "cs": "Aktualizuj Claude na iPhonu a otevři ho na hodinkách. Polohu, kalendář a připomínky čte podle Nastavení › Konektory (u Team a Enterprise bez polohy); události ani připomínky neupravuje.",
+        "en": "Update Claude on your iPhone and open it on the watch. It reads location, calendar, and reminders per Settings › Connectors (no location on Team and Enterprise) but can’t change events or reminders."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch"
+        },
+        {
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
+        }
+      ],
+      "added": "2026-12-02",
+      "used": "2026-12-02"
+    },
+    {
+      "slug": "tip-gemini-android-auto-gmail-voice",
+      "category": "tools",
+      "theme": "gemini",
+      "verified": true,
+      "eventDate": "2026-12-01",
+      "title": {
+        "cs": "Gemini v Android Auto shrne e-maily z Gmailu hlasem",
+        "en": "Gemini on Android Auto summarizes Gmail by voice"
+      },
+      "summary": {
+        "cs": "Google 1. prosince v prosincovém Android Dropu oznámil, že Gemini v Android Auto umí hlasem zkontrolovat doručenou poštu, shrnout dlouhé e-maily a označit důležité hvězdičkou. Při zprávě o změně schůzky lze rovnou přesunout událost v kalendáři bez rukou. Podle Googlu to platí v zemích, kde Android Auto i Gemini fungují, od Androidu 11.",
+        "en": "On December 1, the December Android Drop brought Gemini on Android Auto a Gmail voice feature: check your inbox, summarize long emails, and star important ones. After an appointment-change email, you can reschedule the calendar event hands-free. Per Google, it works where Android Auto and Gemini are supported, on Android 11 or later."
+      },
+      "why": {
+        "cs": "Zeptej se Gemini v Android Auto třeba na poslední e-maily. Funkce se zavádí postupně; co už máš, ukáže android.com/drop. Zdroj neuvádí jazyky ani to, zda je třeba propojit Gmail s Gemini.",
+        "en": "Ask Gemini in Android Auto about your latest emails. The feature rolls out gradually; android.com/drop shows what you already have. The source names no languages or whether Gmail must be linked to Gemini."
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/"
+        },
+        {
+          "name": "9to5Google",
+          "url": "https://9to5google.com/2026/12/01/december-android-drop-2026/"
+        }
+      ],
+      "added": "2026-12-02",
+      "used": "2026-12-02"
+    },
+    {
+      "slug": "tip-m365-copilot-planner-agent-chat-basic-plans",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-12-01",
+      "title": {
+        "cs": "Planner: chat s agentem nově i v základních plánech",
+        "en": "Planner: agent chat now in basic plans too"
+      },
+      "summary": {
+        "cs": "Podle poznámek k vydání Microsoft 365 Copilot z 1. prosince (změny od 17. listopadu) má Planner v základních plánech vestavěný chat s agentem: ptáš se přirozenou řečí na úkoly, agent je vyhledá a spravuješ je přímo v plánu. Platí pro Windows a web.",
+        "en": "Per the Microsoft 365 Copilot release notes of December 1 (changes since November 17), Planner now has built-in agent chat in basic plans: you ask about tasks in natural language, the agent finds them, and you manage them right in the plan. It applies to Windows and web."
+      },
+      "why": {
+        "cs": "Otevři Planner, vyber plán a klepni na ikonu Agent chat; zkus „Jaké úkoly mají termín tento týden?“ Poznámky neuvádějí licenci, země ani datum zavedení pro jednotlivé účty.",
+        "en": "Open Planner, pick a plan, and click the Agent chat icon; try “What tasks are due this week?” The notes name no license, countries, or rollout date for individual accounts."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes"
+        }
+      ],
+      "added": "2026-12-02",
+      "used": "2026-12-02"
+    },
+    {
+      "slug": "tip-perplexity-cloud-desktop-take-control",
+      "category": "tools",
+      "theme": "perplexity",
+      "verified": true,
+      "eventDate": "2026-11-24",
+      "title": {
+        "cs": "Perplexity: u přihlášení převezmeš ovládání agenta v Cloud Desktopu",
+        "en": "Perplexity: take control of Cloud Desktop to sign in"
+      },
+      "summary": {
+        "cs": "Perplexity 24. listopadu přidala Cloud Desktop: v pravém panelu sleduješ, jak agent Computer a jeho teammates (pomocníci pro průběžné úlohy) pracují, a u přihlášení či dvoufázového kódu klepneš na Take control a pak na Return control. Přihlášení lze uložit do šifrovaného trezoru; funguje na webu, iOS i Androidu.",
+        "en": "On November 24, Perplexity added Cloud Desktop: in the right-hand panel you watch the Computer agent and its teammates (helpers for ongoing jobs) work and click Take control at a sign-in or two-factor code, then Return control. Logins can be saved to an encrypted vault; it works on the web, iOS, and Android."
+      },
+      "why": {
+        "cs": "Zadej třeba „Každý týden zkontroluj zásilky na portálu dodavatele; nejdřív se pozastav, ať se přihlásím a uložím přihlášení.“ Použití uložených přihlášení potřebuje tvé schválení; tarify poznámky neuvádějí.",
+        "en": "Try “Check our shipments on the supplier portal every week; pause so I can sign in the first time and save the login.” Using saved logins needs your approval; the notes name no plans."
+      },
+      "sources": [
+        {
+          "name": "Perplexity",
+          "url": "https://www.perplexity.ai/changelog/multiagent-teammates-on-mobile-and-chrome-extension"
+        }
+      ],
+      "added": "2026-12-01",
+      "used": "2026-12-02"
+    },
+    {
+      "slug": "tip-m365-copilot-federated-connectors-write-actions",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-12-01",
+      "title": {
+        "cs": "Copilot Chat přes konektory zapisuje i do cizích služeb",
+        "en": "Copilot Chat connectors can now write to third-party services"
+      },
+      "summary": {
+        "cs": "Podle poznámek k vydání Microsoft 365 Copilot z 1. prosince (změny od 17. listopadu) umějí federované konektory Copilotu nově v Copilot Chatu vytvářet, upravovat i mazat obsah ve službách třetích stran, ne jen z nich číst. Každou akci musíš výslovně potvrdit; správce konektory může vypnout.",
+        "en": "Per the Microsoft 365 Copilot release notes of December 1 (changes since November 17), federated Copilot connectors can now create, update, and delete content in third-party services from Copilot Chat, not just read from them. You must explicitly confirm each action; admins can disable connectors."
+      },
+      "why": {
+        "cs": "Ve Copilot Chatu zadej úkol pro podporovanou službu třetí strany a před spuštěním akci potvrď. Správce konektory řídí v centru pro správu Microsoft 365; poznámky neuvádějí licenci ani seznam služeb.",
+        "en": "In Copilot Chat, start a task for a supported third-party service and confirm the action before it runs. Admins control connectors in the Microsoft 365 admin center; the notes name no license or services."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes"
+        }
+      ],
+      "added": "2026-12-02",
+      "used": null
+    },
+    {
+      "slug": "tip-chatgpt-movies-showtimes-us",
+      "category": "tools",
+      "theme": "chatgpt",
+      "verified": true,
+      "eventDate": "2026-12-01",
+      "title": {
+        "cs": "ChatGPT najde filmy a promítání, zatím jen v USA",
+        "en": "ChatGPT finds movies and showtimes, US only for now"
+      },
+      "summary": {
+        "cs": "OpenAI 1. prosince začala v ChatGPT postupně zavádět hledání filmů, kin a časů promítání: zeptej se na film, kino nebo město a ChatGPT porovná kina a otevře odkazy na vstupenky u poskytovatele. Funguje zatím jen v USA, v tarifech Free, Go a Plus i bez přihlášení; vstupenky se kupují přes Fandango.",
+        "en": "On December 1, OpenAI began rolling out movie, theater, and showtime search in ChatGPT: ask about a movie, theater, or city and it compares theaters and opens ticket links on the provider’s site. It works only in the US for now, on Free, Go, and Plus, also signed out; tickets are bought through Fandango."
+      },
+      "why": {
+        "cs": "Zeptej se ChatGPT třeba na filmy v nějakém kině nebo městě. Nákup vstupenek ani rezervaci ChatGPT nedělá; mimo USA funkce zatím není.",
+        "en": "Ask ChatGPT about movies at a theater or in a city. ChatGPT does not buy tickets or reserve seats; the feature isn’t available outside the US yet."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "added": "2026-12-02",
       "used": null
     }
   ]
