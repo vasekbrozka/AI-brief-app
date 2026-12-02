@@ -137,7 +137,8 @@
         "AI agents",
         "agents",
         "agentovi",
-        "AI agentovi"
+        "AI agentovi",
+        "agentními"
       ],
       "short": {
         "cs": "AI, která nejen odpovídá, ale sama plní úkoly — hledá, používá nástroje a dělá kroky za tebe, dokud není hotovo.",
@@ -297,7 +298,9 @@
         "otevřených modelů",
         "otevřeným modelem",
         "open weights",
-        "otevřenými modely"
+        "otevřenými modely",
+        "open models",
+        "open model"
       ],
       "short": {
         "cs": "Model, jehož „váhy“ (naučené parametry) jsou volně ke stažení, takže si ho lze provozovat i upravovat samostatně.",
@@ -2319,7 +2322,10 @@
       },
       "aliases": [
         "AI Overviews",
-        "AI Overview"
+        "AI Overview",
+        "AI přehledech",
+        "AI přehledy",
+        "AI přehledů"
       ],
       "short": {
         "cs": "Shrnutí od umělé inteligence, které Google ukazuje nad výsledky vyhledávání. Odpověď složí z více stránek a uvede odkazy na zdroje.",
@@ -2454,6 +2460,27 @@
       "short": {
         "cs": "První a nejnáročnější fáze tréninku modelu: učí se předpovídat text z obrovských dat. Teprve potom následuje doladění a ověřování bezpečnosti.",
         "en": "The first and most demanding stage of training a model: it learns to predict text from huge datasets. Fine-tuning and safety checks only follow afterwards."
+      }
+    },
+    {
+      "id": "mfa",
+      "term": {
+        "cs": "Vícefaktorové ověření (MFA)",
+        "en": "Multifactor authentication (MFA)"
+      },
+      "aliases": [
+        "vícefaktorové ověření",
+        "vícefaktorového ověření",
+        "vícefaktorovému ověření",
+        "vícefaktorovým ověřením",
+        "MFA",
+        "multifactor authentication",
+        "multi-factor authentication",
+        "2FA"
+      ],
+      "short": {
+        "cs": "Vícefaktorové ověření (MFA) chrání účet druhým krokem kromě hesla, třeba kódem z aplikace nebo bezpečnostním klíčem. Odolné proti phishingu jsou klíče a passkeys, které nejdou vylákat na falešné stránce.",
+        "en": "Multifactor authentication (MFA) protects an account with a second step besides the password, like an app code or security key. Keys and passkeys resist phishing: they can’t be tricked out on a fake site."
       }
     },
     {

@@ -7681,12 +7681,12 @@
         "en": "Claude now works by voice on Apple Watch"
       },
       "summary": {
-        "cs": "Anthropic 1. prosince přidala do aplikace Claude pro iPhone verzi pro Apple Watch: s Claudem mluvíš hlasem, přepneš model, jazyk, hlas i rychlost a navážeš na dřívější konverzace. Funguje ve všech tarifech včetně bezplatného, u Enterprise je ve výchozím stavu vypnutá. Potřebuješ hodinky s watchOS 26 a spárovaný iPhone s nejnovější aplikací.",
-        "en": "On December 1, Anthropic added an Apple Watch version to the Claude iPhone app: you talk to Claude, change model, language, voice, and speed, and resume earlier chats. It works on all plans including free; on Enterprise it is off by default. It needs watchOS 26 and a paired iPhone with the latest app."
+        "cs": "Anthropic 1. prosince přidala do aplikace Claude pro iPhone podporu Apple Watch: s Claudem mluvíš hlasem a měníš model, jazyk, hlas i rychlost. Je ve všech tarifech včetně bezplatného (u Enterprise výchozí vypnutá; ne u organizací např. s HIPAA či blokovaným mobilem). Potřebuješ watchOS 26 a spárovaný iPhone s nejnovějším Claude.",
+        "en": "On December 1, Anthropic added Apple Watch support to Claude for iPhone: you talk to Claude and change model, language, voice, and speed. It is on all plans including free (off by default on Enterprise; not for organizations with HIPAA or blocked mobile). It needs watchOS 26 and a paired iPhone with the latest Claude."
       },
       "why": {
-        "cs": "Aktualizuj Claude na iPhonu a otevři ho na hodinkách. Polohu, kalendář a připomínky čte podle Nastavení › Konektory (u Team a Enterprise bez polohy); události ani připomínky neupravuje.",
-        "en": "Update Claude on your iPhone and open it on the watch. It reads location, calendar, and reminders per Settings › Connectors (no location on Team and Enterprise) but can’t change events or reminders."
+        "cs": "Aktualizuj Claude na iPhonu a otevři ho na hodinkách. Polohu, kalendář a připomínky čte podle nastavení konektorů v iPhonu (vždy, ptát se, nikdy; poloha není u Team a Enterprise), upravovat je neumí.",
+        "en": "Update Claude on your iPhone and open it on the watch. It reads location, calendar, and reminders per your iPhone’s Connectors settings (always, ask, never; no location on Team and Enterprise) but can’t edit them."
       },
       "sources": [
         {
@@ -7716,12 +7716,12 @@
         "en": "Gemini on Android Auto summarizes Gmail by voice"
       },
       "summary": {
-        "cs": "Google 1. prosince v prosincovém Android Dropu oznámil, že Gemini v Android Auto umí hlasem zkontrolovat doručenou poštu, shrnout dlouhé e-maily a označit důležité hvězdičkou. Při zprávě o změně schůzky lze rovnou přesunout událost v kalendáři bez rukou. Podle Googlu to platí v zemích, kde Android Auto i Gemini fungují, od Androidu 11.",
-        "en": "On December 1, the December Android Drop brought Gemini on Android Auto a Gmail voice feature: check your inbox, summarize long emails, and star important ones. After an appointment-change email, you can reschedule the calendar event hands-free. Per Google, it works where Android Auto and Gemini are supported, on Android 11 or later."
+        "cs": "Google 1. prosince v aktualizaci funkcí Androidu (Android Drop) oznámil, že Gemini v Android Auto umí hlasem zkontrolovat poštu, shrnout dlouhé e-maily a označit důležité hvězdičkou. Po zprávě o změně schůzky lze přesunout událost v kalendáři bez rukou. Podle Googlu to platí v zemích, kde fungují Android Auto i Gemini, od Androidu 11.",
+        "en": "On December 1, in its Android feature update (Android Drop), Google said Gemini on Android Auto can check your inbox by voice, summarize long emails, and star important ones. After an appointment-change email, you can reschedule the calendar event hands-free. Per Google, it works where both are supported, on Android 11 or later."
       },
       "why": {
-        "cs": "Zeptej se Gemini v Android Auto třeba na poslední e-maily. Funkce se zavádí postupně; co už máš, ukáže android.com/drop. Zdroj neuvádí jazyky ani to, zda je třeba propojit Gmail s Gemini.",
-        "en": "Ask Gemini in Android Auto about your latest emails. The feature rolls out gradually; android.com/drop shows what you already have. The source names no languages or whether Gmail must be linked to Gemini."
+        "cs": "Zeptej se Gemini v Android Auto třeba na poslední e-maily. Funkce se zavádí postupně; co už máš, ukáže android.com/drop. Zda to funguje česky a zda je třeba propojit Gmail, zdroj neuvádí.",
+        "en": "Ask Gemini in Android Auto about your latest emails. The feature rolls out gradually; android.com/drop shows what you already have. The source doesn’t say which languages work or whether Gmail must be linked."
       },
       "sources": [
         {
@@ -7747,17 +7747,21 @@
         "en": "Planner: agent chat now in basic plans too"
       },
       "summary": {
-        "cs": "Podle poznámek k vydání Microsoft 365 Copilot z 1. prosince (změny od 17. listopadu) má Planner v základních plánech vestavěný chat s agentem: ptáš se přirozenou řečí na úkoly, agent je vyhledá a spravuješ je přímo v plánu. Platí pro Windows a web.",
-        "en": "Per the Microsoft 365 Copilot release notes of December 1 (changes since November 17), Planner now has built-in agent chat in basic plans: you ask about tasks in natural language, the agent finds them, and you manage them right in the plan. It applies to Windows and web."
+        "cs": "Podle poznámek k vydání Microsoft 365 Copilot z 1. prosince (změny od 17. listopadu) má Planner v základních plánech, tedy v běžných plánech úkolů, vestavěný chat s agentem: ptáš se přirozenou řečí na úkoly, agent je vyhledá a spravuješ je přímo v plánu. Platí pro Windows a web.",
+        "en": "Per the Microsoft 365 Copilot release notes of December 1 (changes since November 17), Planner now has built-in agent chat in basic plans, the ordinary task plans: you ask about tasks in natural language, the agent finds them, and you manage them right in the plan. It applies to Windows and web."
       },
       "why": {
-        "cs": "Otevři Planner, vyber plán a klepni na ikonu Agent chat; zkus „Jaké úkoly mají termín tento týden?“ Poznámky neuvádějí licenci, země ani datum zavedení pro jednotlivé účty.",
-        "en": "Open Planner, pick a plan, and click the Agent chat icon; try “What tasks are due this week?” The notes name no license, countries, or rollout date for individual accounts."
+        "cs": "Otevři Planner, vyber základní plán a klikni na ikonu Agent chat; zkus „Jaké úkoly mají termín tento týden?“ Záznam z 1. prosince licenci neuvádí; podle dokumentace je Planner Agent součástí licence Microsoft 365 Copilot.",
+        "en": "Open Planner, pick a basic plan, and click the Agent chat icon; try “What tasks are due this week?” The entry names no license; per Planner’s docs, Planner Agent comes with Microsoft 365 Copilot."
       },
       "sources": [
         {
           "name": "Microsoft Learn",
           "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/planner/planner-for-admins"
         }
       ],
       "added": "2026-12-02",
@@ -7770,16 +7774,16 @@
       "verified": true,
       "eventDate": "2026-11-24",
       "title": {
-        "cs": "Perplexity: u přihlášení převezmeš ovládání agenta v Cloud Desktopu",
-        "en": "Perplexity: take control of Cloud Desktop to sign in"
+        "cs": "Perplexity: v Cloud Desktopu převezmeš ovládání při přihlášení",
+        "en": "Perplexity: take control in Cloud Desktop to sign in"
       },
       "summary": {
-        "cs": "Perplexity 24. listopadu přidala Cloud Desktop: v pravém panelu sleduješ, jak agent Computer a jeho teammates (pomocníci pro průběžné úlohy) pracují, a u přihlášení či dvoufázového kódu klepneš na Take control a pak na Return control. Přihlášení lze uložit do šifrovaného trezoru; funguje na webu, iOS i Androidu.",
-        "en": "On November 24, Perplexity added Cloud Desktop: in the right-hand panel you watch the Computer agent and its teammates (helpers for ongoing jobs) work and click Take control at a sign-in or two-factor code, then Return control. Logins can be saved to an encrypted vault; it works on the web, iOS, and Android."
+        "cs": "Perplexity 24. listopadu přidala Cloud Desktop, virtuální plochu agenta: v pravém panelu sleduješ, jak Computer a jeho teammates (pomocníci pro průběžné úlohy) pracují, a u přihlášení či dvoufázového kódu klepneš na Take control a pak na Return control. Přihlášení lze uložit do šifrovaného trezoru; funguje na webu, iOS i Androidu.",
+        "en": "On November 24, Perplexity added Cloud Desktop, the agent’s virtual desktop: in the side panel you watch Computer and its teammates (helpers for ongoing jobs) work and click Take control at a sign-in or two-factor code, then Return control. Logins can be saved to an encrypted vault; it works on the web, iOS, and Android."
       },
       "why": {
-        "cs": "Zadej třeba „Každý týden zkontroluj zásilky na portálu dodavatele; nejdřív se pozastav, ať se přihlásím a uložím přihlášení.“ Použití uložených přihlášení potřebuje tvé schválení; tarify poznámky neuvádějí.",
-        "en": "Try “Check our shipments on the supplier portal every week; pause so I can sign in the first time and save the login.” Using saved logins needs your approval; the notes name no plans."
+        "cs": "Zadej třeba „Každý týden zkontroluj zásilky na portálu dodavatele; udělej pauzu, ať se přihlásím a uložím přihlášení.“ U Cloud Desktopu tarif uveden není; teammates stránka uvádí pro tarif Max.",
+        "en": "Try “Check shipments on the supplier portal every week; pause so I can sign in and save the login.” No plan is named for Cloud Desktop; the page lists teammates for the Max plan."
       },
       "sources": [
         {

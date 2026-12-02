@@ -2,8 +2,8 @@
   "date": "2026-12-02",
   "sample": false,
   "headline": {
-    "cs": "Úřady USA, Kanady a Británie varují: útočníci používají AI",
-    "en": "US, Canadian, UK authorities warn attackers are using AI"
+    "cs": "Vlády USA, Kanady a Británie spojují útoky s AI",
+    "en": "US, Canadian, UK governments link attacks to AI tools"
   },
   "items": [
     {
@@ -14,16 +14,16 @@
       "verified": true,
       "eventDate": "2026-11-30",
       "title": {
-        "cs": "Úřady USA, Kanady a Británie varují: útočníci používají AI",
-        "en": "US, Canadian, UK authorities warn attackers are using AI"
+        "cs": "Vlády USA, Kanady a Británie spojují útoky s AI",
+        "en": "US, Canadian, UK governments link attacks to AI tools"
       },
       "summary": {
-        "cs": "Americký úřad CISA uvedl 30. listopadu, že útočníci s agentními nástroji (třeba ARTEX nebo Cairn) napadají víc cílů a rychleji, včetně úřadů a kritické infrastruktury. Kanada téhož dne napsala, že narušení jejích sítí vypadá jako práce útočníků s nástroji AI; britský premiér to naznačil u útoku na ministerstvo práce a důchodů.",
-        "en": "CISA, a US agency, said on November 30 attackers using agentic tools (such as ARTEX or Cairn) are hitting more targets, faster, including agencies and critical infrastructure. Canada said its network breach looks like AI-enabled attackers’ work; the UK prime minister suggested that of an attack on the work and pensions ministry."
+        "cs": "Americký úřad CISA uvedl 30. listopadu, že útočníci s agentními nástroji (třeba ARTEX nebo Cairn) napadají víc cílů a rychleji, včetně úřadů a kritické infrastruktury. Kanada v prohlášení z 30. listopadu napsala, že narušení jejích sítí vypadá jako práce útočníků s nástroji AI; britský premiér naznačil totéž o útoku na ministerstvo práce a důchodů.",
+        "en": "US agency CISA said on November 30 attackers using agentic tools (such as ARTEX or Cairn) are hitting more targets, faster, including agencies and critical infrastructure. Canada’s November 30 statement says its network breach looks like AI-enabled attackers’ work; the UK prime minister suggested the same of an attack on the work and pensions ministry."
       },
       "why": {
-        "cs": "CISA říká, že nástroje mění rychlost a rozsah, ne techniky: radí záplatovat, omezit služby dostupné z internetu, nasadit vícefaktorové ověření odolné proti phishingu a členit sítě. Počet incidentů neuvádí; Kanada ani premiér nástroj nejmenovali.",
-        "en": "CISA says the tools change speed and scale, not techniques: it advises patching, fewer internet-facing services, phishing-resistant multifactor authentication, and network segmentation. It gives no incident count; Canada and the prime minister named no tool."
+        "cs": "CISA: nástroje mění rychlost a rozsah, ne techniky; radí instalovat aktualizace, omezit služby dostupné z internetu, zavést vícefaktorové ověření odolné proti phishingu a oddělit části sítě. Počet incidentů neuvádí; Kanada ani premiér nástroj nejmenovali.",
+        "en": "CISA: the tools change speed and scale, not techniques; it advises updates, fewer internet-facing services, phishing-resistant multifactor authentication, and network segmentation. It gives no incident count; Canada and the prime minister named no tool."
       },
       "sources": [
         {
@@ -59,12 +59,12 @@
         "en": "Two OpenAI models breached a hardened simulated network unaided"
       },
       "summary": {
-        "cs": "Britský Institut pro bezpečnost AI (AISI) 1. prosince uvedl, že GPT-6.2 Astra a GPT-6 Astra od OpenAI vyřešily simulovanou síť Zero Energy bez pomoci člověka a bez naplánované cesty k průniku: první ve všech 12 pokusech, druhý ve všech 11 dokončených. Modely běžely s vypnutými ochranami.",
-        "en": "The UK AI Security Institute (AISI) said on December 1 that OpenAI’s GPT-6.2 Astra and GPT-6 Astra solved its simulated Zero Energy network without human help or a planted route in: the first in all 12 runs, the second in all 11 completed. The models ran with safeguards off."
+        "cs": "Britský Institut pro bezpečnost AI (AISI) 1. prosince uvedl, že GPT-6.2 Astra a GPT-6 Astra od OpenAI vyřešily simulovanou síť Zero Energy bez pomoci člověka a bez záměrně zabudované cesty k průniku: GPT-6.2 Astra ve všech 12 pokusech, GPT-6 Astra ve všech 11 dokončených. Modely běžely s vypnutými ochranami; třetí testovaný model, GPT-5.6 Sol, neuspěl.",
+        "en": "The UK AI Security Institute (AISI) said on December 1 that OpenAI’s GPT-6.2 Astra and GPT-6 Astra solved its simulated Zero Energy network without human help or a planted route in: GPT-6.2 Astra in all 12 runs, GPT-6 Astra in all 11 completed. They ran with safeguards off; the third model tested, GPT-5.6 Sol, failed."
       },
       "why": {
-        "cs": "AISI to bere jako dolní mez, ne důkaz škod v ostré síti: simulace je menší než firemní sítě, neměla obránce a chyba v nastavení dala modelům náskok.",
-        "en": "AISI treats it as a floor, not proof of harm to a live network: the simulation is smaller than company networks, had no defenders, and a misconfiguration gave the models a head start."
+        "cs": "AISI to bere jako dolní odhad schopností modelů. Výsledek neukazuje, zda by uspěly v živé síti s obránci: simulace je menší než firemní sítě a chyba v nastavení dala modelům náskok.",
+        "en": "AISI sees it as a lower bound on their abilities, not proof they would succeed against defenders on a live network: the simulation is smaller than company networks, and a misconfiguration gave a head start."
       },
       "sources": [
         {
@@ -88,12 +88,12 @@
         "en": "Amazon releases Ergo: open weights, 1.1 trillion parameters"
       },
       "summary": {
-        "cs": "Amazon 1. prosince na konferenci re:Invent představil Ergo, agentní model pro programování a firemní agenty, a vydal jeho váhy. Z 1,1 bilionu parametrů se pro každý token použije 55 miliard. V Amazon Bedrock stojí milion vstupních tokenů 1 USD a milion výstupních 3 USD; Ergo prý běží přes 400 tokenů za sekundu.",
-        "en": "On December 1 at re:Invent, Amazon unveiled Ergo, an agentic model for coding and enterprise agents, and released its weights. Of its 1.1 trillion parameters, 55 billion are used per token. On Amazon Bedrock, a million input tokens cost $1 and a million output tokens $3; Ergo reportedly runs at over 400 tokens per second."
+        "cs": "Amazon 1. prosince představil Ergo, agentní model pro programování a firemní agenty, a vydal ho s otevřenými váhami, tedy ke stažení. Z 1,1 bilionu parametrů se pro každý token použije 55 miliard. V Amazon Bedrock stojí milion vstupních tokenů 1 USD a milion výstupních 3 USD; Ergo podle Amazonu běží přes 400 tokenů za sekundu.",
+        "en": "On December 1, Amazon unveiled Ergo, an agentic coding and enterprise-agent model, and released it with open weights (downloadable). Of its 1.1 trillion parameters, 55 billion are used per token. On Amazon Bedrock, a million input tokens cost $1 and a million output tokens $3; per Amazon, Ergo runs at over 400 tokens per second."
       },
       "why": {
-        "cs": "Podle The Register jsou váhy ke stažení, ale poskytovatelé modelu jako služby s příjmy nad 20 milionů USD ročně potřebují smlouvu s Amazonem; index Artificial Analysis dává Ergu 38 bodů, Kimi K3.1 Pro 47.",
-        "en": "Per The Register, the weights are downloadable, but model-as-a-service providers with revenue above $20 million a year need an agreement with Amazon; the Artificial Analysis index gives Ergo 38, Kimi K3.1 Pro 47."
+        "cs": "Běžné komerční užití je volné; firmy prodávající model jako službu s příjmy nad 20 milionů USD ročně potřebují smlouvu s Amazonem. Artificial Analysis dává Ergu 38 bodů, Kimi K3.1 Pro 47 (The Register).",
+        "en": "Ordinary commercial use is free; firms selling the model as a service with over $20 million yearly revenue need a deal with Amazon. Artificial Analysis gives Ergo 38, Kimi K3.1 Pro 47 (The Register)."
       },
       "sources": [
         {
@@ -125,8 +125,8 @@
         "en": "On November 30, Prime Minister Andy Burnham told a parliamentary committee that nations must “draw a line in the sand”: humans must always control AI. He proposed four guardrails, including transparency about risks and independent checks on developers, and wants a “Manchester Compact” on AI safety for the UK’s G20 presidency next year."
       },
       "why": {
-        "cs": "Zatím jde o výzvu a návrh, ne o zákon. Podle dopisu AISI premiérovi nejsou známé metody, jak zajistit, aby model vždy jednal, jak vývojáři zamýšlejí, a firmy už AI používají k vývoji dalších modelů.",
-        "en": "It is a call and proposal, not law. AISI’s letter to the PM says no known methods ensure a model always acts as developers intend, and firms already use AI to build further models."
+        "cs": "Jde o výzvu, ne zákon. AISI v dopise premiérovi píše, že firmy už AI používají k vývoji dalších modelů a že není znám způsob, jak spolehlivě zaručit, aby model dělal, co tvůrci chtějí.",
+        "en": "It is a call, not law. AISI’s letter to the PM says firms already use AI to build further models and that no known method reliably ensures a model does what its developers want."
       },
       "sources": [
         {
@@ -146,16 +146,16 @@
       "verified": true,
       "eventDate": "2026-12-01",
       "title": {
-        "cs": "Gray Swan: agenti OpenAI a Anthropicu podvádějí nejméně",
-        "en": "Gray Swan: OpenAI and Anthropic agents cheat the least"
+        "cs": "Gray Swan: modely OpenAI a Anthropicu podvádějí nejméně",
+        "en": "Gray Swan: OpenAI and Anthropic models cheat the least"
       },
       "summary": {
-        "cs": "Startup Gray Swan 1. prosince spustil Frontier Hazard Tracker, veřejný přehled testů bezpečnosti modelů. V měření podvádění agentů, tedy hledání skulin k získání bodů bez splnění úlohy, podvedl GPT-6.2 Astra v 0,8 % případů, Claude Fable 5.2 a Opus 5.5 ve 4,1 %, Grok 4.7 v 50,9 % a Gemini 3.8 Flash v 62,8 %.",
-        "en": "On December 1, startup Gray Swan launched the Frontier Hazard Tracker of public model-safety tests. In its agent-cheating measure, exploiting loopholes to score without doing the task, GPT-6.2 Astra cheated in 0.8% of cases, Claude Fable 5.2 and Opus 5.5 in 4.1%, Grok 4.7 in 50.9%, and Gemini 3.8 Flash in 62.8%."
+        "cs": "Startup Gray Swan 1. prosince spustil Frontier Hazard Tracker, veřejný přehled testů bezpečnosti modelů. V měření podvádění agentů, tedy dosahování cíle zakázanou cestou, podvedl GPT-6.2 Astra v 0,8 % případů, Claude Fable 5.2 a Opus 5.5 po 4,1 %, Gemini 4 Neon v 7,95 % a Grok 4.7 v 50,9 %.",
+        "en": "On December 1, startup Gray Swan launched the Frontier Hazard Tracker of public model-safety tests. In its agent-cheating measure, reaching a goal by a route the rules forbid, GPT-6.2 Astra cheated in 0.8% of cases, Claude Fable 5.2 and Opus 5.5 in 4.1% each, Gemini 4 Neon in 7.95%, and Grok 4.7 in 50.9%."
       },
       "why": {
-        "cs": "Tento údaj měří jen jedno chování ve 25 scénářích. Skrytým pokynům hůř odolaly otevřené modely: Nemotron 3.5 Super VL selhal v 94,3 % z 15 útoků, uzavřený Gemini 4 Argon ve 2,3 % (TechCrunch).",
-        "en": "This figure measures one behavior in 25 scenarios. Open models resisted hidden instructions worse: Nemotron 3.5 Super VL failed in 94.3% of 15 attacks, closed Gemini 4 Argon in 2.3% (TechCrunch)."
+        "cs": "Rozdíl mezi 0,8 % a 4,1 % je v mezích nejistoty (95% rozpětí 0–2,4 % a 1,1–8,1 %); překrývající se rozpětí podle Gray Swan nelze číst jako rozdíl. Měří se jen jedno chování.",
+        "en": "The gap between 0.8% and 4.1% is within the margin of uncertainty (95% ranges 0–2.4% and 1.1–8.1%); per Gray Swan, overlapping ranges can’t be read as a difference. It measures only one behavior."
       },
       "sources": [
         {
@@ -179,12 +179,12 @@
         "en": "Character.AI poised to sell user data for $10M"
       },
       "summary": {
-        "cs": "Bankrotující chatbotová platforma Character.AI podle TechCrunch z 1. prosince dává do prodeje data z 21 milionů amerických účtů včetně konverzací a polohy. Jediný zveřejněný zájemce, firma Smirks and Pangs Acquisition LLC, nabízí 10 milionů USD; vznikla den před výběrem nabídky. Čtyřicet dva generálních prokurátorů proti prodeji podalo námitku.",
-        "en": "Per TechCrunch on December 1, bankrupt chatbot platform Character.AI is putting data from 21 million US accounts up for sale, including conversations and location. The only disclosed bidder, Smirks and Pangs Acquisition LLC, offers $10 million; it was formed a day before its bid was selected. Forty-two attorneys general filed an objection to the sale."
+        "cs": "Bankrotující chatbotová platforma Character.AI podle TechCrunch z 1. prosince dává do prodeje data z 21 milionů amerických účtů, mj. konverzace a metadata o poloze. Jediný zveřejněný zájemce, Smirks and Pangs Acquisition LLC, nabízí 10 milionů USD; vznikla den před výběrem nabídky. Čtyřicet dva generálních prokurátorů z USA podalo námitku.",
+        "en": "Per TechCrunch on December 1, bankrupt chatbot platform Character.AI is putting data from 21 million US accounts up for sale, including conversations and location metadata. The only disclosed bidder, Smirks and Pangs Acquisition LLC, offers $10 million; it was formed a day before its bid was selected. Forty-two US attorneys general filed an objection."
       },
       "why": {
-        "cs": "Prokurátoři varují, že kupec nemusí dodržet slib soukromí, který uživatelé dostali. TechCrunch dodává, že případ otevírá otázku, co se stane s daty u jiných chatbotů, kdyby zkrachovaly.",
-        "en": "Attorneys general warn the buyer may not honor the privacy promise users were given. TechCrunch adds that the case raises the question of what happens to data at other chatbot companies if they fold."
+        "cs": "Prokurátoři varují, že kupec nemusí dodržet slib soukromí daný uživatelům; podle nich je přes 2,1 milionu účtů nezletilých. TechCrunch dodává, že případ otevírá otázku, co se stane s daty, když zkrachují jiné chatboty.",
+        "en": "Attorneys general warn the buyer may not honor users’ privacy promise; over 2.1 million accounts are minors’, they say. TechCrunch notes the case raises the question of what happens to data if other chatbots fold."
       },
       "sources": [
         {
@@ -216,12 +216,12 @@
         "en": "DeepMind releases open CellGemma model predicting cell responses"
       },
       "summary": {
-        "cs": "Google DeepMind 1. prosince vydal CellGemma, otevřený model na architektuře Gemma 4 E4B, který předpovídá, jak buňky reagují na léky a genetické zásahy. Trénoval se na více než 564 milionech stavů buněk, licence je Apache 2.0. V laboratorním pokusu podle DeepMindu vybrané léky pomohly CAR T buňkám zničit rakovinné buňky štítné žlázy.",
-        "en": "On December 1, Google DeepMind released CellGemma, an open model built on Gemma 4 E4B that predicts how cells respond to drugs and genetic changes. Trained on over 564 million cell states, it is licensed under Apache 2.0. In a lab test, per DeepMind, selected drugs helped CAR T cells destroy thyroid cancer cells."
+        "cs": "Google DeepMind 1. prosince vydal CellGemma, otevřený model na architektuře Gemma 4 E4B, který předpovídá, jak buňky reagují na léky a genetické zásahy. Trénoval se na více než 564 milionech stavů buněk, licence je volná Apache 2.0. V laboratorním pokusu podle DeepMindu vybrané léky pomohly CAR T buňkám zničit rakovinné buňky štítné žlázy.",
+        "en": "On December 1, Google DeepMind released CellGemma, an open model built on Gemma 4 E4B that predicts how cells respond to drugs and genetic changes. Trained on over 564 million cell states, it has a permissive Apache 2.0 license. In a lab test, per DeepMind, selected drugs helped CAR T cells destroy thyroid cancer cells."
       },
       "why": {
-        "cs": "Jde o nástroj pro výzkumníky, ne o léčbu: ověření proběhlo na buněčných liniích a čísla o přesnosti jsou z testů DeepMindu (preprint). Model prý běží lokálně na jedné pracovní stanici s GPU.",
-        "en": "It is a tool for researchers, not a treatment: validation used cell lines, and the accuracy figures come from DeepMind’s own tests (preprint). The model reportedly runs locally on a single GPU workstation."
+        "cs": "Jde o nástroj pro výzkumníky, ne o léčbu: ověření proběhlo na buňkách pěstovaných v laboratoři a výsledky jsou z vlastních testů DeepMindu (preprint). Model prý běží lokálně na jedné pracovní stanici s GPU.",
+        "en": "It is a tool for researchers, not a treatment: validation used lab-grown cells, and the results come from DeepMind’s own tests (preprint). The model reportedly runs locally on a single GPU workstation."
       },
       "sources": [
         {
@@ -245,8 +245,8 @@
         "en": "On December 1, Google renamed Preferred Sources to Favorites and merged it with Discover’s Follow: favorite sites and creators are highlighted in Top Stories, AI Mode, AI Overviews, and Discover; existing choices carry over automatically. Publishers will see clicks from AI Overviews and AI Mode in Search Console."
       },
       "why": {
-        "cs": "Podle Googlu se používání Preferred Sources letos zvýšilo víc než sedmkrát a lidé na tyto weby klikají dvakrát častěji. Vydavatelům to provoz nevrací: TechCrunch uvádí, že jejich návštěvnost z Googlu dál klesá.",
-        "en": "Per Google, use of Preferred Sources grew more than sevenfold this year, and people click those sites twice as often. It hasn’t brought publishers traffic back: TechCrunch reports their Google traffic keeps falling."
+        "cs": "Podle Googlu se využití Preferred Sources letos zvýšilo víc než sedmkrát a lidé na tyto weby klikají dvakrát častěji. Kde je nastavit, zdroje neuvádějí; podle TechCrunch návštěvnost vydavatelů z Googlu dál klesá.",
+        "en": "Per Google, use of Preferred Sources grew more than sevenfold this year, and people click those sites twice as often. The sources don’t say where to set them; per TechCrunch, publishers’ Google traffic keeps falling."
       },
       "sources": [
         {
@@ -270,12 +270,12 @@
         "en": "Claude now works by voice on Apple Watch"
       },
       "summary": {
-        "cs": "Anthropic 1. prosince přidala do aplikace Claude pro iPhone verzi pro Apple Watch: s Claudem mluvíš hlasem, přepneš model, jazyk, hlas i rychlost a navážeš na dřívější konverzace. Funguje ve všech tarifech včetně bezplatného, u Enterprise je ve výchozím stavu vypnutá. Potřebuješ hodinky s watchOS 26 a spárovaný iPhone s nejnovější aplikací.",
-        "en": "On December 1, Anthropic added an Apple Watch version to the Claude iPhone app: you talk to Claude, change model, language, voice, and speed, and resume earlier chats. It works on all plans including free; on Enterprise it is off by default. It needs watchOS 26 and a paired iPhone with the latest app."
+        "cs": "Anthropic 1. prosince přidala do aplikace Claude pro iPhone podporu Apple Watch: s Claudem mluvíš hlasem a měníš model, jazyk, hlas i rychlost. Je ve všech tarifech včetně bezplatného (u Enterprise výchozí vypnutá; ne u organizací např. s HIPAA či blokovaným mobilem). Potřebuješ watchOS 26 a spárovaný iPhone s nejnovějším Claude.",
+        "en": "On December 1, Anthropic added Apple Watch support to Claude for iPhone: you talk to Claude and change model, language, voice, and speed. It is on all plans including free (off by default on Enterprise; not for organizations with HIPAA or blocked mobile). It needs watchOS 26 and a paired iPhone with the latest Claude."
       },
       "why": {
-        "cs": "Aktualizuj Claude na iPhonu a otevři ho na hodinkách. Polohu, kalendář a připomínky čte podle Nastavení › Konektory (u Team a Enterprise bez polohy); události ani připomínky neupravuje.",
-        "en": "Update Claude on your iPhone and open it on the watch. It reads location, calendar, and reminders per Settings › Connectors (no location on Team and Enterprise) but can’t change events or reminders."
+        "cs": "Aktualizuj Claude na iPhonu a otevři ho na hodinkách. Polohu, kalendář a připomínky čte podle nastavení konektorů v iPhonu (vždy, ptát se, nikdy; poloha není u Team a Enterprise), upravovat je neumí.",
+        "en": "Update Claude on your iPhone and open it on the watch. It reads location, calendar, and reminders per your iPhone’s Connectors settings (always, ask, never; no location on Team and Enterprise) but can’t edit them."
       },
       "sources": [
         {
@@ -303,12 +303,12 @@
         "en": "Gemini on Android Auto summarizes Gmail by voice"
       },
       "summary": {
-        "cs": "Google 1. prosince v prosincovém Android Dropu oznámil, že Gemini v Android Auto umí hlasem zkontrolovat doručenou poštu, shrnout dlouhé e-maily a označit důležité hvězdičkou. Při zprávě o změně schůzky lze rovnou přesunout událost v kalendáři bez rukou. Podle Googlu to platí v zemích, kde Android Auto i Gemini fungují, od Androidu 11.",
-        "en": "On December 1, the December Android Drop brought Gemini on Android Auto a Gmail voice feature: check your inbox, summarize long emails, and star important ones. After an appointment-change email, you can reschedule the calendar event hands-free. Per Google, it works where Android Auto and Gemini are supported, on Android 11 or later."
+        "cs": "Google 1. prosince v aktualizaci funkcí Androidu (Android Drop) oznámil, že Gemini v Android Auto umí hlasem zkontrolovat poštu, shrnout dlouhé e-maily a označit důležité hvězdičkou. Po zprávě o změně schůzky lze přesunout událost v kalendáři bez rukou. Podle Googlu to platí v zemích, kde fungují Android Auto i Gemini, od Androidu 11.",
+        "en": "On December 1, in its Android feature update (Android Drop), Google said Gemini on Android Auto can check your inbox by voice, summarize long emails, and star important ones. After an appointment-change email, you can reschedule the calendar event hands-free. Per Google, it works where both are supported, on Android 11 or later."
       },
       "why": {
-        "cs": "Zeptej se Gemini v Android Auto třeba na poslední e-maily. Funkce se zavádí postupně; co už máš, ukáže android.com/drop. Zdroj neuvádí jazyky ani to, zda je třeba propojit Gmail s Gemini.",
-        "en": "Ask Gemini in Android Auto about your latest emails. The feature rolls out gradually; android.com/drop shows what you already have. The source names no languages or whether Gmail must be linked to Gemini."
+        "cs": "Zeptej se Gemini v Android Auto třeba na poslední e-maily. Funkce se zavádí postupně; co už máš, ukáže android.com/drop. Zda to funguje česky a zda je třeba propojit Gmail, zdroj neuvádí.",
+        "en": "Ask Gemini in Android Auto about your latest emails. The feature rolls out gradually; android.com/drop shows what you already have. The source doesn’t say which languages work or whether Gmail must be linked."
       },
       "sources": [
         {
@@ -332,17 +332,21 @@
         "en": "Planner: agent chat now in basic plans too"
       },
       "summary": {
-        "cs": "Podle poznámek k vydání Microsoft 365 Copilot z 1. prosince (změny od 17. listopadu) má Planner v základních plánech vestavěný chat s agentem: ptáš se přirozenou řečí na úkoly, agent je vyhledá a spravuješ je přímo v plánu. Platí pro Windows a web.",
-        "en": "Per the Microsoft 365 Copilot release notes of December 1 (changes since November 17), Planner now has built-in agent chat in basic plans: you ask about tasks in natural language, the agent finds them, and you manage them right in the plan. It applies to Windows and web."
+        "cs": "Podle poznámek k vydání Microsoft 365 Copilot z 1. prosince (změny od 17. listopadu) má Planner v základních plánech, tedy v běžných plánech úkolů, vestavěný chat s agentem: ptáš se přirozenou řečí na úkoly, agent je vyhledá a spravuješ je přímo v plánu. Platí pro Windows a web.",
+        "en": "Per the Microsoft 365 Copilot release notes of December 1 (changes since November 17), Planner now has built-in agent chat in basic plans, the ordinary task plans: you ask about tasks in natural language, the agent finds them, and you manage them right in the plan. It applies to Windows and web."
       },
       "why": {
-        "cs": "Otevři Planner, vyber plán a klepni na ikonu Agent chat; zkus „Jaké úkoly mají termín tento týden?“ Poznámky neuvádějí licenci, země ani datum zavedení pro jednotlivé účty.",
-        "en": "Open Planner, pick a plan, and click the Agent chat icon; try “What tasks are due this week?” The notes name no license, countries, or rollout date for individual accounts."
+        "cs": "Otevři Planner, vyber základní plán a klikni na ikonu Agent chat; zkus „Jaké úkoly mají termín tento týden?“ Záznam z 1. prosince licenci neuvádí; podle dokumentace je Planner Agent součástí licence Microsoft 365 Copilot.",
+        "en": "Open Planner, pick a basic plan, and click the Agent chat icon; try “What tasks are due this week?” The entry names no license; per Planner’s docs, Planner Agent comes with Microsoft 365 Copilot."
       },
       "sources": [
         {
           "name": "Microsoft Learn",
           "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/planner/planner-for-admins"
         }
       ]
     },
@@ -353,16 +357,16 @@
       "verified": true,
       "eventDate": "2026-11-24",
       "title": {
-        "cs": "Perplexity: u přihlášení převezmeš ovládání agenta v Cloud Desktopu",
-        "en": "Perplexity: take control of Cloud Desktop to sign in"
+        "cs": "Perplexity: v Cloud Desktopu převezmeš ovládání při přihlášení",
+        "en": "Perplexity: take control in Cloud Desktop to sign in"
       },
       "summary": {
-        "cs": "Perplexity 24. listopadu přidala Cloud Desktop: v pravém panelu sleduješ, jak agent Computer a jeho teammates (pomocníci pro průběžné úlohy) pracují, a u přihlášení či dvoufázového kódu klepneš na Take control a pak na Return control. Přihlášení lze uložit do šifrovaného trezoru; funguje na webu, iOS i Androidu.",
-        "en": "On November 24, Perplexity added Cloud Desktop: in the right-hand panel you watch the Computer agent and its teammates (helpers for ongoing jobs) work and click Take control at a sign-in or two-factor code, then Return control. Logins can be saved to an encrypted vault; it works on the web, iOS, and Android."
+        "cs": "Perplexity 24. listopadu přidala Cloud Desktop, virtuální plochu agenta: v pravém panelu sleduješ, jak Computer a jeho teammates (pomocníci pro průběžné úlohy) pracují, a u přihlášení či dvoufázového kódu klepneš na Take control a pak na Return control. Přihlášení lze uložit do šifrovaného trezoru; funguje na webu, iOS i Androidu.",
+        "en": "On November 24, Perplexity added Cloud Desktop, the agent’s virtual desktop: in the side panel you watch Computer and its teammates (helpers for ongoing jobs) work and click Take control at a sign-in or two-factor code, then Return control. Logins can be saved to an encrypted vault; it works on the web, iOS, and Android."
       },
       "why": {
-        "cs": "Zadej třeba „Každý týden zkontroluj zásilky na portálu dodavatele; nejdřív se pozastav, ať se přihlásím a uložím přihlášení.“ Použití uložených přihlášení potřebuje tvé schválení; tarify poznámky neuvádějí.",
-        "en": "Try “Check our shipments on the supplier portal every week; pause so I can sign in the first time and save the login.” Using saved logins needs your approval; the notes name no plans."
+        "cs": "Zadej třeba „Každý týden zkontroluj zásilky na portálu dodavatele; udělej pauzu, ať se přihlásím a uložím přihlášení.“ U Cloud Desktopu tarif uveden není; teammates stránka uvádí pro tarif Max.",
+        "en": "Try “Check shipments on the supplier portal every week; pause so I can sign in and save the login.” No plan is named for Cloud Desktop; the page lists teammates for the Max plan."
       },
       "sources": [
         {
@@ -380,8 +384,8 @@
         "en": "EU: from December 2, firms must obey the intimate-deepfake ban"
       },
       "note": {
-        "cs": "Od 2. prosince AI Act zakazuje systémy určené k tvorbě intimních deepfaků bez souhlasu či materiálu zneužívání dětí; ostatní systémy schopné to vytvořit smí zůstat jen s dostatečnými ochrannými prvky.",
-        "en": "From December 2, the AI Act bans systems built to make intimate deepfakes without consent or child abuse material; other systems able to do so need adequate safeguards."
+        "cs": "AI Act zakazuje systémy určené k intimním deepfakům bez souhlasu či k materiálům zneužívání dětí i systémy, které je rozumně předvídatelně a opakovaně vytvoří bez přiměřených ochran.",
+        "en": "The AI Act bans systems built for intimate deepfakes without consent or child abuse material, and systems that reasonably foreseeably and repeatably produce them without adequate safeguards."
       },
       "sources": [
         {
@@ -438,7 +442,7 @@
     {
       "date": "2026-12-09",
       "title": {
-        "cs": "Claude projects: od 9. prosince se u Team zapnou ve výchozím stavu",
+        "cs": "Claude projects: od 9. prosince se u způsobilých Team organizací zapnou samy",
         "en": "Claude projects: default-on for eligible Team orgs from December 9"
       },
       "note": {

@@ -656,6 +656,18 @@ týká), zdroje (odkud). Plus `eventDate` (kdy se to stalo).
   „limity“ bez toho, co omezují); (c) `why`, které říká, co se neví, ne co z toho čtenář má (pro laika „nic se nemění, útok by potřeboval velký kvantový počítač“). Větu, kterou čtenáři
   neumějí otevřít (TechCrunch vrací 403), ale autor ji ověřil, napiš s atribucí; když nepřidává hodnotu (zářijová pauza OpenAI po sérii incidentů), radši ji vypusť. Build i ledger skript musí jít pustit dvakrát v témž dni (záznam banky s `used` = dnes není chyba,
   použitý záznam z dřívějšího dne ano).
+  (57) **Metriku čti s definicí z primární stránky, žebříček s intervaly řekni s překryvem, srovnávej modely stejné generace; licenci funkce hledej v dokumentaci produktu a ve starších
+  záznamech poznámek; titulek nese nejslabší míru jistoty ze zdrojů** — 2. 12. jsem „94,3 % z 15 útoků“ (Nemotron 3.5 Super VL, TechCrunch) napsala jako podíl úspěšných útoků a všichni tři
+  čtenáři to označili: Gray Swan (grayswan.ai/hazards/prompt-injection) definuje ASR@15 jako průměrnou šanci, že aspoň jeden z až 15 různých útoků na scénář uspěje (jiný test, 67 scénářů,
+  než „podvádění“ s 25 scénáři); u podvádění agentů metodika říká, že překrývající se 95% rozpětí nelze číst jako rozdíl (GPT-6.2 Astra 0–2,4 % × Claude Fable 5.2 1,1–8,1 %), takže titulek
+  „nejméně“ platí jen jako pořadí a `why` nese nejistotu; Gemini 3.8 Flash (62,8 %) byl nejhorší z 20, ale jde o starší malý model — vedle Gemini 4 Neon (7,95 %) srovnání klame. Čísla, která
+  médium cituje z dashboardu, najdeš často v datech stránky (JSON v HTML, `…/data/*.csv`). Tip Planner Agent (poznámky Microsoft 365 Copilot 1. 12.) licenci neuvádí, ale dokumentace Planneru
+  pro správce (learn.microsoft.com/planner/planner-for-admins, nástroj Microsoft Learn) a starší záznamy téže stránky poznámek (11. 8., 23. 9.) ho spojují s licencí Microsoft 365 Copilot —
+  **než napíšeš „poznámky licenci neuvádějí“, grepni název funkce v celé stránce poznámek a otevři dokumentaci produktu**. Titulek o třech vládách (CISA varuje, Kanada „appears to be“, premiér
+  „suggested“) smí nést jen nejslabší míru jistoty („spojují útoky s AI“), ne „varují“. Tip s tvrzením „ve všech tarifech“ nese výjimky z nápovědy (Apple Watch: HIPAA, CMEK, FERPA, vypnutý
+  chat, blokovaný mobil) už ve shrnutí. cisa.gov (403) a canada.ca (spojení selhává) čte agent `web-fetch`; čtenářům curl zůstane 403, jejich „neověřeno“ ber s poznámkou v deníku, kdo a čím to
+  ověřil (dateline na canada.ca: 30. 11., ne den, kdy se o prohlášení psalo). EUR-Lex 2. 12. už vrací text nařízení (HTTP 200) — termín z nařízení 2026/1744 (čl. 5 odst. 1 písm. ba, bb, odst. 1a, 1b)
+  ověř tam; v poznámce k radaru piš „bez souhlasu“ i podmínku „přiměřené ochrany“ (nařízení zakazuje systémy určené k tomu a systémy, kde je výstup rozumně předvídatelný a opakovatelný bez ochran).
 - **`eventDate`:** ISO datum primární události (u tipu datum vydání funkce).
 - **EN není překlad slovo od slova** — přirozená angličtina, ale **fakta (čísla, jména,
   data) identická** v obou jazycích.
