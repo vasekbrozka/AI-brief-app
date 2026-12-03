@@ -28,32 +28,6 @@
       }
     },
     {
-      "slug": "tip-gemini-interactive-visualizations",
-      "category": "tools",
-      "theme": "gemini",
-      "verified": true,
-      "title": {
-        "cs": "Gemini teď umí i interaktivní 3D vizualizace v chatu",
-        "en": "Gemini can now generate interactive 3D visualizations in chat"
-      },
-      "summary": {
-        "cs": "Gemini od 24. srpna umí místo statického textu a obrázků vytvořit rovnou funkční interaktivní vizualizaci — třeba si necháš ukázat stavbu DNA a pak si ji v prohlížeči otočíš a přiblížíš. Stačí požádat „ukaž mi“ nebo „pomoz mi vizualizovat“ u složitějšího tématu. Dostupné pro Workspace i jednotlivé předplatitele.",
-        "en": "Since August 24, Gemini can turn a question into a functional, interactive visualization instead of static text — ask it to show you DNA's structure, and you can rotate and zoom into it right in the browser. Just ask Gemini to 'show me' or 'help me visualize' something complex. Available to Workspace and individual subscribers."
-      },
-      "sources": [
-        {
-          "name": "Google",
-          "url": "https://blog.google/innovation-and-ai/technology/google-ai-updates-august-2026/"
-        },
-        {
-          "name": "The Decoder",
-          "url": "https://the-decoder.com/google-gemini-now-generates-interactive-visualizations-you-can-tweak-and-explore-right-in-the-chat/"
-        }
-      ],
-      "added": "2026-09-03",
-      "used": "2026-09-03"
-    },
-    {
       "slug": "tip-copilot-teams-recap-translation",
       "category": "tools",
       "theme": "copilot",
@@ -7644,33 +7618,6 @@
       "used": null
     },
     {
-      "slug": "tip-raycast-mcp-server",
-      "category": "tools",
-      "theme": "other",
-      "verified": true,
-      "eventDate": "2026-11-18",
-      "title": {
-        "cs": "Raycast MCP pustí agenty do Raycastu na tvém Macu",
-        "en": "Raycast MCP lets agents use Raycast on your Mac"
-      },
-      "summary": {
-        "cs": "Raycast 2.13 z 18. listopadu přidal lokální server MCP: agenti jako Claude, Codex či Cursor pak umějí hledat ve schránce, vytvářet snippety a quicklinky, spravovat aplikace, pracovat s kartami prohlížeče a spouštět sezení Focus. Sdílení rozšíření řídíš ty; vše běží na tvém Macu.",
-        "en": "Raycast 2.13, released November 18, added a local MCP server: agents such as Claude, Codex, or Cursor can then search your clipboard history, create snippets and quicklinks, manage apps, work with browser tabs, and start Focus sessions. You choose which extensions to share; everything runs on your Mac."
-      },
-      "why": {
-        "cs": "Zapni ho v Settings → MCP → Raycast MCP Server a přidej do své AI aplikace; ukázkové prompty jsou v nastavení MCP. Poznámky neuvádějí tarif; zvaž, jaká rozšíření agentům sdílíš.",
-        "en": "Turn it on in Settings → MCP → Raycast MCP Server and add it to your AI app; example prompts are in the MCP settings. The notes name no plan; choose carefully what you share."
-      },
-      "sources": [
-        {
-          "name": "Raycast",
-          "url": "https://www.raycast.com/changelog"
-        }
-      ],
-      "added": "2026-12-01",
-      "used": null
-    },
-    {
       "slug": "tip-claude-apple-watch-voice",
       "category": "tools",
       "theme": "claude",
@@ -7795,33 +7742,6 @@
       "used": "2026-12-02"
     },
     {
-      "slug": "tip-m365-copilot-federated-connectors-write-actions",
-      "category": "tools",
-      "theme": "copilot",
-      "verified": true,
-      "eventDate": "2026-12-01",
-      "title": {
-        "cs": "Copilot Chat přes konektory zapisuje i do cizích služeb",
-        "en": "Copilot Chat connectors can now write to third-party services"
-      },
-      "summary": {
-        "cs": "Podle poznámek k vydání Microsoft 365 Copilot z 1. prosince (změny od 17. listopadu) umějí federované konektory Copilotu nově v Copilot Chatu vytvářet, upravovat i mazat obsah ve službách třetích stran, ne jen z nich číst. Každou akci musíš výslovně potvrdit; správce konektory může vypnout.",
-        "en": "Per the Microsoft 365 Copilot release notes of December 1 (changes since November 17), federated Copilot connectors can now create, update, and delete content in third-party services from Copilot Chat, not just read from them. You must explicitly confirm each action; admins can disable connectors."
-      },
-      "why": {
-        "cs": "Ve Copilot Chatu zadej úkol pro podporovanou službu třetí strany a před spuštěním akci potvrď. Správce konektory řídí v centru pro správu Microsoft 365; poznámky neuvádějí licenci ani seznam služeb.",
-        "en": "In Copilot Chat, start a task for a supported third-party service and confirm the action before it runs. Admins control connectors in the Microsoft 365 admin center; the notes name no license or services."
-      },
-      "sources": [
-        {
-          "name": "Microsoft Learn",
-          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes"
-        }
-      ],
-      "added": "2026-12-02",
-      "used": null
-    },
-    {
       "slug": "tip-chatgpt-movies-showtimes-us",
       "category": "tools",
       "theme": "chatgpt",
@@ -7846,6 +7766,176 @@
         }
       ],
       "added": "2026-12-02",
+      "used": null
+    },
+    {
+      "slug": "tip-chatgpt-work-1password-sign-in",
+      "category": "tools",
+      "theme": "chatgpt",
+      "verified": true,
+      "eventDate": "2026-12-02",
+      "title": {
+        "cs": "ChatGPT Work se na weby přihlásí přes 1Password",
+        "en": "ChatGPT Work signs in to sites through 1Password"
+      },
+      "summary": {
+        "cs": "OpenAI 2. prosince přidala přihlašování přes 1Password do ChatGPT Work, a to na Plus, Pro i Business; funguje i u dots. Když web vyžaduje přihlášení, vybereš a schválíš uložené přihlášení z připojeného trezoru; heslo model nevidí a ChatGPT nedostane celý trezor.",
+        "en": "On December 2, OpenAI added 1Password sign-in to ChatGPT Work on Plus, Pro, and Business; it works for dots too. When a site asks you to sign in, you pick and approve a saved login from your connected vault; the model never sees the password, and ChatGPT does not get the whole vault."
+      },
+      "why": {
+        "cs": "Připoj 1Password v Nastavení > Passwords nebo při přihlášení. Chce to osobní účet na 1password.com s přihlášením v trezoru Personal či Private; sdílené trezory, Teams a Business nejdou. Cloud browser je v podporovaných regionech.",
+        "en": "Connect 1Password in Settings > Passwords or at sign-in. Use a personal 1password.com account with the login in a Personal or Private vault; shared vaults, Teams, and Business don’t work. Cloud browser: supported regions only."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/articles/20001280"
+        }
+      ],
+      "added": "2026-12-03",
+      "used": "2026-12-03"
+    },
+    {
+      "slug": "tip-m365-copilot-federated-connectors-write-actions",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-12-01",
+      "title": {
+        "cs": "Copilot Chat přes konektory zapisuje i do cizích služeb",
+        "en": "Copilot Chat connectors can now write to third-party services"
+      },
+      "summary": {
+        "cs": "Podle poznámek k vydání Microsoft 365 Copilot z 1. prosince (změny od 17. listopadu) umějí federované konektory Copilotu nově v Copilot Chatu vytvářet, upravovat i mazat obsah ve službách třetích stran, ne jen z nich číst. Podle dokumentace jedná Copilot jen s právy tvého účtu ve službě a každou akci ti nejdřív nechá schválit.",
+        "en": "Per the Microsoft 365 Copilot release notes of December 1 (changes since November 17), federated Copilot connectors can now create, update, and delete content in third-party services from Copilot Chat, not just read from them. Per the docs, Copilot acts only with your account’s rights in the service and first has you approve each action."
+      },
+      "why": {
+        "cs": "Připoj službu v Copilot Chatu: Settings > Sources > Connect (konektor musí povolit správce). Zapisovací nástroje ve výchozím stavu vyžadují schválení; Researcher agent zůstává jen pro čtení. Licenci ani seznam služeb poznámky neuvádějí.",
+        "en": "Connect a service in Copilot Chat: Settings > Sources > Connect (an admin must enable it). Write tools need approval by default; the Researcher agent stays read-only. The notes name no license or service list."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/microsoft-365/copilot/connectors/federated-connectors-overview"
+        }
+      ],
+      "added": "2026-12-02",
+      "used": "2026-12-03"
+    },
+    {
+      "slug": "tip-lmstudio-bionic-1-2-4-connectors",
+      "category": "tools",
+      "theme": "local",
+      "verified": true,
+      "eventDate": "2026-12-03",
+      "title": {
+        "cs": "Bionic od LM Studia: konektory Gmail, Disku a Kalendáře",
+        "en": "LM Studio’s Bionic adds Gmail, Drive, and Calendar connectors"
+      },
+      "summary": {
+        "cs": "Bionic, agent od LM Studia, ve verzi 1.2.4 z 3. prosince přidal konektory ke Gmailu, Google Disku a Google Kalendáři. Přibylo i vzdálené spravování modelů, runtime a místního API serveru přes LM Link a import místních souborů a složek do vzdálených projektů.",
+        "en": "Bionic, LM Studio’s agent, added connectors for Gmail, Google Drive, and Google Calendar in version 1.2.4 of December 3. It also gained remote management of models, runtimes, and the local API server over LM Link, and import of local files and folders into remote projects."
+      },
+      "why": {
+        "cs": "Aktualizuj Bionic (agenta od LM Studia, ne samotné LM Studio) na 1.2.4. Changelog neuvádí, kde se konektory zapínají ani které tarify je zahrnují; hledej je v nastavení aplikace.",
+        "en": "Update Bionic (LM Studio’s agent, not the LM Studio app itself) to 1.2.4. The changelog doesn’t say where connectors are switched on or which plans include them; look in the app’s settings."
+      },
+      "sources": [
+        {
+          "name": "LM Studio",
+          "url": "https://lmstudio.ai/changelog/bionic-v1.2.4"
+        }
+      ],
+      "added": "2026-12-03",
+      "used": "2026-12-03"
+    },
+    {
+      "slug": "tip-raycast-mcp-server",
+      "category": "tools",
+      "theme": "other",
+      "verified": true,
+      "eventDate": "2026-11-18",
+      "title": {
+        "cs": "Raycast MCP pustí agenty do Raycastu na tvém Macu",
+        "en": "Raycast MCP lets agents use Raycast on your Mac"
+      },
+      "summary": {
+        "cs": "Raycast, spouštěč aplikací pro Mac, přidal ve verzi 2.13 z 18. listopadu lokální server MCP: agenti jako Claude, Codex či Cursor pak umějí hledat ve schránce, vytvářet snippety a quicklinky, spravovat aplikace, pracovat s kartami prohlížeče a spouštět sezení Focus. Sdílení rozšíření řídíš ty; vše běží na tvém Macu.",
+        "en": "Raycast, a launcher for Mac, added a local MCP server in version 2.13 of November 18: agents like Claude, Codex, or Cursor can then search your clipboard history, create snippets and quicklinks, manage apps, work with browser tabs, and start Focus sessions. You choose which extensions to share; everything runs on your Mac."
+      },
+      "why": {
+        "cs": "Zapni ho v Settings → MCP → Raycast MCP Server a přidej do své AI aplikace; ukázkové prompty jsou v nastavení MCP. Poznámky neuvádějí tarif; zvaž, jaká rozšíření agentům sdílíš.",
+        "en": "Turn it on under Settings → MCP → Raycast MCP Server and add it to your AI app; example prompts are in the MCP settings. The notes name no plan; weigh which extensions you share."
+      },
+      "sources": [
+        {
+          "name": "Raycast",
+          "url": "https://www.raycast.com/changelog/macos/2-13"
+        }
+      ],
+      "added": "2026-12-01",
+      "used": "2026-12-03"
+    },
+    {
+      "slug": "tip-raycast-dictation-free-words",
+      "category": "tools",
+      "theme": "other",
+      "verified": true,
+      "eventDate": "2026-12-02",
+      "title": {
+        "cs": "Raycast: diktování si zkusíš zdarma, 2 000 slov",
+        "en": "Raycast Dictation: try it free with 2,000 words"
+      },
+      "summary": {
+        "cs": "Raycast 2.15 z 2. prosince umožňuje vyzkoušet diktování bez předplatného: každý účet, který není na zkušební ani placené verzi (včetně těch, kterým zkušební doba nebo předplatné skončily), dostane jednorázově 2 000 slov zdarma. Zbytek sleduješ v nastavení Dictation.",
+        "en": "Raycast 2.15 of December 2 lets you try Dictation without a subscription: every account not on a trial or paid plan, including ones whose trial or subscription has ended, gets 2,000 free words once. You track what is left in Dictation settings."
+      },
+      "why": {
+        "cs": "Zbývající slova uvidíš v nastavení Dictation. Poznámky neuvádějí podporované jazyky; limit je jednorázový, ne měsíční.",
+        "en": "Remaining words show in Dictation settings. The notes name no supported languages; the allowance is one-time, not monthly."
+      },
+      "sources": [
+        {
+          "name": "Raycast",
+          "url": "https://www.raycast.com/changelog"
+        }
+      ],
+      "added": "2026-12-03",
+      "used": null
+    },
+    {
+      "slug": "tip-claude-code-harness-audit",
+      "category": "tools",
+      "theme": "claude",
+      "verified": true,
+      "eventDate": "2026-12-02",
+      "title": {
+        "cs": "Pro vývojáře: /claude-api harness-audit najde zastaralý kód agenta",
+        "en": "For developers: /claude-api harness-audit finds outdated agent code"
+      },
+      "summary": {
+        "cs": "Claude Code 2.1.335 (2. prosince) přidal příkaz /claude-api harness-audit: najde kód agentní nadstavby psaný pro starší modely (limity smyček, subagenty, správu kontextu, vkládané připomínky, kód při startu relace) a navrhne opravy jako diff. Nainstalovanou verzi zjistíš příkazem claude --version.",
+        "en": "Claude Code 2.1.335 (December 2) added /claude-api harness-audit: it finds agent-harness code written for older models (loop limits, sub-agents, context management, injected reminders, session-start code) and proposes fixes as a diff. Check your installed version with claude --version."
+      },
+      "why": {
+        "cs": "Spusť ho v projektu, který volá Claude API. Poznámky neuvádějí, jak příkaz vybírá soubory ani zda mění kód sám; zkus ho nejdřív na zkušebním projektu.",
+        "en": "Run it in a project that calls the Claude API. The notes don’t say how it picks files or whether it edits code itself; try it on a test project first."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://code.claude.com/docs/en/changelog"
+        }
+      ],
+      "added": "2026-12-03",
       "used": null
     }
   ]

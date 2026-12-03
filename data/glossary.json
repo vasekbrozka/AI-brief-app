@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "terms": [
     {
       "id": "quantization",
@@ -2496,6 +2496,40 @@
       "short": {
         "cs": "CAR T buňky jsou imunitní buňky pacienta, které se v laboratoři upraví, aby podle určité značky na povrchu rozpoznaly a ničily rakovinné buňky. Léčba zatím nejvíc pomáhá u rakovin krve.",
         "en": "CAR T cells are a patient’s own immune cells, modified in a lab to recognize and destroy cancer cells by a marker on their surface. The therapy has helped most against blood cancers so far."
+      }
+    },
+    {
+      "id": "c2pa",
+      "term": {
+        "cs": "C2PA",
+        "en": "C2PA"
+      },
+      "aliases": [
+        "C2PA"
+      ],
+      "short": {
+        "cs": "C2PA je otevřený standard, který do souboru (fotky, videa, zvuku) zapíše ověřitelné údaje o původu a úpravách. Podle něj lze poznat, že obsah vznikl nebo se změnil pomocí AI; chybějící údaje ale nic nedokazují.",
+        "en": "C2PA is an open standard that writes verifiable details about origin and edits into a file (photo, video, audio). It can show that content was made or changed with AI; missing details prove nothing, though."
+      }
+    },
+    {
+      "id": "federated-connector",
+      "term": {
+        "cs": "Federovaný konektor",
+        "en": "Federated connector"
+      },
+      "aliases": [
+        "federované konektory",
+        "federovaných konektorů",
+        "federovanými konektory",
+        "federovaný konektor",
+        "federated connectors",
+        "federated Copilot connectors",
+        "federated connector"
+      ],
+      "short": {
+        "cs": "Federovaný konektor čte data ve službě třetí strany naživo přes MCP, místo aby je kopíroval do Microsoftu. Copilot jedná s právy přihlášeného uživatele a změny dat vyžadují jeho schválení.",
+        "en": "A federated connector reads data in a third-party service live through MCP instead of copying it into Microsoft. Copilot acts with the signed-in user’s rights, and changes to data need the user’s approval."
       }
     }
   ]
