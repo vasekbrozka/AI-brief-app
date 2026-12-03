@@ -668,6 +668,16 @@ týká), zdroje (odkud). Plus `eventDate` (kdy se to stalo).
   chat, blokovaný mobil) už ve shrnutí. cisa.gov (403) a canada.ca (spojení selhává) čte agent `web-fetch`; čtenářům curl zůstane 403, jejich „neověřeno“ ber s poznámkou v deníku, kdo a čím to
   ověřil (dateline na canada.ca: 30. 11., ne den, kdy se o prohlášení psalo). EUR-Lex 2. 12. už vrací text nařízení (HTTP 200) — termín z nařízení 2026/1744 (čl. 5 odst. 1 písm. ba, bb, odst. 1a, 1b)
   ověř tam; v poznámce k radaru piš „bez souhlasu“ i podmínku „přiměřené ochrany“ (nařízení zakazuje systémy určené k tomu a systémy, kde je výstup rozumně předvídatelný a opakovatelný bez ochran).
+  (58) **Slova o rozsahu a výlučnosti („jen“, „pouze“, „po celém světě“, „nahradí“, „dříve“) piš, jen když stojí ve zdroji; podmínky tipu čti z dokumentace funkce; stránku, která se
+  upravuje na místě, čti celou** — 3. 12. čtenáři našli v briefu pět chyb jednoho druhu: Gemini 4 Live — ze seznamu hlasů s akcenty (USA, Británie, Indie, Indonésie, Jižní Korea, Brazílie)
+  vzniklo „jen pro“, ačkoli zdroj výlučnost neříká; ChatGPT dots — „po celém světě“ místo „v podporovaných regionech“ (help.openai.com/articles/20001530: uživatelé od 18 let, mimo jiné
+  EHP, Británie a Švýcarsko); vlastní GPT — „nahradí je pluginy“ místo „autoři je mohou převést na pluginy“ (FAQ OpenAI, konec 11. 12.); studie Anthropicu — údaj o čase platný jen pro
+  Claude.ai podaný obecně; MolmoWeb 2 — „dříve uvedených“ 44,5 % u Claude Opus 4.6, ačkoli zdroj píše jen „reported“ (správně „se uvádí“ a ve `why`, že číslo je převzaté).
+  **Seznam podporovaného neříká, že ostatní jsou vyloučeny, a „podporované regiony“ není „celý svět“**; dvě firmy se stejným slovem v jedné větě (ChatGPT Business × 1Password Business)
+  rozliš jménem. Podmínky tipu (licence, souhlas správce, režim potvrzování) stojí v dokumentaci funkce, ne v poznámkách k vydání: poznámky Microsoft 365 Copilot z 1. 12. říkají jen to,
+  že federované konektory umějí zapisovat, ale teprve Learn („Federated connectors overview“) požaduje licenci Microsoft 365 Copilot, konektor povolený správcem a volbu Allow once /
+  Always allow, a Researcher zůstává jen pro čtení. Blog OpenAI („Our decision on Cursor …“, nadpis „Update on December 2, 2026“) se upravuje na místě: čti ho celý a `eventDate` ber z data
+  aktualizace. EUR-Lex vrátil při prvním stažení text nařízení, čtenářům i při opakované kontrole HTTP 202 — ověř termín hned při prvním stažení a přiznej to v deníku.
 - **`eventDate`:** ISO datum primární události (u tipu datum vydání funkce).
 - **EN není překlad slovo od slova** — přirozená angličtina, ale **fakta (čísla, jména,
   data) identická** v obou jazycích.

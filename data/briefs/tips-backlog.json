@@ -7779,12 +7779,12 @@
         "en": "ChatGPT Work signs in to sites through 1Password"
       },
       "summary": {
-        "cs": "OpenAI 2. prosince přidala přihlašování přes 1Password do ChatGPT Work, a to na Plus, Pro i Business; funguje i u dots. Když web vyžaduje přihlášení, vybereš a schválíš uložené přihlášení z připojeného trezoru; heslo model nevidí a ChatGPT nedostane celý trezor.",
-        "en": "On December 2, OpenAI added 1Password sign-in to ChatGPT Work on Plus, Pro, and Business; it works for dots too. When a site asks you to sign in, you pick and approve a saved login from your connected vault; the model never sees the password, and ChatGPT does not get the whole vault."
+        "cs": "OpenAI 2. prosince přidala přihlašování přes správce hesel 1Password do ChatGPT Work, který na webech pracuje ve vlastním prohlížeči v cloudu, a to na Plus, Pro i Business. Když web vyžaduje přihlášení, schválíš uložené přihlášení z připojeného trezoru; podle OpenAI heslo model nevidí a ChatGPT nedostane celý trezor.",
+        "en": "On December 2, OpenAI added 1Password sign-in to ChatGPT Work, which uses its own cloud browser, on Plus, Pro, and Business. When a site asks you to sign in, you approve a saved login from your connected vault; per OpenAI, the model never sees the password, and ChatGPT doesn’t get the whole vault."
       },
       "why": {
-        "cs": "Připoj 1Password v Nastavení > Passwords nebo při přihlášení. Chce to osobní účet na 1password.com s přihlášením v trezoru Personal či Private; sdílené trezory, Teams a Business nejdou. Cloud browser je v podporovaných regionech.",
-        "en": "Connect 1Password in Settings > Passwords or at sign-in. Use a personal 1password.com account with the login in a Personal or Private vault; shared vaults, Teams, and Business don’t work. Cloud browser: supported regions only."
+        "cs": "Připoj 1Password v Nastavení > Passwords nebo při přihlášení: zadej úkol na webu s přihlášením, zvol 1Password a schval. Chce to osobní účet na 1password.com; 1Password Teams a Business nejdou. Jen v podporovaných regionech.",
+        "en": "Connect 1Password in Settings > Passwords or at sign-in: give a task on a site with login, pick 1Password, approve. Needs a personal 1password.com account; 1Password Teams and Business don’t work. Supported regions only."
       },
       "sources": [
         {
@@ -7806,16 +7806,16 @@
       "verified": true,
       "eventDate": "2026-12-01",
       "title": {
-        "cs": "Copilot Chat přes konektory zapisuje i do cizích služeb",
-        "en": "Copilot Chat connectors can now write to third-party services"
+        "cs": "Microsoft 365 Copilot: konektory zapisují i do cizích služeb",
+        "en": "Microsoft 365 Copilot connectors now write to other services"
       },
       "summary": {
-        "cs": "Podle poznámek k vydání Microsoft 365 Copilot z 1. prosince (změny od 17. listopadu) umějí federované konektory Copilotu nově v Copilot Chatu vytvářet, upravovat i mazat obsah ve službách třetích stran, ne jen z nich číst. Podle dokumentace jedná Copilot jen s právy tvého účtu ve službě a každou akci ti nejdřív nechá schválit.",
-        "en": "Per the Microsoft 365 Copilot release notes of December 1 (changes since November 17), federated Copilot connectors can now create, update, and delete content in third-party services from Copilot Chat, not just read from them. Per the docs, Copilot acts only with your account’s rights in the service and first has you approve each action."
+        "cs": "Podle poznámek k vydání Microsoft 365 Copilot z 1. prosince (změny od 17. listopadu) umějí federované konektory v Copilot Chatu vytvářet, upravovat i mazat obsah ve službách třetích stran, ne jen z nich číst. Podle dokumentace jedná Copilot jen s právy tvého účtu ve službě a ve výchozím stavu ti každou akci dá ke schválení.",
+        "en": "Per the Microsoft 365 Copilot release notes of December 1 (changes since November 17), federated connectors can create, update, and delete content in third-party services from Copilot Chat, not just read from them. Per the docs, Copilot acts only with your account’s rights in the service and by default has you approve each action."
       },
       "why": {
-        "cs": "Připoj službu v Copilot Chatu: Settings > Sources > Connect (konektor musí povolit správce). Zapisovací nástroje ve výchozím stavu vyžadují schválení; Researcher agent zůstává jen pro čtení. Licenci ani seznam služeb poznámky neuvádějí.",
-        "en": "Connect a service in Copilot Chat: Settings > Sources > Connect (an admin must enable it). Write tools need approval by default; the Researcher agent stays read-only. The notes name no license or service list."
+        "cs": "Potřebuješ licenci Microsoft 365 Copilot a konektor povolený správcem. Připoj službu: Settings > Sources > Connect; zapisují jen konektory s takovými nástroji (Write/Delete tools). Researcher agent zůstává jen pro čtení.",
+        "en": "You need a Microsoft 365 Copilot license and a connector enabled by an admin. Connect a service: Settings > Sources > Connect; only connectors with such tools can write (Write/Delete tools). Researcher agent stays read-only."
       },
       "sources": [
         {
@@ -7831,48 +7831,21 @@
       "used": "2026-12-03"
     },
     {
-      "slug": "tip-lmstudio-bionic-1-2-4-connectors",
-      "category": "tools",
-      "theme": "local",
-      "verified": true,
-      "eventDate": "2026-12-03",
-      "title": {
-        "cs": "Bionic od LM Studia: konektory Gmail, Disku a Kalendáře",
-        "en": "LM Studio’s Bionic adds Gmail, Drive, and Calendar connectors"
-      },
-      "summary": {
-        "cs": "Bionic, agent od LM Studia, ve verzi 1.2.4 z 3. prosince přidal konektory ke Gmailu, Google Disku a Google Kalendáři. Přibylo i vzdálené spravování modelů, runtime a místního API serveru přes LM Link a import místních souborů a složek do vzdálených projektů.",
-        "en": "Bionic, LM Studio’s agent, added connectors for Gmail, Google Drive, and Google Calendar in version 1.2.4 of December 3. It also gained remote management of models, runtimes, and the local API server over LM Link, and import of local files and folders into remote projects."
-      },
-      "why": {
-        "cs": "Aktualizuj Bionic (agenta od LM Studia, ne samotné LM Studio) na 1.2.4. Changelog neuvádí, kde se konektory zapínají ani které tarify je zahrnují; hledej je v nastavení aplikace.",
-        "en": "Update Bionic (LM Studio’s agent, not the LM Studio app itself) to 1.2.4. The changelog doesn’t say where connectors are switched on or which plans include them; look in the app’s settings."
-      },
-      "sources": [
-        {
-          "name": "LM Studio",
-          "url": "https://lmstudio.ai/changelog/bionic-v1.2.4"
-        }
-      ],
-      "added": "2026-12-03",
-      "used": "2026-12-03"
-    },
-    {
       "slug": "tip-raycast-mcp-server",
       "category": "tools",
       "theme": "other",
       "verified": true,
       "eventDate": "2026-11-18",
       "title": {
-        "cs": "Raycast MCP pustí agenty do Raycastu na tvém Macu",
-        "en": "Raycast MCP lets agents use Raycast on your Mac"
+        "cs": "Raycast se otevřel AI agentům přes server MCP",
+        "en": "Raycast opens to AI agents through an MCP server"
       },
       "summary": {
-        "cs": "Raycast, spouštěč aplikací pro Mac, přidal ve verzi 2.13 z 18. listopadu lokální server MCP: agenti jako Claude, Codex či Cursor pak umějí hledat ve schránce, vytvářet snippety a quicklinky, spravovat aplikace, pracovat s kartami prohlížeče a spouštět sezení Focus. Sdílení rozšíření řídíš ty; vše běží na tvém Macu.",
-        "en": "Raycast, a launcher for Mac, added a local MCP server in version 2.13 of November 18: agents like Claude, Codex, or Cursor can then search your clipboard history, create snippets and quicklinks, manage apps, work with browser tabs, and start Focus sessions. You choose which extensions to share; everything runs on your Mac."
+        "cs": "Raycast, spouštěč aplikací pro Mac, přidal ve verzi 2.13 z 18. listopadu lokální server MCP: agenti jako Claude, Codex či Cursor (dnes Grok Build) pak umějí hledat v historii schránky, vytvářet zkratky textu a odkazy, pracovat s kartami, historií a záložkami prohlížeče. Podle Raycastu vše běží lokálně na tvém Macu; sdílená rozšíření vybíráš ty.",
+        "en": "Raycast, a launcher for Mac, added a local MCP server in version 2.13 of November 18: agents like Claude, Codex, or Cursor (now Grok Build) can search clipboard history, create text shortcuts and links, and work with browser tabs, history, and bookmarks. Per Raycast, everything runs locally on your Mac; you choose the shared extensions."
       },
       "why": {
-        "cs": "Zapni ho v Settings → MCP → Raycast MCP Server a přidej do své AI aplikace; ukázkové prompty jsou v nastavení MCP. Poznámky neuvádějí tarif; zvaž, jaká rozšíření agentům sdílíš.",
+        "cs": "Zapni ho v Settings → MCP → Raycast MCP Server a přidej do své oblíbené AI aplikace; ukázkové prompty jsou v nastavení MCP. Poznámky neuvádějí tarif; zvaž, jaká rozšíření agentům sdílíš.",
         "en": "Turn it on under Settings → MCP → Raycast MCP Server and add it to your AI app; example prompts are in the MCP settings. The notes name no plan; weigh which extensions you share."
       },
       "sources": [
@@ -7883,6 +7856,33 @@
       ],
       "added": "2026-12-01",
       "used": "2026-12-03"
+    },
+    {
+      "slug": "tip-lmstudio-bionic-1-2-4-connectors",
+      "category": "tools",
+      "theme": "local",
+      "verified": true,
+      "eventDate": "2026-12-03",
+      "title": {
+        "cs": "Bionic od LM Studia: konektory Gmail, Disku a Kalendáře",
+        "en": "LM Studio’s Bionic adds Gmail, Drive, and Calendar connectors"
+      },
+      "summary": {
+        "cs": "Bionic, agent od LM Studia (aplikace pro lokální AI modely), ve verzi 1.2.4 z 3. prosince přidal konektory ke Gmailu, Google Disku a Google Kalendáři. Přes LM Link jde teď na dálku spravovat modely i místní API server a do vzdálených projektů importovat soubory a složky.",
+        "en": "Bionic, LM Studio’s agent (an app for local AI models), added connectors for Gmail, Google Drive, and Google Calendar in version 1.2.4 of December 3. Over LM Link you can now manage models and the local API server remotely and import files and folders into remote projects."
+      },
+      "why": {
+        "cs": "Zdroj je jen seznam změn, návod ani tarify neuvádí. Aktualizuj Bionic (agenta, ne samotné LM Studio) na 1.2.4 a konektory v aplikaci vyhledej; kde se zapínají, zdroj neříká.",
+        "en": "The source is just a change list: no how-to, no plans. Update Bionic (the agent, not the LM Studio app) to 1.2.4 and look for the connectors; where they switch on is unstated."
+      },
+      "sources": [
+        {
+          "name": "LM Studio",
+          "url": "https://lmstudio.ai/changelog/bionic-v1.2.4"
+        }
+      ],
+      "added": "2026-12-03",
+      "used": null
     },
     {
       "slug": "tip-raycast-dictation-free-words",
