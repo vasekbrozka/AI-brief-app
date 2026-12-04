@@ -18,12 +18,12 @@
         "en": "US, tech giants urge faster move to new encryption"
       },
       "summary": {
-        "cs": "NSA, CISA a kybernetický ředitel USA 2. prosince uvedli, že američtí vývojáři AI oznámili objevy dotýkající se bezpečnosti některých používaných šifer; hrozbu ale nepovažují za bezprostřední ani plošnou a žádají rychlou modernizaci infrastruktury. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI a Oracle podpořily přechod na post-kvantové standardy NIST.",
-        "en": "On December 2, the NSA, CISA, and the US National Cyber Director said American AI developers had disclosed discoveries affecting the security of some cryptography in use; they don’t see an immediate, widespread threat but urge fast infrastructure upgrades. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle backed moving to NIST post-quantum standards."
+        "cs": "NSA, CISA a kybernetický ředitel USA 2. prosince uvedli, že američtí vývojáři AI oznámili objevy dotýkající se bezpečnosti některých používaných šifer. Podle jejich hodnocení nedávný pokrok AI nepředstavuje bezprostřední a plošnou hrozbu, infrastrukturu je ale třeba rychle modernizovat. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI a Oracle podpořily přechod na post-kvantové standardy NIST.",
+        "en": "On December 2, the NSA, CISA, and the National Cyber Director said US AI developers had disclosed discoveries affecting some cryptography in use. They say recent AI advances present no immediate and widespread threat but call for quick infrastructure upgrades. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle backed NIST post-quantum standards."
       },
       "why": {
-        "cs": "Které objevy mají na mysli, úřady neupřesnily (The Verge). Přechod mají podle prohlášení provést průmysl a vláda; NSA podle Engadgetu radí provozovatelům utajovaných a vojenských sítí ho „okamžitě urychlit“.",
-        "en": "The agencies didn’t say which discoveries they mean (The Verge). Per the statement, industry and government should make the switch; NSA, per Engadget, tells operators of classified and military networks to “immediately accelerate” it."
+        "cs": "Výzva míří na organizace (The Verge). NSA podle Engadgetu vidí v hrozbě spolu s kvantovými počítači významné riziko pro šifrování a radí utajovaným a vojenským sítím přechod „okamžitě urychlit“. Které objevy myslí, úřady neupřesnily.",
+        "en": "Aimed at organizations (The Verge). Per Engadget, NSA sees this threat, with quantum computing, as a significant risk to cryptography and tells classified and military networks to “immediately accelerate” the switch. The discoveries are unspecified."
       },
       "sources": [
         {
@@ -53,18 +53,18 @@
       "kind": "news",
       "category": "policy",
       "verified": true,
-      "eventDate": "2026-12-03",
+      "eventDate": "2026-12-02",
       "title": {
         "cs": "Amazon: AI hračky pro děti jen po předchozím schválení",
         "en": "Amazon: AI toys for children need pre-approval"
       },
       "summary": {
-        "cs": "Amazon podle zpráv z 3. prosince žádá od prodejců AI hraček pro děti do 14 let předchozí schválení: musí doložit soulad s pravidly o soukromí, filtrování obsahu, rodičovskou kontrolu a možnost smazat data dítěte. Podle NBC News už většinu takových hraček stáhl, po testech, v nichž mluvily o sexu a nebezpečných věcech.",
-        "en": "Reports from December 3 say Amazon now requires sellers of AI toys for children under 14 to get pre-approval, showing privacy compliance, content filtering, parental controls, and a way to delete a child’s data. Per NBC News, it has removed most such toys after tests in which they discussed sex and dangerous things."
+        "cs": "Amazon vyžaduje od prodejců hraček s generativní AI pro děti do 14 let předchozí schválení: doložit musí soulad s pravidly o soukromí, filtrování obsahu, rodičovskou kontrolu a smazání dat dítěte. Podle NBC News z 2. prosince už většinu takových hraček stáhl, po šetřeních, v nichž hračky podle Ars Technica sdílely nebezpečné či sexuálně explicitní informace.",
+        "en": "Amazon requires sellers of generative-AI toys for children under 14 to get pre-approval, showing privacy compliance, content filtering, parental controls, and deletion of a child’s data. Per NBC News on December 2, it has removed most such toys, after investigations in which toys, per Ars Technica, shared dangerous or sexually explicit information."
       },
       "why": {
-        "cs": "Zdroje popisují americký obchod Amazonu. V Kalifornii Amazon navíc zakazuje AI hračky pro děti do 16 let kvůli zákonu s účinností od nového roku; podobný zákaz začne v New Yorku v únoru (Ars Technica).",
-        "en": "Sources describe Amazon’s US store. In California, Amazon also bars AI toys for under-16s ahead of a law taking effect with the new year; New York’s similar ban starts in February (Ars Technica)."
+        "cs": "Zdroje mluví o USA, k evropským obchodům Amazonu nic neuvádějí. Při výběru hledej filtrování obsahu, rodičovskou kontrolu a smazání dat dítěte. Zákaz prodeje takových hraček: Kalifornie od nového roku, New York od února (Ars Technica).",
+        "en": "Sources cover the US; Amazon’s European stores aren’t addressed. Look for content filtering, parental controls, and data deletion. Bans on selling such toys: California from the new year, New York from February (Ars Technica)."
       },
       "sources": [
         {
@@ -96,16 +96,16 @@
       "verified": true,
       "eventDate": "2026-12-01",
       "title": {
-        "cs": "Microsoft prodává Copilot i bez předplatného Microsoft 365",
-        "en": "Microsoft now sells Copilot without a Microsoft 365 subscription"
+        "cs": "Microsoft prodává firemní Copilot i bez předplatného Microsoft 365",
+        "en": "Microsoft sells business Copilot without a Microsoft 365 subscription"
       },
       "summary": {
-        "cs": "Microsoft od 1. prosince prodává Copilot i bez předplatného Microsoft 365. Microsoft 365 Copilot Business stojí podle ceníku od 18 USD za uživatele a měsíc při roční platbě, dříve od 21 USD; podle The Register akční cena platí na první rok a do 31. prosince. Obsahuje pluginy pro Google Workspace, ale ne aplikace Microsoft 365.",
-        "en": "From December 1, Microsoft sells Copilot without a Microsoft 365 subscription. Microsoft 365 Copilot Business is listed from $18 per user per month, paid yearly, previously from $21; per The Register, the promotional price covers the first year and runs through December 31. It includes plugins for Google Workspace but not Microsoft 365 apps."
+        "cs": "Microsoft od 1. prosince prodává Copilot i bez předplatného Microsoft 365. Microsoft 365 Copilot Business stojí v akci 18 USD za uživatele a měsíc při roční platbě, běžně 21 USD; akce podle The Register platí na první rok a do 31. prosince. Obsahuje pluginy pro Google Workspace; aplikace Microsoft 365 v ceně nejsou.",
+        "en": "From December 1, Microsoft sells Copilot without a Microsoft 365 subscription. Microsoft 365 Copilot Business costs $18 per user per month in a promotion, paid yearly, regularly $21; per The Register, the promotion covers the first year and runs through December 31. It includes plugins for Google Workspace; Microsoft 365 apps are not included."
       },
       "why": {
-        "cs": "Pro firmy v Google Workspace. Podle Microsoftu je Copilot o 84 % levnější než Claude a o 63 % než ChatGPT (pro běžného uživatele); studii GigaOm si Microsoft objednal a spoluautorsky napsal (The Register).",
-        "en": "For Google Workspace companies. Per Microsoft, Copilot is 84% cheaper than Claude and 63% cheaper than ChatGPT (for an everyday user); Microsoft commissioned and co-authored the GigaOm study (The Register)."
+        "cs": "Čísla Microsoftu (o 84 % levnější než Claude Enterprise a o 63 % než ChatGPT Enterprise, pro běžného uživatele) vycházejí ze studie GigaOm, kterou si objednal a spoluautorsky napsal (The Register).",
+        "en": "Microsoft’s figures (84% cheaper than Claude Enterprise, 63% than ChatGPT Enterprise, for an everyday user) come from a GigaOm study it commissioned and co-authored (The Register)."
       },
       "sources": [
         {
@@ -129,16 +129,16 @@
       "verified": true,
       "eventDate": "2026-12-04",
       "title": {
-        "cs": "Alibaba vydala Qwen 4, otevřený multimodální model",
-        "en": "Alibaba releases Qwen 4, an open multimodal model"
+        "cs": "Alibaba vydala otevřený model Qwen4-35B-A3B",
+        "en": "Alibaba releases open model Qwen4-35B-A3B"
       },
       "summary": {
-        "cs": "Tým Qwen společnosti Alibaba 4. prosince vydal Qwen4-35B-A3B, otevřený model s architekturou MoE: asi 35 miliard hlavních parametrů, z toho 3,8 miliardy aktivních na token. Přijímá text, obrázky i video, zvládá kontext 1 milion tokenů a má licenci Apache-2.0. Hugging Face ho podporuje od prvního dne, třeba v llama.cpp.",
-        "en": "On December 4, Alibaba’s Qwen team released Qwen4-35B-A3B, an open MoE model with about 35 billion main parameters, 3.8 billion active per token. It takes text, images, and video, handles a 1-million-token context, and is licensed Apache-2.0. Hugging Face supports it from day one, for example in llama.cpp."
+        "cs": "Tým Qwen společnosti Alibaba 4. prosince vydal Qwen4-35B-A3B, otevřený model s architekturou MoE: asi 35 miliard hlavních parametrů (celkem asi 56 miliard), z nich 3,8 miliardy aktivních na token. Přijímá text, obrázky i video, v jednom kontextovém okně zvládne milion tokenů a má licenci Apache-2.0. Je ke stažení na Hugging Face.",
+        "en": "On December 4, Alibaba’s Qwen team released Qwen4-35B-A3B, an open MoE model with about 35 billion main parameters (about 56 billion in total), 3.8 billion of them active per token. It takes text, images, and video, handles a million tokens in one context window, and is licensed Apache-2.0. It is available on Hugging Face."
       },
       "why": {
-        "cs": "Zkus ho lokálně: ke stažení jsou kvantizované verze GGUF (4, 6 a 8 bitů). Hloubku uvažování nastavíš parametrem reasoning_effort; výsledky v testech zveřejnil sám Qwen.",
-        "en": "Try it locally: quantized GGUF versions (4-, 6-, and 8-bit) are available. You set reasoning depth with the reasoning_effort parameter; the Qwen team itself published the benchmark results."
+        "cs": "Spíš pro vývojáře a nadšence: pro lokální běh jsou k dispozici kvantizované verze GGUF (4, 6 a 8 bitů). Hloubku uvažování nastavíš volbou reasoning_effort. Podle karty modelu otevřená řada Qwen 4 právě přichází.",
+        "en": "More for developers and enthusiasts: quantized GGUF versions (4-, 6-, 8-bit) are available for local use. Reasoning depth is set with reasoning_effort. Per the model card, the open Qwen 4 series is now arriving."
       },
       "sources": [
         {
@@ -162,17 +162,46 @@
         "en": "Google releases MedGemma 2, an open health model"
       },
       "summary": {
-        "cs": "Google 3. prosince vydal MedGemma 2, otevřený model postavený na Gemma 4 pro vývojáře zdravotnických nástrojů, určený k použití pod dohledem lékařů. Nabízí variantu 26B MoE se 4 miliardami aktivních parametrů a verzi E4B pro telefony a notebooky. Umí číst záznamy přes FHIR, počítat skóre podle směrnic a citovat zdroje.",
-        "en": "On December 3, Google released MedGemma 2, an open model built on Gemma 4 for health-tool developers, meant for clinician oversight. It comes as a 26B MoE with 4 billion active parameters and an E4B version for phones and laptops, and can read records via FHIR, compute guideline scores, and cite sources."
+        "cs": "Google 3. prosince vydal MedGemma 2, otevřený model pro vývojáře zdravotnických nástrojů, určený k použití pod dohledem lékařů. Nabízí variantu 26B MoE (4 miliardy aktivních) a verzi E4B pro telefony a notebooky. Nástroje z něj mohou číst záznamy ve formátu FHIR, psát kód pro výpočet skóre podle směrnic a citovat zdroje.",
+        "en": "On December 3, Google released MedGemma 2, an open model for health-tool developers, meant for use under clinician oversight. It comes as a 26B MoE (4 billion active) and an E4B version for phones and laptops. Tools built on it can read FHIR records, write code to compute guideline scores, and cite sources."
       },
       "why": {
-        "cs": "Je pro vývojáře, ne pro pacienty: Google zdůrazňuje, že nástroje mají projít validací a dohledem klinika. Model je ke stažení třeba na Hugging Face a v Ollamě.",
-        "en": "It is for developers, not patients: Google stresses that tools need validation and clinician oversight. The model is available on Hugging Face and Ollama, among others."
+        "cs": "Je pro vývojáře zdravotnických nástrojů; Google zdůrazňuje, že je mají validovat a používat pod dohledem lékaře. Model je ke stažení třeba na Hugging Face.",
+        "en": "It is for developers of health tools; Google stresses that they should validate them and use them under clinician oversight. The model is available on Hugging Face, among others."
       },
       "sources": [
         {
           "name": "Google",
           "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-tip-claude-design-move-to-claude",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-01",
+      "title": {
+        "cs": "Claude Design: projekty přesuň do Claude před 14. prosincem",
+        "en": "Claude Design: move projects into Claude before December 14"
+      },
+      "summary": {
+        "cs": "Anthropic 1. prosince přesunula Claude Design (návrhy, designové systémy a prezentace) přímo do Claude jako typ artefaktu na všech tarifech. Samostatný web claude.ai/design se 14. prosince zavře; co na něm zůstane, se později smaže. Projekty vlastník přesune tlačítkem Move to Claude nebo stáhne jako ZIP; chaty a komentáře se nepřenesou.",
+        "en": "On December 1, Anthropic moved Claude Design (designs, design systems, slide decks) into Claude as an artifact type on every plan. The standalone site claude.ai/design closes December 14; what remains is deleted later. A project’s owner uses Move to Claude or downloads a ZIP; chats and comments don’t carry over."
+      },
+      "why": {
+        "cs": "Přesun nejde vrátit zpět, originál zůstane jen ke čtení. Move to Claude se u placených tarifů zavádí postupně; na Team a Enterprise musí vlastník zapnout artefakty. Co nejde přesunout, stáhni jako ZIP před 14. prosincem.",
+        "en": "A move is permanent and leaves the original read-only. The move rolls out in stages on paid plans; Team and Enterprise owners must turn artifacts on. Download the rest as a ZIP before December 14."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/claude-design-has-moved-into-claude"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude"
         }
       ]
     },
@@ -183,21 +212,21 @@
       "verified": true,
       "eventDate": "2026-12-02",
       "title": {
-        "cs": "Google Meet překládá řeč rychleji díky Gemini 4",
-        "en": "Google Meet translates speech faster with Gemini 4"
+        "cs": "Google Meet překládá řeč s Gemini 4 Live Translate",
+        "en": "Google Meet translates speech with Gemini 4 Live Translate"
       },
       "summary": {
         "cs": "Google od 2. prosince postupně, do 15 dní, přepíná řečový překlad v Google Meet na Gemini 4 Live Translate. Podle Googlu se čekání na začátek přeloženého hlasu zkracuje z více než tří sekund na méně než dvě, model lépe pozná jazyk mluvčího a zachová jeho tón i tempo. Překlad si účastníci zapínají sami.",
         "en": "From December 2, rolling out over up to 15 days, Google is switching speech translation in Google Meet to Gemini 4 Live Translate. Per Google, the wait before translated speech starts drops from over three seconds to under two, and language detection improves while tone and pacing are kept. Participants turn it on themselves."
       },
       "why": {
-        "cs": "Překlad je na začátku hovoru vypnutý, zapneš si ho sám. Čeština mezi 63 jazyky je; schůzku musí pořádat uživatel s vhodným plánem Workspace či Google AI (limit 90 minut, u vyšších plánů až 8 hodin).",
-        "en": "Translation is off at call start; turn it on yourself. Czech is among 63 languages; the host needs an eligible Workspace or Google AI plan (90 minutes; up to 8 hours on higher plans)."
+        "cs": "V hovoru zvol Translate speech (dole, tlačítko titulků a překladu). Čeština je mezi 63 jazyky; schůzku musí pořádat uživatel s vhodným plánem, třeba Workspace Business či Enterprise (Standard, Plus) nebo Google AI Pro či Ultra.",
+        "en": "In a call, choose Translate speech (bottom, captions and translation button). Czech is among 63 languages; the host needs an eligible plan (e.g., Workspace Business or Enterprise Standard or Plus, Google AI Pro or Ultra)."
       },
       "sources": [
         {
           "name": "Google",
-          "url": "http://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html"
+          "url": "https://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html"
         },
         {
           "name": "Google",
@@ -216,12 +245,12 @@
         "en": "LM Studio Bionic adds Gmail, Calendar, and Drive connectors"
       },
       "summary": {
-        "cs": "LM Studio vydalo 3. prosince Bionic 1.2.4 s konektory ke Gmailu, Kalendáři a Disku Google. Agenti v Bionicu můžou psát a posílat e-maily, hledat volné termíny, zakládat schůzky a pracovat se soubory; propojit jde víc účtů Google. Podle LM Studia jde o oficiální auditované přihlášení Google OAuth a data netečou přes jeho servery.",
-        "en": "On December 3, LM Studio released Bionic 1.2.4 with Gmail, Google Calendar, and Google Drive connectors. Agents in Bionic can write and send emails, find free slots, book meetings, and work with files; several Google accounts can be linked. Per LM Studio, it uses an official, audited Google OAuth sign-in and data bypasses its servers."
+        "cs": "Bionic, agent od LM Studia (aplikace pro lokální AI modely), dostal 3. prosince ve verzi 1.2.4 konektory ke Gmailu, Kalendáři a Disku Google. Umí psát a posílat e-maily, hledat volné termíny, zakládat schůzky a pracovat se soubory; propojit jde víc účtů Google. Podle LM Studia jde o oficiální auditované přihlášení Google OAuth.",
+        "en": "Bionic, LM Studio’s agent (a local-AI app), got Gmail, Google Calendar, and Drive connectors in version 1.2.4 on December 3. It can write and send emails, find free slots, book meetings, and work with files; several Google accounts can be linked. Per LM Studio, it uses an official, audited Google OAuth sign-in."
       },
       "why": {
-        "cs": "V Bionicu otevři Settings > Connectors a přihlas se k účtům Google. Podle 9to5Mac aplikace žádá o potvrzení v dialogu, jednou za relaci; mohou běžet lokální i cloudové modely.",
-        "en": "In Bionic open Settings > Connectors and sign in to your Google accounts. Per 9to5Mac, the app asks for confirmation in a dialog once per session; both local and cloud models can run."
+        "cs": "V Bionicu otevři Settings > Connectors a přihlas se k účtům Google. Pozor: agent smí e-maily odesílat, potvrzení se podle LM Studia (přes 9to5Mac) žádá po relacích; cloudové modely zpracují obsah v cloudu LM Studia.",
+        "en": "In Bionic, open Settings > Connectors and sign in to Google accounts. Note: the agent may send emails; confirmation is per session, per LM Studio (via 9to5Mac). Cloud models process content in LM Studio’s cloud."
       },
       "sources": [
         {
@@ -231,31 +260,6 @@
         {
           "name": "9to5Mac",
           "url": "https://9to5mac.com/2026/12/03/lm-studio-brings-gmail-google-calendar-and-drive-integration-to-its-agentic-ai-app/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-04-tip-github-copilot-code-review-dependency-scans",
-      "kind": "tip",
-      "category": "tools",
-      "verified": true,
-      "eventDate": "2026-12-03",
-      "title": {
-        "cs": "Pro vývojáře: GitHub Copilot code review hlídá zranitelné balíčky",
-        "en": "For developers: GitHub Copilot code review flags risky packages"
-      },
-      "summary": {
-        "cs": "GitHub 3. prosince přidal do Copilot code review dvě kontroly ve veřejném náhledu: zranitelné závislosti podle GitHub Advisory Database, s uvedením závažnosti a první opravené verze, a licence balíčků mimo vestavěný seznam běžně povolených open source licencí. Kontrola běží u pull requestu, který balíček přidá nebo aktualizuje; zranitelnosti s nízkou závažností nehlásí.",
-        "en": "On December 3, GitHub added two public-preview checks to Copilot code review: vulnerable dependencies per the GitHub Advisory Database, with severity and first patched version, and package licenses outside a built-in set of commonly allowed open source licenses. They run on a pull request that adds or updates a package; low-severity advisories aren’t reported."
-      },
-      "why": {
-        "cs": "V Settings organizace či repozitáře otevři Copilot > Code review a zapni Dependency vulnerabilities či License compliance; ve výchozím stavu jsou vypnuté. Chce to tarif Pro, Pro+, Max, Business nebo Enterprise a čerpá AI kredity.",
-        "en": "In organization or repository Settings, open Copilot > Code review and turn on Dependency vulnerabilities or License compliance; both are off by default. It needs Pro, Pro+, Max, Business, or Enterprise and uses AI credits."
-      },
-      "sources": [
-        {
-          "name": "GitHub",
-          "url": "https://github.blog/changelog/2026-12-03-copilot-code-review-dependency-scans/"
         }
       ]
     },
@@ -274,8 +278,8 @@
         "en": "On December 3, OpenAI added editing a plugin directly in ChatGPT without starting a conversation, if you have edit permission. In the visual editor you can open a skill and change one instruction, fix a detail in a reference file, rename the plugin, change its description, and add or remove skills."
       },
       "why": {
-        "cs": "Otevři Plugins, vyber plugin, který smíš upravovat, a v nabídce ••• zvol Edit; změny dál popíšeš i v chatu. Dostupnost pluginů závisí na tarifu, pracovním prostoru, roli a regionu.",
-        "en": "Open Plugins, pick a plugin you may edit, and choose Edit from the ••• menu; you can still describe changes in chat. Plugin availability depends on plan, workspace, role, and region."
+        "cs": "V Plugins otevři svůj plugin (nebo jako vlastník či správce pracovního prostoru), zvol ••• > Edit a ulož přes Save and publish. Samotný přístup ke sdílenému pluginu na úpravy nestačí.",
+        "en": "In Plugins, open your plugin (or as workspace owner or admin), choose ••• > Edit, and save with Save and publish. Access to a shared plugin alone doesn’t allow editing."
       },
       "sources": [
         {
@@ -289,31 +293,27 @@
       ]
     },
     {
-      "id": "2026-12-04-tip-claude-design-move-to-claude",
+      "id": "2026-12-04-tip-github-copilot-code-review-dependency-scans",
       "kind": "tip",
       "category": "tools",
       "verified": true,
-      "eventDate": "2026-12-01",
+      "eventDate": "2026-12-03",
       "title": {
-        "cs": "Claude Design: projekty přesuň do Claude do 14. prosince",
-        "en": "Claude Design: move projects into Claude by December 14"
+        "cs": "Pro vývojáře: GitHub Copilot kontroluje závislosti a licence",
+        "en": "For developers: GitHub Copilot checks dependencies and licenses"
       },
       "summary": {
-        "cs": "Anthropic 1. prosince přesunula Claude Design přímo do Claude, kde je jako typ artefaktu na všech tarifech. Samostatný web claude.ai/design se 14. prosince zavře. Projekty, které chceš zachovat, vlastník přesune tlačítkem Move to Claude nebo stáhne jako ZIP; chaty a komentáře se nepřenesou.",
-        "en": "On December 1, Anthropic moved Claude Design into Claude itself, where it is an artifact type on every plan. The standalone site claude.ai/design closes on December 14. To keep a project, its owner uses Move to Claude or downloads it as a ZIP; chats and comments don’t carry over."
+        "cs": "GitHub 3. prosince přidal do Copilot code review ve veřejném náhledu dvě kontroly pull requestů, které přidají nebo aktualizují balíček: zranitelné závislosti (cizí balíčky, které projekt používá) podle GitHub Advisory Database a licence mimo vestavěný seznam běžně povolených open source licencí. Nízce závažné zranitelnosti nehlásí.",
+        "en": "On December 3, GitHub added two checks, in public preview, to Copilot code review for pull requests that add or update a package: vulnerable dependencies (third-party packages a project uses) per the GitHub Advisory Database, and licenses outside a built-in set of commonly allowed open source licenses. Low-severity advisories aren’t reported."
       },
       "why": {
-        "cs": "Přesun nejde vrátit zpět a původní projekt zůstane jen ke čtení. Move to Claude se u placených tarifů zavádí postupně; co se přesunout nedá, vlastník stáhne jako ZIP před 14. prosincem.",
-        "en": "A move can’t be undone, and the original becomes read-only. Move to Claude is rolling out to paid plans in stages; what can’t be moved, its owner downloads as a ZIP before December 14."
+        "cs": "Zapni v Settings Copilot > Code review (ve výchozím stavu je vypnuto). Balíčky bez údaje o licenci se neoznačí. Chce to Pro, Pro+, Max, Business či Enterprise; čerpá AI kredity.",
+        "en": "Turn it on in Settings > Copilot > Code review (it’s off by default). Packages without license information aren’t flagged. It needs Pro, Pro+, Max, Business, or Enterprise and uses AI credits."
       },
       "sources": [
         {
-          "name": "Anthropic",
-          "url": "https://claude.com/changelog/claude-design-has-moved-into-claude"
-        },
-        {
-          "name": "Anthropic",
-          "url": "https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude"
+          "name": "GitHub",
+          "url": "https://github.blog/changelog/2026-12-03-copilot-code-review-dependency-scans/"
         }
       ]
     }
@@ -326,8 +326,8 @@
         "en": "Grok Build: from December 7, tag @Build instead of @Cursor"
       },
       "note": {
-        "cs": "Kdo označuje @Cursor v Slacku, GitHubu, Linearu, Jiře či jiných aplikacích, má od 7. prosince přejít na @Build; automatizace volající agenta přes příkazový řádek a API podle oznámení fungují dál.",
-        "en": "If you tag @Cursor in Slack, GitHub, Linear, Jira, or other apps, switch to @Build from December 7; per the announcement, command-line and API automations calling the agent keep working."
+        "cs": "Kdo označuje @Cursor (dnes Grok Build) ve Slacku či GitHubu, má od 7. prosince přejít na @Build; automatizace přes příkazový řádek a API podle oznámení fungují dál.",
+        "en": "If you tag @Cursor (now Grok Build) in Slack or GitHub, switch to @Build from December 7; per the announcement, command-line and API automations keep working."
       },
       "sources": [
         {
@@ -344,13 +344,13 @@
         "en": "Claude Sonnet 4.6 leaves the model selector December 8"
       },
       "note": {
-        "cs": "Týká se tarifů Free, Pro, Max a Ultra. Anthropic radí přepnout chaty na Claude Sonnet 5.5 už předem.",
-        "en": "Applies to Free, Pro, Max, and Ultra plans. Anthropic advises switching chats to Claude Sonnet 5.5 beforehand."
+        "cs": "Chat a Cowork v tarifech Free, Pro, Max a Ultra; ne Team, Enterprise, Claude Code ani API. Nic se nemaže; některé chaty a úlohy přepni ručně na Sonnet 5.5.",
+        "en": "Chat and Cowork on Free, Pro, Max, and Ultra; not Team, Enterprise, Claude Code, or the API. Nothing is deleted; switch some chats and tasks to Sonnet 5.5 manually."
       },
       "sources": [
         {
           "name": "Anthropic",
-          "url": "https://support.claude.com/en/articles/12138966-release-notes"
+          "url": "https://claude.com/changelog/claude-sonnet-4-6-leaves-the-model-selector"
         }
       ],
       "tentative": false
@@ -384,8 +384,8 @@
         "en": "Google: Gemini glasses on sale December 10, US and Korea"
       },
       "note": {
-        "cs": "Podle Googlu jsou inteligentní brýle s Gemini k předobjednání už teď a 10. prosince budou v obchodech; poběží na nových modelech Gemini 4 Live a Live Translate. Cenu blog neuvádí.",
-        "en": "Per Google, smart glasses with Gemini can be pre-ordered now and reach stores December 10, running the new Gemini 4 Live and Live Translate. The blog gives no price."
+        "cs": "Podle Googlu jsou brýle s Gemini k předobjednání a 10. prosince budou v obchodech, nejprve v USA a Koreji; poběží na Gemini 4 Live a Live Translate. Cenu blog neuvádí.",
+        "en": "Per Google, Gemini glasses can be pre-ordered and reach stores December 10, initially in the US and Korea, running Gemini 4 Live and Live Translate. The blog gives no price."
       },
       "sources": [
         {
@@ -424,8 +424,8 @@
         "en": "ChatGPT: custom GPTs retire December 11; creators can migrate them to plugins"
       },
       "note": {
-        "cs": "Všechny tarify: vlastní GPT přestanou fungovat, rozhovory zůstanou. Autoři je mohou převést na plugin (akce se nepřenesou) nebo použít projekt; odklad do 28. 2. 2027 mají vybrané prostory.",
-        "en": "All plans: custom GPTs stop working, chats stay. Creators can migrate them to plugins (actions don’t carry over) or use a project; selected workspaces have until February 28, 2027."
+        "cs": "Všechny tarify: vlastní GPT (chatboti s vlastním nastavením) přestanou fungovat, rozhovory zůstanou. Migrace na plugin se zpřístupňuje po účtech, akce se nepřenesou; odklad do 28. 2. 2027 mají vybrané prostory.",
+        "en": "All plans: custom GPTs (chatbots with custom setup) stop working, chats stay. Migration to plugins opens per account, actions don’t carry over; selected workspaces have until February 28, 2027."
       },
       "sources": [
         {

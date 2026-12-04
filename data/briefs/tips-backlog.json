@@ -7896,21 +7896,21 @@
       "verified": true,
       "eventDate": "2026-12-02",
       "title": {
-        "cs": "Google Meet překládá řeč rychleji díky Gemini 4",
-        "en": "Google Meet translates speech faster with Gemini 4"
+        "cs": "Google Meet překládá řeč s Gemini 4 Live Translate",
+        "en": "Google Meet translates speech with Gemini 4 Live Translate"
       },
       "summary": {
         "cs": "Google od 2. prosince postupně, do 15 dní, přepíná řečový překlad v Google Meet na Gemini 4 Live Translate. Podle Googlu se čekání na začátek přeloženého hlasu zkracuje z více než tří sekund na méně než dvě, model lépe pozná jazyk mluvčího a zachová jeho tón i tempo. Překlad si účastníci zapínají sami.",
         "en": "From December 2, rolling out over up to 15 days, Google is switching speech translation in Google Meet to Gemini 4 Live Translate. Per Google, the wait before translated speech starts drops from over three seconds to under two, and language detection improves while tone and pacing are kept. Participants turn it on themselves."
       },
       "why": {
-        "cs": "Překlad je na začátku hovoru vypnutý, zapneš si ho sám. Čeština mezi 63 jazyky je; schůzku musí pořádat uživatel s vhodným plánem Workspace či Google AI (limit 90 minut, u vyšších plánů až 8 hodin).",
-        "en": "Translation is off at call start; turn it on yourself. Czech is among 63 languages; the host needs an eligible Workspace or Google AI plan (90 minutes; up to 8 hours on higher plans)."
+        "cs": "V hovoru zvol Translate speech (dole, tlačítko titulků a překladu). Čeština je mezi 63 jazyky; schůzku musí pořádat uživatel s vhodným plánem, třeba Workspace Business či Enterprise (Standard, Plus) nebo Google AI Pro či Ultra.",
+        "en": "In a call, choose Translate speech (bottom, captions and translation button). Czech is among 63 languages; the host needs an eligible plan (e.g., Workspace Business or Enterprise Standard or Plus, Google AI Pro or Ultra)."
       },
       "sources": [
         {
           "name": "Google",
-          "url": "http://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html"
+          "url": "https://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html"
         },
         {
           "name": "Google",
@@ -7931,12 +7931,12 @@
         "en": "LM Studio Bionic adds Gmail, Calendar, and Drive connectors"
       },
       "summary": {
-        "cs": "LM Studio vydalo 3. prosince Bionic 1.2.4 s konektory ke Gmailu, Kalendáři a Disku Google. Agenti v Bionicu můžou psát a posílat e-maily, hledat volné termíny, zakládat schůzky a pracovat se soubory; propojit jde víc účtů Google. Podle LM Studia jde o oficiální auditované přihlášení Google OAuth a data netečou přes jeho servery.",
-        "en": "On December 3, LM Studio released Bionic 1.2.4 with Gmail, Google Calendar, and Google Drive connectors. Agents in Bionic can write and send emails, find free slots, book meetings, and work with files; several Google accounts can be linked. Per LM Studio, it uses an official, audited Google OAuth sign-in and data bypasses its servers."
+        "cs": "Bionic, agent od LM Studia (aplikace pro lokální AI modely), dostal 3. prosince ve verzi 1.2.4 konektory ke Gmailu, Kalendáři a Disku Google. Umí psát a posílat e-maily, hledat volné termíny, zakládat schůzky a pracovat se soubory; propojit jde víc účtů Google. Podle LM Studia jde o oficiální auditované přihlášení Google OAuth.",
+        "en": "Bionic, LM Studio’s agent (a local-AI app), got Gmail, Google Calendar, and Drive connectors in version 1.2.4 on December 3. It can write and send emails, find free slots, book meetings, and work with files; several Google accounts can be linked. Per LM Studio, it uses an official, audited Google OAuth sign-in."
       },
       "why": {
-        "cs": "V Bionicu otevři Settings > Connectors a přihlas se k účtům Google. Podle 9to5Mac aplikace žádá o potvrzení v dialogu, jednou za relaci; mohou běžet lokální i cloudové modely.",
-        "en": "In Bionic open Settings > Connectors and sign in to your Google accounts. Per 9to5Mac, the app asks for confirmation in a dialog once per session; both local and cloud models can run."
+        "cs": "V Bionicu otevři Settings > Connectors a přihlas se k účtům Google. Pozor: agent smí e-maily odesílat, potvrzení se podle LM Studia (přes 9to5Mac) žádá po relacích; cloudové modely zpracují obsah v cloudu LM Studia.",
+        "en": "In Bionic, open Settings > Connectors and sign in to Google accounts. Note: the agent may send emails; confirmation is per session, per LM Studio (via 9to5Mac). Cloud models process content in LM Studio’s cloud."
       },
       "sources": [
         {
@@ -7958,16 +7958,16 @@
       "verified": true,
       "eventDate": "2026-12-03",
       "title": {
-        "cs": "Pro vývojáře: GitHub Copilot code review hlídá zranitelné balíčky",
-        "en": "For developers: GitHub Copilot code review flags risky packages"
+        "cs": "Pro vývojáře: GitHub Copilot kontroluje závislosti a licence",
+        "en": "For developers: GitHub Copilot checks dependencies and licenses"
       },
       "summary": {
-        "cs": "GitHub 3. prosince přidal do Copilot code review dvě kontroly ve veřejném náhledu: zranitelné závislosti podle GitHub Advisory Database, s uvedením závažnosti a první opravené verze, a licence balíčků mimo vestavěný seznam běžně povolených open source licencí. Kontrola běží u pull requestu, který balíček přidá nebo aktualizuje; zranitelnosti s nízkou závažností nehlásí.",
-        "en": "On December 3, GitHub added two public-preview checks to Copilot code review: vulnerable dependencies per the GitHub Advisory Database, with severity and first patched version, and package licenses outside a built-in set of commonly allowed open source licenses. They run on a pull request that adds or updates a package; low-severity advisories aren’t reported."
+        "cs": "GitHub 3. prosince přidal do Copilot code review ve veřejném náhledu dvě kontroly pull requestů, které přidají nebo aktualizují balíček: zranitelné závislosti (cizí balíčky, které projekt používá) podle GitHub Advisory Database a licence mimo vestavěný seznam běžně povolených open source licencí. Nízce závažné zranitelnosti nehlásí.",
+        "en": "On December 3, GitHub added two checks, in public preview, to Copilot code review for pull requests that add or update a package: vulnerable dependencies (third-party packages a project uses) per the GitHub Advisory Database, and licenses outside a built-in set of commonly allowed open source licenses. Low-severity advisories aren’t reported."
       },
       "why": {
-        "cs": "V Settings organizace či repozitáře otevři Copilot > Code review a zapni Dependency vulnerabilities či License compliance; ve výchozím stavu jsou vypnuté. Chce to tarif Pro, Pro+, Max, Business nebo Enterprise a čerpá AI kredity.",
-        "en": "In organization or repository Settings, open Copilot > Code review and turn on Dependency vulnerabilities or License compliance; both are off by default. It needs Pro, Pro+, Max, Business, or Enterprise and uses AI credits."
+        "cs": "Zapni v Settings Copilot > Code review (ve výchozím stavu je vypnuto). Balíčky bez údaje o licenci se neoznačí. Chce to Pro, Pro+, Max, Business či Enterprise; čerpá AI kredity.",
+        "en": "Turn it on in Settings > Copilot > Code review (it’s off by default). Packages without license information aren’t flagged. It needs Pro, Pro+, Max, Business, or Enterprise and uses AI credits."
       },
       "sources": [
         {
@@ -7993,8 +7993,8 @@
         "en": "On December 3, OpenAI added editing a plugin directly in ChatGPT without starting a conversation, if you have edit permission. In the visual editor you can open a skill and change one instruction, fix a detail in a reference file, rename the plugin, change its description, and add or remove skills."
       },
       "why": {
-        "cs": "Otevři Plugins, vyber plugin, který smíš upravovat, a v nabídce ••• zvol Edit; změny dál popíšeš i v chatu. Dostupnost pluginů závisí na tarifu, pracovním prostoru, roli a regionu.",
-        "en": "Open Plugins, pick a plugin you may edit, and choose Edit from the ••• menu; you can still describe changes in chat. Plugin availability depends on plan, workspace, role, and region."
+        "cs": "V Plugins otevři svůj plugin (nebo jako vlastník či správce pracovního prostoru), zvol ••• > Edit a ulož přes Save and publish. Samotný přístup ke sdílenému pluginu na úpravy nestačí.",
+        "en": "In Plugins, open your plugin (or as workspace owner or admin), choose ••• > Edit, and save with Save and publish. Access to a shared plugin alone doesn’t allow editing."
       },
       "sources": [
         {
@@ -8016,16 +8016,16 @@
       "verified": true,
       "eventDate": "2026-12-01",
       "title": {
-        "cs": "Claude Design: projekty přesuň do Claude do 14. prosince",
-        "en": "Claude Design: move projects into Claude by December 14"
+        "cs": "Claude Design: projekty přesuň do Claude před 14. prosincem",
+        "en": "Claude Design: move projects into Claude before December 14"
       },
       "summary": {
-        "cs": "Anthropic 1. prosince přesunula Claude Design přímo do Claude, kde je jako typ artefaktu na všech tarifech. Samostatný web claude.ai/design se 14. prosince zavře. Projekty, které chceš zachovat, vlastník přesune tlačítkem Move to Claude nebo stáhne jako ZIP; chaty a komentáře se nepřenesou.",
-        "en": "On December 1, Anthropic moved Claude Design into Claude itself, where it is an artifact type on every plan. The standalone site claude.ai/design closes on December 14. To keep a project, its owner uses Move to Claude or downloads it as a ZIP; chats and comments don’t carry over."
+        "cs": "Anthropic 1. prosince přesunula Claude Design (návrhy, designové systémy a prezentace) přímo do Claude jako typ artefaktu na všech tarifech. Samostatný web claude.ai/design se 14. prosince zavře; co na něm zůstane, se později smaže. Projekty vlastník přesune tlačítkem Move to Claude nebo stáhne jako ZIP; chaty a komentáře se nepřenesou.",
+        "en": "On December 1, Anthropic moved Claude Design (designs, design systems, slide decks) into Claude as an artifact type on every plan. The standalone site claude.ai/design closes December 14; what remains is deleted later. A project’s owner uses Move to Claude or downloads a ZIP; chats and comments don’t carry over."
       },
       "why": {
-        "cs": "Přesun nejde vrátit zpět a původní projekt zůstane jen ke čtení. Move to Claude se u placených tarifů zavádí postupně; co se přesunout nedá, vlastník stáhne jako ZIP před 14. prosincem.",
-        "en": "A move can’t be undone, and the original becomes read-only. Move to Claude is rolling out to paid plans in stages; what can’t be moved, its owner downloads as a ZIP before December 14."
+        "cs": "Přesun nejde vrátit zpět, originál zůstane jen ke čtení. Move to Claude se u placených tarifů zavádí postupně; na Team a Enterprise musí vlastník zapnout artefakty. Co nejde přesunout, stáhni jako ZIP před 14. prosincem.",
+        "en": "A move is permanent and leaves the original read-only. The move rolls out in stages on paid plans; Team and Enterprise owners must turn artifacts on. Download the rest as a ZIP before December 14."
       },
       "sources": [
         {
