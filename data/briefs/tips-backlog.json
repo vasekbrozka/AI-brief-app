@@ -28,28 +28,6 @@
       }
     },
     {
-      "slug": "tip-copilot-teams-recap-translation",
-      "category": "tools",
-      "theme": "copilot",
-      "verified": false,
-      "title": {
-        "cs": "Souhrn schůzky v Teams uvidíš rovnou ve svém jazyce",
-        "en": "Teams meeting recaps now show in your own language"
-      },
-      "summary": {
-        "cs": "Teams od srpna umí každému účastníkovi ukázat souhrn schůzky rovnou v jazyce, který si zvolil pro titulky nebo tlumočníka během hovoru — a jazyk jde po vygenerování i změnit. Když někdo poslouchal německou schůzku s francouzskými titulky, dostane souhrn nejdřív francouzsky. Funkce patří k Teams Premium a Microsoft 365 Copilot licenci.",
-        "en": "Since August, Teams shows each participant's meeting recap in the language they picked for captions or the interpreter during the call — and you can switch it afterward too. Someone who followed a German meeting with French captions gets their recap in French first. Requires Teams Premium and a Microsoft 365 Copilot license."
-      },
-      "sources": [
-        {
-          "name": "Microsoft Support",
-          "url": "https://support.microsoft.com/en-us/teams/meetings/multilingual-speech-recognition-in-microsoft-teams"
-        }
-      ],
-      "added": "2026-09-04",
-      "used": "2026-09-04"
-    },
-    {
       "slug": "tip-chatgpt-google-workspace-sidebyside",
       "category": "tools",
       "theme": "chatgpt",
@@ -7858,33 +7836,6 @@
       "used": "2026-12-03"
     },
     {
-      "slug": "tip-lmstudio-bionic-1-2-4-connectors",
-      "category": "tools",
-      "theme": "local",
-      "verified": true,
-      "eventDate": "2026-12-03",
-      "title": {
-        "cs": "Bionic od LM Studia: konektory Gmail, Disku a Kalendáře",
-        "en": "LM Studio’s Bionic adds Gmail, Drive, and Calendar connectors"
-      },
-      "summary": {
-        "cs": "Bionic, agent od LM Studia (aplikace pro lokální AI modely), ve verzi 1.2.4 z 3. prosince přidal konektory ke Gmailu, Google Disku a Google Kalendáři. Přes LM Link jde teď na dálku spravovat modely i místní API server a do vzdálených projektů importovat soubory a složky.",
-        "en": "Bionic, LM Studio’s agent (an app for local AI models), added connectors for Gmail, Google Drive, and Google Calendar in version 1.2.4 of December 3. Over LM Link you can now manage models and the local API server remotely and import files and folders into remote projects."
-      },
-      "why": {
-        "cs": "Zdroj je jen seznam změn, návod ani tarify neuvádí. Aktualizuj Bionic (agenta, ne samotné LM Studio) na 1.2.4 a konektory v aplikaci vyhledej; kde se zapínají, zdroj neříká.",
-        "en": "The source is just a change list: no how-to, no plans. Update Bionic (the agent, not the LM Studio app) to 1.2.4 and look for the connectors; where they switch on is unstated."
-      },
-      "sources": [
-        {
-          "name": "LM Studio",
-          "url": "https://lmstudio.ai/changelog/bionic-v1.2.4"
-        }
-      ],
-      "added": "2026-12-03",
-      "used": null
-    },
-    {
       "slug": "tip-raycast-dictation-free-words",
       "category": "tools",
       "theme": "other",
@@ -7936,6 +7887,211 @@
         }
       ],
       "added": "2026-12-03",
+      "used": null
+    },
+    {
+      "slug": "tip-google-meet-speech-translation-gemini-4-live-translate",
+      "category": "tools",
+      "theme": "gemini",
+      "verified": true,
+      "eventDate": "2026-12-02",
+      "title": {
+        "cs": "Google Meet překládá řeč rychleji díky Gemini 4",
+        "en": "Google Meet translates speech faster with Gemini 4"
+      },
+      "summary": {
+        "cs": "Google od 2. prosince postupně, do 15 dní, přepíná řečový překlad v Google Meet na Gemini 4 Live Translate. Podle Googlu se čekání na začátek přeloženého hlasu zkracuje z více než tří sekund na méně než dvě, model lépe pozná jazyk mluvčího a zachová jeho tón i tempo. Překlad si účastníci zapínají sami.",
+        "en": "From December 2, rolling out over up to 15 days, Google is switching speech translation in Google Meet to Gemini 4 Live Translate. Per Google, the wait before translated speech starts drops from over three seconds to under two, and language detection improves while tone and pacing are kept. Participants turn it on themselves."
+      },
+      "why": {
+        "cs": "Překlad je na začátku hovoru vypnutý, zapneš si ho sám. Čeština mezi 63 jazyky je; schůzku musí pořádat uživatel s vhodným plánem Workspace či Google AI (limit 90 minut, u vyšších plánů až 8 hodin).",
+        "en": "Translation is off at call start; turn it on yourself. Czech is among 63 languages; the host needs an eligible Workspace or Google AI plan (90 minutes; up to 8 hours on higher plans)."
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "http://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html"
+        },
+        {
+          "name": "Google",
+          "url": "https://support.google.com/meet/answer/16221730"
+        }
+      ],
+      "added": "2026-12-04",
+      "used": "2026-12-04"
+    },
+    {
+      "slug": "tip-lmstudio-bionic-1-2-4-connectors",
+      "category": "tools",
+      "theme": "local",
+      "verified": true,
+      "eventDate": "2026-12-03",
+      "title": {
+        "cs": "LM Studio Bionic umí Gmail, Kalendář a Disk Google",
+        "en": "LM Studio Bionic adds Gmail, Calendar, and Drive connectors"
+      },
+      "summary": {
+        "cs": "LM Studio vydalo 3. prosince Bionic 1.2.4 s konektory ke Gmailu, Kalendáři a Disku Google. Agenti v Bionicu můžou psát a posílat e-maily, hledat volné termíny, zakládat schůzky a pracovat se soubory; propojit jde víc účtů Google. Podle LM Studia jde o oficiální auditované přihlášení Google OAuth a data netečou přes jeho servery.",
+        "en": "On December 3, LM Studio released Bionic 1.2.4 with Gmail, Google Calendar, and Google Drive connectors. Agents in Bionic can write and send emails, find free slots, book meetings, and work with files; several Google accounts can be linked. Per LM Studio, it uses an official, audited Google OAuth sign-in and data bypasses its servers."
+      },
+      "why": {
+        "cs": "V Bionicu otevři Settings > Connectors a přihlas se k účtům Google. Podle 9to5Mac aplikace žádá o potvrzení v dialogu, jednou za relaci; mohou běžet lokální i cloudové modely.",
+        "en": "In Bionic open Settings > Connectors and sign in to your Google accounts. Per 9to5Mac, the app asks for confirmation in a dialog once per session; both local and cloud models can run."
+      },
+      "sources": [
+        {
+          "name": "LM Studio",
+          "url": "https://lmstudio.ai/changelog/bionic-v1.2.4"
+        },
+        {
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/03/lm-studio-brings-gmail-google-calendar-and-drive-integration-to-its-agentic-ai-app/"
+        }
+      ],
+      "added": "2026-12-03",
+      "used": "2026-12-04"
+    },
+    {
+      "slug": "tip-github-copilot-code-review-dependency-scans",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-12-03",
+      "title": {
+        "cs": "Pro vývojáře: GitHub Copilot code review hlídá zranitelné balíčky",
+        "en": "For developers: GitHub Copilot code review flags risky packages"
+      },
+      "summary": {
+        "cs": "GitHub 3. prosince přidal do Copilot code review dvě kontroly ve veřejném náhledu: zranitelné závislosti podle GitHub Advisory Database, s uvedením závažnosti a první opravené verze, a licence balíčků mimo vestavěný seznam běžně povolených open source licencí. Kontrola běží u pull requestu, který balíček přidá nebo aktualizuje; zranitelnosti s nízkou závažností nehlásí.",
+        "en": "On December 3, GitHub added two public-preview checks to Copilot code review: vulnerable dependencies per the GitHub Advisory Database, with severity and first patched version, and package licenses outside a built-in set of commonly allowed open source licenses. They run on a pull request that adds or updates a package; low-severity advisories aren’t reported."
+      },
+      "why": {
+        "cs": "V Settings organizace či repozitáře otevři Copilot > Code review a zapni Dependency vulnerabilities či License compliance; ve výchozím stavu jsou vypnuté. Chce to tarif Pro, Pro+, Max, Business nebo Enterprise a čerpá AI kredity.",
+        "en": "In organization or repository Settings, open Copilot > Code review and turn on Dependency vulnerabilities or License compliance; both are off by default. It needs Pro, Pro+, Max, Business, or Enterprise and uses AI credits."
+      },
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.blog/changelog/2026-12-03-copilot-code-review-dependency-scans/"
+        }
+      ],
+      "added": "2026-12-04",
+      "used": "2026-12-04"
+    },
+    {
+      "slug": "tip-chatgpt-edit-plugin-visual-editor",
+      "category": "tools",
+      "theme": "chatgpt",
+      "verified": true,
+      "eventDate": "2026-12-03",
+      "title": {
+        "cs": "ChatGPT: plugin upravíš přímo ve vizuálním editoru",
+        "en": "ChatGPT: edit a plugin directly in a visual editor"
+      },
+      "summary": {
+        "cs": "OpenAI 3. prosince přidala do ChatGPT úpravu pluginu bez zahájení konverzace, pokud máš oprávnění k úpravám. Ve vizuálním editoru jde otevřít skill a změnit jednu instrukci, opravit detail v referenčním souboru, plugin přejmenovat, změnit jeho popis a přidat či odebrat skills.",
+        "en": "On December 3, OpenAI added editing a plugin directly in ChatGPT without starting a conversation, if you have edit permission. In the visual editor you can open a skill and change one instruction, fix a detail in a reference file, rename the plugin, change its description, and add or remove skills."
+      },
+      "why": {
+        "cs": "Otevři Plugins, vyber plugin, který smíš upravovat, a v nabídce ••• zvol Edit; změny dál popíšeš i v chatu. Dostupnost pluginů závisí na tarifu, pracovním prostoru, roli a regionu.",
+        "en": "Open Plugins, pick a plugin you may edit, and choose Edit from the ••• menu; you can still describe changes in chat. Plugin availability depends on plan, workspace, role, and region."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt"
+        }
+      ],
+      "added": "2026-12-04",
+      "used": "2026-12-04"
+    },
+    {
+      "slug": "tip-claude-design-move-to-claude",
+      "category": "tools",
+      "theme": "claude",
+      "verified": true,
+      "eventDate": "2026-12-01",
+      "title": {
+        "cs": "Claude Design: projekty přesuň do Claude do 14. prosince",
+        "en": "Claude Design: move projects into Claude by December 14"
+      },
+      "summary": {
+        "cs": "Anthropic 1. prosince přesunula Claude Design přímo do Claude, kde je jako typ artefaktu na všech tarifech. Samostatný web claude.ai/design se 14. prosince zavře. Projekty, které chceš zachovat, vlastník přesune tlačítkem Move to Claude nebo stáhne jako ZIP; chaty a komentáře se nepřenesou.",
+        "en": "On December 1, Anthropic moved Claude Design into Claude itself, where it is an artifact type on every plan. The standalone site claude.ai/design closes on December 14. To keep a project, its owner uses Move to Claude or downloads it as a ZIP; chats and comments don’t carry over."
+      },
+      "why": {
+        "cs": "Přesun nejde vrátit zpět a původní projekt zůstane jen ke čtení. Move to Claude se u placených tarifů zavádí postupně; co se přesunout nedá, vlastník stáhne jako ZIP před 14. prosincem.",
+        "en": "A move can’t be undone, and the original becomes read-only. Move to Claude is rolling out to paid plans in stages; what can’t be moved, its owner downloads as a ZIP before December 14."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/claude-design-has-moved-into-claude"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude"
+        }
+      ],
+      "added": "2026-12-04",
+      "used": "2026-12-04"
+    },
+    {
+      "slug": "tip-gemini-api-mid-conversation-instructions",
+      "category": "tools",
+      "theme": "gemini",
+      "verified": true,
+      "eventDate": "2026-12-03",
+      "title": {
+        "cs": "Pro vývojáře: Gemini API změní pravidla agenta uprostřed hovoru",
+        "en": "For developers: Gemini API changes agent rules mid-conversation"
+      },
+      "summary": {
+        "cs": "Google 3. prosince zpřístupnil ve veřejném náhledu v Gemini API změnu systémových instrukcí a nástrojů uprostřed konverzace přes Interactions API. Krok system_input má stejnou váhu jako hlavní systémová instrukce a přednost před zprávami uživatele, zatímco dřívější tahy zůstávají v cache.",
+        "en": "On December 3, Google made changing system instructions and tools mid-conversation available in preview in the Gemini API through the Interactions API. A system_input step carries the same authority as the top-level system instruction and takes precedence over user messages, while earlier turns stay cached."
+      },
+      "why": {
+        "cs": "Předej ID předchozího tahu v previous_interaction_id a krok system_input vlož před user_input. Hlavní system_instruction neměň; nástroje upravuj přes added_tools a removed_tools, ať cache zůstane platná.",
+        "en": "Pass the previous turn’s ID in previous_interaction_id and place a system_input step before user_input. Keep the top-level system_instruction unchanged; update tools via added_tools and removed_tools so the cache stays valid."
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+        }
+      ],
+      "added": "2026-12-04",
+      "used": null
+    },
+    {
+      "slug": "tip-github-copilot-17-more-connectors",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-12-03",
+      "title": {
+        "cs": "GitHub Copilot: dalších 17 konektorů, třeba Trello",
+        "en": "GitHub Copilot adds 17 connectors, such as Trello"
+      },
+      "summary": {
+        "cs": "GitHub 3. prosince přidal do Copilotu ve veřejném náhledu 17 konektorů, tedy GitHubem ověřených serverů MCP, k více než 30 dosavadním. Patří mezi ně Azure DevOps, Trello, Todoist, Cypress, Semgrep, Granola a Plaid. Copilot tak může třeba splnit pracovní položku z Azure DevOps.",
+        "en": "On December 3, GitHub added 17 connectors, meaning GitHub-verified MCP servers, to Copilot in public preview, joining more than 30 already available. They include Azure DevOps, Trello, Todoist, Cypress, Semgrep, Granola, and Plaid. Copilot can, for example, implement an Azure DevOps work item."
+      },
+      "why": {
+        "cs": "V aplikaci Copilot otevři Customize a u služby zvol Connect; v CLI příkaz /mcp. U Business a Enterprise musí správce zapnout zásadu Editor preview features; Azure DevOps chce účet Microsoft Entra ID.",
+        "en": "Open Customize in the Copilot app and choose Connect; in the CLI, run /mcp. With Business or Enterprise, an admin must enable Editor preview features; Azure DevOps needs a Microsoft Entra ID account."
+      },
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.blog/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/"
+        }
+      ],
+      "added": "2026-12-04",
       "used": null
     }
   ]

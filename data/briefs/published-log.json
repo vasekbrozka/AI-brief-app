@@ -1,36 +1,6 @@
 {
   "published": [
     {
-      "slug": "2026-10-04-california-no-robo-bosses-ai-employment-law",
-      "date": "2026-10-04",
-      "topic": "Kalifornie zakázala propouštět lidi jen podle rozhodnutí AI"
-    },
-    {
-      "slug": "2026-10-04-google-project-suncatcher-orbit-success",
-      "date": "2026-10-04",
-      "topic": "Testovací satelit Googlu s AI čipem je na oběžné dráze"
-    },
-    {
-      "slug": "2026-10-04-openai-30-billion-funding-1-4-trillion-valuation",
-      "date": "2026-10-04",
-      "topic": "OpenAI prý jedná o kole za 30 miliard při 1,4 bilionu"
-    },
-    {
-      "slug": "2026-10-04-deepseek-harness-desktop-app",
-      "date": "2026-10-04",
-      "topic": "DeepSeek Harness běží i jako aplikace pro počítač"
-    },
-    {
-      "slug": "2026-10-04-tip-chatgpt-for-word-default-enabled",
-      "date": "2026-10-04",
-      "topic": "tip: ChatGPT ve Wordu je teď zapnutý automaticky"
-    },
-    {
-      "slug": "2026-10-04-tip-excel-canvas-copilot-reports",
-      "date": "2026-10-04",
-      "topic": "tip: Excel umí přes Copilota sám sepsat report"
-    },
-    {
       "slug": "2026-10-05-chatgpt-finances-free-go-expansion",
       "date": "2026-10-05",
       "topic": "Finance v ChatGPT jsou teď i ve zdarma plánu"
@@ -2799,7 +2769,57 @@
       "slug": "2026-12-03-tip-raycast-mcp-server",
       "date": "2026-12-03",
       "topic": "tip: Raycast MCP — lokální server MCP pro agenty (Raycast 2.13, changelog raycast.com z 18. 11., T1; z banky tipů, znovu ověřeno u changelogu): schránka, snippety, quicklinky, aplikace a Auto Quit, karty prohlížeče, Focus; Settings → MCP → Raycast MCP Server; sdílení rozšíření řídí uživatel, vše běží na Macu; tarif poznámky neuvádějí | po kontrole: „podle Raycastu“ běží vše lokálně (tvrzení firmy), agent čte i historii a záložky prohlížeče, Cursor = dnes Grok Build, příklady vysvětleny, titulek jmenuje MCP; zdroj nově stránka verze 2.13 (raycast.com/changelog/macos/2-13)"
+    },
+    {
+      "slug": "2026-12-04-us-agencies-tech-giants-post-quantum-encryption-statement",
+      "date": "2026-12-04",
+      "topic": "ONCD, NSA a CISA 2. 12. (společné prohlášení „Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities“, cisa.gov, „Released December 02, 2026“, T1, přečteno přes agenta web-fetch; The Verge a Engadget 3. 12., T2; společné prohlášení Amazonu, Anthropicu, Applu, Cloudflare, Googlu, Microsoftu, OpenAI a Oraclu — openai.com a anthropic.com, T1): američtí vývojáři AI oznámili objevy, které se týkají bezpečnosti některých používaných šifer; úřady podle konzultace s firmami nepovažují pokrok AI za bezprostřední a plošnou hrozbu, ale žádají rychlou modernizaci infrastruktury; firmy podporují pokyn USA přejít na post-kvantové standardy NIST; NSA podle Engadgetu radí provozovatelům utajovaných a vojenských sítí přechod „okamžitě urychlit“; které objevy se myslí, úřady neupřesnily; Matthew Prince (Cloudflare): „this is no longer a drill“; výkonný příkaz z června dává úřadům čas do 2035; navazuje na články Anthropicu o mřížkové kryptografii z 30. 11. (brief 1. 12.)"
+    },
+    {
+      "slug": "2026-12-04-amazon-ai-toys-children-pre-approval",
+      "date": "2026-12-04",
+      "topic": "Amazon 3. 12. (NBC News, Ars Technica 3. 12. 21:38 UTC, The Verge 3. 12., T2 ×3; Seller Central je JavaScriptová stránka, bez textu): prodejci AI hraček pro děti do 14 let (generativní AI, odpovědi na hlas, text, kresby, fotky či gesta) musí před prodejem získat schválení — doložit soulad s pravidly o soukromí a věkově přiměřeným designem, filtrování obsahu pro děti, rodičovskou kontrolu a možnost kontroly a smazání dat dítěte; mimo hračky pro dospělé a produkty s vypínatelnou AI; Amazon podle NBC News stáhl většinu AI hraček, PIRG: „far along in the process of removing“; v Kalifornii zákaz hraček pro děti do 16 let před zákonem s účinností od nového roku, New York od února; eBay na výzvu 155 organizací zatím neodpověděl; navazuje na testy Common Sense Media z 24. 11. (brief 26. 11.)"
+    },
+    {
+      "slug": "2026-12-04-microsoft-copilot-business-without-microsoft-365",
+      "date": "2026-12-04",
+      "topic": "Microsoft 1. 12. (blog Microsoft Community Hub „Expanding the availability of Copilot“, techcommunity.microsoft.com, 12/1/2026, T1; ceník microsoft.com/copilot/pricing/business-b, T1; The Register 2. 12., T2): Copilot se od 1. 12. prodává i bez předplatného Microsoft 365; Microsoft 365 Copilot Business od 18 USD za uživatele a měsíc při roční platbě (dříve od 21 USD; podle The Register akce do 31. 12. na první rok), bez aplikací Microsoft 365, s pluginy pro Google Workspace (Drive, Sheets, Tasks, Calendar, Contacts); Microsoft: o 84 % levnější než Claude a o 63 % než ChatGPT pro běžného uživatele podle studie GigaOm, kterou si objednal, financoval a spoluautorsky napsal (The Register)"
+    },
+    {
+      "slug": "2026-12-04-alibaba-qwen4-35b-a3b-open-multimodal-model",
+      "date": "2026-12-04",
+      "topic": "Alibaba Qwen 4. 12. (blog Hugging Face huggingface.co/blog/qwen4, datum 4. 12., T1; karta modelu huggingface.co/Qwen/Qwen4-35B-A3B, licence Apache-2.0): Qwen4-35B-A3B — multimodální MoE (≈35 mld. hlavních parametrů, ≈3,8 mld. aktivních na token, ≈20,5 mld. v per-layer n-gram embeddingu, celkem ≈56 mld.), text, obrázky a video na vstupu, kontext 1 milion tokenů, reasoning_effort xhigh/high/low/off; podpora od prvního dne v transformers, llama.cpp, vLLM, SGLang, MLX; kvantizované GGUF Q4_K_M, Q6_K, Q8_0; výsledky v testech zveřejnil Qwen v kartě modelu"
+    },
+    {
+      "slug": "2026-12-04-google-medgemma-2-open-health-model",
+      "date": "2026-12-04",
+      "topic": "Google 3. 12. (blog Googlu „Introducing MedGemma 2“, blog.google, 3. 12., T1): MedGemma 2 — otevřený model na Gemma 4 pro vývojáře zdravotnických nástrojů, pod dohledem lékařů; MedGemma 2 26B (MoE, 4 mld. aktivních parametrů) a E4B pro telefony, tablety a notebooky offline; čtení záznamů přes FHIR, výpočet skóre podle směrnic, citace PubMed a nemocničních protokolů; dostupný na Hugging Face, v LiteRT-LM, llama.cpp, Ollamě, Unslothu, MLX; původní MedGemma stažena přes 10 milionů krát"
+    },
+    {
+      "slug": "2026-12-04-tip-google-meet-speech-translation-gemini-4-live-translate",
+      "date": "2026-12-04",
+      "topic": "tip: Google Meet — řečový překlad s Gemini 4 Live Translate (Workspace Updates 3. 12., rollout od 2. 12. do 15 dní, T1; nápověda support.google.com/meet/answer/16221730, T1): čekání na začátek přeloženého hlasu z více než 3 s na méně než 2 s, lepší rozpoznání jazyka, zachování tónu a tempa; vypnutý na začátku hovoru, zapíná si každý účastník; 63 jazyků vč. češtiny; plány Business a Enterprise Standard a Plus, Frontline Plus, Google AI Pro a Ultra, AI Pro for Education, AI Expanded Access; limit 90 minut, u Ultra a AI Expanded Access 8 hodin; navazuje na tip z 27. 10. (63 jazyků)"
+    },
+    {
+      "slug": "2026-12-04-tip-lmstudio-bionic-1-2-4-connectors",
+      "date": "2026-12-04",
+      "topic": "tip: LM Studio Bionic 1.2.4 (changelog lmstudio.ai/changelog/bionic-v1.2.4, 3. 12., T1; 9to5Mac 3. 12., T2; z banky tipů, znovu ověřeno u zdroje): konektory ke Gmailu, Google Kalendáři a Disku Google; psaní a odesílání e-mailů, hledání termínů, schůzky, soubory; víc účtů Google; oficiální auditované přihlášení Google OAuth, data netečou přes servery LM Studia (podle LM Studia); potvrzovací dialogy po relacích (odpověď LM Studia na X podle 9to5Mac); Settings > Connectors; lokální i cloudové modely"
+    },
+    {
+      "slug": "2026-12-04-tip-github-copilot-code-review-dependency-scans",
+      "date": "2026-12-04",
+      "topic": "tip: GitHub Copilot code review — kontrola zranitelných závislostí a licencí (changelog GitHubu 3. 12., T1; veřejný náhled): u pull requestu, který přidá nebo aktualizuje balíček; zranitelnosti podle GitHub Advisory Database (závažnost, první opravená verze, nízká se nehlásí), licence mimo vestavěný seznam běžně povolených open source licencí; vypnuté ve výchozím stavu, Settings > Copilot > Code review; Pro, Pro+, Max, Business, Enterprise; čerpá AI kredity"
+    },
+    {
+      "slug": "2026-12-04-tip-chatgpt-edit-plugin-visual-editor",
+      "date": "2026-12-04",
+      "topic": "tip: ChatGPT — úprava pluginu přímo v ChatGPT bez konverzace (poznámky k vydání ChatGPT help.openai.com, záznam 3. 12.; nápověda „Plugins in ChatGPT“ help.openai.com/en/articles/20001256, T1): Plugins > plugin s právem úprav > ••• > Edit; vizuální editor — úprava skillu, referenčního souboru, přejmenování, popis, přidání či odebrání skills; dostupnost závisí na tarifu, pracovním prostoru, roli a regionu; souvisí s koncem vlastních GPT 11. 12."
+    },
+    {
+      "slug": "2026-12-04-tip-claude-design-move-to-claude",
+      "date": "2026-12-04",
+      "topic": "tip: Claude Design — přesun do Claude do 14. 12. (changelog claude.com 1. 12. „Claude Design has moved into Claude“ a nápověda support.claude.com/en/articles/17440474, T1): Claude Design jako typ artefaktu na všech tarifech (Free až Enterprise); samostatný web claude.ai/design se 14. 12. zavře; Move to Claude u projektu (nejde vrátit zpět, originál jen ke čtení) nebo ZIP; chaty a komentáře se nepřenesou; Move to Claude se u placených tarifů zavádí postupně; vlastník projektu"
     }
   ],
-  "updated": "2026-12-03T03:50:58Z"
+  "updated": "2026-12-04T03:27:24Z"
 }

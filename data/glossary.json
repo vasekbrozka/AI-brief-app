@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "terms": [
     {
       "id": "quantization",
@@ -2437,7 +2437,8 @@
         "post-kvantových šifer",
         "post-quantum cryptography",
         "post-quantum",
-        "PQC"
+        "PQC",
+        "post-kvantové standardy"
       ],
       "short": {
         "cs": "Šifry navržené tak, aby je neprolomil ani budoucí kvantový počítač. Dnešní běžné šifry, například RSA, by rozbil až dostatečně velký kvantový počítač; proto se na nové standardy postupně přechází.",
@@ -2530,6 +2531,48 @@
       "short": {
         "cs": "Federovaný konektor čte data ve službě třetí strany naživo, místo aby je kopíroval do Microsoftu. Copilot jedná s právy přihlášeného uživatele a změny dat vyžadují jeho schválení.",
         "en": "A federated connector reads data in a third-party service live instead of copying it into Microsoft. Copilot acts with the signed-in user’s rights, and changes to data need the user’s approval."
+      }
+    },
+    {
+      "id": "cisa",
+      "term": {
+        "cs": "CISA",
+        "en": "CISA"
+      },
+      "aliases": [
+        "CISA"
+      ],
+      "short": {
+        "cs": "CISA je americká Agentura pro kybernetickou a infrastrukturní bezpečnost (Cybersecurity and Infrastructure Security Agency). Vydává varování a doporučení pro úřady a firmy.",
+        "en": "CISA is the US Cybersecurity and Infrastructure Security Agency. It issues warnings and guidance for government bodies and companies."
+      }
+    },
+    {
+      "id": "fhir",
+      "term": {
+        "cs": "FHIR",
+        "en": "FHIR"
+      },
+      "aliases": [
+        "FHIR"
+      ],
+      "short": {
+        "cs": "FHIR je standardní formát pro výměnu zdravotních záznamů mezi informačními systémy, jakýsi společný jazyk lékařských dat. Díky němu program najde historii pacienta v různých systémech.",
+        "en": "FHIR is a standard format for exchanging health records between information systems, a kind of common language for medical data. It lets software find a patient’s history across different systems."
+      }
+    },
+    {
+      "id": "gguf",
+      "term": {
+        "cs": "GGUF",
+        "en": "GGUF"
+      },
+      "aliases": [
+        "GGUF"
+      ],
+      "short": {
+        "cs": "GGUF je formát souboru pro AI modely, hlavně pro program llama.cpp. Modely v něm bývají kvantizované, tedy zmenšené, aby běžely na běžném počítači.",
+        "en": "GGUF is a file format for AI models, mainly for the llama.cpp program. Models in it are usually quantized, meaning shrunk, so they can run on an ordinary computer."
       }
     }
   ]
