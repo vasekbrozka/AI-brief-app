@@ -678,6 +678,11 @@ týká), zdroje (odkud). Plus `eventDate` (kdy se to stalo).
   že federované konektory umějí zapisovat, ale teprve Learn („Federated connectors overview“) požaduje licenci Microsoft 365 Copilot, konektor povolený správcem a volbu Allow once /
   Always allow, a Researcher zůstává jen pro čtení. Blog OpenAI („Our decision on Cursor …“, nadpis „Update on December 2, 2026“) se upravuje na místě: čti ho celý a `eventDate` ber z data
   aktualizace. EUR-Lex vrátil při prvním stažení text nařízení, čtenářům i při opakované kontrole HTTP 202 — ověř termín hned při prvním stažení a přiznej to v deníku.
+  (59) **Po sestavení vypiš každou položku radaru jako `datum | titulek | zdroj | URL` a u každého zdroje ověř, že URL i obsah patří k tomu termínu; přenos radaru zdroje přebírá doslova,
+  takže chybu přenese dál** — 3. 12. se v build skriptu přiřadil druhý zdroj (Engadget „Jensen Huang admits Nvidia AI chips were shipped to China“) do větve pro Grok Build místo do větve
+  pro slyšení v Senátu; radar tak u Grok Build citoval nesouvisející článek a u slyšení starší TechCrunch. Checker ani tři čtenáři to nezachytili (čtou poznámky, ne druhý zdroj); našlo se to
+  až 4. 12. při přenosu. Opraveno v `2026-12-03.json` a ve včerejším přenosu; čtenářům v zadání řekni, které zdroje u radaru se změnily. Radar, jehož datum už nese dnešní tip nebo zpráva
+  (Claude Design 14. 12.), z radaru vypadne — datum patří do titulku tipu.
 - **`eventDate`:** ISO datum primární události (u tipu datum vydání funkce).
 - **EN není překlad slovo od slova** — přirozená angličtina, ale **fakta (čísla, jména,
   data) identická** v obou jazycích.
