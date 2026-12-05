@@ -8056,12 +8056,12 @@
         "en": "Claude for Outlook is out of beta"
       },
       "summary": {
-        "cs": "Anthropic 17. listopadu ukončila beta Claude pro Outlook: doplněk je dostupný ve všech placených tarifech. Claude v něm třídí nepřečtenou poštu, shrnuje dlouhá vlákna a píše odpovědi, i tvým stylem, pokud mu to dovolíš; koncepty zůstávají neodeslané. Funguje v Outlooku na webu, na Windows i na Macu.",
-        "en": "On November 17, Anthropic took Claude for Outlook out of beta: the add-in is available on all paid plans. It triages unread mail, summarizes long threads, and drafts replies, in your voice if you let it; drafts stay unsent. It works in Outlook on the web, on Windows, and on Mac."
+        "cs": "Anthropic 17. listopadu ukončila betu Claude pro Outlook: doplněk je dostupný ve všech placených tarifech. Claude v něm třídí nepřečtenou poštu, shrnuje vlákna a píše odpovědi, i tvým stylem, pokud mu to dovolíš; koncepty zůstávají neodeslané. Funguje v Outlooku na webu a na Windows i Macu s předplatným Microsoft 365.",
+        "en": "On November 17, Anthropic took Claude for Outlook out of beta: the add-in is available on all paid plans. It triages unread mail, summarizes threads, and drafts replies, in your voice if you let it; drafts stay unsent. It works in Outlook on the web, and on Windows and Mac with a Microsoft 365 subscription."
       },
       "why": {
-        "cs": "Nainstaluj z Microsoft AppSource, v Outlooku zvol Apps či More apps > Claude, přihlas se a zkus „What needs me?“. Chce schránku na Exchange Online; Gmail, IMAP ani mobilní Outlook nejdou.",
-        "en": "Install it from Microsoft AppSource, choose Apps or More apps > Claude in Outlook, sign in, and try “What needs me?”. It needs an Exchange Online mailbox; Gmail, IMAP, and mobile Outlook don’t work."
+        "cs": "Chce schránku na Exchange Online (Microsoft 365); Gmail, IMAP a mobilní Outlook nejdou. Nainstaluj z Microsoft AppSource, zvol Apps či More apps > Claude, přihlas se a schval jednorázový přístup ke schránce (někde jen správce).",
+        "en": "It needs an Exchange Online mailbox (Microsoft 365); Gmail, IMAP, and mobile Outlook don’t work. Install from Microsoft AppSource, choose Apps or More apps > Claude, sign in, and approve one-time mailbox access (sometimes admin-only)."
       },
       "sources": [
         {
@@ -8087,12 +8087,12 @@
         "en": "Perplexity Computer adds /teardown and HyperFrames skills"
       },
       "summary": {
-        "cs": "Perplexity 6. listopadu přidal do agenta Computer osm nových dovedností, které zavoláš jménem v zadání, třeba /teardown. Teardown nakreslí rozložený pohled s popsanými částmi k exportu do SVG, PNG či PDF, HyperFrames promění popis ve video MP4 z upravitelných scén. Další dovednosti navrhují rozhraní, tvoří weby a mapují kód.",
-        "en": "On November 6, Perplexity added eight new skills to its Computer agent, called by name, such as /teardown. Teardown draws an exploded view with labeled parts, exportable to SVG, PNG, or PDF; HyperFrames turns a description into an MP4 of editable scenes. Other skills design interfaces, build sites, and map code."
+        "cs": "Perplexity 6. listopadu přidal do agenta Computer osm nových dovedností, které zavoláš jménem v zadání, třeba /teardown. Teardown nakreslí rozložený pohled s popsanými částmi k exportu do SVG, PNG či PDF, HyperFrames promění popis ve video MP4 z upravitelných scén. Další dovednosti navrhují rozhraní a tvoří weby.",
+        "en": "On November 6, Perplexity added eight new skills to its Computer agent, called by name, such as /teardown. Teardown draws an exploded view with labeled parts, exportable to SVG, PNG, or PDF; HyperFrames turns a description into an MP4 of editable scenes. Other skills design interfaces and build sites."
       },
       "why": {
-        "cs": "V zadání úlohy v Computer napiš název dovednosti a předmět či popis, třeba „/teardown sluchátka“. Tarif u této změny Perplexity neuvádí; výstupy jdou dál upravovat.",
-        "en": "In a Computer task, type the skill name and a subject or description, for example “/teardown headphones.” Perplexity doesn’t state the plan for this change; the outputs stay editable."
+        "cs": "Platí pro agenta Perplexity Computer; tarif u této změny Perplexity neuvádí. V zadání úlohy napiš jméno dovednosti, třeba /teardown nebo /graphify, a předmět či popis.",
+        "en": "Applies to Perplexity’s Computer agent; Perplexity doesn’t state the plan for this change. In a task, type the skill name, such as /teardown or /graphify, plus a subject or description."
       },
       "sources": [
         {
@@ -8110,16 +8110,16 @@
       "verified": true,
       "eventDate": "2026-10-29",
       "title": {
-        "cs": "Granola diktuje do jakékoli aplikace, zdarma v každém tarifu",
-        "en": "Granola dictates into any app, free in every plan"
+        "cs": "Granola diktuje do jakékoli aplikace, v betě zdarma",
+        "en": "Granola dictates into any app, free in beta"
       },
       "summary": {
-        "cs": "Granola, aplikace na zápisky ze schůzek, přidala podle TechCrunch z 29. října diktování do jakékoli aplikace. Podle dokumentace dnes funguje na Macu, Windows, iPhonu i Androidu, je v betě a zdarma v každém tarifu. Granola z řeči udělá čistý text bez vatových slov, doplní interpunkci a vloží ho tam, kde máš kurzor.",
-        "en": "Granola, a meeting-notes app, added dictation into any app, per TechCrunch on October 29. Per its documentation it now works on Mac, Windows, iPhone, and Android, is in beta, and is free on every plan. Granola turns speech into clean text without filler words, adds punctuation, and pastes it at your cursor."
+        "cs": "Granola, aplikace na zápisky ze schůzek, přidala podle TechCrunch z 29. října diktování do jakékoli aplikace. Podle dokumentace dnes funguje na Macu, Windows, iPhonu i Androidu, je v betě a zdarma v každém tarifu. Z řeči udělá čistý text bez „ehm“ a opakování, doplní interpunkci a vloží ho tam, kde máš kurzor.",
+        "en": "Granola, a meeting-notes app, added dictation into any app, per TechCrunch on October 29. Per its documentation it now works on Mac, Windows, iPhone, and Android, is in beta, and is free on every plan. It turns speech into clean text without “um”s and repeats, adds punctuation, and pastes it at your cursor."
       },
       "why": {
-        "cs": "V Settings > Voice typing zapni funkci (na Macu povol Accessibility a mikrofon), pak drž fn (Windows: levý Ctrl + Win) a mluv. Jazyky vybereš v nastavení; jejich seznam dokumentace neuvádí.",
-        "en": "In Settings > Voice typing turn it on (on a Mac allow Accessibility and the microphone), then hold fn (Windows: left Ctrl + Win) and speak. You pick languages in settings; no list is documented."
+        "cs": "V Settings > Voice typing zapni diktování (Mac chce Accessibility a mikrofon), drž fn (Windows: levý Ctrl + Win) a mluv; iPhone má klávesnici Granola, Android bublinu. Čeština v dokumentaci potvrzena není.",
+        "en": "Turn on Settings > Voice typing (Mac needs Accessibility and the microphone), hold fn (Windows: left Ctrl + Win), and speak; iPhone uses the Granola keyboard, Android a bubble. Czech isn’t confirmed in the docs."
       },
       "sources": [
         {
@@ -8142,15 +8142,15 @@
       "eventDate": "2026-12-02",
       "title": {
         "cs": "Google Meet vytvoří video shrnutí schůzky, zatím anglicky",
-        "en": "Google Meet adds video recaps, for English meetings only"
+        "en": "Google Meet adds video recaps, English only for now"
       },
       "summary": {
         "cs": "Google od 2. prosince postupně, do 15 dní, zavádí v Google Meet video shrnutí schůzek. Vznikne, když běží nahrávání i funkce Take notes for me: Google Vids z poznámek a nahrávky složí video s hlasem AI. Odkaz přijde e-mailem, do Kalendáře i Chatu; zatím jen pro schůzky v angličtině.",
         "en": "From December 2, over up to 15 days, Google Meet is adding video recaps. One is made when recording and Take notes for me are on: Google Vids builds a video with an AI voice from the notes and recording. The link comes by email, in Calendar, and Chat; English-language meetings only for now."
       },
       "why": {
-        "cs": "Video shrnutí je ve výchozím stavu zapnuté a u schůzky jde vypnout; pořadatel ho upraví ve Vids. Chce například Workspace Business či Enterprise Standard nebo Plus, nebo Google AI Pro či Ultra.",
-        "en": "Recaps are on by default and can be turned off per meeting; the organizer edits them in Vids. It needs, for example, Workspace Business or Enterprise Standard or Plus, or Google AI Pro or Ultra."
+        "cs": "Ve schůzce zapni nahrávání i Take notes for me; video přijde e-mailem. Jen anglické schůzky. Chce Workspace Business či Enterprise (Standard, Plus), Frontline Plus, Google AI Pro či Ultra nebo vybrané doplňky.",
+        "en": "Turn on recording and Take notes for me; the video arrives by email. English meetings only. Needs Workspace Business or Enterprise (Standard, Plus), Frontline Plus, Google AI Pro or Ultra, or select add-ons."
       },
       "sources": [
         {
