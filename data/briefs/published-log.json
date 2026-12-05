@@ -1,36 +1,6 @@
 {
   "published": [
     {
-      "slug": "2026-10-05-chatgpt-finances-free-go-expansion",
-      "date": "2026-10-05",
-      "topic": "Finance v ChatGPT jsou teď i ve zdarma plánu"
-    },
-    {
-      "slug": "2026-10-05-trump-super-intelligence-force-executive-order",
-      "date": "2026-10-05",
-      "topic": "Trump podepsal příkaz a zřídil Super Intelligence Force"
-    },
-    {
-      "slug": "2026-10-05-google-pauses-open-source-bug-bounty-ai-spam",
-      "date": "2026-10-05",
-      "topic": "Google kvůli AI spamu pozastavil bug bounty program"
-    },
-    {
-      "slug": "2026-10-05-tip-ollama-clef-decision-models",
-      "date": "2026-10-05",
-      "topic": "tip: Ollama přidal Cloudflare rozhodovací modely Clef"
-    },
-    {
-      "slug": "2026-10-05-tip-perplexity-automations-scheduled-tasks",
-      "date": "2026-10-05",
-      "topic": "tip: Perplexity Computer umí teď úkoly podle rozvrhu"
-    },
-    {
-      "slug": "2026-10-05-tip-google-vids-gemini-3-8-tts-voiceover",
-      "date": "2026-10-05",
-      "topic": "tip: Google Vids dostal přirozenější AI namluvení Gemini 3.8"
-    },
-    {
       "slug": "2026-10-06-nyc-council-ai-hearing-testimony",
       "date": "2026-10-06",
       "topic": "Šéfové AI firem svědčili před radou New Yorku"
@@ -2819,7 +2789,57 @@
       "slug": "2026-12-04-tip-github-copilot-code-review-dependency-scans",
       "date": "2026-12-04",
       "topic": "tip: GitHub Copilot code review — kontrola zranitelných závislostí a licencí (changelog GitHubu 3. 12., T1; veřejný náhled): u pull requestu, který přidá nebo aktualizuje balíček; zranitelnosti podle GitHub Advisory Database (závažnost, první opravená verze, nízká se nehlásí), licence mimo vestavěný seznam běžně povolených open source licencí; balíčky bez údaje o licenci se neoznačí; vypnuté ve výchozím stavu, Settings > Copilot > Code review; Pro, Pro+, Max, Business, Enterprise; čerpá AI kredity | po kontrole: titulek „kontroluje závislosti a licence“ (srozumitelněji), zranitelné závislosti vysvětleny jako cizí balíčky, které projekt používá, v why balíčky bez údaje o licenci se neoznačí a funkce je ve výchozím stavu vypnutá; EN „third-party“ místo „outside packages“ a „in public preview“"
+    },
+    {
+      "slug": "2026-12-05-chrome-mozilla-p-256-distrust-after-agencies-statement",
+      "date": "2026-12-05",
+      "topic": "Google 3. 12. (blog.google/security/keeping-https-connections-safe-in-chrome, 3. 12., T1) a Mozilla 3. 12. (blog.mozilla.org/en/mozilla/post-quantum-transition, T1; The Register 3. a 4. 12., Ars Technica 4. 12., T2): Chrome od 15. 3. 2027 přestane věřit certifikačním autoritám s klíči ECDSA P-256, weby bez nového certifikátu dostanou celostránkové varování (podle Ars Technica podepsaly autority s P-256 27,5 % nových certifikátů TLS z listopadu); Mozilla po doporučení NSA zrychluje přechod na post-kvantové šifry, zvažuje odklon od P-256 ve Web PKI a mění nabízené key shares (P-384 před P-256); šéf techniky britského NCSC Ollie Whitehouse podle The Register (3. 12.) potvrdil, že objev je nový a platný, bezprostřední hrozbu nevidí a podrobnosti nesdělil; Google ani Mozilla podle The Register nespojují krok výslovně s prohlášením úřadů (Mozilla se na ně odvolává); Schneier píše, že mu zdroj řekl o prolomení P-256 (nepotvrzeno); navazuje na prohlášení úřadů z 2. 12. (brief 4. 12.)"
+    },
+    {
+      "slug": "2026-12-05-youtube-excludes-fully-ai-music-subscription-payouts",
+      "date": "2026-12-05",
+      "topic": "YouTube 4. 12. (blog.youtube „How we’re protecting and rewarding artists as AI changes music“, 4. 12., T1; Engadget 4. 12., T2; první psal Variety): skladby plně vytvořené AI se vyřazují z výplat z předplatného YouTube Premium (zavádí se); podle Engadgetu se neodstraňují a tvůrci mohou vydělávat z reklam, pokud splní další pravidla monetizace; nástroj pro umělce a jejich zástupce hledá AI napodobeniny zpěvu (umělec volí odstranění, nebo ponechání); písně s významným podílem AI se značí; Tidal AI hudbu zakazuje od 9. 12. (brief 25. 11.)"
+    },
+    {
+      "slug": "2026-12-05-character-ai-auction-smirks-and-pangs-disney-license",
+      "date": "2026-12-05",
+      "topic": "Character.AI 2. 12. (blog.character.ai „Successful Completion of Section 363 Sales Auction“, T1; Engadget 3. 12., T2): aukci v konkurzu vyhrál Smirks and Pangs Acquisition LLC (nabídka přes 32 mil. USD za platformu, značku, aplikace a modely; záložní nabídka Immersive Holdings); Disney (původně stalking horse) za 20 mil. USD nevýhradní trvalá licence k části duševního vlastnictví a nároků; firma: nejde o prodej dat uživatelů, účty, postavy a historie chatů se převádějí, účty do 18 let a jejich data ne; soud jedná 7.–8. 12., uzavření kolem 31. 12.; Engadget: odpovídá to na obavy prokurátorů 42 států; navazuje na 2. 12. (data za 10 mil. USD) a 26. 11. (42 prokurátorů)"
+    },
+    {
+      "slug": "2026-12-05-doordash-breach-attackers-used-ai-tools",
+      "date": "2026-12-05",
+      "topic": "DoorDash 3. 12. (help.doordash.com/en-us/consumers/article/november-2026-security-incident, T1; The Verge, Engadget a The Register 4. 12., T2): v listopadu zjištěný neoprávněný přístup k údajům uživatelů, útočníci podle šetření použili „automatizované AI nástroje“; hlavně jména, e-maily, telefony a adresy doručení (u části Dasherů počty doručení, datum prvního doručení a odměny za doporučení); bez plných bankovních údajů, karet a hesel; počet zasažených neuveden; Engadget uvádí období 22. 10.–25. 11. (v oznámení jsme nenašli); policie a externí bezpečnostní firma; The Register: neví se, kolik útoku zautomatizovaly nástroje AI ani jakou chybu zneužili; navazuje na upozornění vlád z 2. 12."
+    },
+    {
+      "slug": "2026-12-05-openeurollm-prelude-9b-open-base-model",
+      "date": "2026-12-05",
+      "topic": "OpenEuroLLM 4. 12. (blog openeurollm.eu/blog/prelude-announcement a karta modelu huggingface.co/openeurollm/prelude-base, T1; Lupa 4. 12., T2): Prelude 9B — první model konsorcia (podle Lupy vede Jan Hajič, MFF UK; rozpočet kolem 860 mil. Kč podle Lupy), hustý textový základní model (architektura jako Qwen 3, 36 vrstev), asi 10 bilionů tokenů, 35 jazyků vč. češtiny, kontext až 256 tisíc tokenů, trénink na superpočítači Leonardo (1 024 GPU), licence Apache 2.0; kód, kontrolní body a část trénovacích dat; bez instrukčního ladění, zarovnání či bezpečnostního filtrování, verze po natrénování za pár týdnů"
+    },
+    {
+      "slug": "2026-12-05-seznam-zbozi-agent-checkout-doubled-orders",
+      "date": "2026-12-05",
+      "topic": "Seznam 4. 12. (Lupa 4. 12., T2; test od září podle Lupy; verified false — jediný zdroj): agentní nákup na Zboží.cz (bez vyplňování doručovacích údajů) u asi 4 000 obchodů; podle Seznamu (přes Lupu) dokončí objednávku zhruba 2× víc lidí než u klasického košíku; integrace do Seznam AI (stovky tisíc uživatelů) plánována na začátek příštího roku; navazuje na plán regionálních zpráv Seznamu z 29. 11. jen tématem firmy"
+    },
+    {
+      "slug": "2026-12-05-tip-claude-for-outlook-generally-available",
+      "date": "2026-12-05",
+      "topic": "tip: Claude pro Outlook už není v betě (changelog claude.com 17. 11. a dokumentace claude.com/docs/office-agents/outlook, T1): všechny placené tarify; třídí nepřečtenou poštu, shrnuje vlákna, píše koncepty (zůstanou neodeslané), i ve tvém stylu; Outlook na webu, Windows a Mac; Microsoft AppSource; Apps či More apps > Claude; potřeba schránka na Exchange Online; Gmail, Yahoo, iCloud, IMAP, POP, sdílené schránky a mobilní Outlook nejdou"
+    },
+    {
+      "slug": "2026-12-05-tip-perplexity-computer-skills-teardown-hyperframes",
+      "date": "2026-12-05",
+      "topic": "tip: Perplexity Computer — osm nových dovedností (changelog perplexity.ai 6. 11., T1): /teardown (rozložené nákresy s popisky, SVG, PNG, PDF), HyperFrames (popis → video MP4 z upravitelných scén), Graphify (mapa kódu), Taste Skill, MotionSites, Impeccable, PHP2Shell Exposure Check a UNBROKER; volají se jménem v zadání; tarif u změny neuveden"
+    },
+    {
+      "slug": "2026-12-05-tip-granola-voice-typing-any-app",
+      "date": "2026-12-05",
+      "topic": "tip: Granola Voice Typing — diktování do jakékoli aplikace (TechCrunch 29. 10., T2; dokumentace docs.granola.ai/help-center/voice-typing/intro a granola.ai/voice-typing, T1; z banky, znovu ověřeno u dokumentace): Mac, Windows, iPhone (klávesnice Granola) a Android (bublina); beta, zdarma v každém tarifu; Settings > Voice typing, na Macu Accessibility a mikrofon; fn (Mac) či levý Ctrl + Win (Windows); do 20 minut; odstraní vatová slova a doplní interpunkci; jazyky volitelné, seznam neuveden"
+    },
+    {
+      "slug": "2026-12-05-tip-google-meet-video-recaps-english",
+      "date": "2026-12-05",
+      "topic": "tip: Google Meet — video shrnutí schůzek (Workspace Updates 3. 12., zavádění od 2. 12. do 15 dní, T1): vznikne při nahrávání a Take notes for me přes Google Vids; odkaz v e-mailu, Kalendáři, Chatu a poznámkách; uloženo na Disku; ve výchozím stavu zapnuto, u schůzky jde vypnout; jen schůzky v angličtině; Business a Enterprise Standard a Plus, Frontline Plus, Google AI Pro a Ultra, AI Pro for Education, AI Expanded Access, AI Ultra Access; vypínač pro správce až na začátku 2027"
     }
   ],
-  "updated": "2026-12-04T03:56:45Z"
+  "updated": "2026-12-05T03:42:35Z"
 }

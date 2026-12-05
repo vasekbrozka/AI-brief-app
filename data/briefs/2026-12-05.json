@@ -1,0 +1,439 @@
+{
+  "date": "2026-12-05",
+  "sample": false,
+  "headline": {
+    "cs": "Chrome plánuje přestat věřit certifikačním autoritám s P-256",
+    "en": "Chrome plans to distrust P-256 certificate authority keys"
+  },
+  "items": [
+    {
+      "id": "2026-12-05-chrome-mozilla-p-256-distrust-after-agencies-statement",
+      "kind": "news",
+      "category": "tools",
+      "highlight": true,
+      "verified": true,
+      "eventDate": "2026-12-03",
+      "title": {
+        "cs": "Chrome plánuje přestat věřit certifikačním autoritám s P-256",
+        "en": "Chrome plans to distrust P-256 certificate authority keys"
+      },
+      "summary": {
+        "cs": "Google 3. prosince oznámil, že Chrome plánuje od 15. března 2027 přestat věřit certifikačním autoritám s klíči ECDSA P-256; weby bez nového certifikátu pak ukážou celostránkové varování. Mozilla téhož dne uvedla, že po doporučení NSA zrychluje přechod na post-kvantové šifry a zvažuje odklon od P-256 v certifikátech webů.",
+        "en": "On December 3, Google said Chrome plans to stop trusting certificate authorities with ECDSA P-256 keys from March 15, 2027; sites lacking a new certificate will show a full-page warning. Mozilla said the same day it is speeding up its post-quantum move after NSA’s advice and weighing a move away from P-256 in web certificates."
+      },
+      "why": {
+        "cs": "Šéf techniky britského NCSC podle The Register novinářům potvrdil, že objev v šifrách, o kterém mluví úřady, je nový a platný, ale bezprostřední hrozbu nevidí. Majitelé webů si mají ověřit autoritu svého certifikátu.",
+        "en": "The UK NCSC’s CTO told reporters, per The Register, that the discovery the agencies describe is new and valid but poses no immediate threat. Site owners should check which authority issued their certificate."
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+        },
+        {
+          "name": "Mozilla",
+          "url": "https://blog.mozilla.org/en/mozilla/post-quantum-transition/"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346"
+        }
+      ],
+      "followsUp": {
+        "date": "2026-12-04",
+        "id": "2026-12-04-us-agencies-tech-giants-post-quantum-encryption-statement",
+        "title": {
+          "cs": "USA a firmy chtějí rychlejší přechod na nové šifrování",
+          "en": "US, tech giants urge faster move to new encryption"
+        }
+      }
+    },
+    {
+      "id": "2026-12-05-youtube-excludes-fully-ai-music-subscription-payouts",
+      "kind": "news",
+      "category": "policy",
+      "verified": true,
+      "eventDate": "2026-12-04",
+      "title": {
+        "cs": "YouTube vyřadí čistě AI hudbu z výplat z předplatného",
+        "en": "YouTube excludes fully AI-made music from subscription payouts"
+      },
+      "summary": {
+        "cs": "YouTube 4. prosince oznámil, že skladby vytvořené čistě AI vyřazuje z výplat z předplatného; změny se právě zavádějí. Podle Engadgetu jejich odstranění nehlásí a tvůrci mohou dál vydělávat z reklam, pokud splní další pravidla. Umělci dostanou nástroj, který hledá AI napodobeniny jejich zpěvu.",
+        "en": "On December 4, YouTube said it is excluding fully AI-made tracks from subscription payouts; the changes are rolling out now. Per Engadget, it hasn’t announced removing the tracks, and creators can still earn from ads if they meet other rules. Artists get a tool that finds AI imitations of their singing."
+      },
+      "why": {
+        "cs": "Posluchač u písní s významným podílem AI uvidí štítek (YouTube). Nástroj na hlasy dostávají zapojení umělci a jejich zástupci; umělec pak sám zvolí, zda žádat o odstranění.",
+        "en": "Listeners see a label on songs where AI plays a significant part (YouTube). The voice tool goes to participating artists and their representatives; the artist then decides whether to request removal."
+      },
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-character-ai-auction-smirks-and-pangs-disney-license",
+      "kind": "news",
+      "category": "business",
+      "verified": true,
+      "eventDate": "2026-12-02",
+      "title": {
+        "cs": "Character.AI: platformu má koupit Smirks and Pangs",
+        "en": "Character.AI: Smirks and Pangs to buy the platform"
+      },
+      "summary": {
+        "cs": "Character.AI 2. prosince oznámilo, že aukci v konkurzu vyhrál Smirks and Pangs Acquisition LLC s nabídkou přes 32 milionů USD za platformu, aplikace a modely; Disney za 20 milionů získá nevýhradní licenci k části duševního vlastnictví. Podle firmy to není prodej dat: účty, postavy a chaty se převádějí, účty do 18 let ne.",
+        "en": "On December 2, Character.AI said Smirks and Pangs Acquisition LLC won its bankruptcy auction with a bid of over $32 million for the platform, apps, and models; Disney gets a non-exclusive license to some intellectual property for $20 million. The company says it isn’t a data sale: accounts, characters, and chats transfer, under-18 accounts don’t."
+      },
+      "why": {
+        "cs": "Soud o prodeji jedná 7. a 8. prosince, uzavření firma čeká kolem 31. prosince. Že nejde o prodej dat, tvrdí firma; proti prodeji chatů se stavěli prokurátoři 42 států (Engadget).",
+        "en": "A court hearing is set for December 7–8; the company expects closing around December 31. That it isn’t a data sale is the company’s claim; 42 state attorneys general opposed selling chats (Engadget)."
+      },
+      "sources": [
+        {
+          "name": "Character.AI",
+          "url": "https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/"
+        }
+      ],
+      "followsUp": {
+        "date": "2026-12-02",
+        "id": "2026-12-02-character-ai-bankruptcy-user-data-sale-10-million",
+        "title": {
+          "cs": "Character.AI míří prodat data uživatelů za 10 milionů USD",
+          "en": "Character.AI poised to sell user data for $10M"
+        }
+      }
+    },
+    {
+      "id": "2026-12-05-doordash-breach-attackers-used-ai-tools",
+      "kind": "news",
+      "category": "research",
+      "verified": true,
+      "eventDate": "2026-12-03",
+      "title": {
+        "cs": "DoorDash: AI nástroje pomohly útočníkům získat data uživatelů",
+        "en": "DoorDash: attackers used AI tools to reach user data"
+      },
+      "summary": {
+        "cs": "DoorDash 3. prosince oznámil, že v listopadu zjistil neoprávněný přístup k údajům uživatelů, při kterém útočníci podle jeho šetření použili „automatizované AI nástroje“. Šlo hlavně o jména, e-maily, telefony a adresy doručení; plné bankovní údaje, platební karty ani hesla podle firmy zasaženy nebyly. Počet zasažených firma neuvedla.",
+        "en": "On December 3, DoorDash said it found unauthorized access to user data in November, in which its investigation says attackers used “automated AI tools.” Mostly names, emails, phone numbers, and delivery addresses were affected; full bank details, payment cards, and passwords were not, per the company. It gave no number of people affected."
+      },
+      "why": {
+        "cs": "Firma radí hlídat phishing, hesla měnit netřeba (The Verge). The Register dodává, že DoorDash neřekl, jak velkou část útoku AI zautomatizovala, ani jakou chybu útočníci zneužili.",
+        "en": "The company advises watching for phishing and says passwords needn’t be changed (The Verge). The Register adds that DoorDash didn’t say how much of the attack AI automated, or which flaw was exploited."
+      },
+      "sources": [
+        {
+          "name": "DoorDash",
+          "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-openeurollm-prelude-9b-open-base-model",
+      "kind": "news",
+      "category": "opensource",
+      "verified": true,
+      "eventDate": "2026-12-04",
+      "title": {
+        "cs": "OpenEuroLLM vydal Prelude 9B, otevřený model pro evropské jazyky",
+        "en": "OpenEuroLLM releases open model Prelude 9B for European languages"
+      },
+      "summary": {
+        "cs": "Konsorcium OpenEuroLLM, které podle Lupy vede Jan Hajič z Univerzity Karlovy, 4. prosince vydalo Prelude 9B, svůj první model. Je to základní model s devíti miliardami parametrů, trénovaný na asi 10 bilionech tokenů ve 35 jazycích včetně češtiny, s licencí Apache 2.0. Zveřejněny jsou i kód a část trénovacích dat.",
+        "en": "On December 4, OpenEuroLLM, a consortium Lupa says is led by Jan Hajič of Charles University, released Prelude 9B, its first model. It is a nine-billion-parameter base model trained on about 10 trillion tokens in 35 languages including Czech, under Apache 2.0. Code and some training data are published too."
+      },
+      "why": {
+        "cs": "Chatbot to není: model neumí konverzovat ani odmítat dotazy a je určený k dalšímu doladění. Verze po doladění má podle konsorcia vyjít za pár týdnů.",
+        "en": "It’s not a chatbot: the model can’t hold a conversation or refuse requests, and is meant for further fine-tuning. A fine-tuned version is due in a few weeks, per the consortium."
+      },
+      "sources": [
+        {
+          "name": "OpenEuroLLM",
+          "url": "https://openeurollm.eu/blog/prelude-announcement"
+        },
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/openeurollm/prelude-base"
+        },
+        {
+          "name": "Lupa",
+          "url": "https://www.lupa.cz/aktuality/evropa-ma-vlastni-ai-model-vyvoj-vedli-cesi-je-otevreny-a-zdarma/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-seznam-zbozi-agent-checkout-doubled-orders",
+      "kind": "news",
+      "category": "tools",
+      "verified": false,
+      "eventDate": "2026-12-04",
+      "title": {
+        "cs": "Seznam: agentní nákup na Zboží.cz prý zdvojnásobil objednávky",
+        "en": "Seznam says agent checkout on Zboží.cz doubled completed orders"
+      },
+      "summary": {
+        "cs": "Seznam.cz od září testuje na Zboží.cz nákup přes AI agenta, při kterém zákazník nevyplňuje doručovací údaje; funkce je u asi čtyř tisíc obchodů. Podle Seznamu, jak 4. prosince napsala Lupa, dokončí objednávku zhruba dvakrát víc lidí než u klasického košíku. Do služby Seznam AI chce nákup přidat začátkem příštího roku.",
+        "en": "Seznam.cz has been testing AI-agent checkout on Zboží.cz since September, where customers skip entering delivery details; it reached about 4,000 shops. Per Seznam, as Lupa reported on December 4, roughly twice as many people complete an order as with a classic cart. Seznam plans to add it to Seznam AI early next year."
+      },
+      "why": {
+        "cs": "Údaj o dvojnásobku je zatím jen tvrzení Seznamu z testu, který uvádí jen Lupa; nezávislé ověření chybí. Funguje jen v zapojených obchodech; které to jsou, Lupa neuvádí.",
+        "en": "The doubling is so far only Seznam’s claim from a test that only Lupa reports; there is no independent check. It works only in participating shops; Lupa doesn’t say which."
+      },
+      "sources": [
+        {
+          "name": "Lupa",
+          "url": "https://www.lupa.cz/aktuality/konec-otravneho-vyplnovani-kosiku-a-udaju-ai-novinka-seznamu-zdvojnasobila-pocet-dokoncenych-objednavek/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-tip-claude-for-outlook-generally-available",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-11-17",
+      "title": {
+        "cs": "Claude pro Outlook už není beta",
+        "en": "Claude for Outlook is out of beta"
+      },
+      "summary": {
+        "cs": "Anthropic 17. listopadu ukončila beta Claude pro Outlook: doplněk je dostupný ve všech placených tarifech. Claude v něm třídí nepřečtenou poštu, shrnuje dlouhá vlákna a píše odpovědi, i tvým stylem, pokud mu to dovolíš; koncepty zůstávají neodeslané. Funguje v Outlooku na webu, na Windows i na Macu.",
+        "en": "On November 17, Anthropic took Claude for Outlook out of beta: the add-in is available on all paid plans. It triages unread mail, summarizes long threads, and drafts replies, in your voice if you let it; drafts stay unsent. It works in Outlook on the web, on Windows, and on Mac."
+      },
+      "why": {
+        "cs": "Nainstaluj z Microsoft AppSource, v Outlooku zvol Apps či More apps > Claude, přihlas se a zkus „What needs me?“. Chce schránku na Exchange Online; Gmail, IMAP ani mobilní Outlook nejdou.",
+        "en": "Install it from Microsoft AppSource, choose Apps or More apps > Claude in Outlook, sign in, and try “What needs me?”. It needs an Exchange Online mailbox; Gmail, IMAP, and mobile Outlook don’t work."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/claude-for-outlook-generally-available"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/docs/office-agents/outlook"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-tip-perplexity-computer-skills-teardown-hyperframes",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-11-06",
+      "title": {
+        "cs": "Perplexity Computer: nové dovednosti /teardown a HyperFrames",
+        "en": "Perplexity Computer adds /teardown and HyperFrames skills"
+      },
+      "summary": {
+        "cs": "Perplexity 6. listopadu přidal do agenta Computer osm nových dovedností, které zavoláš jménem v zadání, třeba /teardown. Teardown nakreslí rozložený pohled s popsanými částmi k exportu do SVG, PNG či PDF, HyperFrames promění popis ve video MP4 z upravitelných scén. Další dovednosti navrhují rozhraní, tvoří weby a mapují kód.",
+        "en": "On November 6, Perplexity added eight new skills to its Computer agent, called by name, such as /teardown. Teardown draws an exploded view with labeled parts, exportable to SVG, PNG, or PDF; HyperFrames turns a description into an MP4 of editable scenes. Other skills design interfaces, build sites, and map code."
+      },
+      "why": {
+        "cs": "V zadání úlohy v Computer napiš název dovednosti a předmět či popis, třeba „/teardown sluchátka“. Tarif u této změny Perplexity neuvádí; výstupy jdou dál upravovat.",
+        "en": "In a Computer task, type the skill name and a subject or description, for example “/teardown headphones.” Perplexity doesn’t state the plan for this change; the outputs stay editable."
+      },
+      "sources": [
+        {
+          "name": "Perplexity",
+          "url": "https://www.perplexity.ai/changelog/teammates-fully-local-computer-on-mac-and-voice-mode"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-tip-granola-voice-typing-any-app",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-10-29",
+      "title": {
+        "cs": "Granola diktuje do jakékoli aplikace, zdarma v každém tarifu",
+        "en": "Granola dictates into any app, free in every plan"
+      },
+      "summary": {
+        "cs": "Granola, aplikace na zápisky ze schůzek, přidala podle TechCrunch z 29. října diktování do jakékoli aplikace. Podle dokumentace dnes funguje na Macu, Windows, iPhonu i Androidu, je v betě a zdarma v každém tarifu. Granola z řeči udělá čistý text bez vatových slov, doplní interpunkci a vloží ho tam, kde máš kurzor.",
+        "en": "Granola, a meeting-notes app, added dictation into any app, per TechCrunch on October 29. Per its documentation it now works on Mac, Windows, iPhone, and Android, is in beta, and is free on every plan. Granola turns speech into clean text without filler words, adds punctuation, and pastes it at your cursor."
+      },
+      "why": {
+        "cs": "V Settings > Voice typing zapni funkci (na Macu povol Accessibility a mikrofon), pak drž fn (Windows: levý Ctrl + Win) a mluv. Jazyky vybereš v nastavení; jejich seznam dokumentace neuvádí.",
+        "en": "In Settings > Voice typing turn it on (on a Mac allow Accessibility and the microphone), then hold fn (Windows: left Ctrl + Win) and speak. You pick languages in settings; no list is documented."
+      },
+      "sources": [
+        {
+          "name": "Granola",
+          "url": "https://docs.granola.ai/help-center/voice-typing/intro"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/29/granola-crunches-up-a-dictation-feature-to-compete-with-wispr/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-tip-google-meet-video-recaps-english",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-02",
+      "title": {
+        "cs": "Google Meet vytvoří video shrnutí schůzky, zatím anglicky",
+        "en": "Google Meet adds video recaps, for English meetings only"
+      },
+      "summary": {
+        "cs": "Google od 2. prosince postupně, do 15 dní, zavádí v Google Meet video shrnutí schůzek. Vznikne, když běží nahrávání i funkce Take notes for me: Google Vids z poznámek a nahrávky složí video s hlasem AI. Odkaz přijde e-mailem, do Kalendáře i Chatu; zatím jen pro schůzky v angličtině.",
+        "en": "From December 2, over up to 15 days, Google Meet is adding video recaps. One is made when recording and Take notes for me are on: Google Vids builds a video with an AI voice from the notes and recording. The link comes by email, in Calendar, and Chat; English-language meetings only for now."
+      },
+      "why": {
+        "cs": "Video shrnutí je ve výchozím stavu zapnuté a u schůzky jde vypnout; pořadatel ho upraví ve Vids. Chce například Workspace Business či Enterprise Standard nebo Plus, nebo Google AI Pro či Ultra.",
+        "en": "Recaps are on by default and can be turned off per meeting; the organizer edits them in Vids. It needs, for example, Workspace Business or Enterprise Standard or Plus, or Google AI Pro or Ultra."
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://workspaceupdates.googleblog.com/2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "date": "2026-12-07",
+      "title": {
+        "cs": "Grok Build: od 7. prosince místo @Cursor označuj @Build",
+        "en": "Grok Build: from December 7, tag @Build instead of @Cursor"
+      },
+      "note": {
+        "cs": "Kdo označuje @Cursor (dnes Grok Build) ve Slacku či GitHubu, má od 7. prosince přejít na @Build; automatizace přes příkazový řádek a API podle oznámení fungují dál.",
+        "en": "If you tag @Cursor (now Grok Build) in Slack or GitHub, switch to @Build from December 7; per the announcement, command-line and API automations keep working."
+      },
+      "sources": [
+        {
+          "name": "Grok",
+          "url": "https://grok.com/news/cursor-is-now-grok-build"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-08",
+      "title": {
+        "cs": "Claude: 8. prosince zmizí Sonnet 4.6 z výběru modelů",
+        "en": "Claude Sonnet 4.6 leaves the model selector December 8"
+      },
+      "note": {
+        "cs": "Chat a Cowork v tarifech Free, Pro, Max a Ultra; ne Team, Enterprise, Claude Code ani API. Nic se nemaže; některé chaty a úlohy přepni ručně na Sonnet 5.5.",
+        "en": "Chat and Cowork on Free, Pro, Max, and Ultra; not Team, Enterprise, Claude Code, or the API. Nothing is deleted; switch some chats and tasks to Sonnet 5.5 manually."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/claude-sonnet-4-6-leaves-the-model-selector"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-09",
+      "title": {
+        "cs": "Claude projects: od 9. prosince se u způsobilých Team organizací zapnou samy",
+        "en": "Claude projects: default-on for eligible Team orgs from December 9"
+      },
+      "note": {
+        "cs": "Nová verze projektů (beta) se u způsobilých organizací v tarifu Team začne zapínat sama, pokud vlastník nezvolí „Keep disabled“; u Enterprise zůstane vypnutá, dokud ji vlastník nezapne.",
+        "en": "The new projects (beta) turn on by default for eligible Team organizations unless an owner selects “Keep disabled”; Enterprise stays off until an owner enables it."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/12138966-release-notes"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-10",
+      "title": {
+        "cs": "Google: 10. prosince začne prodej brýlí s Gemini v USA a Koreji",
+        "en": "Google: Gemini glasses on sale December 10, US and Korea"
+      },
+      "note": {
+        "cs": "Podle Googlu jsou brýle s Gemini k předobjednání a 10. prosince budou v obchodech, nejprve v USA a Koreji; poběží na Gemini 4 Live a Live Translate. Cenu blog neuvádí.",
+        "en": "Per Google, Gemini glasses can be pre-ordered and reach stores December 10, initially in the US and Korea, running Gemini 4 Live and Live Translate. The blog gives no price."
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-11",
+      "title": {
+        "cs": "ChatGPT: 11. prosince konec hlasových režimů Advanced a Standard, nahradí je GPT-Live",
+        "en": "ChatGPT: December 11, GPT-Live replaces Advanced and Standard voice"
+      },
+      "note": {
+        "cs": "Oznámeno 10. listopadu: 11. prosince skončí hlasové režimy Advanced a Standard, zůstane nejnovější hlasový model GPT-Live. Výjimka: živé video a sdílení obrazovky zůstanou na Advanced, dokud je GPT-Live nebude umět.",
+        "en": "Announced November 10: on December 11, Advanced and Standard voice modes retire, leaving the voice model GPT-Live. Exception: live video and screen sharing stay on Advanced until GPT-Live supports them."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-11",
+      "title": {
+        "cs": "ChatGPT: 11. prosince končí vlastní GPT; autoři je mohou převést na pluginy",
+        "en": "ChatGPT: custom GPTs retire December 11; creators can migrate them to plugins"
+      },
+      "note": {
+        "cs": "Všechny tarify: vlastní GPT (chatboti s vlastním nastavením) přestanou fungovat, rozhovory zůstanou. Migrace na plugin se zpřístupňuje po účtech, akce se nepřenesou; odklad do 28. 2. 2027 mají vybrané prostory.",
+        "en": "All plans: custom GPTs (chatbots with custom setup) stop working, chats stay. Migration to plugins opens per account, actions don’t carry over; selected workspaces have until February 28, 2027."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "tentative": false
+    }
+  ]
+}

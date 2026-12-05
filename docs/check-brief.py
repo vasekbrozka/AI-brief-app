@@ -91,6 +91,9 @@ CANONICAL_NAMES = {
     "grayswan.ai": "Gray Swan", "aboutamazon.com": "Amazon", "9to5google.com": "9to5Google", "9to5mac.com": "9to5Mac",
     "engadget.com": "Engadget", "perplexity.ai": "Perplexity", "github.blog": "GitHub", "raycast.com": "Raycast",
     "darioamodei.com": "Dario Amodei",
+    # 5. 12.: primární zdroje subjektů zpráv a jména, která se dosud psala volně
+    "mozilla.org": "Mozilla", "doordash.com": "DoorDash", "granola.ai": "Granola", "openeurollm.eu": "OpenEuroLLM",
+    "blog.youtube": "YouTube", "character.ai": "Character.AI", "lupa.cz": "Lupa",
 }
 
 # --- zdroje: tiery důvěryhodnosti (viz recept, sekce Zdroje) ------------------
@@ -137,6 +140,9 @@ T1_DOMAINS = [
     "grok.com",
     # 2. 12.: primární zdroje subjektů zpráv — oznámení vlády Kanady (canada.ca) a veřejný Frontier Hazard Tracker firmy Gray Swan (vlastní měření)
     "canada.ca", "grayswan.ai",
+    # 5. 12.: primární zdroje subjektů zpráv — Mozilla (blog o přechodu na post-kvantové šifry), DoorDash (centrum nápovědy k incidentu),
+    # Granola (dokumentace diktování) a konsorcium OpenEuroLLM (blog k modelu Prelude 9B)
+    "mozilla.org", "doordash.com", "granola.ai", "openeurollm.eu",
 ]
 T1_SUFFIXES = [".gov", ".gov.uk", "europa.eu"]
 # Tier 2 = reputabilní média.

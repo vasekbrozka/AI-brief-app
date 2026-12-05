@@ -28,28 +28,6 @@
       }
     },
     {
-      "slug": "tip-chatgpt-google-workspace-sidebyside",
-      "category": "tools",
-      "theme": "chatgpt",
-      "verified": false,
-      "title": {
-        "cs": "ChatGPT teď umí pracovat s Google soubory vedle konverzace",
-        "en": "ChatGPT can now work with Google files alongside your chat"
-      },
-      "summary": {
-        "cs": "ChatGPT od 3. září umí nechat otevřený Google dokument, tabulku nebo prezentaci přímo vedle konverzace, zatímco ho žádáš o shrnutí, rozbor, srovnání nebo něco nového. Jde vybrat i celou složku a nechat ChatGPT pracovat napříč všemi soubory v ní. Zatím pro Plus, Pro, Enterprise, Edu, zdravotnictví a firemní účty.",
-        "en": "Since September 3, ChatGPT can keep a Google Doc, Sheet, or Slide deck open beside the conversation while you ask it to summarize, analyze, compare, or build something new. You can also pick a whole folder and have ChatGPT work across every file inside. Rolling out to Plus, Pro, Enterprise, Edu, and Business accounts."
-      },
-      "sources": [
-        {
-          "name": "OpenAI Help Center",
-          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
-        }
-      ],
-      "added": "2026-09-05",
-      "used": "2026-09-05"
-    },
-    {
       "slug": "tip-claude-unified-memory",
       "category": "tools",
       "theme": "claude",
@@ -3810,33 +3788,6 @@
       ],
       "added": "2026-10-30",
       "used": "2026-10-31"
-    },
-    {
-      "slug": "tip-granola-dictation-mac",
-      "category": "tools",
-      "theme": "other",
-      "verified": false,
-      "eventDate": "2026-10-29",
-      "title": {
-        "cs": "Granola umí diktovat do jakékoli aplikace na Macu",
-        "en": "Granola can dictate into any Mac app"
-      },
-      "summary": {
-        "cs": "Podle TechCrunch z 29. října přidala Granola, známá zápisem schůzek, diktování: na Macu stiskneš klávesu Fn, mluvíš a text se vyčistí, naformátuje a vloží do libovolné aplikace. Podle Granoly je bez omezení počtu slov a zdarma; verze pro iOS a Windows mají přijít později.",
-        "en": "According to TechCrunch on October 29, Granola, known for meeting notes, added dictation: on a Mac you press the Fn key and speak, and the text is cleaned up, formatted, and pasted into any app. Granola says it has unlimited words and is free; iOS and Windows versions are to follow."
-      },
-      "why": {
-        "cs": "Zdrojem je TechCrunch a příspěvek Granoly na X; stránka změn Granoly funkci zatím neuvádí. Platí jen pro Mac, dostupnost v aplikaci si ověř.",
-        "en": "The source is TechCrunch and Granola’s post on X; Granola’s updates page does not list the feature yet. It is Mac only, so check availability in the app."
-      },
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/10/29/granola-crunches-up-a-dictation-feature-to-compete-with-wispr/"
-        }
-      ],
-      "added": "2026-10-30",
-      "used": null
     },
     {
       "slug": "tip-gemini-slides-edit-whole-deck",
@@ -8092,6 +8043,153 @@
         }
       ],
       "added": "2026-12-04",
+      "used": null
+    },
+    {
+      "slug": "tip-claude-for-outlook-generally-available",
+      "category": "tools",
+      "theme": "claude",
+      "verified": true,
+      "eventDate": "2026-11-17",
+      "title": {
+        "cs": "Claude pro Outlook už není beta",
+        "en": "Claude for Outlook is out of beta"
+      },
+      "summary": {
+        "cs": "Anthropic 17. listopadu ukončila beta Claude pro Outlook: doplněk je dostupný ve všech placených tarifech. Claude v něm třídí nepřečtenou poštu, shrnuje dlouhá vlákna a píše odpovědi, i tvým stylem, pokud mu to dovolíš; koncepty zůstávají neodeslané. Funguje v Outlooku na webu, na Windows i na Macu.",
+        "en": "On November 17, Anthropic took Claude for Outlook out of beta: the add-in is available on all paid plans. It triages unread mail, summarizes long threads, and drafts replies, in your voice if you let it; drafts stay unsent. It works in Outlook on the web, on Windows, and on Mac."
+      },
+      "why": {
+        "cs": "Nainstaluj z Microsoft AppSource, v Outlooku zvol Apps či More apps > Claude, přihlas se a zkus „What needs me?“. Chce schránku na Exchange Online; Gmail, IMAP ani mobilní Outlook nejdou.",
+        "en": "Install it from Microsoft AppSource, choose Apps or More apps > Claude in Outlook, sign in, and try “What needs me?”. It needs an Exchange Online mailbox; Gmail, IMAP, and mobile Outlook don’t work."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/claude-for-outlook-generally-available"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/docs/office-agents/outlook"
+        }
+      ],
+      "added": "2026-12-05",
+      "used": "2026-12-05"
+    },
+    {
+      "slug": "tip-perplexity-computer-skills-teardown-hyperframes",
+      "category": "tools",
+      "theme": "perplexity",
+      "verified": true,
+      "eventDate": "2026-11-06",
+      "title": {
+        "cs": "Perplexity Computer: nové dovednosti /teardown a HyperFrames",
+        "en": "Perplexity Computer adds /teardown and HyperFrames skills"
+      },
+      "summary": {
+        "cs": "Perplexity 6. listopadu přidal do agenta Computer osm nových dovedností, které zavoláš jménem v zadání, třeba /teardown. Teardown nakreslí rozložený pohled s popsanými částmi k exportu do SVG, PNG či PDF, HyperFrames promění popis ve video MP4 z upravitelných scén. Další dovednosti navrhují rozhraní, tvoří weby a mapují kód.",
+        "en": "On November 6, Perplexity added eight new skills to its Computer agent, called by name, such as /teardown. Teardown draws an exploded view with labeled parts, exportable to SVG, PNG, or PDF; HyperFrames turns a description into an MP4 of editable scenes. Other skills design interfaces, build sites, and map code."
+      },
+      "why": {
+        "cs": "V zadání úlohy v Computer napiš název dovednosti a předmět či popis, třeba „/teardown sluchátka“. Tarif u této změny Perplexity neuvádí; výstupy jdou dál upravovat.",
+        "en": "In a Computer task, type the skill name and a subject or description, for example “/teardown headphones.” Perplexity doesn’t state the plan for this change; the outputs stay editable."
+      },
+      "sources": [
+        {
+          "name": "Perplexity",
+          "url": "https://www.perplexity.ai/changelog/teammates-fully-local-computer-on-mac-and-voice-mode"
+        }
+      ],
+      "added": "2026-12-05",
+      "used": "2026-12-05"
+    },
+    {
+      "slug": "tip-granola-voice-typing-any-app",
+      "category": "tools",
+      "theme": "other",
+      "verified": true,
+      "eventDate": "2026-10-29",
+      "title": {
+        "cs": "Granola diktuje do jakékoli aplikace, zdarma v každém tarifu",
+        "en": "Granola dictates into any app, free in every plan"
+      },
+      "summary": {
+        "cs": "Granola, aplikace na zápisky ze schůzek, přidala podle TechCrunch z 29. října diktování do jakékoli aplikace. Podle dokumentace dnes funguje na Macu, Windows, iPhonu i Androidu, je v betě a zdarma v každém tarifu. Granola z řeči udělá čistý text bez vatových slov, doplní interpunkci a vloží ho tam, kde máš kurzor.",
+        "en": "Granola, a meeting-notes app, added dictation into any app, per TechCrunch on October 29. Per its documentation it now works on Mac, Windows, iPhone, and Android, is in beta, and is free on every plan. Granola turns speech into clean text without filler words, adds punctuation, and pastes it at your cursor."
+      },
+      "why": {
+        "cs": "V Settings > Voice typing zapni funkci (na Macu povol Accessibility a mikrofon), pak drž fn (Windows: levý Ctrl + Win) a mluv. Jazyky vybereš v nastavení; jejich seznam dokumentace neuvádí.",
+        "en": "In Settings > Voice typing turn it on (on a Mac allow Accessibility and the microphone), then hold fn (Windows: left Ctrl + Win) and speak. You pick languages in settings; no list is documented."
+      },
+      "sources": [
+        {
+          "name": "Granola",
+          "url": "https://docs.granola.ai/help-center/voice-typing/intro"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/29/granola-crunches-up-a-dictation-feature-to-compete-with-wispr/"
+        }
+      ],
+      "added": "2026-10-30",
+      "used": "2026-12-05"
+    },
+    {
+      "slug": "tip-google-meet-video-recaps-english",
+      "category": "tools",
+      "theme": "gemini",
+      "verified": true,
+      "eventDate": "2026-12-02",
+      "title": {
+        "cs": "Google Meet vytvoří video shrnutí schůzky, zatím anglicky",
+        "en": "Google Meet adds video recaps, for English meetings only"
+      },
+      "summary": {
+        "cs": "Google od 2. prosince postupně, do 15 dní, zavádí v Google Meet video shrnutí schůzek. Vznikne, když běží nahrávání i funkce Take notes for me: Google Vids z poznámek a nahrávky složí video s hlasem AI. Odkaz přijde e-mailem, do Kalendáře i Chatu; zatím jen pro schůzky v angličtině.",
+        "en": "From December 2, over up to 15 days, Google Meet is adding video recaps. One is made when recording and Take notes for me are on: Google Vids builds a video with an AI voice from the notes and recording. The link comes by email, in Calendar, and Chat; English-language meetings only for now."
+      },
+      "why": {
+        "cs": "Video shrnutí je ve výchozím stavu zapnuté a u schůzky jde vypnout; pořadatel ho upraví ve Vids. Chce například Workspace Business či Enterprise Standard nebo Plus, nebo Google AI Pro či Ultra.",
+        "en": "Recaps are on by default and can be turned off per meeting; the organizer edits them in Vids. It needs, for example, Workspace Business or Enterprise Standard or Plus, or Google AI Pro or Ultra."
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://workspaceupdates.googleblog.com/2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html"
+        }
+      ],
+      "added": "2026-12-05",
+      "used": "2026-12-05"
+    },
+    {
+      "slug": "tip-claude-gmail-attachments",
+      "category": "tools",
+      "theme": "claude",
+      "verified": true,
+      "eventDate": "2026-11-12",
+      "title": {
+        "cs": "Claude umí pracovat s přílohami z Gmailu",
+        "en": "Claude can work with your Gmail attachments"
+      },
+      "summary": {
+        "cs": "Přes konektor Gmail umí Claude od 12. listopadu stáhnout soubor přiložený k e-mailu, třeba PDF nebo soubor Office, a pracovat s ním. Funkce platí v tarifech Pro, Max, Ultra, Team a Enterprise; nemusí jít, když organizace čtení e-mailů blokuje.",
+        "en": "Through the Gmail connector, Claude can, since November 12, download a file attached to an email, such as a PDF or Office file, and work with it. It works on the Pro, Max, Ultra, Team, and Enterprise plans; it may not work when an organization blocks reading email."
+      },
+      "why": {
+        "cs": "Připoj Gmail na stránce Connectors a zeptej se na přílohu. V chatu musí být zapnuté spouštění kódu a tvorba souborů; u Team a Enterprise konektor nejdřív zapne vlastník.",
+        "en": "Connect Gmail on the Connectors page and ask about an attachment. In chat, code execution and file creation must be on; on Team and Enterprise, an owner enables the connector first."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/claude-reads-gmail-attachments"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors"
+        }
+      ],
+      "added": "2026-12-05",
       "used": null
     }
   ]

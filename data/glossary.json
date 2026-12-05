@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "terms": [
     {
       "id": "quantization",
@@ -2575,6 +2575,64 @@
       "short": {
         "cs": "GGUF je formát souboru pro AI modely, hlavně pro program llama.cpp. Modely v něm bývají kvantizované, tedy zmenšené, aby běžely na běžném počítači.",
         "en": "GGUF is a file format for AI models, mainly for the llama.cpp program. Models in it are usually quantized, meaning shrunk, so they can run on an ordinary computer."
+      }
+    },
+    {
+      "id": "certificate-authority",
+      "term": {
+        "cs": "Certifikační autorita (CA)",
+        "en": "Certificate authority (CA)"
+      },
+      "aliases": [
+        "certifikační autorita",
+        "certifikační autority",
+        "certifikační autoritě",
+        "certifikační autoritu",
+        "certifikační autoritou",
+        "certifikačním autoritám",
+        "certifikačních autorit",
+        "certifikačními autoritami",
+        "certificate authority",
+        "certificate authorities"
+      ],
+      "short": {
+        "cs": "Certifikační autorita je organizace, která vydává digitální certifikáty a potvrzuje, že web patří opravdu tomu, za koho se vydává. Prohlížeč jí musí důvěřovat, aby ukázal zámek.",
+        "en": "A certificate authority is an organization that issues digital certificates confirming a website really belongs to who it claims to be. Browsers must trust it before showing the padlock."
+      }
+    },
+    {
+      "id": "p-256",
+      "term": {
+        "cs": "P-256 (ECDSA)",
+        "en": "P-256 (ECDSA)"
+      },
+      "aliases": [
+        "P-256",
+        "ECDSA P-256",
+        "ECDSA"
+      ],
+      "short": {
+        "cs": "P-256 je rozšířená eliptická křivka, na které stojí podpisy ECDSA. Používá se například v certifikátech webů a při navazování šifrovaného spojení.",
+        "en": "P-256 is a widely used elliptic curve behind ECDSA signatures. It is used, for example, in website certificates and when setting up encrypted connections."
+      }
+    },
+    {
+      "id": "base-model",
+      "term": {
+        "cs": "Základní model (base model)",
+        "en": "Base model"
+      },
+      "aliases": [
+        "základní model",
+        "základního modelu",
+        "základním modelem",
+        "základní modely",
+        "base model",
+        "base models"
+      ],
+      "short": {
+        "cs": "Základní model se naučil jen předvídat další slovo v textu. Neumí konverzovat ani odmítat dotazy; až další doladění z něj udělá chatbota.",
+        "en": "A base model has only learned to predict the next word in a text. It can’t hold a conversation or refuse requests; further fine-tuning turns it into a chatbot."
       }
     }
   ]
