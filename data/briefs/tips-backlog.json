@@ -28,32 +28,6 @@
       }
     },
     {
-      "slug": "tip-claude-unified-memory",
-      "category": "tools",
-      "theme": "claude",
-      "verified": true,
-      "title": {
-        "cs": "Paměť Claude teď propojuje chat i Cowork",
-        "en": "Claude's memory now links chat and Cowork together"
-      },
-      "summary": {
-        "cs": "Anthropic od 25. srpna sloučilo paměť chatu a Coworku — co se Claude dozví v jednom, použije i v druhém. Témata si ukládá průběžně a jdou kdykoli zobrazit, upravit i smazat. Citlivá témata jako zdraví nebo politika zůstávají mimo paměť, dokud je sám nezapneš.",
-        "en": "Anthropic merged chat and Cowork memory on August 25 — what Claude learns in one now carries into the other. It saves topics as you go, and you can view, edit, or delete them anytime. Sensitive topics like health or politics stay out of memory unless you turn them on yourself."
-      },
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/08/25/claude-cowork-finally-remembers-what-you-told-the-app-in-chat/"
-        },
-        {
-          "name": "9to5Mac",
-          "url": "https://9to5mac.com/2026/08/25/anthropic-update-unifies-memory-feature-across-claude-cowork-and-chat/"
-        }
-      ],
-      "added": "2026-09-06",
-      "used": "2026-09-06"
-    },
-    {
       "slug": "tip-gemini-agentic-video",
       "category": "tools",
       "theme": "gemini",
@@ -8019,33 +7993,6 @@
       "used": null
     },
     {
-      "slug": "tip-github-copilot-17-more-connectors",
-      "category": "tools",
-      "theme": "copilot",
-      "verified": true,
-      "eventDate": "2026-12-03",
-      "title": {
-        "cs": "GitHub Copilot: dalších 17 konektorů, třeba Trello",
-        "en": "GitHub Copilot adds 17 connectors, such as Trello"
-      },
-      "summary": {
-        "cs": "GitHub 3. prosince přidal do Copilotu ve veřejném náhledu 17 konektorů, tedy GitHubem ověřených serverů MCP, k více než 30 dosavadním. Patří mezi ně Azure DevOps, Trello, Todoist, Cypress, Semgrep, Granola a Plaid. Copilot tak může třeba splnit pracovní položku z Azure DevOps.",
-        "en": "On December 3, GitHub added 17 connectors, meaning GitHub-verified MCP servers, to Copilot in public preview, joining more than 30 already available. They include Azure DevOps, Trello, Todoist, Cypress, Semgrep, Granola, and Plaid. Copilot can, for example, implement an Azure DevOps work item."
-      },
-      "why": {
-        "cs": "V aplikaci Copilot otevři Customize a u služby zvol Connect; v CLI příkaz /mcp. U Business a Enterprise musí správce zapnout zásadu Editor preview features; Azure DevOps chce účet Microsoft Entra ID.",
-        "en": "Open Customize in the Copilot app and choose Connect; in the CLI, run /mcp. With Business or Enterprise, an admin must enable Editor preview features; Azure DevOps needs a Microsoft Entra ID account."
-      },
-      "sources": [
-        {
-          "name": "GitHub",
-          "url": "https://github.blog/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/"
-        }
-      ],
-      "added": "2026-12-04",
-      "used": null
-    },
-    {
       "slug": "tip-claude-for-outlook-generally-available",
       "category": "tools",
       "theme": "claude",
@@ -8190,6 +8137,211 @@
         }
       ],
       "added": "2026-12-05",
+      "used": null
+    },
+    {
+      "slug": "tip-github-copilot-17-more-connectors",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-12-03",
+      "title": {
+        "cs": "Pro vývojáře: Copilot má 17 nových konektorů, třeba Trello",
+        "en": "For developers: Copilot adds 17 connectors, such as Trello"
+      },
+      "summary": {
+        "cs": "GitHub 3. prosince přidal do Copilotu ve veřejném náhledu 17 konektorů, tedy GitHubem ověřených serverů MCP, k více než 30 dosavadním. Patří mezi ně Azure DevOps, Trello, Todoist, Cypress, Semgrep, Granola a Plaid. Copilot tak může třeba splnit pracovní položku z Azure DevOps nebo zjistit, proč v Cypress Cloud selhal test.",
+        "en": "On December 3, GitHub added 17 connectors, meaning GitHub-verified MCP servers, to Copilot in public preview, on top of more than 30 existing ones. They include Azure DevOps, Trello, Todoist, Cypress, Semgrep, Granola, and Plaid. Copilot can, for example, implement an Azure DevOps work item or find out why a test failed in Cypress Cloud."
+      },
+      "why": {
+        "cs": "V aplikaci Copilot otevři Customize a zvol Connect; v CLI příkaz /mcp. Všechny tarify; u Business a Enterprise musí správce zapnout Editor preview features. Azure DevOps chce účet Microsoft Entra ID.",
+        "en": "In the Copilot app, open Customize and choose Connect; in the CLI, use /mcp. All plans; on Business and Enterprise an admin must enable Editor preview features. Azure DevOps needs a Microsoft Entra ID account."
+      },
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.blog/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/"
+        }
+      ],
+      "added": "2026-12-04",
+      "used": "2026-12-06"
+    },
+    {
+      "slug": "tip-claude-for-google-workspace-docs-sheets-slides",
+      "category": "tools",
+      "theme": "claude",
+      "verified": true,
+      "eventDate": "2026-10-06",
+      "title": {
+        "cs": "Claude v betě pracuje v Google Docs, Sheets, Slides",
+        "en": "Claude now works in Google Docs, Sheets, Slides (beta)"
+      },
+      "summary": {
+        "cs": "Anthropic 6. října spustila veřejnou betu doplňku Claude for Google Workspace: Claude se otevře v postranním panelu vedle dokumentu, tabulky či prezentace, přečte otevřený soubor i výběr a upraví ho přímo v něm. Ve výchozím režimu Ask before edits každou změnu schvaluješ na kartě. Jen placené tarify.",
+        "en": "On October 6, Anthropic launched the Claude for Google Workspace add-on in public beta: Claude opens in a sidebar next to a document, sheet, or deck, reads the open file and your selection, and edits it in place. By default (Ask before edits mode) you approve each change on a card. Paid plans only."
+      },
+      "why": {
+        "cs": "Nainstaluj Claude z Google Workspace Marketplace, pak v souboru zvol Extensions → Claude → Open Claude a přihlas se. Chce Pro, Max, Ultra, Team či Enterprise; instalaci může blokovat správce domény.",
+        "en": "Install Claude from the Google Workspace Marketplace, then choose Extensions → Claude → Open Claude in a file and sign in. Needs Pro, Max, Ultra, Team, or Enterprise; a domain admin can block installation."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/claude-for-google-workspace-beta"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/16951679-use-claude-in-google-docs-sheets-and-slides"
+        }
+      ],
+      "added": "2026-12-06",
+      "used": "2026-12-06"
+    },
+    {
+      "slug": "tip-srovname-cz-czech-eshop-prices-connector",
+      "category": "tools",
+      "theme": "other",
+      "verified": true,
+      "eventDate": "2026-12-05",
+      "title": {
+        "cs": "Srovnáme.cz přináší ceny českých e-shopů do Claude",
+        "en": "Srovnáme.cz brings Czech e-shop prices into Claude"
+      },
+      "summary": {
+        "cs": "Srovnáme.cz, český srovnávač cen, nabízí konektor, který AI asistentům dává ceny, dostupnost a recenze z více než 10 tisíc e-shopů; nákup dokončíš sám v e-shopu. Podle E15 z 5. prosince ho firma zpřístupnila nedávno. V Claude je podle Srovnáme.cz v oficiálním katalogu a zdarma; do ChatGPT a Grok jde přidat ručně v placených tarifech.",
+        "en": "Srovnáme.cz, a Czech price comparison site, offers a connector giving AI assistants prices, availability, and reviews from 10,000+ e-shops; you finish the purchase in the shop. Per E15 on December 5, it launched recently. Per Srovnáme.cz it is free in Claude’s official directory; ChatGPT and Grok need a manual add on paid plans."
+      },
+      "why": {
+        "cs": "V Claude otevři Settings → Connectors → Browse connectors, vyhledej Srovname a klepni na Connect; přihlásíš se e-mailem nebo Googlem. Pak se ptej třeba na myčku do 15 000 Kč. Údaje o katalogu uvádí firma.",
+        "en": "In Claude, open Settings → Connectors → Browse connectors, search Srovname, and click Connect; you sign in with email or Google. Then ask, say, for a dishwasher under 15,000 CZK. Catalog figures are the company’s."
+      },
+      "sources": [
+        {
+          "name": "Srovnáme.cz",
+          "url": "https://o.srovname.cz/ai/asistenti"
+        },
+        {
+          "name": "E15",
+          "url": "https://www.e15.cz/byznys/technologie-a-media/konec-hledani-na-webech-srovnavace-vkladaji-nabidky-ceskych-e-shopu-primo-do-odpovedi-ai-1437812"
+        }
+      ],
+      "added": "2026-12-06",
+      "used": "2026-12-06"
+    },
+    {
+      "slug": "tip-chatgpt-multiple-plugin-accounts",
+      "category": "tools",
+      "theme": "chatgpt",
+      "verified": true,
+      "eventDate": "2026-09-17",
+      "title": {
+        "cs": "ChatGPT: k jednomu pluginu připojíš víc účtů",
+        "en": "ChatGPT can connect several accounts to one plugin"
+      },
+      "summary": {
+        "cs": "ChatGPT od 17. září umí k pluginům připojit víc účtů, nejen ke Gmailu, Kalendáři a Kontaktům Google. Do jedné konverzace tak dostaneš osobní i pracovní účet. Funkce je ve všech tarifech na webu, v mobilu i v počítači, ale závisí na tom, zda ji konkrétní plugin podporuje.",
+        "en": "Since September 17, ChatGPT can connect several accounts to plugins, not just Gmail, Google Calendar, and Google Contacts. That brings your personal and work accounts into one conversation. It is on all plans on web, mobile, and desktop, but depends on whether a given plugin supports it."
+      },
+      "why": {
+        "cs": "Otevři Settings → Plugins, vyber plugin a zvol Connect another account, pokud ji vidíš. Chceš-li konkrétní účet, napiš to do zadání. Správce pracovního prostoru může aplikace omezit.",
+        "en": "Open Settings → Plugins, pick a plugin, and choose Connect another account if shown. To use a specific account, say so in your request. A workspace admin can restrict apps."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/20001494-connecting-and-managing-app-accounts-in-chatgpt"
+        }
+      ],
+      "added": "2026-12-06",
+      "used": "2026-12-06"
+    },
+    {
+      "slug": "tip-grok-build-post-quantum-upgrade-template",
+      "category": "tools",
+      "theme": "cursor",
+      "verified": true,
+      "eventDate": "2026-12-04",
+      "title": {
+        "cs": "Grok Build má šablonu pro přechod na post-kvantové šifry",
+        "en": "Grok Build adds a post-quantum upgrade project template"
+      },
+      "summary": {
+        "cs": "Grok Build, dřív Cursor, přidal 4. prosince šablonu projektu Post-Quantum Upgrade: koordinační agent projde kód, sestaví plán přechodu na post-kvantové šifry a otevře pull requesty ke kontrole. Security Review nově hlásí změny, které ochranu oslabují. Firma odkazuje na výzvu NSA z 2. prosince, aby organizace přechod urychlily.",
+        "en": "On December 4, Grok Build, formerly Cursor, added a Post-Quantum Upgrade project template: a coordinating agent audits your code, builds a plan for moving to post-quantum ciphers, and opens pull requests for review. Security Review now flags changes that weaken protection. The company cites NSA’s December 2 call for organizations to speed up the move."
+      },
+      "why": {
+        "cs": "Šablonu otevři v Grok Build a vyber cloudové prostředí; agent jde podle šesti kroků z doporučení NSA. Placené organizace Teams a Enterprise dostanou jednorázový kredit 1 000 USD na 30 dní. Přínos tvrdí firma.",
+        "en": "Open the template in Grok Build and pick a cloud environment; the agent follows six NSA-advisory steps. Paid Teams and Enterprise organizations get a one-time $1,000 credit for 30 days. Benefits are the company’s claim."
+      },
+      "sources": [
+        {
+          "name": "Grok",
+          "url": "https://grok.com/news/post-quantum-migration-with-grok-build"
+        }
+      ],
+      "added": "2026-12-06",
+      "used": null
+    },
+    {
+      "slug": "tip-claude-microsoft-personal-account",
+      "category": "tools",
+      "theme": "claude",
+      "verified": true,
+      "eventDate": "2026-11-02",
+      "title": {
+        "cs": "Claude se připojí i k osobnímu účtu Microsoft",
+        "en": "Claude can connect to a personal Microsoft account"
+      },
+      "summary": {
+        "cs": "Od 2. listopadu připojíš ke Claude vlastní účet Outlook.com, Hotmail, Live či MSN: Claude pak prohledá poštu a soubory, napíše či odešle e-mail, spravuje kalendář a upraví soubory v OneDrive. Funguje v tarifech Free, Pro, Max a Ultra a nepotřebuje správce.",
+        "en": "Since November 2, you can connect your own Outlook.com, Hotmail, Live, or MSN account to Claude: it then searches your mail and files, drafts and sends email, manages your calendar, and edits files in OneDrive. It works on Free, Pro, Max, and Ultra plans and needs no admin."
+      },
+      "why": {
+        "cs": "Na webu přidej v Connectors konektor Microsoft 365 a zvol Personal account; pak funguje i v aplikacích pro iOS a Android. Chybí SharePoint, Teams, sdílené schránky a pravidla pošty; Team a Enterprise volbu nevidí.",
+        "en": "On the web, add the Microsoft 365 connector in Connectors and choose Personal account; iOS and Android then work too. SharePoint, Teams, shared mailboxes, and inbox rules are missing; Team and Enterprise don’t see it."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/microsoft-365-personal-accounts"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/15183774-connect-to-microsoft-365"
+        }
+      ],
+      "added": "2026-12-06",
+      "used": null
+    },
+    {
+      "slug": "tip-lmstudio-bionic-1-2-5-post-quantum",
+      "category": "tools",
+      "theme": "local",
+      "verified": true,
+      "eventDate": "2026-12-05",
+      "title": {
+        "cs": "LM Studio Bionic 1.2.5 chrání spojení post-kvantově",
+        "en": "LM Studio Bionic 1.2.5 adds post-quantum connections"
+      },
+      "summary": {
+        "cs": "LM Studio Bionic 1.2.5 z 5. prosince používá post-kvantovou výměnu klíčů pro spojení s Hubem, stahování, cloudovou inferencí, MCP a konektory, pokud ji server podporuje, i mezi zařízeními LM Link. Přidává výběr modelu Qwen4 35B-A3B a automatické stažení pomocných modelů, tzv. drafterů.",
+        "en": "LM Studio Bionic 1.2.5 from December 5 uses post-quantum key exchange for connections to the Hub, downloads, cloud inference, MCP, and connectors when the server supports it, and between LM Link devices. It adds Qwen4 35B-A3B model selection and automatic download of helper models, called drafters."
+      },
+      "why": {
+        "cs": "Stačí aktualizovat Bionic na 1.2.5; šifrování se použije, jen když ho podporuje i server. LM Link na Macu nově chce macOS 13 či novější. Qwen4 35B-A3B najdeš ve výběru modelů.",
+        "en": "Just update Bionic to 1.2.5; the encryption applies only when the server supports it too. LM Link on Mac now needs macOS 13 or later. Qwen4 35B-A3B is in the model picker."
+      },
+      "sources": [
+        {
+          "name": "LM Studio",
+          "url": "https://lmstudio.ai/changelog/bionic-v1.2.5"
+        }
+      ],
+      "added": "2026-12-06",
       "used": null
     }
   ]

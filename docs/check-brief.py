@@ -94,6 +94,8 @@ CANONICAL_NAMES = {
     # 5. 12.: primární zdroje subjektů zpráv a jména, která se dosud psala volně
     "mozilla.org": "Mozilla", "doordash.com": "DoorDash", "granola.ai": "Granola", "openeurollm.eu": "OpenEuroLLM",
     "blog.youtube": "YouTube", "character.ai": "Character.AI", "lupa.cz": "Lupa",
+    # 6. 12.: primární zdroj subjektu zprávy a jména, která se dosud psala volně
+    "srovname.cz": "Srovnáme.cz",
 }
 
 # --- zdroje: tiery důvěryhodnosti (viz recept, sekce Zdroje) ------------------
@@ -143,6 +145,8 @@ T1_DOMAINS = [
     # 5. 12.: primární zdroje subjektů zpráv — Mozilla (blog o přechodu na post-kvantové šifry), DoorDash (centrum nápovědy k incidentu),
     # Granola (dokumentace diktování) a konsorcium OpenEuroLLM (blog k modelu Prelude 9B)
     "mozilla.org", "doordash.com", "granola.ai", "openeurollm.eu",
+    # 6. 12.: primární zdroj subjektu zprávy — vlastní stránka českého srovnávače cen Srovnáme.cz k připojení do AI asistentů (tvrzení firmy)
+    "srovname.cz",
 ]
 T1_SUFFIXES = [".gov", ".gov.uk", "europa.eu"]
 # Tier 2 = reputabilní média.

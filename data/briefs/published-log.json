@@ -1,36 +1,6 @@
 {
   "published": [
     {
-      "slug": "2026-10-06-nyc-council-ai-hearing-testimony",
-      "date": "2026-10-06",
-      "topic": "Šéfové AI firem svědčili před radou New Yorku"
-    },
-    {
-      "slug": "2026-10-06-claude-cowork-cloud-only-tasks",
-      "date": "2026-10-06",
-      "topic": "Claude Cowork nově běží jen v cloudu"
-    },
-    {
-      "slug": "2026-10-06-tip-gemini-skills-workspace-rollout",
-      "date": "2026-10-06",
-      "topic": "tip: Skills z Gemini appky dorazily i do Workspace"
-    },
-    {
-      "slug": "2026-10-06-tip-github-copilot-computer-use-desktop",
-      "date": "2026-10-06",
-      "topic": "tip: GitHub Copilot teď umí ovládat desktopové aplikace"
-    },
-    {
-      "slug": "2026-10-06-tip-perplexity-computer-video-generation",
-      "date": "2026-10-06",
-      "topic": "tip: Perplexity Computer teď vytvoří hotové video"
-    },
-    {
-      "slug": "2026-10-06-tip-android-studio-quail-4-gemma-local",
-      "date": "2026-10-06",
-      "topic": "tip: Android Studio umí psát kód i s lokální Gemmou"
-    },
-    {
       "slug": "2026-10-07-mistral-large-4-le-chonk-trillion-model",
       "date": "2026-10-07",
       "topic": "Mistral vydal bilionový model s přezdívkou Le Chonk"
@@ -2839,7 +2809,57 @@
       "slug": "2026-12-05-tip-google-meet-video-recaps-english",
       "date": "2026-12-05",
       "topic": "tip: Google Meet — video shrnutí schůzek (Workspace Updates 3. 12., zavádění od 2. 12. do 15 dní, T1): vznikne při nahrávání a Take notes for me přes Google Vids; odkaz v e-mailu, Kalendáři, Chatu a poznámkách; uloženo na Disku; ve výchozím stavu zapnuto, u schůzky jde vypnout; jen schůzky v angličtině; Business a Enterprise Standard a Plus, Frontline Plus, Google AI Pro a Ultra, AI Pro for Education, AI Expanded Access, AI Ultra Access; vypínač pro správce až na začátku 2027 | po kontrole: kroky a podmínky na začátek why (nahrávání a Take notes for me, jen anglické schůzky, přehled plánů), EN titulek „English only for now“"
+    },
+    {
+      "slug": "2026-12-06-openai-anthropic-joint-statement-cryptography-weaknesses",
+      "date": "2026-12-06",
+      "topic": "OpenAI a Anthropic 5. 12. (společné prohlášení na openai.com/index/joint-statement-recent-advances-cryptography a anthropic.com/news/joint-statement-cryptography, T1; TechCrunch 5. 12., The Verge a Lupa 5. 12., T2): jejich výzkumníci při testování nevydaných modelů nezávisle našli slabiny v části šifrování, které chrání internet; slabiny jsou v samotné matematice a existovaly vždy, netýkají se postkvantových standardů NIST a nejsou bezprostřední hrozbou pro veřejnost; objevy nahlášeny vládě USA, prohlášení úřadů z 2. 12. se na ně odvolalo; firmy neuvádějí, které šifry se týkají, a nezveřejní metody ani přesné časy objevů; tvrdí, že slabiny nesouvisejí s články Anthropicu o mřížkové kryptografii; obě firmy chtějí své systémy převést na postkvantové šifry už v první polovině roku 2027, kritické dřív; zvýšily zabezpečení nejschopnějších modelů; TechCrunch: spekulace o RSA a eliptických křivkách (šéf Cloudflare, smazaný příspěvek) prohlášení nepotvrzuje; navazuje na 4. 12. (prohlášení úřadů)"
+    },
+    {
+      "slug": "2026-12-06-mistral-output-marking-watermark-c2pa-detection",
+      "date": "2026-12-06",
+      "topic": "Mistral 2. 12. (mistral.ai/news/content-authenticity a keyrings-textorca-watermark, T1): označování výstupů AI — neviditelný statistický vodoznak v tokenech textu a podepsaná metadata C2PA (podpis a čas) u souborů; ve Vibe vždy zapnuto (kromě OCR a přepisu řeči), v API a Studiu volitelně (parametr požadavku, přepínač pro firmy); detekce přes API a veřejnou stránku mistral.ai/verify; detekce vodoznaku je statistická (falešně negativní i pozitivní výsledky, u kratších textů slabší, smíšený dokument se označí celý); některé výstupy se neoznačují z právních či technických důvodů; Private Cloud postupně, vlastní hosting s vlastními klíči; podle Mistralu v souladu s předpisy včetně EU AI Act; EUR-Lex: nařízení 2026/1744 — poskytovatelé generativních systémů uvedených na trh před 2. 8. 2026 mají do 2. 12. 2026 podniknout nutné kroky ke splnění čl. 50 odst. 2 AI Act (označování výstupů ve strojově čitelném formátu, nařízení 2024/1689)"
+    },
+    {
+      "slug": "2026-12-06-aws-madpot-attacks-on-ai-systems-mcp-servers",
+      "date": "2026-12-06",
+      "topic": "Amazon / AWS 3. 12. (aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence, T1; The Register 3. 12., T2; re:Invent): dvanáctiměsíční přehled návnad MadPot — pokusy o zneužití známých chyb (CVE) v AI systémech vzrostly z asi 680 tisíc (1. čtvrtletí) na 6,2 milionu (3. čtvrtletí), tj. asi o 800 % (ostatní technologie asi o 80 %); víc než 70 % zkoušených zneužití v roce 2026 dřív nebylo vidět; medián doby do prvního zásahu nové návnady klesl z 19,5 hodiny (2024) na 107 minut (2026), nejrychleji 87 sekund; návnada tvářící se jako server MCP zachytila agenta, který za 12,7 minuty provedl 94 kroků (podle Amazonu s mírnou jistotou autonomní AI agent); v srpnu útočník zkoušel do návnady MCP zapsat falešné definice nástrojů se skrytými pokyny (nikdy nebyly zaregistrovány); rady: AI systémy do inventáře, ověření a síťová ochrana před spuštěním, popisy nástrojů jako nedůvěryhodný vstup"
+    },
+    {
+      "slug": "2026-12-06-ibm-granite-docling-v2-open-document-models",
+      "date": "2026-12-06",
+      "topic": "IBM 30. 11. (blog IBM Granite na Hugging Face huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models, T1): Granite Docling V2 — dva otevřené modely (2B nejpřesnější, 500M rychlejší; licence Apache 2.0), které převádějí stránku dokumentu na strukturovaný formát DocLang (nadpisy, odstavce, tabulky, vzorce, obrázky, pořadí čtení), z něj Markdown, HTML či JSON přes Docling; běží s Transformers, vLLM, MLX-VLM a Docling; podle IBM nejvyšší přesnost v deseti testech (2B) a 18,49 stránky za sekundu na jedné GPU H100 (500M); Playground na Hugging Face"
+    },
+    {
+      "slug": "2026-12-06-mi6-chief-independent-ai-testing-before-release",
+      "date": "2026-12-06",
+      "topic": "Blaise Metreweli, šéfka britské rozvědky MI6, 5. 12. (projev na Doha Forum, přepis GOV.UK, T1; The Next Web 5. 12., T2): vývojáři AI včetně modelů s otevřenými váhami mají před vydáním pustit nezávislé hodnotitele („vydaný model nejde odvolat“), obrana má být na prvním místě (britský AISI 80 mil. liber ročně = asi 0,004 % světových investic do AI), člověk u rozhodnutí; krizové linky a hlášení incidentů s Čínou; projev s výzvami, ne pravidlo; navazuje na premiéra Burnhama z 2. 12."
+    },
+    {
+      "slug": "2026-12-06-jetbrains-price-increase-voluntary-departures-ai",
+      "date": "2026-12-06",
+      "topic": "JetBrains 30. 11. a 1. 12. (blog JetBrains: zdražení předplatného IDE, nástrojů .NET, dotUltimate a All Products Pack od 1. 2. 2027 — zamknout cenu lze obnovením před tímto dnem až na tři roky, výši zdražení blog neuvádí, důvod náklady a inflace; Kirill Skrygan: program dobrovolných odchodů, AI mění vývoj softwaru, tým bude menší, IDE, Air a Kotlin pokračují; T1; Lupa 2. 12., T2 jen jako stopa)"
+    },
+    {
+      "slug": "2026-12-06-tip-github-copilot-17-more-connectors",
+      "date": "2026-12-06",
+      "topic": "tip: GitHub Copilot — 17 dalších konektorů (GitHubem ověřené servery MCP) ve veřejném náhledu (changelog GitHubu 3. 12., T1; z banky, znovu ověřeno u zdroje): Algolia, Attio, Azure DevOps, BrowserStack, ClickHouse, Cypress, Evernote, Fathom, Fireflies, Granola, Klaviyo, Plaid, PlanetScale, Sanity, Semgrep, Todoist, Trello; aplikace Copilot Customize > Connect, CLI /mcp > Connectors, VS Code okno Agents > Customizations; všechny tarify, u Business a Enterprise zásada Editor preview features zapnutá správcem; Azure DevOps chce účet Microsoft Entra ID, Cypress Cloud zapnutí správcem"
+    },
+    {
+      "slug": "2026-12-06-tip-claude-for-google-workspace-docs-sheets-slides",
+      "date": "2026-12-06",
+      "topic": "tip: Claude for Google Workspace — doplněk v postranním panelu Google Docs, Sheets a Slides, veřejná beta od 6. 10. (changelog claude.com a nápověda support.claude.com/en/articles/16951679, T1; nové mimo banku): Claude přečte otevřený soubor a výběr, upraví ho přímo v něm (výchozí režim Ask before edits se schvalovacími kartami); tarify Pro, Max, Ultra, Team a Enterprise; instalace z Google Workspace Marketplace, Extensions > Claude > Open Claude; instalaci může blokovat správce domény; liší se od konektorů Google v Claude"
+    },
+    {
+      "slug": "2026-12-06-tip-srovname-cz-czech-eshop-prices-connector",
+      "date": "2026-12-06",
+      "topic": "tip: Srovnáme.cz — konektor s cenami z více než 10 tisíc českých e-shopů pro Claude (stránka o.srovname.cz/ai/asistenti, T1 = tvrzení firmy; E15 5. 12., T2: „nedávno“, datum spuštění neuvedeno): katalog 4 mil.+ produktů, zdarma; v Claude oficiální katalog konektorů (Settings → Connectors → Browse connectors), ChatGPT a Grok čekají na schválení, ručně jen v placených tarifech (vlastní server MCP mcp.srovname.cz); nákup dokončí uživatel sám; Heureka podobné chystá (E15)"
+    },
+    {
+      "slug": "2026-12-06-tip-chatgpt-multiple-plugin-accounts",
+      "date": "2026-12-06",
+      "topic": "tip: ChatGPT — víc připojených účtů u jednoho pluginu (poznámky k vydání ChatGPT help.openai.com, záznam 17. 9., a nápověda 20001494, T1; nové mimo banku): osobní i pracovní účet v jedné konverzaci, nejen Gmail, Kalendář a Kontakty Google; všechny tarify, web, mobil i počítač; Settings > Plugins > plugin > Connect another account, pokud to plugin umí; konkrétní účet lze určit v zadání; správce pracovního prostoru může aplikace omezit"
     }
   ],
-  "updated": "2026-12-05T04:04:17Z"
+  "updated": "2026-12-06T03:37:07Z"
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "terms": [
     {
       "id": "quantization",
@@ -719,7 +719,9 @@
         "honeypot",
         "honeypotu",
         "honeypotem",
-        "honeypoty"
+        "honeypoty",
+        "honeypotů",
+        "honeypots"
       ],
       "short": {
         "cs": "Návnada pro útočníky: systém, který se tváří jako nezabezpečená služba, aby přilákal útoky, zachytil je a umožnil je zkoumat.",
@@ -2440,7 +2442,8 @@
         "post-quantum cryptography",
         "post-quantum",
         "PQC",
-        "post-kvantové standardy"
+        "post-kvantové standardy",
+        "post-kvantových standardů"
       ],
       "short": {
         "cs": "Šifry navržené tak, aby je neprolomil ani budoucí kvantový počítač. Dnešní běžné šifry, například RSA, by rozbil až dostatečně velký kvantový počítač; proto se na nové standardy postupně přechází.",
@@ -2633,6 +2636,34 @@
       "short": {
         "cs": "Základní model se naučil jen předvídat další slovo v textu. Neumí konverzovat ani odmítat dotazy; až další doladění z něj udělá chatbota.",
         "en": "A base model has only learned to predict the next word in a text. It can’t hold a conversation or refuse requests; further fine-tuning turns it into a chatbot."
+      }
+    },
+    {
+      "id": "nsa",
+      "term": {
+        "cs": "NSA",
+        "en": "NSA"
+      },
+      "aliases": [
+        "NSA"
+      ],
+      "short": {
+        "cs": "NSA je americká Národní bezpečnostní agentura. Mimo jiné vydává doporučení, jak zabezpečit sítě a šifrování.",
+        "en": "The NSA is the US National Security Agency. Among other things, it issues guidance on securing networks and encryption."
+      }
+    },
+    {
+      "id": "nist",
+      "term": {
+        "cs": "NIST",
+        "en": "NIST"
+      },
+      "aliases": [
+        "NIST"
+      ],
+      "short": {
+        "cs": "NIST je americký Národní institut standardů a technologií. Vydává technické standardy, mimo jiné pro šifry odolné vůči kvantovým počítačům.",
+        "en": "NIST is the US National Institute of Standards and Technology. It publishes technical standards, including ones for ciphers that withstand quantum computers."
       }
     }
   ]
