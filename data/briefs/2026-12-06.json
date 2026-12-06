@@ -2,8 +2,8 @@
   "date": "2026-12-06",
   "sample": false,
   "headline": {
-    "cs": "OpenAI a Anthropic potvrdily slabiny v části šifrování internetu",
-    "en": "OpenAI and Anthropic confirm weaknesses in some internet cryptography"
+    "cs": "OpenAI a Anthropic našly slabiny části šifrování, akutní nejsou",
+    "en": "OpenAI, Anthropic find some cryptography weaknesses; not urgent"
   },
   "items": [
     {
@@ -14,16 +14,16 @@
       "verified": true,
       "eventDate": "2026-12-05",
       "title": {
-        "cs": "OpenAI a Anthropic potvrdily slabiny v části šifrování internetu",
-        "en": "OpenAI and Anthropic confirm weaknesses in some internet cryptography"
+        "cs": "OpenAI a Anthropic našly slabiny části šifrování, akutní nejsou",
+        "en": "OpenAI, Anthropic find some cryptography weaknesses; not urgent"
       },
       "summary": {
-        "cs": "OpenAI a Anthropic 5. prosince ve společném prohlášení uvedly, že jejich výzkumníci při testování nevydaných modelů nezávisle našli slabiny v části šifrování, které chrání internet. Podle firem jsou v samotné matematice, netýkají se post-kvantových standardů NIST a nejsou bezprostřední hrozbou pro veřejnost.",
-        "en": "OpenAI and Anthropic said in a joint statement on December 5 that their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased models. Per the companies, the weaknesses lie in the underlying mathematics, don’t affect NIST’s post-quantum standards, and aren’t an immediate threat to the public."
+        "cs": "OpenAI a Anthropic 5. prosince ve společném prohlášení uvedly, že jejich výzkumníci při testování nevydaných modelů nezávisle našli slabiny v části šifrování, které chrání internet. Podle firem jsou v samotné matematice šifer a existovaly vždy, netýkají se post-kvantových standardů NIST a nejsou bezprostřední hrozbou pro veřejnost.",
+        "en": "OpenAI and Anthropic said in a joint statement on December 5 that their researchers separately found weaknesses in some cryptography that protects the internet while testing unreleased models. Per the companies, the weaknesses lie in the underlying mathematics and have always existed, don’t affect NIST’s post-quantum standards, and aren’t an immediate threat to the public."
       },
       "why": {
-        "cs": "Úřady o těchto objevech mluvily už 2. prosince; firmy neříkají, které šifry se týkají, ani metody. Radí postupovat podle kroků NSA a samy chtějí systémy převést na post-kvantové šifry v první polovině roku 2027.",
-        "en": "The government cited these discoveries on December 2; the firms name no ciphers or methods. They urge following NSA’s steps and will move their own systems to post-quantum ciphers in the first half of 2027."
+        "cs": "Americká vláda na tyto objevy odkázala už 2. prosince. Firmy neříkají, které šifry se týkají; odkazují na kroky NSA a své systémy plánují převést na post-kvantové šifry v první polovině roku 2027, kritické dřív.",
+        "en": "The US government cited these discoveries on December 2. The firms name no ciphers; they point to NSA’s steps and plan to move their own systems to post-quantum ciphers by mid-2027, critical ones sooner."
       },
       "sources": [
         {
@@ -59,12 +59,12 @@
         "en": "Mistral launches AI output marking: watermark and C2PA"
       },
       "summary": {
-        "cs": "Mistral 2. prosince spustil označování výstupů AI dvěma vrstvami: neviditelným statistickým vodoznakem v textu a podepsanými metadaty C2PA u souborů. Ve Vibe je označování vždy zapnuté, v API a ve Studiu se zapíná zvlášť. Mistral nabízí detekci přes API a veřejnou stránku mistral.ai/verify; některé výstupy se neoznačují.",
-        "en": "On December 2, Mistral launched marking of AI outputs in two layers: an invisible statistical watermark in text and signed C2PA metadata in files. In Vibe, marking is always on; in the API and Studio it is opt-in. Mistral offers detection through an API and the public page mistral.ai/verify; some outputs are not marked."
+        "cs": "Mistral 2. prosince spustil označování výstupů AI dvěma vrstvami: neviditelným statistickým vodoznakem v textu a podepsanými metadaty C2PA u souborů. Ve Vibe je označování vždy zapnuté (kromě OCR a přepisu řeči), v API a ve Studiu se zapíná zvlášť. Mistral nabízí detekci přes API a veřejnou stránku mistral.ai/verify; některé výstupy se neoznačují.",
+        "en": "On December 2, Mistral launched AI output marking in two layers: an invisible statistical text watermark and signed C2PA metadata in files. In Vibe, marking is always on (not OCR or speech-to-text); in the API and Studio it is opt-in. Detection works through an API and the public page mistral.ai/verify; some outputs are not marked."
       },
       "why": {
-        "cs": "Označování výstupů AI vyžaduje AI Act (čl. 50 odst. 2); systémy uvedené na trh před 2. srpnem měly podle nařízení 2026/1744 podniknout kroky do 2. prosince. Detekce vodoznaku je statistická a smíšený dokument označí celý.",
-        "en": "AI Act Article 50(2) requires marking AI output; under Regulation 2026/1744, systems placed on the market before August 2 had to act by December 2. Watermark detection is statistical; a mixed document is flagged whole."
+        "cs": "AI Act vyžaduje označování výstupů AI; systémy uvedené na trh před 2. srpnem 2026 měly podle nařízení 2026/1744 podniknout kroky ke splnění do 2. prosince 2026. Detekce vodoznaku je statistická; smíšený dokument může označit celý.",
+        "en": "The AI Act requires marking AI output; Regulation 2026/1744 gave systems on the market before August 2, 2026 until December 2 to take steps. Watermark detection is statistical; a mixed document may be flagged whole."
       },
       "sources": [
         {
@@ -92,12 +92,12 @@
         "en": "AWS: attackers target AI systems and MCP servers"
       },
       "summary": {
-        "cs": "Amazon 3. prosince z dvanáctiměsíčního přehledu svých návnad (honeypotů) uvedl, že pokusy o zneužití známých chyb v AI systémech vzrostly mezi prvním a třetím čtvrtletím o 800 %, u ostatních technologií o 80 %. Návnada tvářící se jako server MCP podle Amazonu s mírnou jistotou zachytila autonomního AI agenta: za 12,7 minuty provedl 94 kroků.",
-        "en": "On December 3, Amazon said a twelve-month review of its decoy sensors (honeypots) shows attempts to abuse known flaws in AI systems grew 800% between the first and third quarters, versus 80% elsewhere. A decoy posing as an MCP server caught, with moderate confidence per Amazon, an autonomous AI agent: 94 actions in 12.7 minutes."
+        "cs": "Amazon 3. prosince z ročního přehledu návnad (honeypotů) uvedl: u AI softwaru bylo mezi prvním a třetím čtvrtletím asi o 800 % víc pokusů o zneužití známých chyb, u ostatních technologií asi o 80 %. Návnada na server MCP podle Amazonu s mírnou jistotou zachytila útočícího autonomního AI agenta: za 12,7 minuty provedl 94 kroků.",
+        "en": "On December 3, Amazon said its twelve-month review of decoy sensors (honeypots) shows about 800% more attempts to abuse known flaws in AI software between Q1 and Q3, versus about 80% elsewhere. A decoy posing as an MCP server caught, with moderate confidence per Amazon, an autonomous attacking AI agent: 94 actions in 12.7 minutes."
       },
       "why": {
-        "cs": "Útočníci podle Amazonu zkoušejí do serverů MCP vkládat skryté pokyny pro agenty. Amazon radí brát popisy nástrojů jako nedůvěryhodný vstup a ověřit nástroje, ke kterým se agent připojuje.",
-        "en": "Per Amazon, attackers test planting hidden instructions for agents in MCP servers. Amazon advises treating tool descriptions as untrusted input and vetting the tools an agent connects to."
+        "cs": "Cílem jsou podle Amazonu AI systémy vystavené do internetu, třeba vlastní servery modelů a MCP. Skryté pokyny pro agenty popisuje jen jeden srpnový případ na návnadě; Amazon radí brát popisy nástrojů jako nedůvěryhodný vstup.",
+        "en": "Per Amazon, targets are internet-exposed AI systems, such as self-hosted model and MCP servers. Hidden instructions for agents appear in only one August case, on a decoy. Amazon advises treating tool descriptions as untrusted input."
       },
       "sources": [
         {
@@ -121,8 +121,8 @@
         "en": "Granite Docling V2: IBM releases open document-conversion models"
       },
       "summary": {
-        "cs": "IBM 30. listopadu vydala Granite Docling V2, dva otevřené modely (2B a 500M, licence Apache 2.0), které převádějí stránku dokumentu na strukturovaný text včetně tabulek, vzorců a pořadí čtení. Podle IBM je 2B nejpřesnější v deseti testech a 500M zvládá 18,49 stránky za sekundu na jedné GPU H100.",
-        "en": "On November 30, IBM released Granite Docling V2, two open models (2B and 500M, Apache 2.0 license) that turn a document page into structured text including tables, formulas, and reading order. Per IBM, the 2B is the most accurate across ten tests and the 500M does 18.49 pages per second on one H100 GPU."
+        "cs": "IBM 30. listopadu vydala Granite Docling V2, dva otevřené modely (2B a 500M, licence Apache 2.0), které převádějí stránku dokumentu na strukturovaný text včetně tabulek, vzorců a pořadí čtení. Podle IBM má 2B nejvyšší přesnost napříč deseti srovnávacími testy a 500M zvládá 18,49 stránky za sekundu na jedné GPU H100.",
+        "en": "On November 30, IBM released Granite Docling V2, two open models (2B and 500M, Apache 2.0 license) that turn a document page into structured text including tables, formulas, and reading order. Per IBM, the 2B has the highest accuracy across ten benchmarks and the 500M does 18.49 pages per second on one H100 GPU."
       },
       "why": {
         "cs": "Vyzkoušíš to v Granite Docling V2 Playground na Hugging Face: nahraj stránku a dostaneš výstup ve formátu DocLang. Modely běží s Transformers, vLLM, MLX-VLM i nástrojem Docling; měření jsou od IBM.",
@@ -146,12 +146,12 @@
         "en": "MI6 chief wants AI models tested independently before release"
       },
       "summary": {
-        "cs": "Šéfka britské rozvědky MI6 Blaise Metreweli 5. prosince v Dauhá vyzvala vývojáře AI, aby k modelům před vydáním pustili nezávislé testery, i u modelů s otevřenými váhami: vydaný model nejde vzít zpět. Chce také krizové linky s Čínou. Britský institut AISI podle ní dostává 80 milionů liber ročně, asi 0,004 % světových investic do AI.",
-        "en": "On December 5 in Doha, MI6 chief Blaise Metreweli urged AI developers to give independent testers access to models before release, open-weight ones included: a released model can’t be recalled. She also wants crisis hotlines with China. She said Britain’s AISI institute gets £80 million a year, about 0.004% of global AI investment."
+        "cs": "Šéfka rozvědky MI6 Blaise Metreweli 5. prosince vyzvala vývojáře špičkových modelů AI k nezávislému testování před vydáním, i modelů s otevřenými váhami: vydaný model nejde vzít zpět. S Čínou by se podle ní dalo dohodnout na krizových linkách. Britský institut AISI podle ní dostává 80 milionů liber ročně, asi 0,004 % světových investic do AI.",
+        "en": "On December 5, MI6 chief Blaise Metreweli urged developers of frontier AI models to let independent testers in before release, open-weight ones included: a released model can’t be recalled. She said Britain and China can agree on crisis hotlines. She said Britain’s AISI institute gets £80 million a year, about 0.004% of global AI investment."
       },
       "why": {
-        "cs": "Jde o projev s výzvami, ne o nové pravidlo. Navazuje na premiéra Burnhama (lidé musí AI ovládat). Metreweli žádá také větší podporu obráncům a člověka u vážných rozhodnutí.",
-        "en": "It is a speech with appeals, not a new rule. It follows Prime Minister Burnham (humans must control AI). Metreweli also asks for more support for defenders and a person at serious decisions."
+        "cs": "Jde o projev s výzvami, ne o nové pravidlo; navazuje na premiéra Burnhama (lidé musí AI ovládat). Metreweli žádá také přednost pro obránce, zejména u modelů s útočnými schopnostmi, a odpovědného člověka u vážných rozhodnutí.",
+        "en": "It is a speech of appeals, not a new rule, following PM Burnham (humans must control AI). Metreweli asks to prioritise defenders, especially where models have offensive capability, and a human accountable for serious decisions."
       },
       "sources": [
         {
@@ -183,12 +183,12 @@
         "en": "JetBrains raises prices in February, offers voluntary departures"
       },
       "summary": {
-        "cs": "JetBrains 30. listopadu oznámila, že od 1. února 2027 zdraží předplatné vývojových prostředí (IDE), nástrojů pro .NET, dotUltimate a All Products Pack, a 1. prosince zavedla program dobrovolných odchodů. Firma uvádí, že AI mění vývoj softwaru a tým bude menší; vývoj IDE, JetBrains Air a Kotlinu má pokračovat.",
-        "en": "On November 30, JetBrains announced that from February 1, 2027 subscription prices for its IDEs, .NET tools, dotUltimate, and the All Products Pack rise, and on December 1 it introduced a voluntary departure programme. It says AI is changing software development and the team will be smaller; IDEs, JetBrains Air, and Kotlin continue."
+        "cs": "JetBrains 30. listopadu oznámila, že od 1. února 2027 zdraží předplatné vývojových prostředí (IDE), nástrojů pro .NET, dotUltimate a All Products Pack, a 1. prosince zavedla program dobrovolných odchodů. Firma uvádí, že AI mění vývoj softwaru a tým bude menší; vývoj IDE a JetBrains Air má pokračovat, do Kotlinu chce dál investovat.",
+        "en": "On November 30, JetBrains announced subscription price rises from February 1, 2027 for IDEs, .NET tools, dotUltimate, and All Products Pack, and on December 1 a voluntary departure programme. It says AI is changing software development and the team will be smaller; it will keep developing IDEs and JetBrains Air and investing in Kotlin."
       },
       "why": {
-        "cs": "Současnou cenu zamkneš obnovením před 1. únorem 2027, až na tři roky; nevyužitý čas se odečte. Výši zdražení blog neuvádí, podívej se do ceníku ve své měně. Důvodem zdražení jsou podle firmy náklady a inflace.",
-        "en": "Renew before February 1, 2027 to keep the current price, for up to three years; unused time is credited. The blog gives no amount; check pricing in your currency. The company cites costs and inflation."
+        "cs": "Současnou cenu zamkneš koupí či obnovením před 1. únorem 2027, až na tři roky; hodnota nevyužité doby se odečte z ceny. Výši zdražení blog neuvádí, srovnáš ji v ceníku. Důvod: náklady a inflace (podle firmy).",
+        "en": "Buy or renew before February 1, 2027 to keep today’s price for up to three years; unused time’s value is deducted from the price. No amount is given; check pricing. Reason: costs, inflation (company)."
       },
       "sources": [
         {
@@ -208,16 +208,16 @@
       "verified": true,
       "eventDate": "2026-12-03",
       "title": {
-        "cs": "Pro vývojáře: Copilot má 17 nových konektorů, třeba Trello",
-        "en": "For developers: Copilot adds 17 connectors, such as Trello"
+        "cs": "Pro vývojáře: GitHub Copilot získal 17 konektorů, třeba Trello",
+        "en": "For developers: GitHub Copilot adds 17 connectors, like Trello"
       },
       "summary": {
         "cs": "GitHub 3. prosince přidal do Copilotu ve veřejném náhledu 17 konektorů, tedy GitHubem ověřených serverů MCP, k více než 30 dosavadním. Patří mezi ně Azure DevOps, Trello, Todoist, Cypress, Semgrep, Granola a Plaid. Copilot tak může třeba splnit pracovní položku z Azure DevOps nebo zjistit, proč v Cypress Cloud selhal test.",
         "en": "On December 3, GitHub added 17 connectors, meaning GitHub-verified MCP servers, to Copilot in public preview, on top of more than 30 existing ones. They include Azure DevOps, Trello, Todoist, Cypress, Semgrep, Granola, and Plaid. Copilot can, for example, implement an Azure DevOps work item or find out why a test failed in Cypress Cloud."
       },
       "why": {
-        "cs": "V aplikaci Copilot otevři Customize a zvol Connect; v CLI příkaz /mcp. Všechny tarify; u Business a Enterprise musí správce zapnout Editor preview features. Azure DevOps chce účet Microsoft Entra ID.",
-        "en": "In the Copilot app, open Customize and choose Connect; in the CLI, use /mcp. All plans; on Business and Enterprise an admin must enable Editor preview features. Azure DevOps needs a Microsoft Entra ID account."
+        "cs": "V aplikaci GitHub Copilot otevři Customize a zvol Connect; v CLI /mcp. Všechny tarify; u Business a Enterprise musí správce zapnout Editor preview features. Azure DevOps chce účet Microsoft Entra ID, Cypress Cloud zapnutí správcem.",
+        "en": "In the GitHub Copilot app: Customize, then Connect; in the CLI, /mcp. All plans; Business and Enterprise admins must enable Editor preview features. Azure DevOps needs Microsoft Entra ID; Cypress Cloud, an admin opt-in."
       },
       "sources": [
         {
@@ -234,15 +234,15 @@
       "eventDate": "2026-10-06",
       "title": {
         "cs": "Claude v betě pracuje v Google Docs, Sheets, Slides",
-        "en": "Claude now works in Google Docs, Sheets, Slides (beta)"
+        "en": "Claude add-on for Google Docs, Sheets, Slides in beta"
       },
       "summary": {
-        "cs": "Anthropic 6. října spustila veřejnou betu doplňku Claude for Google Workspace: Claude se otevře v postranním panelu vedle dokumentu, tabulky či prezentace, přečte otevřený soubor i výběr a upraví ho přímo v něm. Ve výchozím režimu Ask before edits každou změnu schvaluješ na kartě. Jen placené tarify.",
-        "en": "On October 6, Anthropic launched the Claude for Google Workspace add-on in public beta: Claude opens in a sidebar next to a document, sheet, or deck, reads the open file and your selection, and edits it in place. By default (Ask before edits mode) you approve each change on a card. Paid plans only."
+        "cs": "Anthropic 6. října spustila veřejnou betu doplňku Claude for Google Workspace: Claude se otevře v postranním panelu vedle dokumentu, tabulky či prezentace, přečte otevřený soubor i výběr a upraví ho přímo v něm. Ve výchozím režimu Ask before edits každou změnu schvaluješ na kartě. Jen tarify Pro, Max, Ultra, Team a Enterprise.",
+        "en": "On October 6, Anthropic launched the Claude for Google Workspace add-on in public beta: Claude opens in a sidebar beside a document, sheet, or deck, reads the open file and selection, and edits it in place. By default (Ask before edits) you approve each change on a card. Pro, Max, Ultra, Team, and Enterprise only."
       },
       "why": {
-        "cs": "Nainstaluj Claude z Google Workspace Marketplace, pak v souboru zvol Extensions → Claude → Open Claude a přihlas se. Chce Pro, Max, Ultra, Team či Enterprise; instalaci může blokovat správce domény.",
-        "en": "Install Claude from the Google Workspace Marketplace, then choose Extensions → Claude → Open Claude in a file and sign in. Needs Pro, Max, Ultra, Team, or Enterprise; a domain admin can block installation."
+        "cs": "Nainstaluj Claude z Google Workspace Marketplace, pak v souboru zvol Extensions → Claude → Open Claude a přihlas se. Používej Chrome, Edge či Safari (Firefox v betě nefunguje); instalaci může blokovat správce domény.",
+        "en": "Install Claude from the Google Workspace Marketplace, then pick Extensions → Claude → Open Claude in a file and sign in. Use Chrome, Edge, or Safari (not Firefox); a domain admin can block installation."
       },
       "sources": [
         {
@@ -262,16 +262,16 @@
       "verified": true,
       "eventDate": "2026-12-05",
       "title": {
-        "cs": "Srovnáme.cz přináší ceny českých e-shopů do Claude",
-        "en": "Srovnáme.cz brings Czech e-shop prices into Claude"
+        "cs": "Konektor Srovnáme.cz přináší do Claude ceny části českých e-shopů",
+        "en": "Srovnáme.cz connector brings some Czech e-shop prices into Claude"
       },
       "summary": {
-        "cs": "Srovnáme.cz, český srovnávač cen, nabízí konektor, který AI asistentům dává ceny, dostupnost a recenze z více než 10 tisíc e-shopů; nákup dokončíš sám v e-shopu. Podle E15 z 5. prosince ho firma zpřístupnila nedávno. V Claude je podle Srovnáme.cz v oficiálním katalogu a zdarma; do ChatGPT a Grok jde přidat ručně v placených tarifech.",
-        "en": "Srovnáme.cz, a Czech price comparison site, offers a connector giving AI assistants prices, availability, and reviews from 10,000+ e-shops; you finish the purchase in the shop. Per E15 on December 5, it launched recently. Per Srovnáme.cz it is free in Claude’s official directory; ChatGPT and Grok need a manual add on paid plans."
+        "cs": "Srovnáme.cz, srovnávač cen, nabízí konektor, který AI asistentům dává ceny a recenze z asi 10 tisíc inzerujících e-shopů, podle E15 zhruba pětiny českých. Nákup většinou dokončíš v e-shopu. Podle E15 z 5. prosince je nedávný; v Claude je podle firmy v oficiálním katalogu a zdarma, ChatGPT a Grok zatím jen ručně v placených tarifech.",
+        "en": "Price comparison site Srovnáme.cz offers AI assistants a connector with prices and reviews from about 10,000 advertising e-shops (per E15, a fifth of Czech ones). Purchases mostly finish in the shop. E15 (Dec 5) calls it recent. The company says it is free in Claude’s official directory; ChatGPT and Grok are manual, paid plans only."
       },
       "why": {
-        "cs": "V Claude otevři Settings → Connectors → Browse connectors, vyhledej Srovname a klepni na Connect; přihlásíš se e-mailem nebo Googlem. Pak se ptej třeba na myčku do 15 000 Kč. Údaje o katalogu uvádí firma.",
-        "en": "In Claude, open Settings → Connectors → Browse connectors, search Srovname, and click Connect; you sign in with email or Google. Then ask, say, for a dishwasher under 15,000 CZK. Catalog figures are the company’s."
+        "cs": "V Claude otevři Customize → Connectors, klepni na „+“, vyhledej Srovname a zvol Connect; u Team a Enterprise to nejdřív povolí vlastník. Pak se ptej třeba na myčku do 15 000 Kč.",
+        "en": "In Claude, open Customize → Connectors, click “+”, search Srovname, and choose Connect; on Team and Enterprise an owner must allow it first. Then ask, say, for a dishwasher under 15,000 CZK."
       },
       "sources": [
         {
@@ -281,6 +281,10 @@
         {
           "name": "E15",
           "url": "https://www.e15.cz/byznys/technologie-a-media/konec-hledani-na-webech-srovnavace-vkladaji-nabidky-ceskych-e-shopu-primo-do-odpovedi-ai-1437812"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities"
         }
       ]
     },
@@ -291,16 +295,16 @@
       "verified": true,
       "eventDate": "2026-09-17",
       "title": {
-        "cs": "ChatGPT: k jednomu pluginu připojíš víc účtů",
-        "en": "ChatGPT can connect several accounts to one plugin"
+        "cs": "ChatGPT: u některých pluginů připojíš víc účtů",
+        "en": "ChatGPT can connect several accounts to some plugins"
       },
       "summary": {
-        "cs": "ChatGPT od 17. září umí k pluginům připojit víc účtů, nejen ke Gmailu, Kalendáři a Kontaktům Google. Do jedné konverzace tak dostaneš osobní i pracovní účet. Funkce je ve všech tarifech na webu, v mobilu i v počítači, ale závisí na tom, zda ji konkrétní plugin podporuje.",
-        "en": "Since September 17, ChatGPT can connect several accounts to plugins, not just Gmail, Google Calendar, and Google Contacts. That brings your personal and work accounts into one conversation. It is on all plans on web, mobile, and desktop, but depends on whether a given plugin supports it."
+        "cs": "ChatGPT od 17. září umí u pluginů, které to podporují, připojit víc účtů, nejen ke Gmailu, Kalendáři a Kontaktům Google. Do jedné konverzace tak dostaneš osobní i pracovní účet. Funkce je ve všech tarifech na webu, v mobilu i v počítači.",
+        "en": "Since September 17, ChatGPT can connect several accounts to plugins that support it, not just Gmail, Google Calendar, and Google Contacts. That brings your personal and work accounts into one conversation. It is on all plans on web, mobile, and desktop."
       },
       "why": {
-        "cs": "Otevři Settings → Plugins, vyber plugin a zvol Connect another account, pokud ji vidíš. Chceš-li konkrétní účet, napiš to do zadání. Správce pracovního prostoru může aplikace omezit.",
-        "en": "Open Settings → Plugins, pick a plugin, and choose Connect another account if shown. To use a specific account, say so in your request. A workspace admin can restrict apps."
+        "cs": "Otevři Settings → Plugins, vyber plugin a zvol Connect another account, pokud ji nabízí. Konkrétní účet určíš v zadání, pokud to plugin umí. Správce pracovního prostoru může pluginy omezit.",
+        "en": "Open Settings → Plugins, pick a plugin, and choose Connect another account if offered. Name the account in your request if the plugin supports it. A workspace admin can restrict plugins."
       },
       "sources": [
         {
@@ -340,8 +344,8 @@
         "en": "Claude Sonnet 4.6 leaves the model selector December 8"
       },
       "note": {
-        "cs": "Chat a Cowork ve Free, Pro, Max a Ultra; v Claude Code (Pro, Max, Ultra) od 17. prosince. Team, Enterprise a API beze změny. Některé chaty přepni na Sonnet 5.5.",
-        "en": "Chat and Cowork on Free, Pro, Max, and Ultra; in Claude Code (Pro, Max, Ultra) from December 17. Team, Enterprise, and the API unchanged. Switch some chats to Sonnet 5.5."
+        "cs": "Chat, Cowork: Free–Ultra; Claude Code (Pro–Ultra) od 17. 12. podle nápovědy, changelog ho vynechává. Team, Enterprise, API beze změny. Ne všechny chaty a úlohy se přepnou samy; vyber Sonnet 5.5.",
+        "en": "Chat, Cowork: Free–Ultra; Claude Code (Pro–Ultra) from Dec 17 per the help article, changelog omits it. Team, Enterprise, API unchanged. Not all chats and tasks switch themselves; pick Sonnet 5.5."
       },
       "sources": [
         {
@@ -372,7 +376,7 @@
         },
         {
           "name": "Anthropic",
-          "url": "https://support.claude.com/en/articles/12138966-release-notes"
+          "url": "https://claude.com/changelog/claude-projects-beta-team-enterprise"
         }
       ],
       "tentative": false
@@ -384,17 +388,17 @@
         "en": "Google: Gemini glasses on sale December 10, US and Korea"
       },
       "note": {
-        "cs": "Brýle jsou k předobjednání; podle Googlu budou 10. prosince v obchodech, podle Ars Technica v USA a (Gentle Monster) i v Jižní Koreji. Poběží na Gemini 4 Live.",
-        "en": "Pre-orders are open; per Google the glasses reach stores on December 10, per Ars Technica in the US and (Gentle Monster) South Korea. They run on Gemini 4 Live."
+        "cs": "Brýle jdou předobjednat; prodej v obchodech začne 10. prosince. Modely Gentle Monster budou i v Jižní Koreji. Poběží na Gemini 4 Live.",
+        "en": "The glasses can be pre-ordered; in-store sales start December 10. Gentle Monster models will also be in South Korea. They run on Gemini 4 Live."
       },
       "sources": [
         {
           "name": "Google",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+          "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/"
         },
         {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/google/2026/11/google-pushes-privacy-angle-as-gemini-powered-smartglasses-debut-starting-at-395/"
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
         }
       ],
       "tentative": false
@@ -406,8 +410,8 @@
         "en": "ChatGPT: custom GPTs retire December 11; creators can migrate them to plugins"
       },
       "note": {
-        "cs": "Všechny tarify: vlastní GPT (chatboti s vlastním nastavením) mají skončit, rozhovory zůstanou. Převod na plugin chodí po účtech, akce se nepřenesou; odklad do 28. 2. 2027 mají vybrané prostory.",
-        "en": "All plans: custom GPTs (chatbots with custom setup) are retiring, chats stay. Migration to plugins arrives per account, actions don’t carry over; selected workspaces have until February 28, 2027."
+        "cs": "Všechny tarify: vlastní GPT (chatboti s vlastním nastavením) skončí, rozhovory zůstanou. Převod na plugin zatím nemusí jít u každého účtu; akce se nepřenesou. Vybrané prostory: odklad do 28. 2. 2027.",
+        "en": "All plans: custom GPTs (custom-setup chatbots) end; chats stay. Plugin migration may not work yet for every account; actions don’t carry over. Selected workspaces: deferral to Feb 28, 2027."
       },
       "sources": [
         {
@@ -473,8 +477,8 @@
         "en": "ChatGPT dots roll out to Plus and Europe"
       },
       "note": {
-        "cs": "Dots, proaktivní agenti ChatGPT, jsou nově v Plus v podporovaných regionech a u Pro i v EHP; nejpraktičtější novinka týdne pro uživatele ChatGPT.",
-        "en": "Dots, ChatGPT’s proactive agents, are now on Plus in supported regions and on Pro in the EEA; the week’s most practical news for ChatGPT users."
+        "cs": "Dots, proaktivní agenti ChatGPT, jsou nově v Plus v podporovaných regionech; Pro je mají nově i v EHP, Británii a Švýcarsku.",
+        "en": "Dots, ChatGPT’s proactive agents, are new on Plus in supported regions; Pro now has them in the EEA, UK, and Switzerland too."
       }
     },
     {
@@ -497,8 +501,8 @@
         "en": "YouTube excludes fully AI-made music from subscription payouts"
       },
       "note": {
-        "cs": "YouTube vyřazuje čistě AI hudbu z výplat z předplatného; umělci dostanou nástroj na hledání AI napodobenin svého zpěvu.",
-        "en": "YouTube is excluding fully AI-made music from subscription payouts; artists get a tool that finds AI imitations of their singing."
+        "cs": "YouTube vyřazuje čistě AI hudbu z výplat z předplatného; zapojení umělci dostanou nástroj na hledání AI napodobenin svého zpěvu.",
+        "en": "YouTube is excluding fully AI-made music from subscription payouts; participating artists get a tool that finds AI imitations of their singing."
       }
     },
     {
@@ -509,8 +513,8 @@
         "en": "Cursor is now Grok Build"
       },
       "note": {
-        "cs": "SpaceXSI sloučila Cursor a Grok Build pod jednu značku; od 7. prosince se místo @Cursor označuje @Build.",
-        "en": "SpaceXSI merged Cursor and Grok Build under one brand; from December 7, you tag @Build instead of @Cursor."
+        "cs": "SpaceXSI sloučila Cursor a Grok Build pod jednu značku; Cursor je nově desktopová aplikace Grok Build.",
+        "en": "SpaceXSI merged Cursor and Grok Build under one brand; Cursor is now the Grok Build desktop app."
       }
     }
   ]

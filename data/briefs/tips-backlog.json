@@ -8146,16 +8146,16 @@
       "verified": true,
       "eventDate": "2026-12-03",
       "title": {
-        "cs": "Pro vývojáře: Copilot má 17 nových konektorů, třeba Trello",
-        "en": "For developers: Copilot adds 17 connectors, such as Trello"
+        "cs": "Pro vývojáře: GitHub Copilot získal 17 konektorů, třeba Trello",
+        "en": "For developers: GitHub Copilot adds 17 connectors, like Trello"
       },
       "summary": {
         "cs": "GitHub 3. prosince přidal do Copilotu ve veřejném náhledu 17 konektorů, tedy GitHubem ověřených serverů MCP, k více než 30 dosavadním. Patří mezi ně Azure DevOps, Trello, Todoist, Cypress, Semgrep, Granola a Plaid. Copilot tak může třeba splnit pracovní položku z Azure DevOps nebo zjistit, proč v Cypress Cloud selhal test.",
         "en": "On December 3, GitHub added 17 connectors, meaning GitHub-verified MCP servers, to Copilot in public preview, on top of more than 30 existing ones. They include Azure DevOps, Trello, Todoist, Cypress, Semgrep, Granola, and Plaid. Copilot can, for example, implement an Azure DevOps work item or find out why a test failed in Cypress Cloud."
       },
       "why": {
-        "cs": "V aplikaci Copilot otevři Customize a zvol Connect; v CLI příkaz /mcp. Všechny tarify; u Business a Enterprise musí správce zapnout Editor preview features. Azure DevOps chce účet Microsoft Entra ID.",
-        "en": "In the Copilot app, open Customize and choose Connect; in the CLI, use /mcp. All plans; on Business and Enterprise an admin must enable Editor preview features. Azure DevOps needs a Microsoft Entra ID account."
+        "cs": "V aplikaci GitHub Copilot otevři Customize a zvol Connect; v CLI /mcp. Všechny tarify; u Business a Enterprise musí správce zapnout Editor preview features. Azure DevOps chce účet Microsoft Entra ID, Cypress Cloud zapnutí správcem.",
+        "en": "In the GitHub Copilot app: Customize, then Connect; in the CLI, /mcp. All plans; Business and Enterprise admins must enable Editor preview features. Azure DevOps needs Microsoft Entra ID; Cypress Cloud, an admin opt-in."
       },
       "sources": [
         {
@@ -8174,15 +8174,15 @@
       "eventDate": "2026-10-06",
       "title": {
         "cs": "Claude v betě pracuje v Google Docs, Sheets, Slides",
-        "en": "Claude now works in Google Docs, Sheets, Slides (beta)"
+        "en": "Claude add-on for Google Docs, Sheets, Slides in beta"
       },
       "summary": {
-        "cs": "Anthropic 6. října spustila veřejnou betu doplňku Claude for Google Workspace: Claude se otevře v postranním panelu vedle dokumentu, tabulky či prezentace, přečte otevřený soubor i výběr a upraví ho přímo v něm. Ve výchozím režimu Ask before edits každou změnu schvaluješ na kartě. Jen placené tarify.",
-        "en": "On October 6, Anthropic launched the Claude for Google Workspace add-on in public beta: Claude opens in a sidebar next to a document, sheet, or deck, reads the open file and your selection, and edits it in place. By default (Ask before edits mode) you approve each change on a card. Paid plans only."
+        "cs": "Anthropic 6. října spustila veřejnou betu doplňku Claude for Google Workspace: Claude se otevře v postranním panelu vedle dokumentu, tabulky či prezentace, přečte otevřený soubor i výběr a upraví ho přímo v něm. Ve výchozím režimu Ask before edits každou změnu schvaluješ na kartě. Jen tarify Pro, Max, Ultra, Team a Enterprise.",
+        "en": "On October 6, Anthropic launched the Claude for Google Workspace add-on in public beta: Claude opens in a sidebar beside a document, sheet, or deck, reads the open file and selection, and edits it in place. By default (Ask before edits) you approve each change on a card. Pro, Max, Ultra, Team, and Enterprise only."
       },
       "why": {
-        "cs": "Nainstaluj Claude z Google Workspace Marketplace, pak v souboru zvol Extensions → Claude → Open Claude a přihlas se. Chce Pro, Max, Ultra, Team či Enterprise; instalaci může blokovat správce domény.",
-        "en": "Install Claude from the Google Workspace Marketplace, then choose Extensions → Claude → Open Claude in a file and sign in. Needs Pro, Max, Ultra, Team, or Enterprise; a domain admin can block installation."
+        "cs": "Nainstaluj Claude z Google Workspace Marketplace, pak v souboru zvol Extensions → Claude → Open Claude a přihlas se. Používej Chrome, Edge či Safari (Firefox v betě nefunguje); instalaci může blokovat správce domény.",
+        "en": "Install Claude from the Google Workspace Marketplace, then pick Extensions → Claude → Open Claude in a file and sign in. Use Chrome, Edge, or Safari (not Firefox); a domain admin can block installation."
       },
       "sources": [
         {
@@ -8204,16 +8204,16 @@
       "verified": true,
       "eventDate": "2026-12-05",
       "title": {
-        "cs": "Srovnáme.cz přináší ceny českých e-shopů do Claude",
-        "en": "Srovnáme.cz brings Czech e-shop prices into Claude"
+        "cs": "Konektor Srovnáme.cz přináší do Claude ceny části českých e-shopů",
+        "en": "Srovnáme.cz connector brings some Czech e-shop prices into Claude"
       },
       "summary": {
-        "cs": "Srovnáme.cz, český srovnávač cen, nabízí konektor, který AI asistentům dává ceny, dostupnost a recenze z více než 10 tisíc e-shopů; nákup dokončíš sám v e-shopu. Podle E15 z 5. prosince ho firma zpřístupnila nedávno. V Claude je podle Srovnáme.cz v oficiálním katalogu a zdarma; do ChatGPT a Grok jde přidat ručně v placených tarifech.",
-        "en": "Srovnáme.cz, a Czech price comparison site, offers a connector giving AI assistants prices, availability, and reviews from 10,000+ e-shops; you finish the purchase in the shop. Per E15 on December 5, it launched recently. Per Srovnáme.cz it is free in Claude’s official directory; ChatGPT and Grok need a manual add on paid plans."
+        "cs": "Srovnáme.cz, srovnávač cen, nabízí konektor, který AI asistentům dává ceny a recenze z asi 10 tisíc inzerujících e-shopů, podle E15 zhruba pětiny českých. Nákup většinou dokončíš v e-shopu. Podle E15 z 5. prosince je nedávný; v Claude je podle firmy v oficiálním katalogu a zdarma, ChatGPT a Grok zatím jen ručně v placených tarifech.",
+        "en": "Price comparison site Srovnáme.cz offers AI assistants a connector with prices and reviews from about 10,000 advertising e-shops (per E15, a fifth of Czech ones). Purchases mostly finish in the shop. E15 (Dec 5) calls it recent. The company says it is free in Claude’s official directory; ChatGPT and Grok are manual, paid plans only."
       },
       "why": {
-        "cs": "V Claude otevři Settings → Connectors → Browse connectors, vyhledej Srovname a klepni na Connect; přihlásíš se e-mailem nebo Googlem. Pak se ptej třeba na myčku do 15 000 Kč. Údaje o katalogu uvádí firma.",
-        "en": "In Claude, open Settings → Connectors → Browse connectors, search Srovname, and click Connect; you sign in with email or Google. Then ask, say, for a dishwasher under 15,000 CZK. Catalog figures are the company’s."
+        "cs": "V Claude otevři Customize → Connectors, klepni na „+“, vyhledej Srovname a zvol Connect; u Team a Enterprise to nejdřív povolí vlastník. Pak se ptej třeba na myčku do 15 000 Kč.",
+        "en": "In Claude, open Customize → Connectors, click “+”, search Srovname, and choose Connect; on Team and Enterprise an owner must allow it first. Then ask, say, for a dishwasher under 15,000 CZK."
       },
       "sources": [
         {
@@ -8223,6 +8223,10 @@
         {
           "name": "E15",
           "url": "https://www.e15.cz/byznys/technologie-a-media/konec-hledani-na-webech-srovnavace-vkladaji-nabidky-ceskych-e-shopu-primo-do-odpovedi-ai-1437812"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities"
         }
       ],
       "added": "2026-12-06",
@@ -8235,16 +8239,16 @@
       "verified": true,
       "eventDate": "2026-09-17",
       "title": {
-        "cs": "ChatGPT: k jednomu pluginu připojíš víc účtů",
-        "en": "ChatGPT can connect several accounts to one plugin"
+        "cs": "ChatGPT: u některých pluginů připojíš víc účtů",
+        "en": "ChatGPT can connect several accounts to some plugins"
       },
       "summary": {
-        "cs": "ChatGPT od 17. září umí k pluginům připojit víc účtů, nejen ke Gmailu, Kalendáři a Kontaktům Google. Do jedné konverzace tak dostaneš osobní i pracovní účet. Funkce je ve všech tarifech na webu, v mobilu i v počítači, ale závisí na tom, zda ji konkrétní plugin podporuje.",
-        "en": "Since September 17, ChatGPT can connect several accounts to plugins, not just Gmail, Google Calendar, and Google Contacts. That brings your personal and work accounts into one conversation. It is on all plans on web, mobile, and desktop, but depends on whether a given plugin supports it."
+        "cs": "ChatGPT od 17. září umí u pluginů, které to podporují, připojit víc účtů, nejen ke Gmailu, Kalendáři a Kontaktům Google. Do jedné konverzace tak dostaneš osobní i pracovní účet. Funkce je ve všech tarifech na webu, v mobilu i v počítači.",
+        "en": "Since September 17, ChatGPT can connect several accounts to plugins that support it, not just Gmail, Google Calendar, and Google Contacts. That brings your personal and work accounts into one conversation. It is on all plans on web, mobile, and desktop."
       },
       "why": {
-        "cs": "Otevři Settings → Plugins, vyber plugin a zvol Connect another account, pokud ji vidíš. Chceš-li konkrétní účet, napiš to do zadání. Správce pracovního prostoru může aplikace omezit.",
-        "en": "Open Settings → Plugins, pick a plugin, and choose Connect another account if shown. To use a specific account, say so in your request. A workspace admin can restrict apps."
+        "cs": "Otevři Settings → Plugins, vyber plugin a zvol Connect another account, pokud ji nabízí. Konkrétní účet určíš v zadání, pokud to plugin umí. Správce pracovního prostoru může pluginy omezit.",
+        "en": "Open Settings → Plugins, pick a plugin, and choose Connect another account if offered. Name the account in your request if the plugin supports it. A workspace admin can restrict plugins."
       },
       "sources": [
         {
