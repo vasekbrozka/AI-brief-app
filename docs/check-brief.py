@@ -96,6 +96,8 @@ CANONICAL_NAMES = {
     "blog.youtube": "YouTube", "character.ai": "Character.AI", "lupa.cz": "Lupa",
     # 6. 12.: primární zdroj subjektu zprávy a jména, která se dosud psala volně
     "srovname.cz": "Srovnáme.cz",
+    # 7. 12.: jména, která se dosud psala volně
+    "technode.com": "TechNode", "ic3.gov": "FBI", "semafor.com": "Semafor", "siliconangle.com": "SiliconANGLE",
 }
 
 # --- zdroje: tiery důvěryhodnosti (viz recept, sekce Zdroje) ------------------
@@ -170,6 +172,7 @@ T2_DOMAINS = [
     "dutchnews.nl", "csoonline.com", "helpnetsecurity.com",
     "thebureauinvestigates.com",  # investigativní redakce (šetření Talkie 24. 11. 2026); T2 jako ostatní média
     "cyberscoop.com",  # specializované médium o kybernetické bezpečnosti (Scoop News Group; 30. 11. 2026 — zpráva o skupině CIRG); T2 jako ostatní média
+    "technode.com",  # specializované médium o čínské technice (7. 12. 2026 — vlastní zpráva o zásadách DeepSeek); T2 jako ostatní média
 ]
 # Paywall: smí být citován jen v páru s volně čitelným zdrojem.
 PAYWALLED_DOMAINS = ["bloomberg.com", "ft.com", "wsj.com", "theinformation.com",

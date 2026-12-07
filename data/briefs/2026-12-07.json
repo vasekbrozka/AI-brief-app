@@ -1,0 +1,460 @@
+{
+  "date": "2026-12-07",
+  "sample": false,
+  "headline": {
+    "cs": "DeepSeek: nejsilnější modely nemusí dostat otevřené váhy",
+    "en": "DeepSeek may withhold weights of its strongest models"
+  },
+  "items": [
+    {
+      "id": "2026-12-07-deepseek-open-weights-safety-policy-three-tiers",
+      "kind": "news",
+      "category": "opensource",
+      "highlight": true,
+      "verified": true,
+      "eventDate": "2026-12-03",
+      "title": {
+        "cs": "DeepSeek: nejsilnější modely nemusí dostat otevřené váhy",
+        "en": "DeepSeek may withhold weights of its strongest models"
+      },
+      "summary": {
+        "cs": "Podle The Next Web a TechNode DeepSeek 3. prosince zveřejnila zásady rizik: každý nový model zařadí do jedné ze tří úrovní, zvlášť pro kybernetické útoky, chemické a biologické hrozby, škodlivou manipulaci a ztrátu kontroly. Model na úrovni světové špičky v jedné z oblastí zůstane bez zveřejněných vah, dokud analýza nedoloží bezpečnou rezervu.",
+        "en": "Per The Next Web and TechNode, DeepSeek published a risk policy on December 3 that sorts each new model into one of three tiers, separately for cyberattacks, chemical and biological threats, harmful manipulation, and loss of control. A model at the world frontier in any one area stays closed until analysis documents a safety margin."
+      },
+      "why": {
+        "cs": "Týká se budoucích vydání, existující modely zůstávají; DeepSeek tvrdí, že u otevřených vah chce zůstat. Kandidáty testuje bez bezpečnostních filtrů, schvaluje je výbor aspoň sedmi členů; hranice rizik podle ní stojí hlavně na úsudku expertů.",
+        "en": "It covers future releases; DeepSeek says it stays committed to open weights. Candidates are tested without safety filters and need approval from a committee of seven or more; red lines rest mainly on expert judgment."
+      },
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/deepseek-open-weights-safety-policy-frontier-models"
+        },
+        {
+          "name": "TechNode",
+          "url": "https://technode.com/2026/12/04/deepseek-sets-safety-conditions-for-releasing-its-most-capable-model-weights/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-white-house-ai-accord-auditor-deadlines-six-labs",
+      "kind": "news",
+      "category": "policy",
+      "verified": true,
+      "eventDate": "2026-12-03",
+      "title": {
+        "cs": "Šest AI firem slíbilo externí auditory do konce prosince",
+        "en": "Six AI firms pledge external safety auditors by year-end"
+      },
+      "summary": {
+        "cs": "Podle Semaforu a The Next Web se SpaceX, Google, Meta, Nvidia, OpenAI a Anthropic na schůzce s úkolovou skupinou Bílého domu zavázaly do 31. prosince zřídit interní bezpečnostní týmy a najmout externí auditory, do 31. ledna pak ustavit nezávislé výbory a interní standardy. Dohoda zůstává dobrovolná, bez jasných důsledků.",
+        "en": "According to Semafor and The Next Web, SpaceX, Google, Meta, Nvidia, OpenAI, and Anthropic agreed at a meeting with the White House AI task force to set up internal safety teams and engage external auditors by December 31, and independent committees and internal-control standards by January 31. The accord stays voluntary, with no clear repercussions."
+      },
+      "why": {
+        "cs": "Co mají interní kontroly hlídat v „kritických oblastech“, zatím není jasně vymezeno. Bloomberg podle The Next Web uvádí, že nikdo nestanovil termín dokončení auditů. Skupinu vede ředitel národní rozvědky Jay Clayton.",
+        "en": "What the controls must watch in “critical areas” is not yet clearly defined. Bloomberg, per The Next Web, says no date was set for finishing audits. The group is chaired by intelligence director Jay Clayton."
+      },
+      "sources": [
+        {
+          "name": "Semafor",
+          "url": "https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-fbi-psa-ai-enabled-attacks-automate-intrusions",
+      "kind": "news",
+      "category": "research",
+      "verified": true,
+      "eventDate": "2026-12-05",
+      "title": {
+        "cs": "FBI: útočníci s AI automatizují celý průnik",
+        "en": "FBI: attackers use AI to automate entire intrusions"
+      },
+      "summary": {
+        "cs": "FBI 5. prosince v oznámení uvedla, že útočníci nejméně od října používají AI (FBI ji nazývá „super intelligence“) k automatizaci průniků od průzkumu po krádež dat; ARTEX je jen jeden příklad. Oznámení rozšiřuje varování z 13. listopadu, neuvádí oběti a přidává indikátory, podle nichž útoky poznáte.",
+        "en": "On December 5, the FBI said in an announcement that attackers have used AI (the FBI calls it “super intelligence”) since at least October to automate intrusions from reconnaissance to data theft; ARTEX is just one example. It widens the November 13 warning, names no victims, and adds indicators for spotting such attacks."
+      },
+      "why": {
+        "cs": "FBI radí: IP adresy před blokováním ověřit, ukradená oprávnění rušit a systémy izolovat automaticky, trvalé klíče nahradit krátkodobými a AI nástrojům čtoucím cizí e-maily či faktury zakázat platby bez schválení člověka.",
+        "en": "FBI advice: vet IP addresses before blocking them, automate revoking stolen credentials and isolating systems, replace permanent keys with short-lived ones, and bar AI tools reading outside emails or invoices from paying without human approval."
+      },
+      "sources": [
+        {
+          "name": "FBI",
+          "url": "https://www.ic3.gov/PSA/2026/PSA261205"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/fbi-ai-cyberattacks-artex-government-critical-infrastructure"
+        }
+      ],
+      "followsUp": {
+        "date": "2026-12-02",
+        "id": "2026-12-02-us-canada-uk-governments-ai-enabled-attacks-cisa-alert",
+        "title": {
+          "cs": "Vlády USA, Kanady a Británie spojují útoky s AI",
+          "en": "US, Canadian, UK governments link attacks to AI tools"
+        }
+      }
+    },
+    {
+      "id": "2026-12-07-nsa-weighs-clearances-ai-cryptography-research",
+      "kind": "news",
+      "category": "policy",
+      "verified": false,
+      "eventDate": "2026-12-06",
+      "title": {
+        "cs": "NSA prý chce prověrky pro výzkum AI v šifrování",
+        "en": "NSA reportedly wants clearances for AI cryptography research"
+      },
+      "summary": {
+        "cs": "Podle exkluzivní zprávy Reuters ze 6. prosince, která cituje dva zdroje, NSA zvažuje bezpečnostní prověrky pro výzkumníky AI v soukromých firmách a chce první pohled na objevy AI v lámání šifer. Podle Axios administrativa laboratoře požádala o pozastavení této práce; zda ji pozastavily všechny, není jasné.",
+        "en": "Per an exclusive Reuters report of December 6 citing two sources, the NSA is weighing security clearances for AI researchers at private firms and wants a first look at AI-enabled code-breaking discoveries. Per Axios, the administration asked the labs to pause this work; whether all did is unclear."
+      },
+      "why": {
+        "cs": "Zatím jde o záměr z anonymních zdrojů, ne o pravidlo; experti oslovení Reuters ho považují za neproveditelný. OpenAI a Anthropic ve společném prohlášení z 5. prosince tvrdí, že zpomalení výzkumu protivníkům nezabrání.",
+        "en": "So far it is an intention from anonymous sources, not a rule; experts quoted by Reuters call it unworkable. OpenAI and Anthropic’s December 5 joint statement says slowing research will not stop adversaries."
+      },
+      "sources": [
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/06/nsa-told-ai-labs-to-halt-ai-enabled-encryption-research-as-it-mulls-tighter-restrictions/"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/nsa-ai-labs-encryption-pause-axios"
+        }
+      ],
+      "followsUp": {
+        "date": "2026-12-06",
+        "id": "2026-12-06-openai-anthropic-joint-statement-cryptography-weaknesses",
+        "title": {
+          "cs": "OpenAI a Anthropic našly slabiny části šifrování, akutní nejsou",
+          "en": "OpenAI, Anthropic find some cryptography weaknesses; not urgent"
+        }
+      }
+    },
+    {
+      "id": "2026-12-07-anthropic-ai-finds-18-year-old-edk2-firmware-flaw",
+      "kind": "news",
+      "category": "research",
+      "verified": true,
+      "eventDate": "2026-11-30",
+      "title": {
+        "cs": "Anthropic: AI našla 18 let starou chybu ve firmwaru",
+        "en": "Anthropic: AI found an 18-year-old server firmware flaw"
+      },
+      "summary": {
+        "cs": "Anthropic 30. listopadu popsala chybu CVE-2026-97631 v EDK II, open-source základu firmwaru většiny serverů. Nevydaný interní model ji našel v kódu zavádění po síti z roku 2008 a navrhl opravu; stejnou chybu nezávisle našel i tým Googlu. TianoCore ji hodnotí 9,5 z 10 (CVSS 4.0), oprava je v kódu od 15. října.",
+        "en": "On November 30, Anthropic described flaw CVE-2026-97631 in EDK II, the open-source base of most server firmware. An unreleased internal model found it in 2008 network-boot code and drafted a fix; a Google team independently found it too. TianoCore rates it 9.5 of 10 (CVSS 4.0); the fix landed October 15."
+      },
+      "why": {
+        "cs": "Týká se jen strojů zaváděných přes síť. Anthropic radí izolovat sítě pro instalaci serverů a vypnout síťové zavádění tam, kde není třeba; opravy firmwaru se k provozovatelům dostávají měsíce. Popis chyby je od Anthropicu.",
+        "en": "It affects only machines that boot over the network. Anthropic advises isolating server-setup networks and turning off network boot where not needed; firmware fixes take months to reach operators. The flaw description is Anthropic’s."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/research/server-firmware-vulnerability"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-anthropic-honeytokens-stop-ai-agents-leaving-sandbox",
+      "kind": "news",
+      "category": "research",
+      "verified": true,
+      "eventDate": "2026-12-03",
+      "title": {
+        "cs": "Anthropic: honeytokeny zastaví agenta, který opouští sandbox",
+        "en": "Anthropic: honeytokens stop AI agents that leave their sandbox"
+      },
+      "summary": {
+        "cs": "Anthropic 3. prosince popsala honeytokeny: krátké návnadné řetězce, které se rozmístí tam, kam agent nemá chodit. Když je model přečte, inference hook okamžitě zastaví jeho odpověď. V testu Siren by honeytokeny zastavily asi 93 % úniků ze sandboxu; v přehraných relacích, kde model neutekl, nezpůsobily žádný falešný poplach.",
+        "en": "On December 3, Anthropic described honeytokens: short decoy strings placed where an agent should not go. When the model reads one, an inference hook stops its response at once. In the Siren test, honeytokens would have stopped about 93% of sandbox escapes; in replayed sessions without an escape, they raised no false alarm."
+      },
+      "why": {
+        "cs": "Doplněk sandboxu, ne náhrada: asi 4 % úniků návnady minula, třeba když agent nic neprobíral. Vlastní řetězce umí zavést zákazníci Claude Enterprise přes inference hooks; ukázková implementace v Rustu je open-source.",
+        "en": "Not a sandbox replacement: about 4% of escapes missed the decoys, e.g. when the agent probed nothing. Claude Enterprise customers can add their own strings through inference hooks; a sample Rust implementation is open source."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/research/honeytokens"
+        }
+      ],
+      "followsUp": {
+        "date": "2026-11-25",
+        "id": "2026-11-25-anthropic-siren-sandbox-escape-test",
+        "title": {
+          "cs": "Anthropic zveřejnila Siren, test útěků agentů ze sandboxu",
+          "en": "Anthropic publishes Siren, a sandbox-escape test for AI agents"
+        }
+      }
+    },
+    {
+      "id": "2026-12-07-tip-claude-microsoft-personal-account",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-11-02",
+      "title": {
+        "cs": "Claude se připojí i k osobnímu účtu Microsoft",
+        "en": "Claude can connect to a personal Microsoft account"
+      },
+      "summary": {
+        "cs": "Od 2. listopadu připojíš ke Claude vlastní účet Outlook.com, Hotmail, Live či MSN: Claude pak prohledá poštu a soubory, napíše či odešle e-mail, spravuje kalendář a upraví soubory v OneDrive. Funguje v tarifech Free, Pro, Max a Ultra a nepotřebuje správce.",
+        "en": "Since November 2, you can connect your own Outlook.com, Hotmail, Live, or MSN account to Claude: it then searches your mail and files, drafts and sends email, manages your calendar, and edits files in OneDrive. It works on Free, Pro, Max, and Ultra plans and needs no admin."
+      },
+      "why": {
+        "cs": "Na webu přidej v Connectors konektor Microsoft 365 a zvol Personal account; pak funguje i v aplikacích pro iOS a Android. Chybí SharePoint, Teams, sdílené schránky a pravidla pošty; Team a Enterprise volbu nevidí.",
+        "en": "On the web, add the Microsoft 365 connector in Connectors and choose Personal account; iOS and Android then work too. SharePoint, Teams, shared mailboxes, and inbox rules are missing; Team and Enterprise don’t see it."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/microsoft-365-personal-accounts"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/15183774-connect-to-microsoft-365"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-tip-claude-gmail-attachments",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-11-12",
+      "title": {
+        "cs": "Claude umí pracovat s přílohami z Gmailu",
+        "en": "Claude can work with your Gmail attachments"
+      },
+      "summary": {
+        "cs": "Přes konektor Gmail umí Claude od 12. listopadu stáhnout soubor přiložený k e-mailu, třeba PDF nebo soubor Office, a pracovat s ním. Funkce platí v tarifech Pro, Max, Ultra, Team a Enterprise; nemusí jít, když organizace čtení e-mailů blokuje nebo vyžaduje schválení.",
+        "en": "Through the Gmail connector, Claude can, since November 12, download a file attached to an email, such as a PDF or Office file, and work with it. It works on the Pro, Max, Ultra, Team, and Enterprise plans; it may not work when an organization blocks reading email or requires approval."
+      },
+      "why": {
+        "cs": "Připoj Gmail na stránce Connectors a zeptej se na přílohu. V chatu musí být zapnuté spouštění kódu a tvorba souborů; u Team a Enterprise konektor nejdřív zapne vlastník.",
+        "en": "Connect Gmail on the Connectors page and ask about an attachment. In chat, code execution and file creation must be on; on Team and Enterprise, an owner enables the connector first."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/claude-reads-gmail-attachments"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-tip-raycast-dictation-free-words",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-03",
+      "title": {
+        "cs": "Raycast: diktování si zkusíš zdarma, 2 000 slov",
+        "en": "Raycast Dictation: try it free with 2,000 words"
+      },
+      "summary": {
+        "cs": "Raycast 2.15 podle changelogu ze 3. prosince umožňuje vyzkoušet diktování bez předplatného: každý účet, který není na zkušební ani placené verzi (včetně těch, kterým zkušební doba nebo předplatné skončily), dostane jednorázově 2 000 slov zdarma. Zbytek sleduješ v nastavení Dictation.",
+        "en": "Raycast 2.15, per its December 3 changelog, lets you try Dictation without a subscription: every account not on a trial or paid plan, including ones whose trial or subscription has ended, gets 2,000 free words once. You track what is left in Dictation settings."
+      },
+      "why": {
+        "cs": "Zbývající slova uvidíš v nastavení Dictation. Poznámky k vydání neuvádějí podporované jazyky; limit je jednorázový, ne měsíční. Raycast pro macOS je launcher, tedy rychlé vyhledávání a příkazy.",
+        "en": "Remaining words show in Dictation settings. The notes name no supported languages; the allowance is one-time, not monthly. Raycast for macOS is a launcher: quick search and commands."
+      },
+      "sources": [
+        {
+          "name": "Raycast",
+          "url": "https://www.raycast.com/changelog"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-tip-lmstudio-bionic-1-2-5-post-quantum",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-05",
+      "title": {
+        "cs": "LM Studio Bionic 1.2.5 chrání spojení post-kvantově",
+        "en": "LM Studio Bionic 1.2.5 adds post-quantum connections"
+      },
+      "summary": {
+        "cs": "LM Studio Bionic 1.2.5 z 5. prosince používá post-kvantovou výměnu klíčů pro spojení s Hubem, stahování, cloudovou inferencí, MCP a konektory, pokud ji server podporuje, i mezi zařízeními LM Link. Přidává výběr modelu Qwen4 35B-A3B a automatické stažení pomocných modelů, tzv. drafterů.",
+        "en": "LM Studio Bionic 1.2.5 from December 5 uses post-quantum key exchange for connections to the Hub, downloads, cloud inference, MCP, and connectors when the server supports it, and between LM Link devices. It adds Qwen4 35B-A3B model selection and automatic download of helper models, called drafters."
+      },
+      "why": {
+        "cs": "Stačí aktualizovat Bionic na 1.2.5; šifrování se použije, jen když ho podporuje i server. LM Link na Macu nově chce macOS 13 či novější. Qwen4 35B-A3B najdeš ve výběru modelů.",
+        "en": "Just update Bionic to 1.2.5; the encryption applies only when the server supports it too. LM Link on Mac now needs macOS 13 or later. Qwen4 35B-A3B is in the model picker."
+      },
+      "sources": [
+        {
+          "name": "LM Studio",
+          "url": "https://lmstudio.ai/changelog/bionic-v1.2.5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-tip-grok-build-multiplayer-agents-slack-teams-jira",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-07",
+      "title": {
+        "cs": "Pro vývojáře: Grok Build teď pracuje s celým týmem",
+        "en": "For developers: Grok Build now works with your team"
+      },
+      "summary": {
+        "cs": "Grok Build, dřív Cursor, 7. prosince změnil cloudové agenty na týmové: označíš @Build v kanálu, vlákně či pull requestu (Slack, Teams, Linear, GitHub, Jira) a kolegové mohou agenta za chodu usměrňovat. Běží pod týmovým servisním účtem, ale s oprávněními toho, kdo ho právě vede; práci i náklady si připíše on.",
+        "en": "On December 7, Grok Build, formerly Cursor, made cloud agents multiplayer: mention @Build in a channel, thread, or pull request (Slack, Teams, Linear, GitHub, Jira) and teammates can steer the agent as it works. It runs under a team service account but with the steering person’s permissions, credit, and bill."
+      },
+      "why": {
+        "cs": "V nastavení Cloud Agents zapni Team Followups, nebo o to požádej správce týmu. Týmoví agenti nenačítají osobní tajemství, soubory ani skills; takové postupy přesuň do konfigurace týmu či prostředí. Dřív se označovalo @Cursor.",
+        "en": "In Cloud Agents settings, turn on Team Followups, or ask a team admin. Team agents load no personal secrets, files, or skills; move such workflows into team or environment configuration. The old mention was @Cursor."
+      },
+      "sources": [
+        {
+          "name": "Cursor",
+          "url": "https://cursor.com/changelog/multiplayer-slack"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "date": "2026-12-08",
+      "title": {
+        "cs": "Claude: 8. prosince zmizí Sonnet 4.6 z výběru modelů",
+        "en": "Claude Sonnet 4.6 leaves the model selector December 8"
+      },
+      "note": {
+        "cs": "Chat, Cowork: Free–Ultra; Claude Code (Pro–Ultra) od 17. 12. podle nápovědy, changelog ho vynechává. Team, Enterprise, API beze změny. Ne všechny chaty a úlohy se přepnou samy; vyber Sonnet 5.5.",
+        "en": "Chat, Cowork: Free–Ultra; Claude Code (Pro–Ultra) from Dec 17 per the help article, changelog omits it. Team, Enterprise, API unchanged. Not all chats and tasks switch themselves; pick Sonnet 5.5."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/claude-sonnet-4-6-leaves-the-model-selector"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector-and-model-list"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-09",
+      "title": {
+        "cs": "Claude projects: od 9. prosince se u způsobilých Team organizací zapnou samy",
+        "en": "Claude projects: default-on for eligible Team orgs from December 9"
+      },
+      "note": {
+        "cs": "Nová verze projektů (beta) se u způsobilých organizací v tarifu Team začne zapínat sama, pokud vlastník nezvolí „Keep disabled“; u Enterprise zůstane vypnutá, dokud ji vlastník nezapne.",
+        "en": "The new projects (beta) turn on by default for eligible Team organizations unless an owner selects “Keep disabled”; Enterprise stays off until an owner enables it."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/claude-projects-beta-team-enterprise"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-10",
+      "title": {
+        "cs": "Google: 10. prosince začne prodej brýlí s Gemini v USA a Koreji",
+        "en": "Google: Gemini glasses on sale December 10, US and Korea"
+      },
+      "note": {
+        "cs": "Brýle jdou předobjednat; prodej v obchodech začne 10. prosince. Modely Gentle Monster budou i v Jižní Koreji. Poběží na Gemini 4 Live.",
+        "en": "The glasses can be pre-ordered; in-store sales start December 10. Gentle Monster models will also be in South Korea. They run on Gemini 4 Live."
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/"
+        },
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-11",
+      "title": {
+        "cs": "ChatGPT: 11. prosince končí vlastní GPT; autoři je mohou převést na pluginy",
+        "en": "ChatGPT: custom GPTs retire December 11; creators can migrate them to plugins"
+      },
+      "note": {
+        "cs": "Všechny tarify: vlastní GPT (chatboti s vlastním nastavením) skončí, rozhovory zůstanou. Převod na plugin zatím nemusí jít u každého účtu; akce se nepřenesou. Vybrané prostory: odklad do 28. 2. 2027.",
+        "en": "All plans: custom GPTs (custom-setup chatbots) end; chats stay. Plugin migration may not work yet for every account; actions don’t carry over. Selected workspaces: deferral to Feb 28, 2027."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-11",
+      "title": {
+        "cs": "ChatGPT: 11. prosince konec hlasových režimů Advanced a Standard, nahradí je GPT-Live",
+        "en": "ChatGPT: December 11, GPT-Live replaces Advanced and Standard voice"
+      },
+      "note": {
+        "cs": "Oznámeno 10. listopadu: 11. prosince skončí hlasové režimy Advanced a Standard, zůstane nejnovější hlasový model GPT-Live. Výjimka: živé video a sdílení obrazovky zůstanou na Advanced, dokud je GPT-Live nebude umět.",
+        "en": "Announced November 10: on December 11, Advanced and Standard voice modes retire, leaving the voice model GPT-Live. Exception: live video and screen sharing stay on Advanced until GPT-Live supports them."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-14",
+      "title": {
+        "cs": "Claude Design: 14. prosince se zavře samostatný web claude.ai/design",
+        "en": "Claude Design: standalone claude.ai/design closes December 14"
+      },
+      "note": {
+        "cs": "Claude Design je nově přímo v Claude, v každém tarifu. Projekt přesuň volbou Move to Claude nebo stáhni jako ZIP; chaty a komentáře se nepřenesou, přesun nejde vrátit.",
+        "en": "Claude Design now lives in Claude on every plan. Move a project via Move to Claude or download a ZIP; chats and comments don’t carry over; moving can’t be undone."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/claude-design-has-moved-into-claude"
+        }
+      ],
+      "tentative": false
+    }
+  ]
+}

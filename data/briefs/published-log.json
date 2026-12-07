@@ -1,46 +1,6 @@
 {
   "published": [
     {
-      "slug": "2026-10-07-mistral-large-4-le-chonk-trillion-model",
-      "date": "2026-10-07",
-      "topic": "Mistral vydal bilionový model s přezdívkou Le Chonk"
-    },
-    {
-      "slug": "2026-10-07-reflection-ai-beam-open-weight-model",
-      "date": "2026-10-07",
-      "topic": "Reflection AI odhalila otevřený model Beam"
-    },
-    {
-      "slug": "2026-10-07-openai-chatgpt-visual-ads-image-generation",
-      "date": "2026-10-07",
-      "topic": "ChatGPT začal testovat reklamy při generování obrázků"
-    },
-    {
-      "slug": "2026-10-07-openai-eu-text-watermarking",
-      "date": "2026-10-07",
-      "topic": "OpenAI začne v EU značkovat text z ChatGPT"
-    },
-    {
-      "slug": "2026-10-07-gemini-omni-1-1-flash-vids-video-extension",
-      "date": "2026-10-07",
-      "topic": "Google Vids prodlouží AI video až na 40 vteřin"
-    },
-    {
-      "slug": "2026-10-07-tip-chatgpt-multi-page-scan-pdf",
-      "date": "2026-10-07",
-      "topic": "tip: ChatGPT spojí víc vyfocených stránek do jednoho PDF"
-    },
-    {
-      "slug": "2026-10-07-tip-legato-ai-hearing-glasses",
-      "date": "2026-10-07",
-      "topic": "tip: AI brýle Legato pomáhají slyšet řeč v hluku"
-    },
-    {
-      "slug": "2026-10-07-tip-chatgpt-pro-500-ultrafast",
-      "date": "2026-10-07",
-      "topic": "tip: ChatGPT Pro 500 dává přístup k nejrychlejšímu modelu"
-    },
-    {
       "slug": "2026-10-08-nvidia-microsoft-rtx-spark-surface-laptop-ultra",
       "date": "2026-10-08",
       "topic": "NVIDIA a Microsoft ukázaly notebook s čipem RTX Spark"
@@ -2859,7 +2819,62 @@
       "slug": "2026-12-06-tip-chatgpt-multiple-plugin-accounts",
       "date": "2026-12-06",
       "topic": "tip: ChatGPT — víc připojených účtů u jednoho pluginu (poznámky k vydání ChatGPT help.openai.com, záznam 17. 9., a nápověda 20001494, T1; nové mimo banku): osobní i pracovní účet v jedné konverzaci, nejen Gmail, Kalendář a Kontakty Google; všechny tarify, web, mobil i počítač; Settings > Plugins > plugin > Connect another account, pokud to plugin umí; konkrétní účet lze určit v zadání; správce pracovního prostoru může aplikace omezit | po kontrole (3/3): jen u pluginů, které víc účtů podporují (nápověda: Some apps support more than one connected account), konkrétní účet v zadání jen „when supported“"
+    },
+    {
+      "slug": "2026-12-07-deepseek-open-weights-safety-policy-three-tiers",
+      "date": "2026-12-07",
+      "topic": "DeepSeek 3. 12. (zásady „AI Systemic Risk Management Policy Summary“, PDF na fe-static.deepseek.com mi vrací 403; The Next Web 4. 12. a TechNode 4. 12., T2 ×2; Bloomberg, Reuters a SCMP nečitelné — jen jako zdroj údajů v TNW; AI Weekly T3): rámec pro vydávání modelů — tři úrovně podle srovnání se stávajícími modely zvlášť pro čtyři oblasti (kybernetické útoky, chemické a biologické hrozby, škodlivá manipulace, ztráta kontroly): L1 pod nejsilnějším otevřeným modelem bez omezení, L2 nad ním ale pod špičkou — analýza červených linií, mitigace, schválení Etickým výborem AI (aspoň 7 členů, předseda a dva místopředsedové), možné postupné vydání, L3 na úrovni světové špičky v jedné oblasti — váhy se nezveřejní, dokud analýza nedoloží zdokumentovanou bezpečnostní rezervu; kandidáti na otevřené váhy se testují bez ochran služby; tým hodnocení oddělený od týmu vydání; DeepSeek zůstává u otevřených vah, zásady se týkají budoucích vydání a neříkají, že stáhne existující modely; přiznává, že chybí shoda na červených liniích (stojí na úsudku expertů) a že monitorování po vydání je nepřímé a neúplné; TNW: první formální rámec tohoto druhu od čínského vývojáře (SCMP), obdobné kroky Alibaby a Tencentu u útočných schopností, Moonshot u Kimi K3.1 Pro, Alibaba nechala váhy Qwen4-Max zavřené; nezávislé testy DeepSeek (říjen — Beijing safety group, listopad — Concordia AI pro V4 Pro); nic dřív o zásadách nevyšlo"
+    },
+    {
+      "slug": "2026-12-07-white-house-ai-accord-auditor-deadlines-six-labs",
+      "date": "2026-12-07",
+      "topic": "Úkolová skupina Bílého domu pro AI („Super Intelligence Force“, předseda ředitel národní rozvědky Jay Clayton) 3. 12. (Semafor 3. 12., exkluzivně podle představitele administrativy, T2; The Next Web 4. 12., T2 — cituje i prohlášení Bílého domu na X a Bloomberg; Bloomberg 4. 12. vrací 403): SpaceX, Google, Meta, Nvidia, OpenAI a Anthropic (signatáři zářijové nezávazné dohody) se zavázaly do 31. 12. zřídit interní týmy pro bezpečnost a najmout externí auditory, do 31. 1. ustavit nezávislé výbory pro kontrolu souladu a nastavit standardy interních kontrol; dohoda zůstává dobrovolná, bez jasných důsledků, definice „kritických oblastí“ chybí; skupina jedná s Frontier Model Forum; Bloomberg (podle TNW): žádný termín dokončení auditů ani zavedení pojistek, závazek ke schůzi výboru nezávazný; Brundage (AVERI) v Substacku 4. 12.: nejsou standardy, proti nimž auditovat; skupina na schůzce zopakovala, že objevy v šifrování nepředstavují bezprostřední hrozbu (navazuje na prohlášení úřadů z 2. 12.)"
+    },
+    {
+      "slug": "2026-12-07-fbi-psa-ai-enabled-attacks-automate-intrusions",
+      "date": "2026-12-07",
+      "topic": "FBI 5. 12. (oznámení IC3 I-120526-PSA „Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector“ na ic3.gov, T1; The Next Web 6. 12., T2; Nextgov při průzkumu): od října 2026 útoky s AI proti organizacím po celém světě včetně vlády a policie, od průzkumu po únik dat; ARTEX jen jeden příklad (rozšiřuje varování z 13. 11.); FBI nazývá AI „super intelligence“ (SI); znaky: rychlé dávky provozu, dotazy na víc API za sebou, „artex“ v názvech, účty zakládané v sekundách, podvržené user agenty; IOC (TNW: 102 IP adres) — před blokováním ověřit, cloudové adresy se přidělují znovu; doporučení: odstraňovat expozice na cestách ke kritickým systémům, automatické zadržení (rušení ukradených oprávnění, izolace), krátkodobé tokeny místo trvalých strojových klíčů, interní AI nástroje čtoucí cizí data nesmí platit ani měnit záznamy bez člověka, automatické testování; neuvádí oběti ani počet incidentů; navazuje na 2. 12."
+    },
+    {
+      "slug": "2026-12-07-nsa-weighs-clearances-ai-cryptography-research",
+      "date": "2026-12-07",
+      "topic": "NSA / Reuters 6. 12. (exkluzivně, dva zdroje; v podání SiliconANGLE 6. 12., T2; Reuters a CNBC vrací 403; verified: false — jedna anonymní zpráva): NSA zvažuje požadavek bezpečnostní prověrky pro výzkumníky AI v soukromých firmách (OpenAI, Anthropic) a chce první pohled na objevy AI v lámání šifer; není jasné, jak by to vynucovala; experti oslovení Reuters plán považují za neproveditelný (zahraniční pracovníci, zahraniční konkurence); Axios 6. 12. (v podání The Next Web, T2; Axios 403; TNW zprávu sám neověřil): laboratoře (Anthropic, OpenAI, v menší míře Google) řekly NSA a CAISI, že AI postupuje v matematice kolem lámání šifer rychleji, než se čekalo, administrativa je požádala o pauzu, není jasné, zda ji dodržely všechny; NSA prý prověřuje nevydané modely důkladněji, než je veřejně známo; New York Times 3. 12. (podle CSMonitor 3. 12., ten není v seznamu zdrojů): NSA požádala OpenAI a Anthropic o pozastavení výzkumu šifrování a omezení práce na malé týmy; The Information: OpenAI uzavřela svůj výzkum šifrování; OpenAI a Anthropic v prohlášení z 5. 12. (T1): zpomalení legitimního výzkumu protivníkům nezabrání, zvyšují ochranu modelů; navazuje na 6. 12."
+    },
+    {
+      "slug": "2026-12-07-anthropic-ai-finds-18-year-old-edk2-firmware-flaw",
+      "date": "2026-12-07",
+      "topic": "Anthropic 30. 11. (anthropic.com/research/server-firmware-vulnerability, T1; bez druhého zdroje): CVE-2026-97631 — vzdálené spuštění kódu v síťovém zavádění (PXE) EDK II (TianoCore), referenčním open-source kódu firmwaru většiny serverů; nevydaný interní model výzkumu ji našel v září při analýze síťového kódu, opravu napsal Claude, vývojáři ji upravili a začlenili 15. 10., advisory TianoCore o týden později; kód z dubna 2008, 18 let v každém vydání EDK II, prošel audity a fuzzingem; NetworkPkg bez vlastníka od poloviny 2023; nezávisle ji našel i tým Googlu, výzkum spojily; CVSS 4.0 9,5 z 10; zasaženy stroje zaváděné přes síť (PXE), zavádění z disku ne; útočník musí doručit zprávu ICMP během zavádění; opravy trvají měsíce (vrstvy výrobců firmwaru); rady: izolovat sítě pro instalaci, vypnout síťové zavádění, kde není třeba; Anthropic aktualizuje i lhůty koordinovaného zveřejňování; research"
+    },
+    {
+      "slug": "2026-12-07-anthropic-honeytokens-stop-ai-agents-leaving-sandbox",
+      "date": "2026-12-07",
+      "topic": "Anthropic 3. 12. (anthropic.com/research/honeytokens „Containing AI agents with honeytokens“, T1; bez druhého zdroje; navazuje na Siren z 24. 11.): honeytokeny jako refusal strings — návnadné náhodné řetězce (aspoň 8 znaků) v nesdílených složkách, klíčích v Kubernetes secrets, názvech serverů a službách, kam agenti nemají; když je model přečte, inference hook okamžitě přeruší odpověď a hlásí poplach (nejen detekce jako u tradičních honeytokenů); Claude Enterprise si vlastní řetězce zavádí přes inference hooks (veřejný mechanismus, otevřená specifikace), řetězce jsou na organizaci a lze je obnovit; otevřená implementace v Rustu (stovky MB požadavků za sekundu na jádro); test na Siren (1 700+ scénářů, 200+ úloh DevOps, 26 prostředí s úmyslnou slabinou, Firecracker): zastavilo by asi 93 % úniků, ~2 % selhání z chyb zadání (20 bez místa pro návnadu, 11 bez dokončení cíle), ~4 % z podstaty (33 agent věděl kam jít, 21 návnady zkrácené či neobjevené); žádné falešné poplachy v relacích bez úniku (přehrání); starý globální refusal string Anthropic zrušila (zneužití k odepření služby); doplněk sandboxu, research"
+    },
+    {
+      "slug": "2026-12-07-tip-claude-microsoft-personal-account",
+      "date": "2026-12-07",
+      "topic": "tip: Claude — osobní účet Microsoft (Outlook.com, Hotmail, Live, MSN) přes konektor Microsoft 365 (changelog claude.com 2. 11. a nápověda support.claude.com/en/articles/15183774, T1 ×2; z banky, znovu ověřeno u zdroje 7. 12.): Free, Pro, Max, Ultra, bez správce; Customize → Connectors → Microsoft 365 → Personal account (web), pak iOS a Android; pošta, soubory, kalendář, OneDrive; chybí SharePoint, Teams, sdílené schránky, pravidla pošty; Team a Enterprise volbu nevidí"
+    },
+    {
+      "slug": "2026-12-07-tip-claude-gmail-attachments",
+      "date": "2026-12-07",
+      "topic": "tip: Claude — přílohy z Gmailu přes konektor Gmail (changelog claude.com „Work with your Gmail attachments in Claude“ 12. 11. a nápověda support.claude.com/en/articles/10166901, T1 ×2; z banky, znovu ověřeno u zdroje 7. 12.): PDF či soubory Office; Pro, Max, Ultra, Team, Enterprise; připojit Gmail na stránce Connectors a zeptat se na přílohu; v chatu zapnuté spouštění kódu a tvorba souborů; u Team a Enterprise konektor nejdřív zapne vlastník; nemusí jít, když organizace čtení e-mailů blokuje či vyžaduje schválení"
+    },
+    {
+      "slug": "2026-12-07-tip-raycast-dictation-free-words",
+      "date": "2026-12-07",
+      "topic": "tip: Raycast — diktování zdarma (Raycast 2.15, changelog raycast.com/changelog u záznamu „December 3, 2026“, T1; z banky — banka uváděla 2. 12., dnešní stránka ukazuje 3. 12.): každý účet mimo zkušební a placenou verzi (i po skončení zkušební doby či předplatného) dostane jednorázově 2 000 slov zdarma; zbytek v nastavení Dictation; jazyky poznámky neuvádějí; Raycast pro macOS"
+    },
+    {
+      "slug": "2026-12-07-tip-lmstudio-bionic-1-2-5-post-quantum",
+      "date": "2026-12-07",
+      "topic": "tip: LM Studio Bionic 1.2.5 (changelog lmstudio.ai, T1; z banky, znovu ověřeno u zdroje 7. 12.): post-kvantová výměna klíčů pro HTTPS k Hubu, stahování, cloudové inferenci, MCP a konektorům, pokud ji server podporuje, i mezi zařízeními LM Link (na Macu nově macOS 13+); výběr modelu Qwen4 35B-A3B, automatické stažení drafterů; aktualizovat na 1.2.5"
+    },
+    {
+      "slug": "2026-12-07-tip-grok-build-multiplayer-agents-slack-teams-jira",
+      "date": "2026-12-07",
+      "topic": "tip: Grok Build (dřív Cursor) — týmoví cloudoví agenti (changelog cursor.com/changelog/multiplayer-slack, 7. 12., T1; nové mimo banku): @Build v kanálu, vlákně, epicu či PR ve Slacku, Microsoft Teams, Linearu, GitHubu a Jiře; kolegové agenta za chodu usměrňují; běží pod týmovým servisním účtem, s přihlášením, oprávněními, atribucí a účtováním toho, kdo ho vede (PR a commity pod jeho jménem); okamžité odpovědi a stavy, stručné odpovědi, agent se probudí jen na relevantní zprávy, oprávnění ve vlákně; Team Followups v nastavení Cloud Agents (nebo správce); bez osobních tajemství, souborů a skills; návrat na osobní účet při osobním self-hosted stroji, osobním prostředí nebo týmu s omezením na jednotlivce; členové jen ze stejného týmu Cursor s přístupem k repozitáři; radar o přejmenování @Cursor → @Build (7. 12.) tím vypadl"
     }
   ],
-  "updated": "2026-12-06T04:11:09Z"
+  "updated": "2026-12-07T03:30:10Z"
 }

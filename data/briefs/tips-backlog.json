@@ -28,50 +28,6 @@
       }
     },
     {
-      "slug": "tip-gemini-agentic-video",
-      "category": "tools",
-      "theme": "gemini",
-      "verified": false,
-      "title": {
-        "cs": "Gemini rozumí videu chytřeji a levněji",
-        "en": "Gemini understands video smarter and cheaper"
-      },
-      "summary": {
-        "cs": "Gemini od 1. září umí video analyzovat agenticky — sám prochází jen relevantní úseky místo každého snímku, což ušetří až 88 % tokenů, sníží cenu analýzy až o 66 % a zvýší přesnost až o 7 %. Funguje v AI Studiu i přes API pro modely Flash.",
-        "en": "Since September 1, Gemini can analyze video agentically, scanning only relevant segments instead of every frame, cutting token use by up to 88%, lowering analysis cost by up to 66%, and improving accuracy by up to 7%. It works in AI Studio and via the API for Flash models."
-      },
-      "sources": [
-        {
-          "name": "Google",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-agentic-video-in-gemini/"
-        }
-      ],
-      "added": "2026-09-06",
-      "used": "2026-09-07"
-    },
-    {
-      "slug": "tip-meta-muse-spark-13",
-      "category": "tools",
-      "theme": "other",
-      "verified": false,
-      "title": {
-        "cs": "Meta vylepšila svého osobního AI asistenta Muse Spark",
-        "en": "Meta upgrades its personal AI assistant, Muse Spark"
-      },
-      "summary": {
-        "cs": "Meta 2. září vydala Muse Spark 1.3 — model se přiblížil výkonem špičkovým systémům a míří na osobní agenty, kteří mají pro uživatele pracovat nepřetržitě na pozadí. Je součástí rodiny Muse z Meta Superintelligence Labs.",
-        "en": "Meta released Muse Spark 1.3 on September 2 — the model closes in on frontier-level performance and is aimed at personal agents meant to work continuously in the background for users. It belongs to the Muse family from Meta Superintelligence Labs."
-      },
-      "sources": [
-        {
-          "name": "Axios",
-          "url": "https://www.axios.com/2026/09/02/meta-debuts-muse-spark-13-as-personal-agent-work-continues"
-        }
-      ],
-      "added": "2026-09-06",
-      "used": "2026-09-07"
-    },
-    {
       "slug": "tip-gemini-spark-photos",
       "category": "tools",
       "theme": "gemini",
@@ -7761,33 +7717,6 @@
       "used": "2026-12-03"
     },
     {
-      "slug": "tip-raycast-dictation-free-words",
-      "category": "tools",
-      "theme": "other",
-      "verified": true,
-      "eventDate": "2026-12-02",
-      "title": {
-        "cs": "Raycast: diktování si zkusíš zdarma, 2 000 slov",
-        "en": "Raycast Dictation: try it free with 2,000 words"
-      },
-      "summary": {
-        "cs": "Raycast 2.15 z 2. prosince umožňuje vyzkoušet diktování bez předplatného: každý účet, který není na zkušební ani placené verzi (včetně těch, kterým zkušební doba nebo předplatné skončily), dostane jednorázově 2 000 slov zdarma. Zbytek sleduješ v nastavení Dictation.",
-        "en": "Raycast 2.15 of December 2 lets you try Dictation without a subscription: every account not on a trial or paid plan, including ones whose trial or subscription has ended, gets 2,000 free words once. You track what is left in Dictation settings."
-      },
-      "why": {
-        "cs": "Zbývající slova uvidíš v nastavení Dictation. Poznámky neuvádějí podporované jazyky; limit je jednorázový, ne měsíční.",
-        "en": "Remaining words show in Dictation settings. The notes name no supported languages; the allowance is one-time, not monthly."
-      },
-      "sources": [
-        {
-          "name": "Raycast",
-          "url": "https://www.raycast.com/changelog"
-        }
-      ],
-      "added": "2026-12-03",
-      "used": null
-    },
-    {
       "slug": "tip-claude-code-harness-audit",
       "category": "tools",
       "theme": "claude",
@@ -8109,37 +8038,6 @@
       "used": "2026-12-05"
     },
     {
-      "slug": "tip-claude-gmail-attachments",
-      "category": "tools",
-      "theme": "claude",
-      "verified": true,
-      "eventDate": "2026-11-12",
-      "title": {
-        "cs": "Claude umí pracovat s přílohami z Gmailu",
-        "en": "Claude can work with your Gmail attachments"
-      },
-      "summary": {
-        "cs": "Přes konektor Gmail umí Claude od 12. listopadu stáhnout soubor přiložený k e-mailu, třeba PDF nebo soubor Office, a pracovat s ním. Funkce platí v tarifech Pro, Max, Ultra, Team a Enterprise; nemusí jít, když organizace čtení e-mailů blokuje.",
-        "en": "Through the Gmail connector, Claude can, since November 12, download a file attached to an email, such as a PDF or Office file, and work with it. It works on the Pro, Max, Ultra, Team, and Enterprise plans; it may not work when an organization blocks reading email."
-      },
-      "why": {
-        "cs": "Připoj Gmail na stránce Connectors a zeptej se na přílohu. V chatu musí být zapnuté spouštění kódu a tvorba souborů; u Team a Enterprise konektor nejdřív zapne vlastník.",
-        "en": "Connect Gmail on the Connectors page and ask about an attachment. In chat, code execution and file creation must be on; on Team and Enterprise, an owner enables the connector first."
-      },
-      "sources": [
-        {
-          "name": "Anthropic",
-          "url": "https://claude.com/changelog/claude-reads-gmail-attachments"
-        },
-        {
-          "name": "Anthropic",
-          "url": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors"
-        }
-      ],
-      "added": "2026-12-05",
-      "used": null
-    },
-    {
       "slug": "tip-github-copilot-17-more-connectors",
       "category": "tools",
       "theme": "copilot",
@@ -8319,7 +8217,65 @@
         }
       ],
       "added": "2026-12-06",
-      "used": null
+      "used": "2026-12-07"
+    },
+    {
+      "slug": "tip-claude-gmail-attachments",
+      "category": "tools",
+      "theme": "claude",
+      "verified": true,
+      "eventDate": "2026-11-12",
+      "title": {
+        "cs": "Claude umí pracovat s přílohami z Gmailu",
+        "en": "Claude can work with your Gmail attachments"
+      },
+      "summary": {
+        "cs": "Přes konektor Gmail umí Claude od 12. listopadu stáhnout soubor přiložený k e-mailu, třeba PDF nebo soubor Office, a pracovat s ním. Funkce platí v tarifech Pro, Max, Ultra, Team a Enterprise; nemusí jít, když organizace čtení e-mailů blokuje nebo vyžaduje schválení.",
+        "en": "Through the Gmail connector, Claude can, since November 12, download a file attached to an email, such as a PDF or Office file, and work with it. It works on the Pro, Max, Ultra, Team, and Enterprise plans; it may not work when an organization blocks reading email or requires approval."
+      },
+      "why": {
+        "cs": "Připoj Gmail na stránce Connectors a zeptej se na přílohu. V chatu musí být zapnuté spouštění kódu a tvorba souborů; u Team a Enterprise konektor nejdřív zapne vlastník.",
+        "en": "Connect Gmail on the Connectors page and ask about an attachment. In chat, code execution and file creation must be on; on Team and Enterprise, an owner enables the connector first."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/claude-reads-gmail-attachments"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors"
+        }
+      ],
+      "added": "2026-12-05",
+      "used": "2026-12-07"
+    },
+    {
+      "slug": "tip-raycast-dictation-free-words",
+      "category": "tools",
+      "theme": "other",
+      "verified": true,
+      "eventDate": "2026-12-03",
+      "title": {
+        "cs": "Raycast: diktování si zkusíš zdarma, 2 000 slov",
+        "en": "Raycast Dictation: try it free with 2,000 words"
+      },
+      "summary": {
+        "cs": "Raycast 2.15 podle changelogu ze 3. prosince umožňuje vyzkoušet diktování bez předplatného: každý účet, který není na zkušební ani placené verzi (včetně těch, kterým zkušební doba nebo předplatné skončily), dostane jednorázově 2 000 slov zdarma. Zbytek sleduješ v nastavení Dictation.",
+        "en": "Raycast 2.15, per its December 3 changelog, lets you try Dictation without a subscription: every account not on a trial or paid plan, including ones whose trial or subscription has ended, gets 2,000 free words once. You track what is left in Dictation settings."
+      },
+      "why": {
+        "cs": "Zbývající slova uvidíš v nastavení Dictation. Poznámky k vydání neuvádějí podporované jazyky; limit je jednorázový, ne měsíční. Raycast pro macOS je launcher, tedy rychlé vyhledávání a příkazy.",
+        "en": "Remaining words show in Dictation settings. The notes name no supported languages; the allowance is one-time, not monthly. Raycast for macOS is a launcher: quick search and commands."
+      },
+      "sources": [
+        {
+          "name": "Raycast",
+          "url": "https://www.raycast.com/changelog"
+        }
+      ],
+      "added": "2026-12-03",
+      "used": "2026-12-07"
     },
     {
       "slug": "tip-lmstudio-bionic-1-2-5-post-quantum",
@@ -8346,6 +8302,87 @@
         }
       ],
       "added": "2026-12-06",
+      "used": "2026-12-07"
+    },
+    {
+      "slug": "tip-grok-build-multiplayer-agents-slack-teams-jira",
+      "category": "tools",
+      "theme": "cursor",
+      "verified": true,
+      "eventDate": "2026-12-07",
+      "title": {
+        "cs": "Pro vývojáře: Grok Build teď pracuje s celým týmem",
+        "en": "For developers: Grok Build now works with your team"
+      },
+      "summary": {
+        "cs": "Grok Build, dřív Cursor, 7. prosince změnil cloudové agenty na týmové: označíš @Build v kanálu, vlákně či pull requestu (Slack, Teams, Linear, GitHub, Jira) a kolegové mohou agenta za chodu usměrňovat. Běží pod týmovým servisním účtem, ale s oprávněními toho, kdo ho právě vede; práci i náklady si připíše on.",
+        "en": "On December 7, Grok Build, formerly Cursor, made cloud agents multiplayer: mention @Build in a channel, thread, or pull request (Slack, Teams, Linear, GitHub, Jira) and teammates can steer the agent as it works. It runs under a team service account but with the steering person’s permissions, credit, and bill."
+      },
+      "why": {
+        "cs": "V nastavení Cloud Agents zapni Team Followups, nebo o to požádej správce týmu. Týmoví agenti nenačítají osobní tajemství, soubory ani skills; takové postupy přesuň do konfigurace týmu či prostředí. Dřív se označovalo @Cursor.",
+        "en": "In Cloud Agents settings, turn on Team Followups, or ask a team admin. Team agents load no personal secrets, files, or skills; move such workflows into team or environment configuration. The old mention was @Cursor."
+      },
+      "sources": [
+        {
+          "name": "Cursor",
+          "url": "https://cursor.com/changelog/multiplayer-slack"
+        }
+      ],
+      "added": "2026-12-07",
+      "used": "2026-12-07"
+    },
+    {
+      "slug": "tip-chatgpt-mobile-tab-bar-pin-features",
+      "category": "tools",
+      "theme": "chatgpt",
+      "verified": true,
+      "eventDate": "2026-12-02",
+      "title": {
+        "cs": "ChatGPT v mobilu: oblíbené funkce připneš na lištu záložek",
+        "en": "ChatGPT mobile: pin favorite features to the tab bar"
+      },
+      "summary": {
+        "cs": "OpenAI 2. prosince začala postupně zavádět v mobilní aplikaci ChatGPT upravené prostředí pro uživatele Plus, Pro a Business, včetně iPhone Duo. Oblíbené funkce si můžeš připnout na lištu záložek a na záložce More objevíš další možnosti ChatGPT.",
+        "en": "On December 2, OpenAI began gradually rolling out an updated mobile experience in the ChatGPT app to Plus, Pro, and Business users, including iPhone Duo. You can pin your favorite features to the tab bar and open the More tab to discover more of what ChatGPT can do."
+      },
+      "why": {
+        "cs": "Až se nové prostředí zobrazí, připni si oblíbené funkce na lištu záložek a ostatní hledej na záložce More. Zavádí se postupně; poznámky k vydání kroky nepopisují a tarif Free v nich zmíněn není.",
+        "en": "Once the new experience shows up, pin favorite features to the tab bar and find the rest on the More tab. Rollout is gradual; the release notes describe no steps and omit the Free plan."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "added": "2026-12-07",
+      "used": null
+    },
+    {
+      "slug": "tip-claude-mobile-quiz-translation-link-cards",
+      "category": "tools",
+      "theme": "claude",
+      "verified": true,
+      "eventDate": "2026-11-24",
+      "title": {
+        "cs": "Claude v mobilu umí kvízové, překladové a odkazové karty",
+        "en": "Claude mobile apps get quiz, translation, and link cards"
+      },
+      "summary": {
+        "cs": "Aplikace Claude pro iPhone a Android od 24. listopadu umí odpovídat kartami, kvízovou, překladovou a odkazovou, stejně jako na webu claude.ai. Funkce je dostupná v tarifech Free, Pro, Max a Team v nejnovější verzi aplikace a zavádí se postupně.",
+        "en": "Since November 24, the Claude apps for iPhone and Android can answer with quiz, translation, and link cards, as on claude.ai. The feature is available on Free, Pro, Max, and Team plans in the latest app version and is rolling out."
+      },
+      "why": {
+        "cs": "Aktualizuj aplikaci. Karta s odkazem načte jen ikonu webu, ne stránku, a před otevřením mimo aplikaci se zeptá. Správci týmů mohou karty vypnout stejným nastavením jako na webu.",
+        "en": "Update the app. A link card loads only the site’s icon, not the page, and asks before opening outside the app. Team admins can turn cards off with the same setting as on the web."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/cards-come-to-iphone-and-android"
+        }
+      ],
+      "added": "2026-12-07",
       "used": null
     }
   ]

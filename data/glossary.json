@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "terms": [
     {
       "id": "quantization",
@@ -2664,6 +2664,60 @@
       "short": {
         "cs": "NIST je americký Národní institut standardů a technologií. Vydává technické standardy, mimo jiné pro šifry odolné vůči kvantovým počítačům.",
         "en": "NIST is the US National Institute of Standards and Technology. It publishes technical standards, including ones for ciphers that withstand quantum computers."
+      }
+    },
+    {
+      "id": "honeytoken",
+      "term": {
+        "cs": "Honeytoken (návnadný údaj)",
+        "en": "Honeytoken"
+      },
+      "aliases": [
+        "honeytoken",
+        "honeytokeny",
+        "honeytokenů",
+        "honeytokenu",
+        "honeytokenem",
+        "honeytokens"
+      ],
+      "short": {
+        "cs": "Návnadný údaj (klíč, heslo, soubor či řetězec), který nikdo nemá používat. Když na něj někdo sáhne, spustí se poplach; v Anthropicově verzi zastaví i odpověď modelu.",
+        "en": "A decoy item (key, password, file, or string) nobody should touch. Touching it sets off an alarm; in Anthropic’s version it also stops the model’s reply."
+      }
+    },
+    {
+      "id": "firmware",
+      "term": {
+        "cs": "Firmware",
+        "en": "Firmware"
+      },
+      "aliases": [
+        "firmware",
+        "firmwaru",
+        "firmwarem",
+        "firmwary",
+        "firmwarů"
+      ],
+      "short": {
+        "cs": "Základní program uložený přímo v zařízení, třeba v serveru. Spustí se dřív než operační systém a oživí hardware.",
+        "en": "Basic software stored in a device, such as a server. It runs before the operating system and brings the hardware up."
+      }
+    },
+    {
+      "id": "inference-hook",
+      "term": {
+        "cs": "Inference hook (kontrola zadání)",
+        "en": "Inference hook"
+      },
+      "aliases": [
+        "inference hook",
+        "inference hooks",
+        "inference hooky",
+        "inference hooků"
+      ],
+      "short": {
+        "cs": "Mechanismus pro firemní zákazníky Claude: zachytí každé zadání dřív, než ho model zpracuje, a vlastní kontrola organizace ho může zamítnout.",
+        "en": "A mechanism for Claude business customers: it intercepts every prompt before the model processes it, and the organization’s own check can reject it."
       }
     }
   ]
