@@ -37,7 +37,35 @@ ITEMS_MIN_WARN = 10
 TIPS_MAX = 5
 TIPS_MIN_WARN = 3
 NEWS_MIN = 5           # zpráv musí zůstat aspoň tolik, zbytek smí být tipy
-BIZ_MAX = 2            # business + policy dohromady
+BIZ_MAX = 2            # business + policy dohromady (do 7. 12. 2026)
+# --- v4.1 (od 8. 12. 2026): čtenář je ACM konzultant pro Microsoft 365 Copilot, Claude používá denně ---
+FOCUS_FROM = "2026-12-08"
+BIZ_MAX_FOCUS = 3      # business + policy dohromady od FOCUS_FROM (pravidla pro firmy jsou v zaměření)
+BUSINESS_MAX = 1       # samotný byznys (burza, investice, akvizice) — jen když mění produkt, cenu či dostupnost
+FOCUS_SHARE_MIN = 0.6  # aspoň tolik položek k Copilotu, Claude, firemnímu nasazení, licencím, adopci a pravidlům
+FOCUS_COPILOT = re.compile(r"(?<!GitHub )Copilot|Microsoft 365|\bM365\b", re.IGNORECASE)
+FOCUS_CLAUDE = re.compile(r"\bClaude\b|Anthropic", re.IGNORECASE)
+FOCUS_ANY = re.compile(
+    r"(?<!GitHub )Copilot|Microsoft 365|\bM365\b|\bTeams\b|Outlook|SharePoint|OneDrive|Purview|\bEntra\b|"
+    r"\bViva\b|\bClaude\b|Anthropic|ChatGPT (Business|Enterprise|Edu|Team)|Google Workspace|"
+    r"Gemini (pro|for|ve|v) Workspace|správc\w*|\badmins?\b|adopc\w*|adoption|AI Act|"
+    r"GDPR|EDPB|gramotnost\w*|AI literacy",
+    re.IGNORECASE,
+)
+# Kyberútoky a bezpečnostní výzkum čtenář výslovně nechce (7. 12.) — projde jen s dopadem na nástroj
+# nebo na pravidla pro firmy.
+OFF_SECURITY = re.compile(
+    r"kyber\w*|útoč\w*|útok\w*|hacker\w*|ransomware|malware|phishing\w*|zranitelnost\w*|\bCVE\b|"
+    r"exploit\w*|honeypot\w*|honeytoken\w*|\bARTEX\b|šifrován\w*|kryptograf\w*|cyberattack\w*|"
+    r"\battackers?\b|vulnerabilit\w*|encryption|cryptograph\w*",
+    re.IGNORECASE,
+)
+FOCUS_PRODUCTS = re.compile(
+    r"(?<!GitHub )Copilot|Microsoft 365|\bM365\b|\bTeams\b|Outlook|SharePoint|OneDrive|\bClaude\b(?! Code)|"
+    r"ChatGPT|Gemini|Workspace",
+    re.IGNORECASE,
+)
+FOCUS_RULES = re.compile(r"AI Act|GDPR|EDPB|nařízení|zákon\w*|regulation|directive|směrnic\w*", re.IGNORECASE)
 INDEX_MAX_DAYS = 14
 FOLLOWSUP_WINDOW = 14
 PUBLOG_KEEP_DAYS = 60
@@ -98,6 +126,8 @@ CANONICAL_NAMES = {
     "srovname.cz": "Srovnáme.cz",
     # 7. 12.: jména, která se dosud psala volně
     "technode.com": "TechNode", "ic3.gov": "FBI", "semafor.com": "Semafor", "siliconangle.com": "SiliconANGLE",
+    # 7. 12. (v4.1): nové zdroje zaměření — EDPB a digitální strategie Evropské komise
+    "edpb.europa.eu": "EDPB", "digital-strategy.ec.europa.eu": "European Commission",
 }
 
 # --- zdroje: tiery důvěryhodnosti (viz recept, sekce Zdroje) ------------------
@@ -600,10 +630,39 @@ def main() -> int:
         warn(f"{len(tips)} tipů (cíl {TIPS_MIN_WARN}–{TIPS_MAX}) — doplň banku v bloku D")
     if len(news) < NEWS_MIN:
         warn(f"{len(news)} zpráv (minimum {NEWS_MIN}) — tipy zprávy doplňují, nenahrazují")
+    focus_on = bool(today_str) and today_str >= FOCUS_FROM
     biz = [i["id"] for i in items if i.get("category") in ("business", "policy")]
-    if len(biz) > BIZ_MAX:
-        warn(f"{len(biz)} položek byznys+regulace (strop {BIZ_MAX}) — čtenář je koncový "
-             f"uživatel: {', '.join(biz)}")
+    biz_max = BIZ_MAX_FOCUS if focus_on else BIZ_MAX
+    if len(biz) > biz_max:
+        warn(f"{len(biz)} položek byznys+regulace (strop {biz_max}) — čtenáře zajímá nasazení AI ve firmě, "
+             f"ne burza a politika: {', '.join(biz)}")
+
+    # --- zaměření čtenáře (v4.1): ACM konzultant — Microsoft 365 Copilot, Claude, adopce, licence, pravidla ---
+    if focus_on:
+        def item_text(i: dict, fields=("title", "summary", "why")) -> str:
+            return " ".join(loc(i, f, lang) for f in fields for lang in ("cs", "en"))
+        business = [i["id"] for i in items if i.get("category") == "business"]
+        if len(business) > BUSINESS_MAX:
+            fail(f"{len(business)} položek byznysu (strop {BUSINESS_MAX}) — burza, investice a akvizice čtenáře "
+                 f"nezajímají; nech jen tu, která mění produkt, cenu či dostupnost: {', '.join(business)}")
+        for i in items:
+            head = item_text(i, ("title", "summary"))
+            if OFF_SECURITY.search(head) and not (FOCUS_PRODUCTS.search(head) or FOCUS_RULES.search(head)):
+                fail(f"{i['id']}: mimo zaměření — kyberútok nebo bezpečnostní výzkum bez dopadu na Copilot, "
+                     f"Claude či jiný firemní AI nástroj a bez pravidel pro firmy; vyřaď")
+        copilot = [i["id"] for i in items if FOCUS_COPILOT.search(item_text(i))]
+        claude = [i["id"] for i in items if FOCUS_CLAUDE.search(item_text(i))]
+        focus = [i["id"] for i in items if FOCUS_ANY.search(item_text(i))]
+        infos.append(f"zaměření: Copilot {len(copilot)} · Claude {len(claude)} · k firemnímu nasazení "
+                     f"{len(focus)}/{len(items)}")
+        if not copilot:
+            warn("zaměření: žádná položka o Microsoft 365 Copilotu — projdi ve sweepu roadmapu a release notes "
+                 "M365 Copilota (blok ★) a frontu tipů s tématem copilot")
+        if not claude:
+            warn("zaměření: žádná položka o Claude — projdi changelog Claude ve sweepu a frontu tipů s tématem claude")
+        if items and len(focus) < FOCUS_SHARE_MIN * len(items):
+            warn(f"zaměření: jen {len(focus)}/{len(items)} položek k Copilotu, Claude, firemnímu nasazení, "
+                 f"licencím, adopci či pravidlům (cíl ≥ {int(FOCUS_SHARE_MIN * 100)} %)")
 
     for t in tips:
         if t.get("category") != "tools":
@@ -618,7 +677,10 @@ def main() -> int:
                 fail(f"{t['id']}: v backlogu nemá used={today_str}")
         tip_themes = [bl[t["id"].removeprefix(f"{today_str}-")].get("theme") for t in tips
                       if t["id"].removeprefix(f"{today_str}-") in bl]
-        if len(tip_themes) != len(set(tip_themes)):
+        # od v4.1 smí copilot a claude mít po dvou tipech (jádro čtenářovy práce), ostatní témata po jednom
+        repeat = {th for th in tip_themes
+                  if tip_themes.count(th) > (2 if (today_str or "") >= FOCUS_FROM and th in ("copilot", "claude") else 1)}
+        if repeat:
             warn(f"opakované téma tipů v jednom briefu: {tip_themes}")
         waiting = {}
         for tt in backlog.get("tips", []):

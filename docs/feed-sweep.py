@@ -13,7 +13,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
-from urllib.parse import urljoin, urlparse
+from urllib.parse import parse_qs, urljoin, urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 BRIEFS = ROOT / "data" / "briefs"
@@ -24,8 +24,22 @@ _spec.loader.exec_module(cb)
 
 UA = "Mozilla/5.0 (compatible; AIspresso-sweep/1.0)"
 
-# (klíč, název, typ, url, filtr "ai" = jen titulky o AI, prefix článků u html)
+# (klíč, název, typ, url, filtr, prefix)
+#   typ: rss · html (odkazy s prefixem, datum z okolí odkazu) · sections (jedna stránka s datovanými
+#        sekcemi; prefix "li" = funkce jako odrážky „Název [platformy] …" — release notes M365 Copilota,
+#        "h" = funkce jako podnadpisy — release notes ChatGPT Enterprise)
+#   filtr: "ai" = jen titulky o AI · "copilot" = jen titulky o Copilotu a agentech (roadmapa M365)
+# v4.1 (7. 12. 2026): čtenář je ACM konzultant pro Microsoft 365 Copilot, Claude používá denně —
+# proto roadmapa a release notes M365 Copilota, changelog Claude, release notes ChatGPT pro firmy,
+# Copilot Studio, EU a EDPB; NVIDIA, Samsung a Hacker News vypadly (šum pro tohoto čtenáře).
 SOURCES = [
+    ("m365-roadmap", "Microsoft 365 Roadmap", "rss", "https://www.microsoft.com/releasecommunications/api/v2/m365/rss", "copilot", None),
+    ("m365-copilot-rn", "Microsoft", "sections", "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes", None, "li"),
+    ("copilot-studio", "Microsoft", "rss", "https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/feed/", None, None),
+    ("claude-changelog", "Anthropic", "html", "https://claude.com/changelog", None, "/changelog/"),
+    ("chatgpt-enterprise-rn", "OpenAI", "sections", "https://help.openai.com/en/articles/10128477-chatgpt-enterprise-edu-release-notes", None, "h"),
+    ("eu-digital", "European Commission", "rss", "https://digital-strategy.ec.europa.eu/en/rss.xml", "ai", None),
+    ("edpb", "EDPB", "rss", "https://www.edpb.europa.eu/feed/news_en", "ai", None),
     ("openai", "OpenAI", "rss", "https://openai.com/news/rss.xml", None, None),
     ("anthropic", "Anthropic", "html", "https://www.anthropic.com/news", None, "/news/"),
     ("claude-blog", "Anthropic", "html", "https://claude.com/blog", None, "/blog/"),
@@ -39,13 +53,11 @@ SOURCES = [
     ("windows", "Microsoft", "rss", "https://blogs.windows.com/feed/", "ai", None),
     ("m365", "Microsoft", "rss", "https://www.microsoft.com/en-us/microsoft-365/blog/feed/", "ai", None),
     ("github", "GitHub", "rss", "https://github.blog/changelog/feed/", "ai", None),
-    ("nvidia", "NVIDIA", "rss", "https://blogs.nvidia.com/feed/", "ai", None),
     ("huggingface", "Hugging Face", "rss", "https://huggingface.co/blog/feed.xml", None, None),
     ("mistral", "Mistral", "html", "https://mistral.ai/news", None, "/news/"),
     ("cursor", "Cursor", "html", "https://cursor.com/changelog", None, "/changelog/"),
     ("perplexity", "Perplexity", "html", "https://www.perplexity.ai/changelog", None, "/changelog/"),
     ("apple", "Apple", "rss", "https://www.apple.com/newsroom/rss-feed.rss", "ai", None),
-    ("samsung", "Samsung", "rss", "https://news.samsung.com/global/feed", "ai", None),
     ("techcrunch", "TechCrunch", "rss", "https://techcrunch.com/category/artificial-intelligence/feed/", None, None),
     ("verge", "The Verge", "rss", "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", None, None),
     ("ars", "Ars Technica", "rss", "https://arstechnica.com/ai/feed/", None, None),
@@ -62,7 +74,6 @@ SOURCES = [
     ("zive", "Živě.cz", "rss", "https://www.zive.cz/rss/sc-47/", "ai", None),
     ("czechcrunch", "CzechCrunch", "rss", "https://cc.cz/feed/", "ai", None),
     ("techmeme", "Techmeme", "rss", "https://www.techmeme.com/feed.xml", "ai", None),
-    ("hn", "Hacker News", "rss", "https://hnrss.org/frontpage", "ai", None),
     ("simonw", "Simon Willison", "rss", "https://simonwillison.net/atom/everything/", "ai", None),
 ]
 
@@ -72,6 +83,21 @@ AI_WORDS = re.compile(
     r"deepseek|qwen|kimi|nemotron|codex|sora|veo|imagen|muse|models?|agents?|agentic|chatbots?|"
     r"machine learning|neural|generative|genai|siri|apple intelligence|galaxy ai|rtx|gpus?|"
     r"inference|data ?centers?|modely|modelů|agent\w*)\b",
+    re.IGNORECASE,
+)
+
+# Roadmapa M365 má přes 100 změn za dva týdny; pro čtenáře jsou Copilot a agenti v aplikacích M365.
+COPILOT_WORDS = re.compile(r"copilot|agents?\b|agentic", re.IGNORECASE)
+COPILOT_SKIP = re.compile(r"^(dynamics 365|microsoft dynamics|power bi|power apps|power automate|power pages|"
+                          r"microsoft fabric|azure|microsoft sentinel|microsoft defender)", re.IGNORECASE)
+# Zaměření čtenáře (v4.1): Copilot v M365, Claude, AI ve firmách, licence, adopce, pravidla EU.
+FOCUS_KEYS = {"m365-roadmap", "m365-copilot-rn", "copilot-studio", "claude-changelog",
+              "chatgpt-enterprise-rn", "eu-digital", "edpb", "m365", "workspace"}
+FOCUS_WORDS = re.compile(
+    r"(?<!github )copilot|microsoft 365|\bm365\b|\bteams\b|outlook|sharepoint|onedrive|excel|powerpoint|"
+    r"purview|entra|\bviva\b|planner|claude(?! code)|chatgpt (business|enterprise|edu|team)|enterprise|"
+    r"workspace|admins?\b|licen[cs]|pricing|adoption|adopc|ai act|gdpr|edpb|literacy|gramotnost|"
+    r"compliance|governance|work trend|frontier firm|economic index|employees|zaměstnan",
     re.IGNORECASE,
 )
 
@@ -191,10 +217,63 @@ def parse_html(data: bytes, base: str, prefix: str) -> list[tuple[str, str, date
     return [(t, u, d) for u, (t, d) in found.items() if t]
 
 
+SECTION_TAG = re.compile(r"<(h[1-4]|li)\b([^>]*)>(.*?)</\1>", re.IGNORECASE | re.DOTALL)
+FEATURE_LI = re.compile(r"^(?P<t>.{4,150}?)\s*\[(?:Windows|Web|Mac|iOS|Android|Desktop|Mobile|Teams|Outlook|All)"
+                        r"[^\]]{0,80}\]")
+
+
+def parse_sections(data: bytes, base: str, mode: str) -> list[tuple[str, str, date | None]]:
+    """Jedna stránka s datovanými sekcemi (release notes). Každá funkce = jedna položka s kotvou
+    #sweep-…, aby se položky ze stejné stránky neslily (viz key_of)."""
+    page = data.decode("utf-8", "replace")
+    out: list[tuple[str, str, date | None]] = []
+    seen: set[tuple[date, str]] = set()   # stejná funkce bývá na stránce víckrát (záložky platforem)
+    cur, anchor, label, n = None, "", "", 0
+    for m in SECTION_TAG.finditer(page):
+        tag, attrs, text = m.group(1).lower(), m.group(2), clean(m.group(3))
+        if tag.startswith("h"):
+            when = html_date(text) if len(text) <= 40 else None
+            if when:
+                mid = re.search(r"\bid=[\"']([^\"']+)[\"']", attrs)
+                cur, anchor, label, n = when, (mid.group(1) if mid else when.isoformat()), "", 0
+                continue
+            if cur is None:
+                continue
+            if mode == "h":
+                title = text[:160]
+            else:
+                label = text
+                continue
+        elif mode == "li" and cur is not None:
+            fm = FEATURE_LI.match(text)
+            if not fm:
+                continue
+            title = (((label + ": ") if label else "") + fm.group("t"))[:160]
+        else:
+            continue
+        if (cur, title) in seen:
+            continue
+        seen.add((cur, title))
+        n += 1
+        out.append((title, f"{base}#sweep-{anchor}-{n}", cur))
+    return out
+
+
+KEEP_QUERY = ("id", "featureid")   # roadmapa M365 rozlišuje položky jen parametrem ?id=
+
+
 def norm(url: str) -> str:
     p = urlparse(url.strip())
     host = p.netloc.lower().removeprefix("www.")
-    return (host + re.sub(r"/+$", "", p.path)).lower()
+    q = parse_qs(p.query)
+    keep = "&".join(f"{k}={q[k][0]}" for k in KEEP_QUERY if k in q)
+    return (host + re.sub(r"/+$", "", p.path)).lower() + (f"?{keep}" if keep else "")
+
+
+def key_of(url: str) -> str:
+    """Klíč pro slučování a dedup: norm + kotva u položek z datovaných sekcí (#sweep-…)."""
+    frag = urlparse(url.strip()).fragment
+    return norm(url) + (f"#{frag}" if frag.startswith("sweep-") else "")
 
 
 def tokens(text: str) -> set[str]:
@@ -265,11 +344,20 @@ def sweep_source(src: tuple) -> tuple[str, list, str]:
     if data is None:
         return key, [], err
     try:
-        entries = parse_html(data, url, prefix) if kind == "html" else parse_rss(data)
+        if kind == "html":
+            entries = parse_html(data, url, prefix)
+        elif kind == "sections":
+            entries = parse_sections(data, url, prefix)
+        else:
+            entries = parse_rss(data)
     except ET.ParseError as e:
         return key, [], f"nečitelný feed ({e})"
     if flt == "ai":
         entries = [e for e in entries if AI_WORDS.search(e[0])]
+    elif flt == "copilot":
+        entries = [e for e in entries if COPILOT_WORDS.search(e[0]) and not COPILOT_SKIP.search(e[0])]
+    if kind == "sections" and not entries:
+        return key, [], "stránka bez datovaných sekcí (změnila se struktura?)"
     return key, [(name, *e) for e in entries], ""
 
 
@@ -299,7 +387,7 @@ def main() -> int:
         for name, title, url, when in entries:
             if not url or not title:
                 continue
-            n = norm(url)
+            n = key_of(url)
             row = merged.get(n)
             if row:
                 if name not in row["source"]:
@@ -307,7 +395,8 @@ def main() -> int:
                 row["date"] = row["date"] or when
                 continue
             merged[n] = {"date": when, "source": name, "title": title, "url": url,
-                         "tier": cb.tier_of(cb.domain_of(url)), "key": key}
+                         "tier": cb.tier_of(cb.domain_of(url)), "key": key,
+                         "focus": key in FOCUS_KEYS or bool(FOCUS_WORDS.search(title))}
 
     fresh, dups, undated, already = [], [], [], []
     for n, row in merged.items():
@@ -332,8 +421,14 @@ def main() -> int:
     print(f"Sweep {today} · okno {args.days} dní (od {since}) · zdroje {len(SOURCES) - len(failed)}/{len(SOURCES)} OK")
     if failed:
         print("Selhalo: " + " · ".join(failed))
-    print(f"\nNOVÉ ({len(fresh)}) — kandidáti k triáži, datum události ověř u zdroje:")
-    for row in sorted(fresh, key=by_date, reverse=True):
+    focus = [r for r in fresh if r.get("focus")]
+    rest = [r for r in fresh if not r.get("focus")]
+    print(f"\nNOVÉ ({len(fresh)}) — kandidáti k triáži, datum události ověř u zdroje.")
+    print(f"\n★ ZAMĚŘENÍ ČTENÁŘE ({len(focus)}) — Copilot v M365, Claude, AI ve firmách, licence, adopce, pravidla EU; projdi první:")
+    for row in sorted(focus, key=by_date, reverse=True):
+        print(line(row))
+    print(f"\nOSTATNÍ NOVÉ ({len(rest)}) — jen když mají přímý dopad na práci s Copilotem či Claude ve firmě:")
+    for row in sorted(rest, key=by_date, reverse=True):
         print(line(row))
     print(f"\nMOŽNÁ DUPLICITA ({len(dups)}) — porovnej s uvedenou položkou:")
     for row in sorted(dups, key=by_date, reverse=True):
