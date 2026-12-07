@@ -8199,12 +8199,12 @@
         "en": "Claude can connect to a personal Microsoft account"
       },
       "summary": {
-        "cs": "Od 2. listopadu připojíš ke Claude vlastní účet Outlook.com, Hotmail, Live či MSN: Claude pak prohledá poštu a soubory, napíše či odešle e-mail, spravuje kalendář a upraví soubory v OneDrive. Funguje v tarifech Free, Pro, Max a Ultra a nepotřebuje správce.",
-        "en": "Since November 2, you can connect your own Outlook.com, Hotmail, Live, or MSN account to Claude: it then searches your mail and files, drafts and sends email, manages your calendar, and edits files in OneDrive. It works on Free, Pro, Max, and Ultra plans and needs no admin."
+        "cs": "Od 2. listopadu připojíš ke Claude vlastní účet Outlook.com, Hotmail, Live či MSN: Claude pak prohledá poštu a soubory, napíše či odešle e-mail, spravuje kalendář a upraví soubory v OneDrive. Funguje v tarifech Free, Pro, Max a Ultra i v mobilu a nepotřebuje správce; chybí SharePoint, Teams, sdílené schránky a pravidla pošty.",
+        "en": "Since November 2, you can connect your own Outlook.com, Hotmail, Live, or MSN account to Claude, which then searches mail and files, drafts and sends email, manages your calendar, and edits OneDrive files. It works on Free, Pro, Max, and Ultra plans without an admin; SharePoint, Teams, shared mailboxes, and inbox rules are missing."
       },
       "why": {
-        "cs": "Na webu přidej v Connectors konektor Microsoft 365 a zvol Personal account; pak funguje i v aplikacích pro iOS a Android. Chybí SharePoint, Teams, sdílené schránky a pravidla pošty; Team a Enterprise volbu nevidí.",
-        "en": "On the web, add the Microsoft 365 connector in Connectors and choose Personal account; iOS and Android then work too. SharePoint, Teams, shared mailboxes, and inbox rules are missing; Team and Enterprise don’t see it."
+        "cs": "Na webu otevři Customize, Connectors, u Microsoft 365 zvol Connect a Personal account. Claude se před odesláním či změnou ptá; e-maily s přílohami odeslat ani připravit neumí. Team a Enterprise volbu nevidí.",
+        "en": "On the web, go to Customize, Connectors, click Connect on Microsoft 365, choose Personal account. Claude asks before sending or changing anything and can’t send or draft emails with attachments. Not on Team or Enterprise."
       },
       "sources": [
         {
@@ -8230,12 +8230,12 @@
         "en": "Claude can work with your Gmail attachments"
       },
       "summary": {
-        "cs": "Přes konektor Gmail umí Claude od 12. listopadu stáhnout soubor přiložený k e-mailu, třeba PDF nebo soubor Office, a pracovat s ním. Funkce platí v tarifech Pro, Max, Ultra, Team a Enterprise; nemusí jít, když organizace čtení e-mailů blokuje nebo vyžaduje schválení.",
+        "cs": "Přes konektor Gmail umí Claude od 12. listopadu stáhnout soubor přiložený k e-mailu, třeba PDF nebo soubor Office, a pracovat s ním. Funkce platí v tarifech Pro, Max, Ultra, Team a Enterprise; nemusí fungovat, když organizace čtení e-mailů blokuje nebo vyžaduje schválení.",
         "en": "Through the Gmail connector, Claude can, since November 12, download a file attached to an email, such as a PDF or Office file, and work with it. It works on the Pro, Max, Ultra, Team, and Enterprise plans; it may not work when an organization blocks reading email or requires approval."
       },
       "why": {
-        "cs": "Připoj Gmail na stránce Connectors a zeptej se na přílohu. V chatu musí být zapnuté spouštění kódu a tvorba souborů; u Team a Enterprise konektor nejdřív zapne vlastník.",
-        "en": "Connect Gmail on the Connectors page and ask about an attachment. In chat, code execution and file creation must be on; on Team and Enterprise, an owner enables the connector first."
+        "cs": "Připoj Gmail na stránce Connectors a zeptej se na přílohu; smí mít asi 12 MB. V chatu musí být zapnuté spouštění kódu a tvorba souborů; u Team a Enterprise konektor nejdřív zapne vlastník.",
+        "en": "Connect Gmail on the Connectors page and ask about an attachment (up to ~12 MB). In chat, code execution and file creation must be on; on Team and Enterprise, an owner enables the connector first."
       },
       "sources": [
         {
@@ -8261,17 +8261,17 @@
         "en": "Raycast Dictation: try it free with 2,000 words"
       },
       "summary": {
-        "cs": "Raycast 2.15 podle changelogu ze 3. prosince umožňuje vyzkoušet diktování bez předplatného: každý účet, který není na zkušební ani placené verzi (včetně těch, kterým zkušební doba nebo předplatné skončily), dostane jednorázově 2 000 slov zdarma. Zbytek sleduješ v nastavení Dictation.",
-        "en": "Raycast 2.15, per its December 3 changelog, lets you try Dictation without a subscription: every account not on a trial or paid plan, including ones whose trial or subscription has ended, gets 2,000 free words once. You track what is left in Dictation settings."
+        "cs": "Raycast (aplikace pro Mac s rychlým vyhledáváním a příkazy) podle changelogu verze 2.15 ze 3. prosince umožňuje vyzkoušet diktování bez předplatného: kdo nemá zkušební ani placenou verzi, dostane jednorázově 2 000 slov zdarma, i když mu zkušební doba nebo předplatné skončily.",
+        "en": "Raycast (a Mac app for quick search and commands), per its version 2.15 changelog of December 3, lets you try Dictation without a subscription: anyone without a trial or paid plan gets 2,000 free words once, even if a trial or subscription has ended."
       },
       "why": {
-        "cs": "Zbývající slova uvidíš v nastavení Dictation. Poznámky k vydání neuvádějí podporované jazyky; limit je jednorázový, ne měsíční. Raycast pro macOS je launcher, tedy rychlé vyhledávání a příkazy.",
-        "en": "Remaining words show in Dictation settings. The notes name no supported languages; the allowance is one-time, not monthly. Raycast for macOS is a launcher: quick search and commands."
+        "cs": "Aktualizuj Raycast na 2.15; zbývající slova uvidíš v nastavení Dictation. Poznámky k vydání neuvádějí podporované jazyky, takže češtinu nelze potvrdit; limit je jednorázový, ne měsíční.",
+        "en": "Update Raycast to 2.15; remaining words show in Dictation settings. The release notes name no supported languages, so Czech can’t be confirmed; the allowance is one-time, not monthly."
       },
       "sources": [
         {
           "name": "Raycast",
-          "url": "https://www.raycast.com/changelog"
+          "url": "https://www.raycast.com/changelog/macos/2-15"
         }
       ],
       "added": "2026-12-03",
@@ -8284,16 +8284,16 @@
       "verified": true,
       "eventDate": "2026-12-05",
       "title": {
-        "cs": "LM Studio Bionic 1.2.5 chrání spojení post-kvantově",
-        "en": "LM Studio Bionic 1.2.5 adds post-quantum connections"
+        "cs": "LM Studio Bionic 1.2.5 přidává post-kvantovou výměnu klíčů",
+        "en": "LM Studio Bionic 1.2.5 adds post-quantum key exchange"
       },
       "summary": {
-        "cs": "LM Studio Bionic 1.2.5 z 5. prosince používá post-kvantovou výměnu klíčů pro spojení s Hubem, stahování, cloudovou inferencí, MCP a konektory, pokud ji server podporuje, i mezi zařízeními LM Link. Přidává výběr modelu Qwen4 35B-A3B a automatické stažení pomocných modelů, tzv. drafterů.",
-        "en": "LM Studio Bionic 1.2.5 from December 5 uses post-quantum key exchange for connections to the Hub, downloads, cloud inference, MCP, and connectors when the server supports it, and between LM Link devices. It adds Qwen4 35B-A3B model selection and automatic download of helper models, called drafters."
+        "cs": "LM Studio (program pro provoz AI modelů na vlastním počítači) Bionic 1.2.5 z 5. prosince umí post-kvantovou výměnu klíčů pro spojení s Hubem, stahování, cloudovou inferenci, MCP a konektory, pokud ji podporuje server, i mezi aktualizovanými zařízeními LM Link. Přidává výběr modelu Qwen4 35B-A3B pro engine Splash na macOS.",
+        "en": "LM Studio (a program for running AI models on your own computer) Bionic 1.2.5 from December 5 supports post-quantum key exchange for connections to the Hub, downloads, cloud inference, MCP, and connectors when the server supports it, and between updated LM Link devices. It adds Qwen4 35B-A3B model selection for the Splash engine on macOS."
       },
       "why": {
-        "cs": "Stačí aktualizovat Bionic na 1.2.5; šifrování se použije, jen když ho podporuje i server. LM Link na Macu nově chce macOS 13 či novější. Qwen4 35B-A3B najdeš ve výběru modelů.",
-        "en": "Just update Bionic to 1.2.5; the encryption applies only when the server supports it too. LM Link on Mac now needs macOS 13 or later. Qwen4 35B-A3B is in the model picker."
+        "cs": "Jen pro uživatele LM Studia: aktualizuj Bionic na 1.2.5, u LM Link obě zařízení. LM Link na Macu nově vyžaduje macOS 13 či novější.",
+        "en": "Only for LM Studio users: update Bionic to 1.2.5 (for LM Link, on both devices). LM Link on Mac now requires macOS 13 or later."
       },
       "sources": [
         {
@@ -8315,17 +8315,21 @@
         "en": "For developers: Grok Build now works with your team"
       },
       "summary": {
-        "cs": "Grok Build, dřív Cursor, 7. prosince změnil cloudové agenty na týmové: označíš @Build v kanálu, vlákně či pull requestu (Slack, Teams, Linear, GitHub, Jira) a kolegové mohou agenta za chodu usměrňovat. Běží pod týmovým servisním účtem, ale s oprávněními toho, kdo ho právě vede; práci i náklady si připíše on.",
-        "en": "On December 7, Grok Build, formerly Cursor, made cloud agents multiplayer: mention @Build in a channel, thread, or pull request (Slack, Teams, Linear, GitHub, Jira) and teammates can steer the agent as it works. It runs under a team service account but with the steering person’s permissions, credit, and bill."
+        "cs": "Grok Build, dřív Cursor, 7. prosince změnil cloudové agenty na týmové: zavoláš je @Build (dřív @Cursor) v kanálu, vlákně či pull requestu ve Slacku, Teams, Linearu, GitHubu nebo Jiře a kolegové je mohou za chodu usměrňovat. Běží pod týmovým servisním účtem, ale s oprávněními toho, kdo je usměrňuje; jemu se připisují commity i náklady.",
+        "en": "On December 7, Grok Build, formerly Cursor, made cloud agents multiplayer: mention @Build (formerly @Cursor) in Slack, Teams, Linear, GitHub, or Jira and teammates can steer the agent as it works. It runs under a team service account but with the steering person’s permissions; commits and the bill go to that person."
       },
       "why": {
-        "cs": "V nastavení Cloud Agents zapni Team Followups, nebo o to požádej správce týmu. Týmoví agenti nenačítají osobní tajemství, soubory ani skills; takové postupy přesuň do konfigurace týmu či prostředí. Dřív se označovalo @Cursor.",
-        "en": "In Cloud Agents settings, turn on Team Followups, or ask a team admin. Team agents load no personal secrets, files, or skills; move such workflows into team or environment configuration. The old mention was @Cursor."
+        "cs": "V nastavení Cloud Agents zapni Team Followups, nebo o to požádej správce týmu. Přizvat jde jen členy stejného týmu s přístupem k repozitáři. Týmoví agenti nenačítají osobní hesla ani klíče, soubory či skills.",
+        "en": "In Cloud Agents settings, turn on Team Followups, or ask a team admin. Only members of the same team with their own repository access can join. Team agents load no personal secrets, files, or skills."
       },
       "sources": [
         {
           "name": "Cursor",
           "url": "https://cursor.com/changelog/multiplayer-slack"
+        },
+        {
+          "name": "Cursor",
+          "url": "https://cursor.com/docs/integrations/slack"
         }
       ],
       "added": "2026-12-07",
