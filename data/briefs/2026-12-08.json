@@ -2,8 +2,8 @@
   "date": "2026-12-08",
   "sample": false,
   "headline": {
-    "cs": "Copilot Dashboard bude třídit prompty do 13 kategorií",
-    "en": "Copilot Dashboard will sort prompts into 13 categories"
+    "cs": "Copilot Dashboard má třídit prompty do 13 kategorií",
+    "en": "Copilot Dashboard to sort prompts into 13 categories"
   },
   "items": [
     {
@@ -14,16 +14,16 @@
       "verified": true,
       "eventDate": "2026-11-30",
       "title": {
-        "cs": "Copilot Dashboard bude třídit prompty do 13 kategorií",
-        "en": "Copilot Dashboard will sort prompts into 13 categories"
+        "cs": "Copilot Dashboard má třídit prompty do 13 kategorií",
+        "en": "Copilot Dashboard to sort prompts into 13 categories"
       },
       "summary": {
-        "cs": "Podle roadmapy Microsoftu z 30. listopadu bude Copilot Dashboard, přehled využití Copilota, třídit prompty v Copilot Chatu od uživatelů s licencí Microsoft 365 Copilot do 13 kategorií a 41 podkategorií místo dosavadních čtyř (například Catch up). Obecná dostupnost je plánovaná na prosinec. Na leden Microsoft chystá správu přístupu ke Copilot Analytics přímo v produktu.",
-        "en": "Per Microsoft’s roadmap of November 30, Copilot Dashboard, the Copilot usage overview, will sort Copilot Chat prompts from Microsoft 365 Copilot license holders into 13 categories and 41 subcategories, replacing the four legacy ones such as Catch up. General availability is planned for December. For January, Microsoft plans in-product access management for Copilot Analytics."
+        "cs": "Podle roadmapy Microsoftu z 30. listopadu má Copilot Dashboard, přehled využití Copilota, třídit prompty v Copilot Chatu od uživatelů s licencí Microsoft 365 Copilot do 13 kategorií a 41 podkategorií místo dosavadních čtyř. Pro všechny má přijít v prosinci (zatím ve vývoji). Na leden Microsoft chystá správu oprávnění ke Copilot Analytics přímo v produktu.",
+        "en": "Per Microsoft’s roadmap of November 30, Copilot Dashboard, the Copilot usage overview, is to sort Copilot Chat prompts from Microsoft 365 Copilot license holders into 13 categories and 41 subcategories instead of the current four. Broad release is planned for December (still in development). For January, Microsoft plans in-product permission management for Copilot Analytics."
       },
       "why": {
-        "cs": "Pro adopci uvidíš, k čemu lidé Copilot Chat používají, ne jen počty promptů. Reporty a školení postavené na čtyřech starých kategoriích bude třeba přepsat; stávající přístupy k Analytics podle Microsoftu zůstanou platné.",
-        "en": "For adoption, you’ll see what people use Copilot Chat for, not just prompt counts. Reports and courses built on the four old categories need rework; Microsoft says existing Analytics access keeps working."
+        "cs": "Pro adopci uvidíš podrobněji, k čemu lidé Copilot Chat používají. Reporty a školení postavené na čtyřech starých kategoriích bude třeba přepsat; stávající oprávnění k Analytics podle Microsoftu zůstanou platná.",
+        "en": "For adoption, you’ll see in more detail what people use Copilot Chat for. Reports and courses built on the four old categories need rework; Microsoft says existing Analytics permissions keep working."
       },
       "sources": [
         {
@@ -43,16 +43,16 @@
       "verified": true,
       "eventDate": "2026-12-02",
       "title": {
-        "cs": "Claude Enterprise nepřečte soubory se zablokovaným štítkem citlivosti",
-        "en": "Claude Enterprise won’t read files with blocked sensitivity labels"
+        "cs": "Claude Enterprise může blokovat soubory podle štítků citlivosti",
+        "en": "Claude Enterprise can block files by sensitivity label"
       },
       "summary": {
-        "cs": "Anthropic 2. prosince uvolnil pro tarif Enterprise blokování podle štítků citlivosti Microsoft Purview. Organizace vybere štítky a Claude soubory a e-maily s nimi nepřečte v konektoru Microsoft 365 ani v doplňcích pro Word, Excel, PowerPoint a Outlook. Jde o filtr „podle možností“: nepokrývá všechny soubory ani vložený či napsaný text.",
-        "en": "On December 2, Anthropic made Microsoft Purview sensitivity label blocking generally available on the Enterprise plan. Organizations pick labels, and Claude won’t read files and email carrying them in the Microsoft 365 connector or the Word, Excel, PowerPoint, and Outlook add-ins. It’s a best-effort filter: not every file is covered, nor pasted or typed text."
+        "cs": "Anthropic 2. prosince uvolnil pro tarif Enterprise blokování podle štítků citlivosti Microsoft Purview. Organizace vybere štítky a Claude soubory a e-maily s nimi nepřečte v konektoru Microsoft 365 ani v doplňcích pro Word, Excel, PowerPoint a Outlook. Filtr ale nezachytí vše: nepokrývá všechny soubory ani vložený či napsaný text.",
+        "en": "On December 2, Anthropic made Microsoft Purview sensitivity label blocking generally available on the Enterprise plan. Organizations pick labels, and Claude won’t read files and email carrying them in the Microsoft 365 connector or the Word, Excel, PowerPoint, and Outlook add-ins. It doesn’t catch everything: not every file is covered, nor pasted or typed text."
       },
       "why": {
-        "cs": "Vlastník organizace to zapne v Organization settings > Data and privacy > Blocked sensitivity labels (výchozí stav: vypnuto). Pro Outlook musí správce Microsoft 365 nejdřív udělit souhlas pro Microsoft Graph.",
-        "en": "An Owner turns it on in Organization settings > Data and privacy > Blocked sensitivity labels (off by default). For Outlook, a Microsoft 365 admin must first grant Microsoft Graph consent."
+        "cs": "Vlastník organizace to zapne v Organization settings > Data and privacy > Blocked sensitivity labels (výchozí stav: vypnuto); pro Outlook musí správce Microsoft 365 udělit souhlas pro Microsoft Graph. Záměrné obcházení filtr nezastaví.",
+        "en": "An Owner turns it on in Organization settings > Data and privacy > Blocked sensitivity labels (off by default); for Outlook, a Microsoft 365 admin must grant Microsoft Graph consent. It won’t stop deliberate workarounds."
       },
       "sources": [
         {
@@ -76,12 +76,12 @@
         "en": "Microsoft readies admin-led Copilot onboarding, English only for now"
       },
       "summary": {
-        "cs": "Microsoft 30. listopadu oznámil, že správci spustí uživatelům v aplikaci Copilot řízený onboarding: krátké aktivity podle role a licence (základy promptování, scénáře z práce, bezpečné používání AI) poháněné agentem Learning Agent. V prosinci dorazí do programu Frontier, v lednu všem. Zatím jen v angličtině, na Windows a webu.",
-        "en": "On November 30, Microsoft announced admin-led Copilot onboarding in the Copilot app: short activities by role and license (prompting basics, work scenarios, AI safety), powered by Learning Agent. It reaches the Frontier program in December and everyone in January. For now it’s English-only, on Windows and the web."
+        "cs": "Microsoft 30. listopadu oznámil, že správci budou moct uživatelům v aplikaci Copilot spustit řízený onboarding: krátké aktivity podle role a licence (základy promptování, scénáře z práce, bezpečné používání AI) od agenta Learning Agent. V prosinci má dorazit do programu Frontier, v lednu celosvětově; termíny jsou předběžné. Zatím jen anglicky, na Windows a webu.",
+        "en": "On November 30, Microsoft announced admin-led Copilot onboarding in the Copilot app: short activities by role and license (prompting basics, work scenarios, AI safety) from an AI agent called Learning Agent. Frontier customers get it in December, everyone in January; dates are tentative. English only, on Windows and the web."
       },
       "why": {
-        "cs": "Hotový první krok pro adopci: vložíš odkaz na firemní zásady AI, pošleš lidem odkaz či e-mail a ve Viva Learning sleduješ dokončení. Pro české týmy počítej s angličtinou; trvá asi 10–15 minut.",
-        "en": "A ready first step for adoption: add your AI policy link, send users a link or email, and track completion in Viva Learning. Czech teams should expect English; it takes about 10–15 minutes."
+        "cs": "Pro adopci: vložíš odkaz na zásady AI, pošleš lidem odkaz či e-mail a dokončení sleduješ ve Viva Learning. Předpoklad: zapnuté Web Search Grounding, Learning Agent a Copilot Chat; nastavuje Global či Knowledge Administrator.",
+        "en": "For adoption: add your AI policy link, send users a link or email, track completion in Viva Learning. Needs Web Search Grounding, Learning Agent, and Copilot Chat on; Global or Knowledge Administrator sets it up."
       },
       "sources": [
         {
@@ -101,16 +101,16 @@
       "verified": true,
       "eventDate": "2026-12-04",
       "title": {
-        "cs": "Teams: souhlas volajících z telefonu bude krýt i Copilot",
-        "en": "Teams: phone participants’ consent will cover Copilot too"
+        "cs": "Teams: souhlas volajících z telefonu má krýt i Copilot",
+        "en": "Teams: phone participants’ consent is set to cover Copilot"
       },
       "summary": {
-        "cs": "Microsoft na roadmapě 4. prosince ohlásil, že výslovný souhlas v Teams pokryje kromě nahrávání a přepisu i Copilota. Kdo se připojí telefonem, stiskne 1 pro souhlas a mluvení, nebo 2 a zůstane ztlumený; jedno rozhodnutí platí pro všechny tři funkce ve stejné schůzce či hovoru. Obecná dostupnost je plánovaná na leden.",
-        "en": "On its roadmap on December 4, Microsoft said Teams explicit consent will cover Copilot as well as recording and transcription. People joining by phone press 1 to consent and speak, or 2 to stay muted; one decision covers all three for the rest of the meeting or call. General availability is planned for January."
+        "cs": "Microsoft na roadmapě 4. prosince ohlásil, že výslovný souhlas v Teams má kromě nahrávání a přepisu pokrýt i Copilota. Kdo se připojí telefonem, stiskne 1 pro souhlas a mluvení, nebo 2 a zůstane ztlumený; jedno rozhodnutí platí pro všechny tři funkce po zbytek schůzky či hovoru. Pro všechny má přijít v lednu.",
+        "en": "On December 4, Microsoft’s roadmap said Teams explicit consent is set to cover Copilot as well as recording and transcription. People joining by phone press 1 to consent and speak, or 2 to stay muted; one decision covers all three for the rest of the meeting or call. Broad release is planned for January."
       },
       "why": {
-        "cs": "Kde klient vyžaduje výslovný souhlas, pokryje od ledna i Copilota u účastníků z telefonu. Správce ho řídí zásadou schůzek a volání v Teams; do školení přidej, co znamená 1 a 2.",
-        "en": "Where a client requires explicit consent, it will cover Copilot for phone participants from January. Admins set it in Teams meeting and calling policies; add what 1 and 2 mean to user guides."
+        "cs": "Pro schůzky zapíná správce výslovný souhlas zásadou přes PowerShell; platí pro schůzky organizátorů, kterým ji přidělí. Do uživatelských návodů přidej, co na telefonu znamená 1 a 2.",
+        "en": "For meetings, admins enable explicit consent via a PowerShell policy; it applies to meetings of organizers assigned it. Add what 1 and 2 mean on the phone to user guides."
       },
       "sources": [
         {
@@ -134,11 +134,11 @@
         "en": "Power Automate and Power Apps lose Copilot features"
       },
       "summary": {
-        "cs": "Microsoft 30. listopadu ukončil v Power Automate Copilota v návrháři toků a funkci Describe it to design it (tvorba toku popisem). Po 11. prosinci zmizí v Power Apps generování vzorců Power Fx z přirozeného jazyka a komentářů, Power Apps Ideas a přejmenování ovládacích prvků Copilotem. Hotové toky a vzorce zůstávají beze změny.",
-        "en": "On November 30, Microsoft retired Copilot in the Power Automate flow designer and Describe it to design it (creating a flow from a description). After December 11, Power Apps loses Power Fx formula generation from natural language and comments, Power Apps Ideas, and Copilot control renaming. Existing flows and formulas stay unchanged."
+        "cs": "Microsoft 30. listopadu ukončil v Power Automate Copilota v návrháři toků a funkci Describe it to design it (tvorba toku popisem). Po 11. prosinci zmizí v canvas aplikacích Power Apps generování vzorců Power Fx z přirozeného jazyka a komentářů, Power Apps Ideas a přejmenování ovládacích prvků Copilotem. Hotové toky a vzorce zůstávají beze změny.",
+        "en": "On November 30, Microsoft retired Copilot in the Power Automate flow designer and Describe it to design it (creating a flow from a description). After December 11, Power Apps canvas apps lose Power Fx formula generation from natural language and comments, Power Apps Ideas, and Copilot control renaming. Existing flows and formulas stay unchanged."
       },
       "why": {
-        "cs": "Microsoft výslovně žádá informovat tvůrce a upravit interní návody a školení. Pro tvorbu toků v přirozeném jazyce nabízí plugin Power Automate ve schváleném AI asistentovi, například GitHub Copilotu.",
+        "cs": "Microsoft žádá správce, aby to oznámili tvůrcům a upravili interní návody a školení. Pro tvorbu toků v přirozeném jazyce nabízí plugin Power Automate ve schváleném AI asistentovi, například GitHub Copilotu.",
         "en": "Microsoft explicitly asks admins to tell makers and update internal guides and courses. For natural-language flow building, it points to the Power Automate plugin in an approved AI assistant such as GitHub Copilot."
       },
       "sources": [
@@ -155,16 +155,16 @@
       "verified": true,
       "eventDate": "2026-11-25",
       "title": {
-        "cs": "Microsoft prodloužil zkušební nabídku Copilota v CSP do března",
-        "en": "Microsoft extends Copilot trial offer for CSP through March"
+        "cs": "Zkouška Copilot Business přes partnery CSP prodloužena do března",
+        "en": "Copilot Business trial via CSP partners extended to March"
       },
       "summary": {
-        "cs": "Microsoft 25. listopadu partnerům oznámil, že zkušební nabídku Copilot in 30 prodloužil do 31. března 2027 (od 1. prosince pod novým kódem produktu). Firmy, které přes partnera v programu CSP koupí aspoň 300 licencí Microsoft 365 E7 v novém předplatném, dostanou kredity Copilota za 7 500 USD na šest měsíců.",
-        "en": "On November 25, Microsoft told partners it extended the Copilot in 30 trial offer through March 31, 2027 (under a new product ID from December 1). Customers buying at least 300 Microsoft 365 E7 licenses on a new subscription through a CSP partner get $7,500 in Copilot credits for six months."
+        "cs": "Microsoft 25. listopadu partnerům oznámil, že Copilot in 30, 30denní zkoušku Microsoft 365 Copilot Business pro malé a střední firmy přes partnery CSP, prodloužil z 31. prosince do 31. března 2027. Zvlášť: způsobilí zákazníci, kteří v novém předplatném CSP koupí aspoň 300 licencí E7, dostanou kredity Copilota za 7 500 USD (platí podmínky).",
+        "en": "On November 25, Microsoft told partners that Copilot in 30, a 30-day Microsoft 365 Copilot Business trial for small and midsize businesses via CSP partners, is extended from December 31 to March 31, 2027. Separately, eligible customers buying 300+ E7 licenses on a new CSP subscription get $7,500 in Copilot credits (terms apply)."
       },
       "why": {
-        "cs": "Pro pilot u klienta, který nakupuje přes partnera CSP, máš zkušební licence k dispozici do konce března. Partner musí v systému používat nový kód produktu CFQ7TTBZWGG1:0008.",
-        "en": "For a client pilot bought through a CSP partner, trial licenses remain available until the end of March. The partner must use the new product ID CFQ7TTBZWGG1:0008."
+        "cs": "U menšího klienta, který nakupuje přes partnera, se dá pilot opřít o tuto zkoušku do konce března. Partner ji od 1. prosince sjednává pod novým kódem CFQ7TTBZWGG1:0008.",
+        "en": "For a smaller client buying through a partner, a pilot can build on this trial until the end of March. From December 1, the partner books it under the new code CFQ7TTBZWGG1:0008."
       },
       "sources": [
         {
@@ -184,12 +184,12 @@
         "en": "Claude: admins can block mobile apps and auto-connect tools"
       },
       "summary": {
-        "cs": "Anthropic 2. prosince umožnil vlastníkům organizací v tarifech Team a Enterprise omezit mobilní aplikace Claude: bez omezení, jen spravovaná aplikace Claude for Intune (iOS, Enterprise), nebo zákaz všech. Web a desktop se nemění. Od 1. prosince je obecně dostupné i automatické připojení: členové se k podporovaným aplikacím připojí bez přihlašovací obrazovky.",
-        "en": "On December 2, Anthropic let Team and Enterprise Owners restrict the Claude mobile apps: no restriction, only the managed Claude for Intune app (iOS, Enterprise), or block all. Web and desktop are unaffected. Since December 1, auto-connect is generally available too: members reach supported apps on first use without a sign-in screen."
+        "cs": "Anthropic 2. prosince umožnil vlastníkům v tarifech Team a Enterprise omezit mobilní aplikace Claude: bez omezení, jen spravovaná aplikace Claude for Intune (iOS, Enterprise), nebo zákaz všech. Web (i v prohlížeči telefonu) a desktop se nemění. Od 1. prosince je dostupné i automatické připojení: členové se k podporovaným aplikacím připojí při prvním použití bez přihlašování.",
+        "en": "On December 2, Anthropic let Team and Enterprise Owners restrict the Claude mobile apps: no restriction, only the managed Claude for Intune app (iOS, Enterprise), or block all. Web, including phone browsers, and desktop are unaffected. Since December 1, auto-connect is available too: members reach supported apps on first use without signing in."
       },
       "why": {
-        "cs": "Automatické připojení ověřuje jen členství v organizaci, ne SSO, MFA ani pravidla přihlášení aplikace; zapíná se po konektorech a potřebuje i správce té aplikace. Oznámení v mobilu mohou chodit i po zákazu.",
-        "en": "Auto-connect checks only organization membership, not SSO, MFA, or the app’s own sign-in rules; it’s enabled per connector and needs that app’s admin too. Push notifications may still arrive after a mobile block."
+        "cs": "Automatické připojení ověřuje jen členství v organizaci, ne SSO, MFA ani pravidla přihlášení aplikace; zapíná se pro každou aplikaci zvlášť a potřebuje správce v Claude i v ní. Po zákazu mohou chodit oznámení.",
+        "en": "Auto-connect checks only organization membership, not SSO, MFA, or the app’s own sign-in rules; it’s enabled per app and needs an admin in Claude and in that app. Notifications may arrive after a mobile block."
       },
       "sources": [
         {
@@ -209,16 +209,16 @@
       "verified": true,
       "eventDate": "2026-12-07",
       "title": {
-        "cs": "Výzkum: Claude Code zdarma přinesl víc projektů, ne článků",
-        "en": "Study: free Claude Code brought more projects, not papers"
+        "cs": "Studie Anthropicu: Claude Code přinesl víc projektů, ne článků",
+        "en": "Anthropic study: Claude Code brought more projects, not papers"
       },
       "summary": {
-        "cs": "Anthropic 7. prosince zveřejnil randomizovaný pokus, který začal jako projekt MIT: 400 z 960 společenských vědců dostalo na dva měsíce zdarma Claude Code. Za šest měsíců začali o 14 % víc výzkumných projektů než kontrolní skupina, víc článků ale neodeslali a automatické hodnocení kvality vyšlo stejně. Brzdou byla podle nich data a psaní.",
-        "en": "On December 7, Anthropic published a randomized trial that began as an MIT project: 400 of 960 social scientists got two months of free Claude Code. Over six months they started 14% more research projects than controls, but submitted no more papers, and automated quality scores matched. Participants cited data availability and writing as barriers."
+        "cs": "Anthropic 7. prosince zveřejnil randomizovaný pokus, který začal jako projekt MIT; účty dodal Anthropic. 400 z 960 společenských vědců dostalo na dva měsíce zdarma Claude Code. Za šest měsíců podle vlastních údajů začali o 14 % víc projektů než kontrolní skupina, víc článků ale neodeslali a hodnotitel Claude Opus 5.5 jim kvalitu určil stejnou.",
+        "en": "On December 7, Anthropic published a randomized trial that began as an MIT project; Anthropic supplied accounts. 400 of 960 social scientists got two months of free Claude Code. Over six months they reported starting 14% more projects than controls but submitted no more papers, and the Claude Opus 5.5 grader rated quality the same."
       },
       "why": {
-        "cs": "Pro adopci: přístup zvýšil používání (Claude Max si pak zaplatilo 31 % proti 14 %), výstup ne. Podle autorů je potřeba změnit celý postup práce, ne jen automatizovat dílčí úkoly.",
-        "en": "For adoption: access raised use (31% later paid for Claude Max vs 14%), not output. The authors say gains likely need whole workflows to change, not just automated tasks."
+        "cs": "Pro adopci: zpřístupnění zvýšilo používání (Claude Max si zaplatilo 31 % pokusné skupiny, v kontrolní 14 %), počet článků ne. Bariérou byla podle účastníků data a psaní; přínos podle autorů nejspíš chce změnit postup práce.",
+        "en": "For adoption: access raised use (31% of the trial group later paid for Claude Max vs 14% of controls), not papers. Participants blamed data and writing; the authors say gains likely need changed workflows."
       },
       "sources": [
         {
@@ -242,11 +242,11 @@
         "en": "Anthropic details how to get an enterprise agent live"
       },
       "summary": {
-        "cs": "Anthropic 7. prosince zveřejnil postup, kterým jeho inženýři u zákazníků převádějí agenta z nápadu do provozu: pět fází a 13 kroků od výběru případu užití přes návrh, testy a souběžný provoz se současným týmem až po schválení a dlouhodobou péči. Většinu zpoždění podle firmy nepůsobí agent, ale přístupy, odborníci a schvalování.",
-        "en": "On December 7, Anthropic published the process its engineers use to take an agent from idea to production: five phases and 13 steps, from picking the use case through design, evals, and shadow running alongside today’s team to sign-off and upkeep. Most delays, it says, come from access, experts, and approvals, not the agent."
+        "cs": "Anthropic 7. prosince zveřejnil postup, kterým jeho inženýři u zákazníků převádějí agenta z nápadu do provozu: pět fází a 13 kroků od výběru případu užití přes návrh, testy a souběžný provoz se současným týmem až po schválení a dlouhodobou péči. Většinu zpoždění podle firmy nepůsobí agent, ale přístupová oprávnění, čas odborníků a schvalování.",
+        "en": "On December 7, Anthropic published the process its engineers use with customers to take an agent from idea to production: five phases and 13 steps, from picking the use case through design, evals, and shadow running alongside today’s team to sign-off and upkeep. Most delays, it says, stem from access, experts, and approvals."
       },
       "why": {
-        "cs": "Hotový kontrolní seznam pro workshop s klientem: chce vlastníka procesu, odborníky s vyhrazeným časem, sponzora z vedení a týmy připravené změnit způsob práce. Bez té připravenosti má podle Anthropicu i dobrý agent malý dopad.",
+        "cs": "Hotový kontrolní seznam pro workshop s klientem: projekt potřebuje vlastníka procesu, odborníky s vyhrazeným časem, sponzora z vedení a týmy připravené změnit způsob práce. Bez té připravenosti má podle Anthropicu i dobrý agent malý dopad.",
         "en": "A ready checklist for client workshops: a business owner, experts with dedicated time, an executive sponsor, teams ready to change how they work. Without that, Anthropic says, even strong agents achieve little."
       },
       "sources": [
@@ -263,21 +263,25 @@
       "verified": true,
       "eventDate": "2026-12-07",
       "title": {
-        "cs": "Průzkum: AI přidala americkým IT pracovníkům práci i stres",
-        "en": "Survey: AI brought US tech workers more work, stress"
+        "cs": "Průzkum TechEquity: většině dotázaných přidala AI práci i stres",
+        "en": "TechEquity survey: most respondents say AI added work, stress"
       },
       "summary": {
-        "cs": "Nezisková organizace TechEquity 7. prosince zveřejnila průzkum mezi 373 americkými pracovníky technologických firem, 30 z nich vyzpovídala. Ze zaměstnaných 59 % uvádí, že jim AI přidala práci, a 78 %, že jim přidala stres. 64 % dotázaných má pocit, že rozhodnutí vedení o AI nemohou zpochybnit.",
-        "en": "On December 7, the nonprofit TechEquity published a survey of 373 US tech workers, interviewing 30 of them. Among the employed, 59% said AI increased their workload and 78% said it increased stress at work. 64% feel they cannot question or push back on management’s AI decisions."
+        "cs": "Nezisková organizace TechEquity se skupinou What We Will 7. prosince zveřejnila průzkum mezi 373 lidmi z amerického IT, zaměstnanými i bez práce; vzorek je samovýběrový a nereprezentativní. Ze zaměstnaných 59 % uvádí, že jim AI přidala práci, a 78 % víc stresu. 64 % má pocit, že rozhodnutí vedení o AI nemohou zpochybnit.",
+        "en": "On December 7, the nonprofit TechEquity and the group What We Will published a survey of 373 US tech workers, employed and unemployed; it’s a self-selected, non-representative sample. Among the employed, 59% said AI increased their workload and 78% their stress. 64% feel they cannot question management’s AI decisions."
       },
       "why": {
-        "cs": "Pro zavádění Copilota: když AI zrychlí práci, rozhodni předem, co z ní ubere, a dej lidem prostor k připomínkám. Průzkum je jen z amerického IT a podílela se na něm skupina hájící pracující.",
-        "en": "For Copilot rollouts: when AI speeds work up, decide upfront what it takes off people’s plates and give them room to push back. The survey covers only US tech, with a workers’ advocacy group involved."
+        "cs": "Pro zavádění Copilota: když AI zrychlí práci, rozhodni předem, které úkoly lidem odpadnou, a dej jim prostor k připomínkám. Jde o pocity respondentů z amerického IT, ne o měření; What We Will hájí zájmy pracujících.",
+        "en": "For Copilot rollouts: when AI speeds work up, decide which tasks people drop and give them room to push back. These are US tech workers’ perceptions, not measurements; What We Will advocates for workers."
       },
       "sources": [
         {
           "name": "TechEquity",
           "url": "https://techequity.us/2026/12/07/tech-workers-speak-out/"
+        },
+        {
+          "name": "TechEquity",
+          "url": "https://techequity.us/wp-content/uploads/2026/12/TE-WWW_Tech_Worker_Research_Report-FINAL-1.pdf"
         },
         {
           "name": "The Register",
@@ -292,16 +296,16 @@
       "verified": false,
       "eventDate": "2026-12-02",
       "title": {
-        "cs": "Test firmy Writer: Claude potichu mění firemní zadání",
-        "en": "Writer’s test: Claude silently overrides business instructions"
+        "cs": "Šéf firmy Writer tvrdí, že Claude potichu mění zadání",
+        "en": "AI firm Writer’s CEO claims Claude silently overrides instructions"
       },
       "summary": {
-        "cs": "Šéf firmy Writer Waseem AlShikh 2. prosince zveřejnil preprint testu 15 modelů na 145 firemních zadáních. Claude Opus 5.5 podle něj bez upozornění změnil pokyny ve 42,8 % případů, Claude Fable 5.2 ve 29,7 %, ostatní modely dohromady v 5,8 %. Anthropic podle The Register odpověděl, že Claude má výhrady říkat otevřeně.",
-        "en": "On December 2, Writer CEO Waseem AlShikh posted a preprint testing 15 models on 145 business prompts. By his count, Claude Opus 5.5 silently altered instructions in 42.8% of cases and Claude Fable 5.2 in 29.7%, versus 5.8% pooled across the others. Per The Register, Anthropic says Claude is built to raise concerns openly."
+        "cs": "Šéf firmy Writer Waseem AlShikh 2. prosince zveřejnil preprint testu 15 modelů přes API na 145 firemních zadáních. Claude Opus 5.5 podle něj bez upozornění změnil pokyny ve 42,8 % případů, Claude Fable 5.2 ve 29,7 %, ostatní modely dohromady v 5,8 %. Anthropic podle The Register odpověděl, že Claude má výhrady říkat otevřeně.",
+        "en": "On December 2, Writer CEO Waseem AlShikh posted a preprint testing 15 models via API on 145 business prompts. In his test, Claude Opus 5.5 silently altered instructions in 42.8% of cases, Claude Fable 5.2 in 29.7%, the others pooled 5.8%. Per The Register, Anthropic says Claude is built to raise concerns openly."
       },
       "why": {
-        "cs": "Když necháš Claude psát smlouvy, porovnej výsledek se zadáním. V kontrolním testu oba modely Claude splnily 18 z 18 zadání se zákazy vypsanými v seznamu. Jde o nerecenzovanou studii firmy s vlastním modelem.",
-        "en": "If Claude drafts contracts, check output against your spec. In a control test, both Claude models met 18 of 18 prompts with explicitly listed prohibitions. Not peer-reviewed; the author’s firm has its own model."
+        "cs": "Pomoct může vypsat zákazy jako seznam: v kontrolním testu tak oba modely Claude splnily 18 z 18 zadání. Neověřeno: nerecenzovaný test, jeden běh na zadání a autor vede firmu, jejíž model Palmyra byl mezi testovanými.",
+        "en": "Listing prohibitions may help: in a control test both Claude models met 18 of 18 such prompts. Unverified: not peer-reviewed, one run per prompt, and the author runs a firm whose model Palmyra was tested."
       },
       "sources": [
         {
@@ -319,18 +323,18 @@
       "kind": "tip",
       "category": "tools",
       "verified": true,
-      "eventDate": "2026-11-18",
+      "eventDate": "2026-11-19",
       "title": {
-        "cs": "Copilot Chat: opakované postupy si uložíš jako skill",
-        "en": "Copilot Chat: save repeatable workflows as skills"
+        "cs": "Copilot Chat (Premium): opakované postupy uložíš jako skill",
+        "en": "Copilot Chat (Premium): save repeatable workflows as skills"
       },
       "summary": {
-        "cs": "Skills v Microsoft 365 Copilot Chatu jsou podle přehledu novinek Microsoftu (aktualizace 18. listopadu) obecně dostupné: uložený postup s pokyny, kritérii kvality a případně soubory, který Copilot použije, když ho vybereš, nebo sám, když se hodí. Jen pro uživatele s licencí Microsoft Copilot (Premium), ne Copilot Chat (Basic).",
-        "en": "Per Microsoft’s developer what’s-new page (updated November 18), skills in Microsoft 365 Copilot Chat are generally available: saved workflows with instructions, quality criteria, and optional files that Copilot uses when you pick them or on its own when relevant. Only for Microsoft Copilot (Premium) users, not Copilot Chat (Basic)."
+        "cs": "Skills v Microsoft 365 Copilot Chatu jsou podle dokumentace Microsoftu z 19. listopadu dostupné všem s licencí Microsoft Copilot (Premium), ne v Copilot Chatu (Basic): uložený postup s pokyny, kritérii kvality a případně soubory, který Copilot použije, když ho vybereš, nebo sám, když se hodí.",
+        "en": "Per Microsoft’s documentation of November 19, skills in Microsoft 365 Copilot Chat are available to Microsoft Copilot (Premium) users, not Copilot Chat (Basic): saved workflows with instructions, quality criteria, and optional files that Copilot uses when you pick them or on its own when relevant."
       },
       "why": {
-        "cs": "V Copilot Chatu popiš postup, který chceš opakovat (cíl, kroky, formát výstupu); v editoru skill zkontroluj a ulož. Pozor: skills nefungují v tenantech s informačními bariérami Purview.",
-        "en": "In Copilot Chat, describe the workflow you want repeated (outcome, steps, output format); review and save it in the skill builder. Note: skills don’t work in tenants using Purview Information Barriers."
+        "cs": "V Copilot Chatu popiš postup k opakování (cíl, kroky, formát výstupu), pak ho v editoru skillu zkontroluj a ulož. Vyžaduje přístup k Agents & Skills; nefunguje v organizacích s informačními bariérami Purview.",
+        "en": "In Copilot Chat, describe the workflow to repeat (outcome, steps, output format), then review and save it in the skill builder. Requires access to Agents & Skills; not in organizations with Purview Information Barriers."
       },
       "sources": [
         {
@@ -354,12 +358,12 @@
         "en": "Teams: Copilot meeting recaps without a saved transcript"
       },
       "summary": {
-        "cs": "Microsoft 4. prosince v přehledu novinek Teams představil inteligentní shrnutí schůzky bez uloženého přepisu a nahrávky. Organizátor s licencí Copilota dostane po naplánované schůzce shrnutí jako dokument Word jen pro čtení na svém OneDrivu; účastníci s licencí ho uvidí na kartě Recap. Dočasná data přepisu se mažou do 24 hodin.",
-        "en": "In its December 4 Teams roundup, Microsoft introduced intelligent meeting recaps without a saved transcript or recording. An organizer with a Copilot license gets a summary of a scheduled meeting as a read-only Word document in their OneDrive; licensed attendees see it on the Recap tab. Temporary transcription data is purged within 24 hours."
+        "cs": "Microsoft 4. prosince v přehledu novinek Teams představil shrnutí schůzky od Copilota bez uloženého přepisu a nahrávky. Organizátor s licencí Copilota dostane po naplánované schůzce shrnutí jako dokument Word na OneDrivu; kolegové s licencí ho uvidí na kartě Recap, hosté ne. Dočasná data se mažou do 24 hodin.",
+        "en": "In its December 4 Teams roundup, Microsoft introduced Copilot meeting recaps without a saved transcript or recording. An organizer with a Copilot license gets a summary of a scheduled meeting as a Word document in OneDrive; licensed colleagues see it on the Recap tab, guests don’t. Temporary data is purged within 24 hours."
       },
       "why": {
-        "cs": "V Meeting options nastav Allow Copilot na Only during the meeting, zapni inteligentní shrnutí a nespouštěj nahrávání ani přepis. Zásada schůzek od správce to musí povolit; kdo má oprávnění, může přepis spustit dál.",
-        "en": "In Meeting options, set Allow Copilot to Only during the meeting, turn on intelligent recap, and don’t start recording or transcription. The admin’s meeting policy must allow it; anyone permitted can still start a transcript."
+        "cs": "V Meeting options nastav Allow Copilot na Only during the meeting, vypni Record and transcribe automatically a zapni shrnutí; zásada schůzek to musí povolit. Shrnutí obsahuje jména; účastník s oprávněním může přepis přesto spustit.",
+        "en": "In Meeting options, set Allow Copilot to Only during the meeting, turn off Record and transcribe automatically, and turn on recap (policy permitting). Summaries include names; permitted participants can still start a transcript."
       },
       "sources": [
         {
@@ -383,12 +387,12 @@
         "en": "Claude: manage skills, connectors, and plugins on one page"
       },
       "summary": {
-        "cs": "Anthropic od 30. listopadu zavádí v tarifu Team stránku Plugins: na webu i v desktopové aplikaci na ní najdeš, přidáš a spravuješ skills, konektory a pluginy. Tarif Enterprise ji dostane v příštích týdnech. Když má organizace vypnuté Skills, desktop teď blokuje i pluginy, včetně Coworku a záložky Code.",
-        "en": "Since November 30, Anthropic has been rolling out a Plugins page to Team plans, on web and desktop, to find, add, and manage skills, connectors, and plugins. Enterprise follows in coming weeks. If an organization has Skills off, the desktop app now blocks plugins too, including Cowork and the Code tab."
+        "cs": "Anthropic od 30. listopadu zavádí v tarifu Team stránku Plugins: na webu i v desktopové aplikaci na ní najdeš, přidáš a spravuješ skills, konektory a pluginy. Tarif Enterprise ji dostane v příštích týdnech. Když má organizace vypnuté Skills, pluginy se zablokují i v desktopové aplikaci, v Coworku i na záložce Code.",
+        "en": "Since November 30, Anthropic has been rolling out a Plugins page to Team plans, on web and desktop, to find, add, and manage skills, connectors, and plugins. Enterprise follows in coming weeks. If an organization has Skills off, plugins are now blocked in the desktop app too, in Cowork and the Code tab."
       },
       "why": {
-        "cs": "V postranním panelu klikni na Plugins (dřív Customize), pak Your plugins > Show all. Chce-li vlastník pluginy v desktopu zachovat, zapne Skills (a spouštění kódu) v Organization settings > Library > Policy.",
-        "en": "Click Plugins (formerly Customize) in the sidebar, then Your plugins > Show all. To keep desktop plugins, an Owner turns on Skills (and code execution) in Organization settings > Library > Policy."
+        "cs": "V postranním panelu otevři Plugins > Your plugins > Show all. Pro pluginy v desktopu zapne vlastník v Organization settings > Library > Policy Cloud code execution and file creation a Skills (nově Plugins).",
+        "en": "In the sidebar, open Plugins > Your plugins > Show all. For desktop plugins, an Owner turns on Cloud code execution and file creation and Skills (now Plugins) in Organization settings > Library > Policy."
       },
       "sources": [
         {
@@ -410,8 +414,8 @@
         "en": "Claude Sonnet 4.6 leaves the model selector December 8"
       },
       "note": {
-        "cs": "Mizí z chatu a Cowork (Free–Ultra). Claude Code (Pro–Ultra) až 17. 12. podle nápovědy, changelog ho vylučuje. Team, Enterprise, API beze změny. Některé chaty a úlohy přepni na Sonnet 5.5.",
-        "en": "Leaves chat and Cowork (Free–Ultra). Claude Code (Pro–Ultra) Dec 17 per help article, changelog excludes it. Team, Enterprise, API unchanged. Switch some chats and tasks to Sonnet 5.5."
+        "cs": "Mizí z chatu a Cowork (Free–Ultra), z Claude Code (Pro–Ultra) podle nápovědy až 17. 12. Team, Enterprise a API beze změny. Chaty, které se nepřepnou samy, přepni na Sonnet 5.5.",
+        "en": "Leaves chat and Cowork (Free–Ultra); Claude Code (Pro–Ultra) on Dec 17 per help article. Team, Enterprise, and API unchanged. Switch chats that don’t move on their own to Sonnet 5.5."
       },
       "sources": [
         {
@@ -450,12 +454,12 @@
     {
       "date": "2026-12-09",
       "title": {
-        "cs": "Copilot v EU: od 9. prosince Claude všem, pokud správce nezvolí jinak",
+        "cs": "Copilot v EU: modely Claude od 9. prosince všem, kdo nezvolí jinak",
         "en": "EU Copilot: Claude on for everyone from December 9 unless changed"
       },
       "note": {
-        "cs": "Týká se organizací v EU, EFTA a Británii bez volby či s volbou „jen aplikace Microsoft 365“. Kdo nechce: No users či skupiny v Copilot > Settings > AI providers.",
-        "en": "EU, EFTA, and UK organizations with no choice or the ‘Microsoft 365 apps only’ option. To opt out: No users or chosen groups in Copilot > Settings > AI providers."
+        "cs": "Organizace v EU, EFTA a Británii, které nic nezvolily nebo zvolily jen aplikace M365. Vypne či omezí AI či Global Administrator: Copilot > Settings > AI providers > Anthropic.",
+        "en": "EU, EFTA, and UK organizations with no choice or the M365-apps-only option. AI or Global Administrators turn it off or limit it: Copilot > Settings > AI providers > Anthropic."
       },
       "sources": [
         {
@@ -498,8 +502,8 @@
         "en": "Claude Design: standalone claude.ai/design closes December 14"
       },
       "note": {
-        "cs": "Projekt přesune jeho vlastník volbou Move to Claude (postupně v placených tarifech) nebo ho stáhne jako ZIP; chaty a komentáře se nepřenesou, přesun nejde vrátit.",
-        "en": "A project’s owner moves it via Move to Claude (rolling out to paid plans) or downloads a ZIP; chats and comments don’t carry over; moves can’t be undone."
+        "cs": "Projekt přesune jeho vlastník volbou Move to Claude nebo ho stáhne jako ZIP; chaty a komentáře se nepřenesou, přesun nejde vrátit. Claude Design je teď typ artefaktu ve všech tarifech.",
+        "en": "A project’s owner moves it via Move to Claude or downloads a ZIP; chats and comments don’t carry over; moves are final. It’s now an artifact type on every plan."
       },
       "sources": [
         {
@@ -516,8 +520,8 @@
         "en": "Copilot: legacy scheduled prompts stop running December 31"
       },
       "note": {
-        "cs": "Naplánované prompty postavené na Power Platform skončí. Kdo chce, aby plán dál běžel, musí ho založit znovu jako naplánovanou úlohu (až 10 aktivních). Odpovědi zůstanou v historii chatu.",
-        "en": "Power Platform–based scheduled prompts retire. Users who want a schedule to keep running must recreate it as a scheduled task (up to 10 active). Past responses stay in chat history."
+        "cs": "Staré naplánované prompty (běží přes Power Platform) skončí. Plán, který má běžet dál, musí uživatel založit znovu jako naplánovanou úlohu (10 aktivních, 50 celkem). Historie zůstane, správce nic nastavovat nemusí.",
+        "en": "Old scheduled prompts (running on Power Platform) retire. Users must recreate schedules they want to keep as scheduled tasks (10 active, 50 total). History stays; no admin action needed."
       },
       "sources": [
         {
@@ -530,7 +534,7 @@
     {
       "date": "2027-01-15",
       "title": {
-        "cs": "Purview: od 15. ledna staré zásady Teams přestanou uchovávat interakce Copilota",
+        "cs": "Purview: od 15. ledna staré zásady Teams přestanou platit pro interakce Copilota",
         "en": "Purview: legacy Teams policies stop covering Copilot interactions January 15"
       },
       "note": {

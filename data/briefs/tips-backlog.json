@@ -8342,18 +8342,18 @@
       "category": "tools",
       "theme": "copilot",
       "verified": true,
-      "eventDate": "2026-11-18",
+      "eventDate": "2026-11-19",
       "title": {
-        "cs": "Copilot Chat: opakované postupy si uložíš jako skill",
-        "en": "Copilot Chat: save repeatable workflows as skills"
+        "cs": "Copilot Chat (Premium): opakované postupy uložíš jako skill",
+        "en": "Copilot Chat (Premium): save repeatable workflows as skills"
       },
       "summary": {
-        "cs": "Skills v Microsoft 365 Copilot Chatu jsou podle přehledu novinek Microsoftu (aktualizace 18. listopadu) obecně dostupné: uložený postup s pokyny, kritérii kvality a případně soubory, který Copilot použije, když ho vybereš, nebo sám, když se hodí. Jen pro uživatele s licencí Microsoft Copilot (Premium), ne Copilot Chat (Basic).",
-        "en": "Per Microsoft’s developer what’s-new page (updated November 18), skills in Microsoft 365 Copilot Chat are generally available: saved workflows with instructions, quality criteria, and optional files that Copilot uses when you pick them or on its own when relevant. Only for Microsoft Copilot (Premium) users, not Copilot Chat (Basic)."
+        "cs": "Skills v Microsoft 365 Copilot Chatu jsou podle dokumentace Microsoftu z 19. listopadu dostupné všem s licencí Microsoft Copilot (Premium), ne v Copilot Chatu (Basic): uložený postup s pokyny, kritérii kvality a případně soubory, který Copilot použije, když ho vybereš, nebo sám, když se hodí.",
+        "en": "Per Microsoft’s documentation of November 19, skills in Microsoft 365 Copilot Chat are available to Microsoft Copilot (Premium) users, not Copilot Chat (Basic): saved workflows with instructions, quality criteria, and optional files that Copilot uses when you pick them or on its own when relevant."
       },
       "why": {
-        "cs": "V Copilot Chatu popiš postup, který chceš opakovat (cíl, kroky, formát výstupu); v editoru skill zkontroluj a ulož. Pozor: skills nefungují v tenantech s informačními bariérami Purview.",
-        "en": "In Copilot Chat, describe the workflow you want repeated (outcome, steps, output format); review and save it in the skill builder. Note: skills don’t work in tenants using Purview Information Barriers."
+        "cs": "V Copilot Chatu popiš postup k opakování (cíl, kroky, formát výstupu), pak ho v editoru skillu zkontroluj a ulož. Vyžaduje přístup k Agents & Skills; nefunguje v organizacích s informačními bariérami Purview.",
+        "en": "In Copilot Chat, describe the workflow to repeat (outcome, steps, output format), then review and save it in the skill builder. Requires access to Agents & Skills; not in organizations with Purview Information Barriers."
       },
       "sources": [
         {
@@ -8379,12 +8379,12 @@
         "en": "Teams: Copilot meeting recaps without a saved transcript"
       },
       "summary": {
-        "cs": "Microsoft 4. prosince v přehledu novinek Teams představil inteligentní shrnutí schůzky bez uloženého přepisu a nahrávky. Organizátor s licencí Copilota dostane po naplánované schůzce shrnutí jako dokument Word jen pro čtení na svém OneDrivu; účastníci s licencí ho uvidí na kartě Recap. Dočasná data přepisu se mažou do 24 hodin.",
-        "en": "In its December 4 Teams roundup, Microsoft introduced intelligent meeting recaps without a saved transcript or recording. An organizer with a Copilot license gets a summary of a scheduled meeting as a read-only Word document in their OneDrive; licensed attendees see it on the Recap tab. Temporary transcription data is purged within 24 hours."
+        "cs": "Microsoft 4. prosince v přehledu novinek Teams představil shrnutí schůzky od Copilota bez uloženého přepisu a nahrávky. Organizátor s licencí Copilota dostane po naplánované schůzce shrnutí jako dokument Word na OneDrivu; kolegové s licencí ho uvidí na kartě Recap, hosté ne. Dočasná data se mažou do 24 hodin.",
+        "en": "In its December 4 Teams roundup, Microsoft introduced Copilot meeting recaps without a saved transcript or recording. An organizer with a Copilot license gets a summary of a scheduled meeting as a Word document in OneDrive; licensed colleagues see it on the Recap tab, guests don’t. Temporary data is purged within 24 hours."
       },
       "why": {
-        "cs": "V Meeting options nastav Allow Copilot na Only during the meeting, zapni inteligentní shrnutí a nespouštěj nahrávání ani přepis. Zásada schůzek od správce to musí povolit; kdo má oprávnění, může přepis spustit dál.",
-        "en": "In Meeting options, set Allow Copilot to Only during the meeting, turn on intelligent recap, and don’t start recording or transcription. The admin’s meeting policy must allow it; anyone permitted can still start a transcript."
+        "cs": "V Meeting options nastav Allow Copilot na Only during the meeting, vypni Record and transcribe automatically a zapni shrnutí; zásada schůzek to musí povolit. Shrnutí obsahuje jména; účastník s oprávněním může přepis přesto spustit.",
+        "en": "In Meeting options, set Allow Copilot to Only during the meeting, turn off Record and transcribe automatically, and turn on recap (policy permitting). Summaries include names; permitted participants can still start a transcript."
       },
       "sources": [
         {
@@ -8410,12 +8410,12 @@
         "en": "Claude: manage skills, connectors, and plugins on one page"
       },
       "summary": {
-        "cs": "Anthropic od 30. listopadu zavádí v tarifu Team stránku Plugins: na webu i v desktopové aplikaci na ní najdeš, přidáš a spravuješ skills, konektory a pluginy. Tarif Enterprise ji dostane v příštích týdnech. Když má organizace vypnuté Skills, desktop teď blokuje i pluginy, včetně Coworku a záložky Code.",
-        "en": "Since November 30, Anthropic has been rolling out a Plugins page to Team plans, on web and desktop, to find, add, and manage skills, connectors, and plugins. Enterprise follows in coming weeks. If an organization has Skills off, the desktop app now blocks plugins too, including Cowork and the Code tab."
+        "cs": "Anthropic od 30. listopadu zavádí v tarifu Team stránku Plugins: na webu i v desktopové aplikaci na ní najdeš, přidáš a spravuješ skills, konektory a pluginy. Tarif Enterprise ji dostane v příštích týdnech. Když má organizace vypnuté Skills, pluginy se zablokují i v desktopové aplikaci, v Coworku i na záložce Code.",
+        "en": "Since November 30, Anthropic has been rolling out a Plugins page to Team plans, on web and desktop, to find, add, and manage skills, connectors, and plugins. Enterprise follows in coming weeks. If an organization has Skills off, plugins are now blocked in the desktop app too, in Cowork and the Code tab."
       },
       "why": {
-        "cs": "V postranním panelu klikni na Plugins (dřív Customize), pak Your plugins > Show all. Chce-li vlastník pluginy v desktopu zachovat, zapne Skills (a spouštění kódu) v Organization settings > Library > Policy.",
-        "en": "Click Plugins (formerly Customize) in the sidebar, then Your plugins > Show all. To keep desktop plugins, an Owner turns on Skills (and code execution) in Organization settings > Library > Policy."
+        "cs": "V postranním panelu otevři Plugins > Your plugins > Show all. Pro pluginy v desktopu zapne vlastník v Organization settings > Library > Policy Cloud code execution and file creation a Skills (nově Plugins).",
+        "en": "In the sidebar, open Plugins > Your plugins > Show all. For desktop plugins, an Owner turns on Cloud code execution and file creation and Skills (now Plugins) in Organization settings > Library > Policy."
       },
       "sources": [
         {
