@@ -128,6 +128,8 @@ CANONICAL_NAMES = {
     "technode.com": "TechNode", "ic3.gov": "FBI", "semafor.com": "Semafor", "siliconangle.com": "SiliconANGLE",
     # 7. 12. (v4.1): nové zdroje zaměření — EDPB a digitální strategie Evropské komise
     "edpb.europa.eu": "EDPB", "digital-strategy.ec.europa.eu": "European Commission",
+    # 8. 12.: primární zdroj subjektu zprávy — vlastní zpráva neziskové organizace TechEquity (průzkum mezi pracovníky v technologiích)
+    "techequity.us": "TechEquity",
 }
 
 # --- zdroje: tiery důvěryhodnosti (viz recept, sekce Zdroje) ------------------
@@ -179,6 +181,8 @@ T1_DOMAINS = [
     "mozilla.org", "doordash.com", "granola.ai", "openeurollm.eu",
     # 6. 12.: primární zdroj subjektu zprávy — vlastní stránka českého srovnávače cen Srovnáme.cz k připojení do AI asistentů (tvrzení firmy)
     "srovname.cz",
+    # 8. 12.: primární zdroj subjektu zprávy — vlastní zpráva neziskové organizace TechEquity (průzkum „Tech Workers Speak Out“, T1 pro vlastní zjištění)
+    "techequity.us",
 ]
 T1_SUFFIXES = [".gov", ".gov.uk", "europa.eu"]
 # Tier 2 = reputabilní média.

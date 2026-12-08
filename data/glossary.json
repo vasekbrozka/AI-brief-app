@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "terms": [
     {
       "id": "quantization",
@@ -2722,6 +2722,60 @@
       "short": {
         "cs": "Mechanismus pro firemní zákazníky Claude: zachytí každé zadání dřív, než ho model zpracuje, a vlastní kontrola organizace ho může zamítnout.",
         "en": "A mechanism for Claude business customers: it intercepts every prompt before the model processes it, and the organization’s own check can reject it."
+      }
+    },
+    {
+      "id": "sensitivity-label",
+      "term": {
+        "cs": "Štítek citlivosti",
+        "en": "Sensitivity label"
+      },
+      "aliases": [
+        "štítek citlivosti",
+        "štítky citlivosti",
+        "štítků citlivosti",
+        "štítkem citlivosti",
+        "štítkům citlivosti",
+        "štítcích citlivosti",
+        "sensitivity label",
+        "sensitivity labels"
+      ],
+      "short": {
+        "cs": "Označení dokumentu či e-mailu v Microsoft Purview (třeba Důvěrné). Podle něj může firma omezit, kdo obsah otevře, jestli se zašifruje a jestli ho smějí číst AI nástroje.",
+        "en": "A tag on a document or email in Microsoft Purview (e.g., Confidential). Organizations use it to control who can open content, whether it’s encrypted, and whether AI tools may read it."
+      }
+    },
+    {
+      "id": "csp",
+      "term": {
+        "cs": "CSP (Cloud Solution Provider)",
+        "en": "CSP (Cloud Solution Provider)"
+      },
+      "aliases": [
+        "CSP",
+        "Cloud Solution Provider"
+      ],
+      "short": {
+        "cs": "Program Microsoftu, ve kterém firmy kupují licence (třeba Microsoft 365 a Copilot) přes partnera, který je fakturuje a často i spravuje.",
+        "en": "A Microsoft program in which organizations buy licenses (such as Microsoft 365 and Copilot) through a partner who bills and often manages them."
+      }
+    },
+    {
+      "id": "sso",
+      "term": {
+        "cs": "SSO (jednotné přihlášení)",
+        "en": "SSO (single sign-on)"
+      },
+      "aliases": [
+        "SSO",
+        "single sign-on",
+        "jednotné přihlášení",
+        "jednotného přihlášení",
+        "jednotným přihlášením"
+      ],
+      "short": {
+        "cs": "Přihlášení jedním firemním účtem do mnoha aplikací: heslo a ověření řeší firemní systém identit (třeba Microsoft Entra), ne každá aplikace zvlášť.",
+        "en": "Signing in to many apps with one work account: the company’s identity system (such as Microsoft Entra) handles the password and verification, not each app."
       }
     }
   ]

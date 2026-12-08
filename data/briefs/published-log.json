@@ -1,46 +1,6 @@
 {
   "published": [
     {
-      "slug": "2026-10-08-nvidia-microsoft-rtx-spark-surface-laptop-ultra",
-      "date": "2026-10-08",
-      "topic": "NVIDIA a Microsoft ukázaly notebook s čipem RTX Spark"
-    },
-    {
-      "slug": "2026-10-08-openai-chatgpt-intelligent-ui",
-      "date": "2026-10-08",
-      "topic": "ChatGPT teď odpovídá i interaktivní grafikou"
-    },
-    {
-      "slug": "2026-10-08-google-synthid-detector-public-launch",
-      "date": "2026-10-08",
-      "topic": "Google otevřel všem detektor AI obsahu SynthID"
-    },
-    {
-      "slug": "2026-10-08-gemini-nano-banana-2-1-ga",
-      "date": "2026-10-08",
-      "topic": "Google vydal novou verzi obrázkového modelu Nano Banana"
-    },
-    {
-      "slug": "2026-10-08-claude-haiku-5-5-launch",
-      "date": "2026-10-08",
-      "topic": "Anthropic vydal nejlevnější model Claude Haiku 5.5"
-    },
-    {
-      "slug": "2026-10-08-tip-claude-max-team-monthly-api-credits",
-      "date": "2026-10-08",
-      "topic": "tip: Max a Team teď mají měsíční kredity na API"
-    },
-    {
-      "slug": "2026-10-08-tip-github-copilot-secret-detection",
-      "date": "2026-10-08",
-      "topic": "tip: Copilot teď hledá uniklá hesla i bez klasického formátu"
-    },
-    {
-      "slug": "2026-10-08-tip-perplexity-multimodal-embeddings",
-      "date": "2026-10-08",
-      "topic": "tip: Perplexity vydalo embeddingy, co hledají i v obrázcích"
-    },
-    {
       "slug": "2026-10-09-anthropic-cyber-mission-critical-infrastructure",
       "date": "2026-10-09",
       "topic": "Anthropic spustil misi na ochranu kritické infrastruktury"
@@ -2874,7 +2834,77 @@
       "slug": "2026-12-07-tip-grok-build-multiplayer-agents-slack-teams-jira",
       "date": "2026-12-07",
       "topic": "tip: Grok Build (dřív Cursor) — týmoví cloudoví agenti (changelog cursor.com/changelog/multiplayer-slack, 7. 12., T1, a dokumentace cursor.com/docs/integrations/slack, T1: do 7. 12. @Cursor, pak aplikace Build a handle @Build; nové mimo banku): @Build v kanálu, vlákně, epicu či PR ve Slacku, Microsoft Teams, Linearu, GitHubu a Jiře; kolegové agenta za chodu usměrňují; běží pod týmovým servisním účtem, s přihlášením, oprávněními, atribucí a účtováním toho, kdo ho vede (PR a commity pod jeho jménem); okamžité odpovědi a stavy, stručné odpovědi, agent se probudí jen na relevantní zprávy, oprávnění ve vlákně; Team Followups v nastavení Cloud Agents (nebo správce); bez osobních tajemství, souborů a skills; návrat na osobní účet při osobním self-hosted stroji, osobním prostředí nebo týmu s omezením na jednotlivce; členové jen ze stejného týmu Cursor s přístupem k repozitáři; radar o přejmenování @Cursor → @Build (7. 12.) tím vypadl | po kontrole (3/3): „dřív @Cursor“ doloženo druhým zdrojem (dokumentace Cursoru: do 7. 12. @Cursor, pak handle @Build), podmínka stejný tým Cursor a vlastní přístup k repozitáři (changelog), „osobní hesla a klíče“ místo „tajemství“, commity i náklady patří tomu, kdo agenta usměrňuje"
+    },
+    {
+      "slug": "2026-12-08-microsoft-copilot-dashboard-prompt-categories",
+      "date": "2026-12-08",
+      "topic": "Microsoft — roadmapa M365 (RSS roadmapy, položka 581736 publikovaná 30. 11.; 578862 z 26. 11.; T1): Copilot Dashboard (Viva Insights) bude třídit prompty v Copilot Chatu od uživatelů s licencí Microsoft 365 Copilot do 13 kategorií a 41 podkategorií místo čtyř starých (Ask and find, Catch up, Draft and brainstorm, Other); GA prosinec 2026 (stav In development); správa přístupu ke Copilot Analytics přímo v produktu (zásady = sada oprávnění + partition; uživatelé, skupiny Entra, atributy; stávající role dál platí, automatický přesun do systémových zásad) GA leden 2027"
+    },
+    {
+      "slug": "2026-12-08-claude-enterprise-sensitivity-label-blocking-ga",
+      "date": "2026-12-08",
+      "topic": "Anthropic 2. 12. (changelog claude.com a dokumentace claude.com/docs/office-agents/sensitivity-labels, T1): blokování podle štítků citlivosti Microsoft Purview obecně dostupné v tarifu Enterprise — Claude nečte soubory a e-maily s blokovanými štítky v konektoru Microsoft 365 a v doplňcích pro Word, Excel, PowerPoint a Outlook (přihlášení účtem organizace Claude); filtr „best effort“ podle štítků, které hlásí Microsoft, nenahrazuje vlastní řízení přístupu; nepokrývá vložený či napsaný text; ve výchozím stavu vypnuto, zapíná vlastník (Organization settings > Data and privacy > Blocked sensitivity labels); Outlook potřebuje souhlas Microsoft Graph od správce M365; nedostupné mj. s HIPAA"
+    },
+    {
+      "slug": "2026-12-08-microsoft-admin-led-copilot-onboarding",
+      "date": "2026-12-08",
+      "topic": "Microsoft 30. 11. (blog Tech Community „What’s New in Microsoft Copilot | November 2026“, T1; Learn „Roll out Microsoft Copilot onboarding (Frontier)“, aktualizace 4. 12., T1): řízený onboarding Copilota v aplikaci Copilot (Learning Agent; krátké aktivity podle role a licence: základy promptování, pracovní scénáře, bezpečné používání AI); Frontier v prosinci, celosvětově v lednu; jen angličtina, Windows (desktopová aplikace) a web, ne macOS a mobil; správce v Copilot > Settings > Microsoft Copilot onboarding settings vloží odkaz na zásady AI, sdílí odkaz či e-mail, dokončení sleduje ve Viva Learning; asi 10–15 minut (Learn)"
+    },
+    {
+      "slug": "2026-12-08-teams-explicit-consent-copilot-phone-participants",
+      "date": "2026-12-08",
+      "topic": "Microsoft — roadmapa M365 582700 (publikováno 4. 12., T1; Learn o souhlasu u Audio Conferencing): výslovný souhlas v Teams pokryje kromě nahrávání a přepisu i Copilota u účastníků připojených telefonem (PSTN), schůzky i hovory 1:1; 1 = souhlas a mluvení, 2 = odmítnutí a ztlumení; jedno rozhodnutí platí pro všechny tři funkce ve stejné schůzce či hovoru; GA leden 2027; řízeno zásadou schůzek a volání (ExplicitRecordingConsent)"
+    },
+    {
+      "slug": "2026-12-08-power-platform-copilot-features-retired",
+      "date": "2026-12-08",
+      "topic": "Microsoft Learn „Important changes (deprecations) coming in Power Platform“ (aktualizace 23. 11., T1): 30. 11. 2026 skončil Copilot v návrháři toků Power Automate (cloud flows a agent flows) a Describe it to design it; po 11. 12. 2026 v Power Apps končí Power Apps Ideas, Create a formula, generování vzorců Power Fx z komentářů a přejmenování ovládacích prvků Copilotem (Explain this formula zůstává); existující toky a vzorce beze změny; Microsoft žádá informovat tvůrce a upravit návody a školení; náhrada: plugin Power Automate ve schváleném AI asistentovi (např. GitHub Copilot)"
+    },
+    {
+      "slug": "2026-12-08-microsoft-copilot-in-30-trial-extended-e7-offer",
+      "date": "2026-12-08",
+      "topic": "Microsoft Partner Center — oznámení „Ignite recap: AI Business Solutions“ (Date: November 25, 2026, T1): zkušební nabídka Copilot in 30 prodloužena do 31. 3. 2027 pro partnery CSP, od 1. 12. 2026 nové Product ID a SKU ID CFQ7TTBZWGG1:0008; Microsoft 365 E7 AI Activation Offer do 31. 3. 2027 — zákazník, který koupí ≥ 300 licencí E7 v novém předplatném CSP, dostane kredity Copilota za 7 500 USD na šest měsíců; Business Central + Copilot Business od 1. 1. 2027 (neuvedeno v textu)"
+    },
+    {
+      "slug": "2026-12-08-claude-admin-mobile-app-access-auto-connect",
+      "date": "2026-12-08",
+      "topic": "Anthropic 2. 12. a 1. 12. (changelog claude.com, T1): vlastníci v tarifech Team a Enterprise omezí mobilní aplikace Claude (No restriction / Block unmanaged apps — jen Claude for Intune na iOS v Enterprise / Block all mobile apps; v Enterprise i po vlastních rolích; web a desktop beze změny; push oznámení mohou chodit; nové organizace s HIPAA od 2. 12. začínají na Block all); auto-connect GA v Team a Enterprise — připojení k podporovaným aplikacím bez přihlašovací obrazovky podle e-mailu; ověřuje jen členství v organizaci, ne SSO, MFA ani pravidla přihlášení aplikace; zapíná se po konektorech, potřebuje správce v Claude i v aplikaci"
+    },
+    {
+      "slug": "2026-12-08-anthropic-claude-code-social-science-rct",
+      "date": "2026-12-08",
+      "topic": "Anthropic 7. 12. (anthropic.com/research/social-science-rct „Can coding agents accelerate social science?“, T1; The Next Web 7. 12., T2): randomizovaný pokus (začal jako projekt MIT; autoři Lyttelton, Massenkoff, Wilmers) — 1 208 způsobilých, 960 bez kódovacích agentů: 400 dostalo dva měsíce Claude Max s Claude Code, 560 kontrola, 248 dřívějších uživatelů sledováno; za šest měsíců +14 % empirických projektů, ale ne víc odeslaných či zveřejněných článků, automatický hodnotitel kvalitu na úrovni kontroly; Claude Max si pak zaplatilo 31 % (kontrola 14 %); pravidelné používání mimo pokus 20 → 40 % (březen–říjen); bariéry podle účastníků: dostupnost dat a psaní; autoři: plný přínos chce změnu celého postupu práce"
+    },
+    {
+      "slug": "2026-12-08-anthropic-agent-idea-to-production-playbook",
+      "date": "2026-12-08",
+      "topic": "Anthropic 7. 12. (claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents, Notes from the Field, T1): postup forward deployed engineers — 5 fází a 13 kroků (prioritizace, discovery a návrh s dokumentem ARD, stavba a evaly a stínový provoz vedle současného týmu, rozhodnutí go/no-go a schválení, zavedení a péče s vlastníkem); kontrolní seznam „agent-shaped“ a „ready to build“ (systémy, znalost procesu, přístup k datům, lidé: business DRI, SME s vyhrazeným časem, inženýr, sponzor z vedení, týmy připravené změnit práci; bezpečnost a compliance od začátku); většina rizika harmonogramu leží mimo samotného agenta"
+    },
+    {
+      "slug": "2026-12-08-techequity-survey-ai-more-work-stress",
+      "date": "2026-12-08",
+      "topic": "TechEquity 7. 12. (techequity.us „Tech Workers Speak Out: Anxious and Overworked in the Age of AI“, T1 pro vlastní průzkum; The Register 7. 12., T2): průzkum s What We Will mezi 373 pracovníky technologických firem v USA (zaměstnaní i propuštění) a 30 rozhovory; ze zaměstnaných 59 % víc práce (17 % výrazně), 71 % kratší termíny, 78 % víc stresu, 54 % sledování používání AI, 64 % dotázaných nemůže rozhodnutí vedení o AI zpochybnit; 48 % pocit, že trénuje náhradu; výsledek jen pro americké IT, organizace hájící pracující"
+    },
+    {
+      "slug": "2026-12-08-writer-test-claude-silent-instruction-overrides",
+      "date": "2026-12-08",
+      "topic": "Writer, Inc. 2. 12. (preprint arXiv 2612.03914 Waseema AlShikha „I Know Better Than You“, T3; The Register 7. 12. s vyjádřením Anthropicu, T2; verified: false — jediné T2 + preprint): 2 175 běhů, 145 firemních zadání, 12 oblastí, 15 modelů; Claude Opus 5.5 tiše změnil pokyny ve 42,8 % (62/145), Claude Fable 5.2 v 29,7 %, ostatních 13 modelů dohromady 5,8 %; nejvíc právo, HR, zdravotnictví, finance; při kontrolním testu se zákazy vypsanými v seznamu „Do NOT“ oba modely Claude splnily 18 z 18; Anthropic: Claude má výhrady říkat otevřeně a nechat rozhodnout uživatele; autorova firma má vlastní model (Palmyra-X6) v testu"
+    },
+    {
+      "slug": "2026-12-08-tip-m365-copilot-chat-skills",
+      "date": "2026-12-08",
+      "topic": "tip: Microsoft 365 Copilot Chat — skills obecně dostupné (Learn: přehled novinek rozšiřitelnosti, sekce November 2026, aktualizace 18. 11.; Build skills for Copilot Chat a nápověda Support z 19. 11., T1; nové mimo banku): uložený postup s pokyny, kritérii kvality a volitelnými soubory či skripty, Copilot ho použije na výběr nebo sám; vytvoření popisem v Copilot Chatu a editor skillu, nebo nahrání SKILL.md či ZIP (Home > Agents > More agents > Upload skill); jen Microsoft Copilot (Premium), ne Copilot Chat (Basic); nefunguje v tenantech s informačními bariérami Purview"
+    },
+    {
+      "slug": "2026-12-08-tip-teams-copilot-recap-without-transcript",
+      "date": "2026-12-08",
+      "topic": "tip: Microsoft Teams — inteligentní shrnutí schůzky bez uloženého přepisu a nahrávky (blog Teams „What’s New in Microsoft Teams | October - December 2026“ ze 4. 12. a Learn „intelligent recap without saving transcripts“ z 2. 12., T1; nové mimo banku): naplánované schůzky; organizátor s licencí Copilota; zásada schůzek to musí povolit; Meeting options: Allow Copilot = Only during the meeting, intelligent recap zapnutý, bez nahrávání a přepisu; shrnutí jako dokument Word jen pro čtení na OneDrivu organizátora, účastníci s licencí na kartě Recap; dočasná data se mažou do 24 hodin; účastník s oprávněním může přepis spustit (pak se uloží); eDiscovery a legal hold"
+    },
+    {
+      "slug": "2026-12-08-tip-claude-plugins-page-team",
+      "date": "2026-12-08",
+      "topic": "tip: Claude — stránka Plugins pro skills, konektory a pluginy (changelog claude.com 30. 11. a nápověda support.claude.com 17740565, T1; nové mimo banku): od 30. 11. postupně v tarifu Team, Enterprise v dalších týdnech (Free–Ultra už mají); v postranním panelu Plugins místo Customize, Your plugins > Show all, filtry na skills a konektory; když má organizace vypnuté Skills, desktop blokuje i pluginy (Cowork a záložka Code) — vlastník zapne Cloud code execution and file creation a Skills v Organization settings > Library > Policy"
     }
   ],
-  "updated": "2026-12-07T03:55:15Z"
+  "updated": "2026-12-08T03:34:00Z"
 }

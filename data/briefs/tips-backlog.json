@@ -28,58 +28,6 @@
       }
     },
     {
-      "slug": "tip-gemini-spark-photos",
-      "category": "tools",
-      "theme": "gemini",
-      "verified": true,
-      "title": {
-        "cs": "Gemini Spark teď spravuje i tvoje Fotky Google",
-        "en": "Gemini Spark can now manage your Google Photos"
-      },
-      "summary": {
-        "cs": "Gemini Spark od 3. září umí ve Fotkách Google vyhledávat a třídit snímky podle tématu, místa nebo data, upravovat je, vytvářet alba a sdílet je přes propojené aplikace jako Gmail nebo Zprávy. Zatím pro předplatitele Google AI Pro a Ultra v USA, nová alba jsou ve výchozím stavu soukromá.",
-        "en": "Since September 3, Gemini Spark can search and sort Google Photos by subject, place, or date, edit images, build albums, and share them through connected apps like Gmail or Messages. Currently for Google AI Pro and Ultra subscribers in the US, with new albums private by default."
-      },
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/09/04/googles-gemini-spark-can-now-manage-your-google-photos-library/"
-        },
-        {
-          "name": "9to5Google",
-          "url": "https://9to5google.com/2026/09/03/gemini-spark-google-photos/"
-        }
-      ],
-      "added": "2026-09-07",
-      "used": "2026-09-08"
-    },
-    {
-      "slug": "tip-chatgpt-restaurant-reservations",
-      "category": "tools",
-      "theme": "chatgpt",
-      "verified": true,
-      "title": {
-        "cs": "ChatGPT teď rezervuje stůl v restauraci za tebe",
-        "en": "ChatGPT can now book your restaurant table for you"
-      },
-      "summary": {
-        "cs": "ChatGPT od 10. srpna umí najít volný termín a rovnou zarezervovat stůl přes OpenTable, Resy nebo Yelp, aniž bys opouštěl konverzaci — stačí popsat, co hledáš, a doladit to doplňujícími dotazy. OpenTable pokrývá svět, Resy a Yelp zatím jen USA a Kanadu.",
-        "en": "Since August 10, ChatGPT can find an open time and book a table through OpenTable, Resy, or Yelp without leaving the conversation — just describe what you want and narrow it down with follow-up questions. OpenTable works worldwide; Resy and Yelp currently cover only the US and Canada."
-      },
-      "sources": [
-        {
-          "name": "Yelp",
-          "url": "https://blog.yelp.com/news/yelp-chatgpt-integration/"
-        },
-        {
-          "name": "Android Authority",
-          "url": "https://www.androidauthority.com/chatgpt-restaurant-reservations-and-waitlists-3696712/"
-        }
-      ],
-      "added": "2026-09-08",
-      "used": "2026-09-08"
-    },
-    {
       "slug": "tip-copilot-mobile-email-draft",
       "category": "tools",
       "theme": "copilot",
@@ -8387,6 +8335,207 @@
         }
       ],
       "added": "2026-12-07",
+      "used": null
+    },
+    {
+      "slug": "tip-m365-copilot-chat-skills",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-11-18",
+      "title": {
+        "cs": "Copilot Chat: opakované postupy si uložíš jako skill",
+        "en": "Copilot Chat: save repeatable workflows as skills"
+      },
+      "summary": {
+        "cs": "Skills v Microsoft 365 Copilot Chatu jsou podle přehledu novinek Microsoftu (aktualizace 18. listopadu) obecně dostupné: uložený postup s pokyny, kritérii kvality a případně soubory, který Copilot použije, když ho vybereš, nebo sám, když se hodí. Jen pro uživatele s licencí Microsoft Copilot (Premium), ne Copilot Chat (Basic).",
+        "en": "Per Microsoft’s developer what’s-new page (updated November 18), skills in Microsoft 365 Copilot Chat are generally available: saved workflows with instructions, quality criteria, and optional files that Copilot uses when you pick them or on its own when relevant. Only for Microsoft Copilot (Premium) users, not Copilot Chat (Basic)."
+      },
+      "why": {
+        "cs": "V Copilot Chatu popiš postup, který chceš opakovat (cíl, kroky, formát výstupu); v editoru skill zkontroluj a ulož. Pozor: skills nefungují v tenantech s informačními bariérami Purview.",
+        "en": "In Copilot Chat, describe the workflow you want repeated (outcome, steps, output format); review and save it in the skill builder. Note: skills don’t work in tenants using Purview Information Barriers."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/plugins/build-copilot-chat-skills"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/create-edit-skills-copilot"
+        }
+      ],
+      "added": "2026-12-08",
+      "used": "2026-12-08"
+    },
+    {
+      "slug": "tip-teams-copilot-recap-without-transcript",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-12-04",
+      "title": {
+        "cs": "Teams: shrnutí schůzky od Copilota i bez uloženého přepisu",
+        "en": "Teams: Copilot meeting recaps without a saved transcript"
+      },
+      "summary": {
+        "cs": "Microsoft 4. prosince v přehledu novinek Teams představil inteligentní shrnutí schůzky bez uloženého přepisu a nahrávky. Organizátor s licencí Copilota dostane po naplánované schůzce shrnutí jako dokument Word jen pro čtení na svém OneDrivu; účastníci s licencí ho uvidí na kartě Recap. Dočasná data přepisu se mažou do 24 hodin.",
+        "en": "In its December 4 Teams roundup, Microsoft introduced intelligent meeting recaps without a saved transcript or recording. An organizer with a Copilot license gets a summary of a scheduled meeting as a read-only Word document in their OneDrive; licensed attendees see it on the Recap tab. Temporary transcription data is purged within 24 hours."
+      },
+      "why": {
+        "cs": "V Meeting options nastav Allow Copilot na Only during the meeting, zapni inteligentní shrnutí a nespouštěj nahrávání ani přepis. Zásada schůzek od správce to musí povolit; kdo má oprávnění, může přepis spustit dál.",
+        "en": "In Meeting options, set Allow Copilot to Only during the meeting, turn on intelligent recap, and don’t start recording or transcription. The admin’s meeting policy must allow it; anyone permitted can still start a transcript."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/microsoftteams/intelligent-recap-without-saving-transcripts"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-october-december-2026/ba-p/4572650"
+        }
+      ],
+      "added": "2026-12-08",
+      "used": "2026-12-08"
+    },
+    {
+      "slug": "tip-claude-plugins-page-team",
+      "category": "tools",
+      "theme": "claude",
+      "verified": true,
+      "eventDate": "2026-11-30",
+      "title": {
+        "cs": "Claude: skills, konektory a pluginy spravuješ na jedné stránce",
+        "en": "Claude: manage skills, connectors, and plugins on one page"
+      },
+      "summary": {
+        "cs": "Anthropic od 30. listopadu zavádí v tarifu Team stránku Plugins: na webu i v desktopové aplikaci na ní najdeš, přidáš a spravuješ skills, konektory a pluginy. Tarif Enterprise ji dostane v příštích týdnech. Když má organizace vypnuté Skills, desktop teď blokuje i pluginy, včetně Coworku a záložky Code.",
+        "en": "Since November 30, Anthropic has been rolling out a Plugins page to Team plans, on web and desktop, to find, add, and manage skills, connectors, and plugins. Enterprise follows in coming weeks. If an organization has Skills off, the desktop app now blocks plugins too, including Cowork and the Code tab."
+      },
+      "why": {
+        "cs": "V postranním panelu klikni na Plugins (dřív Customize), pak Your plugins > Show all. Chce-li vlastník pluginy v desktopu zachovat, zapne Skills (a spouštění kódu) v Organization settings > Library > Policy.",
+        "en": "Click Plugins (formerly Customize) in the sidebar, then Your plugins > Show all. To keep desktop plugins, an Owner turns on Skills (and code execution) in Organization settings > Library > Policy."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/plugins-page-reaches-team-enterprise"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page"
+        }
+      ],
+      "added": "2026-12-08",
+      "used": "2026-12-08"
+    },
+    {
+      "slug": "tip-m365-copilot-teams-refreshed-experience",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-12-01",
+      "title": {
+        "cs": "Copilot v Teams má nový vzhled zaměřený na chat",
+        "en": "Copilot in Teams gets a refreshed, chat-centered design"
+      },
+      "summary": {
+        "cs": "Podle poznámek k vydání Microsoft 365 Copilot z 1. prosince (změny od 17. 11.) dostal Copilot v Teams přepracované rozhraní zaměřené na chat, sladěné s novou aplikací Microsoft Copilot: jednodušší navigace, lepší chat a nové možnosti, jak si uspořádat práci. Platí pro Windows, web, Android, iOS i Mac.",
+        "en": "Per the Microsoft 365 Copilot release notes of December 1 (changes since November 17), Copilot in Teams has a refreshed, chat-centered design aligned with the new Microsoft Copilot app: simpler navigation, a better chat experience, and new ways to organize work. It covers Windows, web, Android, iOS, and Mac."
+      },
+      "why": {
+        "cs": "Otevři Copilot v Teams na celou stránku a pak boční panel Copilota v chatu, ať víš, co uživatelé uvidí. Návody a snímky obrazovky ve školicích materiálech si zkontroluj.",
+        "en": "Open Copilot in Teams full-page, then the Copilot side pane in a chat, so you know what users will see. Check guides and screenshots in your training materials."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes"
+        }
+      ],
+      "added": "2026-12-08",
+      "used": null
+    },
+    {
+      "slug": "tip-m365-copilot-excel-read-only-workbooks",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-11-24",
+      "title": {
+        "cs": "Excel: Copilot odpoví i v sešitu jen pro čtení",
+        "en": "Excel: Copilot now works in read-only workbooks"
+      },
+      "summary": {
+        "cs": "Microsoft 24. listopadu v přehledu novinek Excelu oznámil, že Copilot funguje i v sešitech otevřených jen pro čtení: v chatu se můžeš ptát, co data ukazují nebo která čísla vyčnívají. Zavádí se pro Excel na Windows, Macu a webu.",
+        "en": "In its November 24 Excel roundup, Microsoft said Copilot now works in workbooks opened as read-only: ask in chat what the data shows or which figures stand out. It is rolling out to Excel for Windows, Mac, and the web."
+      },
+      "why": {
+        "cs": "Otevři sdílený report jen pro čtení a vyber Copilot. Na Windows (verze 2611 a novější) nabídne karta chyby ve vzorci i Fix this error: Copilot vzorec rozebere a opraví.",
+        "en": "Open a shared read-only report and select Copilot. On Windows (version 2611 or later), formula error cards also offer Fix this error, where Copilot diagnoses and repairs the formula."
+      },
+      "sources": [
+        {
+          "name": "Microsoft",
+          "url": "https://techcommunity.microsoft.com/t5/excel-blog/what-s-new-in-excel-november-2026/ba-p/4573867"
+        }
+      ],
+      "added": "2026-12-08",
+      "used": null
+    },
+    {
+      "slug": "tip-m365-copilot-teams-mobile-ask-from-search",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-12-04",
+      "title": {
+        "cs": "Teams v mobilu: z hledání se rovnou zeptáš Copilota",
+        "en": "Teams mobile: ask Copilot straight from search"
+      },
+      "summary": {
+        "cs": "Podle přehledu novinek Teams ze 4. prosince nabídne vyhledávání v mobilní aplikaci Teams pro iOS a Android volbu Ask Copilot už při psaní dotazu nebo nahoře ve výsledcích. Dotaz se přenese do konverzace s Copilotem, takže se můžeš rovnou doptávat.",
+        "en": "Per Microsoft’s December 4 Teams roundup, search in the Teams mobile app for iOS and Android offers Ask Copilot as you type or at the top of the results. Your query carries over into a Copilot conversation, so you can ask follow-ups right away."
+      },
+      "why": {
+        "cs": "V Teams na telefonu začni psát do vyhledávání a vyber Ask Copilot, nebo ho najdi nahoře ve výsledcích. Hodí se jako rychlá ukázka Copilota na školení.",
+        "en": "In Teams on your phone, start typing in search and pick Ask Copilot, or find it at the top of the results. It makes a quick Copilot demo in training."
+      },
+      "sources": [
+        {
+          "name": "Microsoft",
+          "url": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-october-december-2026/ba-p/4572650"
+        }
+      ],
+      "added": "2026-12-08",
+      "used": null
+    },
+    {
+      "slug": "tip-copilot-cowork-implementation-guidance",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-11-16",
+      "title": {
+        "cs": "Copilot Cowork: Microsoft vydal průvodce zaváděním a pilotem",
+        "en": "Copilot Cowork: Microsoft publishes implementation and pilot guidance"
+      },
+      "summary": {
+        "cs": "Microsoft v listopadu (stránka ze 16. 11.) doplnil k Copilot Cowork průvodce zaváděním: jak vybrat jeden proces, určit zdroje dat, co smí agent dělat a co rozhodují lidé, jak měřit úspěch a jak řízeným pilotem rozhodnout o rozšíření. Navazuje na Copilot Cowork Implementation Playbook.",
+        "en": "In November (page dated November 16), Microsoft added implementation guidance for Copilot Cowork: pick one process, identify data sources, decide what the agent may do and what people decide, define success measures, and use a controlled pilot to decide on expansion. It builds on the Copilot Cowork Implementation Playbook."
+      },
+      "why": {
+        "cs": "Pro workshop se sponzorem a vlastníkem procesu: na začátku dohodněte uživatele a výsledek, zdroje, hranice akcí a kritéria rozhodnutí. Průvodce je pro sponzory, vlastníky procesů, tvůrce i IT.",
+        "en": "For a workshop with the sponsor and process owner: agree up front on users and outcome, evidence, action boundaries, and decision criteria. It targets sponsors, process owners, makers, and IT."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/copilot/cowork/guidance/"
+        }
+      ],
+      "added": "2026-12-08",
       "used": null
     }
   ]
