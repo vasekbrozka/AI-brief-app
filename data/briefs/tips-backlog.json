@@ -28,32 +28,6 @@
       }
     },
     {
-      "slug": "tip-copilot-mobile-email-draft",
-      "category": "tools",
-      "theme": "copilot",
-      "verified": true,
-      "title": {
-        "cs": "Copilot v mobilu za tebe rovnou navrhne e-mail do Outlooku",
-        "en": "Copilot mobile now drafts your Outlook email for you"
-      },
-      "summary": {
-        "cs": "Copilot v mobilní appce od konce srpna umí z popsané myšlenky rovnou vytvořit hotový návrh e-mailu přímo v Outlooku — stačí popsat, co chceš napsat, a návrh pak už jen doladíš a odešleš z mobilního Outlooku. Funkce se rozjíždí mezi polovinou srpna a polovinou září.",
-        "en": "Since late August, the Copilot mobile app can turn a described idea straight into a ready email draft inside Outlook — just describe what you want to say, then fine-tune and send it from Outlook mobile. The feature is rolling out between mid-August and mid-September."
-      },
-      "sources": [
-        {
-          "name": "Microsoft Learn",
-          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes"
-        },
-        {
-          "name": "Microsoft 365 Copilot Blog",
-          "url": "https://techcommunity.microsoft.com/blog/microsoft365copilotblog/what%e2%80%99s-new-in-microsoft-copilot--august-2026/4551960"
-        }
-      ],
-      "added": "2026-09-09",
-      "used": "2026-09-09"
-    },
-    {
       "slug": "tip-claude-carplay",
       "category": "tools",
       "theme": "claude",
@@ -8311,33 +8285,6 @@
       "used": null
     },
     {
-      "slug": "tip-claude-mobile-quiz-translation-link-cards",
-      "category": "tools",
-      "theme": "claude",
-      "verified": true,
-      "eventDate": "2026-11-24",
-      "title": {
-        "cs": "Claude v mobilu umí kvízové, překladové a odkazové karty",
-        "en": "Claude mobile apps get quiz, translation, and link cards"
-      },
-      "summary": {
-        "cs": "Aplikace Claude pro iPhone a Android od 24. listopadu umí odpovídat kartami, kvízovou, překladovou a odkazovou, stejně jako na webu claude.ai. Funkce je dostupná v tarifech Free, Pro, Max a Team v nejnovější verzi aplikace a zavádí se postupně.",
-        "en": "Since November 24, the Claude apps for iPhone and Android can answer with quiz, translation, and link cards, as on claude.ai. The feature is available on Free, Pro, Max, and Team plans in the latest app version and is rolling out."
-      },
-      "why": {
-        "cs": "Aktualizuj aplikaci. Karta s odkazem načte jen ikonu webu, ne stránku, a před otevřením mimo aplikaci se zeptá. Správci týmů mohou karty vypnout stejným nastavením jako na webu.",
-        "en": "Update the app. A link card loads only the site’s icon, not the page, and asks before opening outside the app. Team admins can turn cards off with the same setting as on the web."
-      },
-      "sources": [
-        {
-          "name": "Anthropic",
-          "url": "https://claude.com/changelog/cards-come-to-iphone-and-android"
-        }
-      ],
-      "added": "2026-12-07",
-      "used": null
-    },
-    {
       "slug": "tip-m365-copilot-chat-skills",
       "category": "tools",
       "theme": "copilot",
@@ -8536,6 +8483,130 @@
         }
       ],
       "added": "2026-12-08",
+      "used": null
+    },
+    {
+      "slug": "tip-m365-copilot-sharepoint-html-dashboard-views",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-12-03",
+      "title": {
+        "cs": "SharePoint: Copilot postaví ze seznamu živý dashboard",
+        "en": "SharePoint: Copilot turns a list into a live dashboard"
+      },
+      "summary": {
+        "cs": "Microsoft 3. prosince v přehledu novinek Copilota v SharePointu představil HTML zobrazení seznamů: Copilot z dat seznamu nebo knihovny vytvoří interaktivní dashboard či report a uloží ho jako zobrazení napojené na živá data. Licenci Copilota potřebuje jen ten, kdo zobrazení vytváří; používat ho může každý, kdo seznam otevře.",
+        "en": "In its December 3 Copilot in SharePoint roundup, Microsoft introduced HTML list views: Copilot turns a list or library into an interactive dashboard or report and saves it as a view connected to live data. Only the person building the view needs a Copilot license; anyone who can open the list can use it."
+      },
+      "why": {
+        "cs": "V seznamu klikni na Add view > Dashboard a Copilot připraví prompt, nebo zadej vlastní. Hodí se na školení: třeba přehled projektů s prošlými termíny nahoře pro celý tým. Jen komerční prostředí (Worldwide).",
+        "en": "In a list, select Add view > Dashboard and Copilot drafts a prompt, or write your own. Handy in user workshops, such as a project tracker with overdue work first. Worldwide (commercial) environments only."
+      },
+      "sources": [
+        {
+          "name": "Microsoft",
+          "url": "https://techcommunity.microsoft.com/t5/microsoft-sharepoint-blog/what-s-new-in-copilot-in-sharepoint-december-2026/ba-p/4535424"
+        }
+      ],
+      "added": "2026-12-09",
+      "used": "2026-12-09"
+    },
+    {
+      "slug": "tip-m365-copilot-dashboard-metrics-export",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-12-09",
+      "title": {
+        "cs": "Copilot Dashboard: metriky adopce si vyexportuješ pro vlastní reporty",
+        "en": "Copilot Dashboard: export adoption metrics for your own reports"
+      },
+      "summary": {
+        "cs": "Microsoft 9. prosince na roadmapě posunul export metrik z Copilot Dashboardu do zavádění pro všechny. Stáhneš týdenní metriky po uživatelích s anonymními ID za šest měsíců, včetně Copilot Chatu bez licence. Denní export za 28 dní je zatím v náhledu, obecně dostupný má být v lednu.",
+        "en": "On December 9, Microsoft’s roadmap moved Copilot Dashboard metrics export to rolling out for everyone. You can download six months of weekly per-user metrics with anonymized IDs, including Copilot Chat without a license. Daily export for 28 days stays in preview, with general availability planned for January."
+      },
+      "why": {
+        "cs": "V dashboardu vyber Export data. Potřebuješ globální přístup a tenant s aspoň 50 licencemi Copilota či Viva Insights. Správce může zapnout i export s identifikačními údaji, ten posuď kvůli GDPR.",
+        "en": "In the dashboard, select Export data. You need global access and a tenant with at least 50 Copilot or Viva Insights licenses. Admins can also enable identifiable exports; review those for GDPR."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/viva/insights/org-team-insights/export-copilot-metrics"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?id=500872"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?id=547749"
+        }
+      ],
+      "added": "2026-12-09",
+      "used": "2026-12-09"
+    },
+    {
+      "slug": "tip-claude-mobile-quiz-translation-link-cards",
+      "category": "tools",
+      "theme": "claude",
+      "verified": true,
+      "eventDate": "2026-11-24",
+      "title": {
+        "cs": "Claude v mobilu umí kvízové, překladové a odkazové karty",
+        "en": "Claude mobile apps get quiz, translation, and link cards"
+      },
+      "summary": {
+        "cs": "Aplikace Claude pro iPhone a Android od 24. listopadu umí odpovídat kartami, kvízovou, překladovou a odkazovou, stejně jako na webu claude.ai. Funkce je dostupná v tarifech Free, Pro, Max a Team v nejnovější verzi aplikace a zavádí se postupně.",
+        "en": "Since November 24, the Claude apps for iPhone and Android can answer with quiz, translation, and link cards, as on claude.ai. The feature is available on Free, Pro, Max, and Team plans in the latest app version and is rolling out."
+      },
+      "why": {
+        "cs": "Aktualizuj aplikaci. Karta s odkazem načte jen ikonu webu, ne stránku, a před otevřením mimo aplikaci se zeptá. Správci týmů mohou karty vypnout stejným nastavením jako na webu.",
+        "en": "Update the app. A link card loads only the site’s icon, not the page, and asks before opening outside the app. Team admins can turn cards off with the same setting as on the web."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/cards-come-to-iphone-and-android"
+        }
+      ],
+      "added": "2026-12-07",
+      "used": "2026-12-09"
+    },
+    {
+      "slug": "tip-m365-copilot-insights-agent-agent-adoption",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-11-20",
+      "title": {
+        "cs": "Insights Agent: zeptej se Copilota, jak se ujímají agenti",
+        "en": "Insights Agent: ask Copilot how well agents are adopted"
+      },
+      "summary": {
+        "cs": "Microsoft v listopadu zavedl Microsoft 365 Insights Agent: v Copilot Chatu odpovídá na otázky o využití agentů v tenantu, třeba denní, týdenní a měsíční aktivní uživatele, udržení, trendy adopce a srovnání agentů. Vlastník agenta vidí i hodnocení a komentáře, pokud sdílení zpětné vazby povolí správce.",
+        "en": "In November, Microsoft rolled out the Microsoft 365 Insights Agent: in Copilot Chat it answers questions about agent usage in your tenant, such as daily, weekly, and monthly active users, retention, adoption trends, and agent comparisons. Agent owners also see ratings and comments if an admin enables feedback sharing."
+      },
+      "why": {
+        "cs": "V Copilot Chatu najdi v nabídce agentů Insights Agent a zeptej se třeba Provide all usage insights for (název agenta). Stačí licence Microsoft 365 Copilot; výsledky jsou souhrnné, bez jmen uživatelů.",
+        "en": "In Copilot Chat, find Insights Agent in the agent picker and ask, for example, Provide all usage insights for (agent name). A Microsoft 365 Copilot license is enough; results are aggregate, without user names."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/plugins/insights-agent-overview"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/plugins/insights-agent-quickstart"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/what-s-new-in-microsoft-copilot-november-2026/ba-p/4576395"
+        }
+      ],
+      "added": "2026-12-09",
       "used": null
     }
   ]

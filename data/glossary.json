@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "terms": [
     {
       "id": "quantization",
@@ -2777,6 +2777,39 @@
       "short": {
         "cs": "Přihlášení jedním firemním účtem do mnoha aplikací: heslo a ověření řeší firemní systém identit (třeba Microsoft Entra), ne každá aplikace zvlášť.",
         "en": "Signing in to many apps with one work account: the company’s identity system (such as Microsoft Entra) handles the password and verification, not each app."
+      }
+    },
+    {
+      "id": "eu-data-boundary",
+      "term": {
+        "cs": "EU Data Boundary (hranice dat EU)",
+        "en": "EU Data Boundary"
+      },
+      "aliases": [
+        "EU Data Boundary",
+        "EUDB",
+        "Microsoft EU Data Boundary"
+      ],
+      "short": {
+        "cs": "Smluvní závazek Microsoftu ukládat a zpracovávat data zákazníků z EU a EFTA ve službách jako Microsoft 365 uvnitř EU a EFTA, bez zapínání a příplatku. Výjimky, třeba dosud modely Claude v Copilotu, uvádí v dokumentaci.",
+        "en": "Microsoft’s contractual commitment to store and process EU and EFTA customers’ data for services like Microsoft 365 within the EU and EFTA. Documented exceptions so far include Claude models in Copilot."
+      }
+    },
+    {
+      "id": "data-residency",
+      "term": {
+        "cs": "Rezidence dat",
+        "en": "Data residency"
+      },
+      "aliases": [
+        "rezidence dat",
+        "rezidenci dat",
+        "rezidencí dat",
+        "data residency"
+      ],
+      "short": {
+        "cs": "Záruka, že data zůstanou uložená, případně i zpracovaná, ve zvolené zemi či regionu, třeba v EU. Firmy ji často potřebují kvůli regulaci nebo smlouvám se zákazníky.",
+        "en": "A guarantee that data stays stored, and sometimes processed, in a chosen country or region, such as the EU. Organizations often need it for regulation or customer contracts."
       }
     }
   ]

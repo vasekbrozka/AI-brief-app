@@ -1,0 +1,473 @@
+{
+  "date": "2026-12-09",
+  "sample": false,
+  "headline": {
+    "cs": "Copilot v EU od 9. prosince zapíná modely Claude",
+    "en": "EU Copilot turns on Claude models from December 9"
+  },
+  "items": [
+    {
+      "id": "2026-12-09-microsoft-copilot-eu-claude-default-on",
+      "kind": "news",
+      "category": "tools",
+      "highlight": true,
+      "verified": true,
+      "eventDate": "2026-12-09",
+      "title": {
+        "cs": "Copilot v EU od 9. prosince zapíná modely Claude",
+        "en": "EU Copilot turns on Claude models from December 9"
+      },
+      "summary": {
+        "cs": "Microsoft od 9. prosince ruší v Copilotu pro organizace v EU, EFTA a Británii volbu, která povolovala modely Claude jen ve Wordu, Excelu a PowerPointu. Kdo ji měl nebo nic nevybral, má modely Claude zapnuté pro všechny uživatele ve všech prostředích Copilota a generativní AI. Volby No users a Specific users and groups se nemění.",
+        "en": "From December 9, Microsoft drops the Copilot option that allowed Claude models only in Word, Excel, and PowerPoint for organizations in the EU, EFTA, and UK. Tenants that had it or never chose get Claude models on for all users across Copilot and generative AI experiences. No users and Specific users and groups stay unchanged."
+      },
+      "why": {
+        "cs": "Zkontroluj u klientů v EU Copilot > Settings > AI providers > Anthropic. Zpracování je podle dokumentace z 20. listopadu mimo EU Data Boundary; přesun od prosince sleduj ve zprávě Message Center z 9. listopadu.",
+        "en": "Check EU client tenants: Copilot > Settings > AI providers > Anthropic. Per Microsoft’s November 20 docs, processing runs outside the EU Data Boundary; track the December move in the November 9 Message Center post."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/copilot/implement/copilot-anthropic-apps"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/copilot/implement/connect-to-ai-subprocessor"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-power-bi-microsoft-copilot-replaces-standalone",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-08",
+      "title": {
+        "cs": "Power BI: Microsoft Copilot nahradí samostatný Copilot 15. ledna",
+        "en": "Power BI: Microsoft Copilot replaces standalone Copilot January 15"
+      },
+      "summary": {
+        "cs": "Podle dokumentace Microsoftu se 8. prosince v Power BI a Fabric přepnulo výchozí nastavení: Microsoft Copilot (náhled) je zapnutý, samostatný Copilot pro Power BI vypnutý. Správce ho může znovu zapnout, 15. ledna 2027 ale samostatný Copilot i App Copilot skončí. Nový Copilot nepotřebuje kapacitu Fabric; s licencí Copilot (Premium) přidá kontext z Microsoft 365.",
+        "en": "Per Microsoft’s documentation, Power BI and Fabric defaults switched on December 8: Microsoft Copilot (preview) is on and standalone Power BI Copilot is off. Admins can re-enable it, but standalone Copilot and App Copilot retire on January 15, 2027. The new Copilot needs no Fabric capacity; with Copilot (Premium), it adds Microsoft 365 context."
+      },
+      "why": {
+        "cs": "Do 15. ledna připrav uživatele reportů: Copilot najdou v levém menu Power BI jako Microsoft Copilot. Data z Fabricu použije, jen když správce Microsoft 365 zapne Fabric data available in Microsoft Copilot.",
+        "en": "Before January 15, prepare report users: they’ll find Copilot in Power BI’s left navigation as Microsoft Copilot. It uses Fabric data only if a Microsoft 365 admin turns on Fabric data available in Microsoft Copilot."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/fabric/iq/connectors/copilot-power-bi-fabric"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-claude-team-unified-chat-cowork-february-cutover",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-01",
+      "title": {
+        "cs": "Claude Team: oddělený chat a Cowork skončí 1. února",
+        "en": "Claude Team: separate chat and Cowork end February 1"
+      },
+      "summary": {
+        "cs": "Anthropic v nápovědě pro správce (aktualizace 8. prosince) uvádí, že sjednocený Claude, kde chat podle potřeby pokračuje v cloudovém prostředí Coworku, se v tarifu Team 1. prosince zapnul ve výchozím stavu. Oddělený chat a Cowork skončí 1. února 2027; zapne se i Cloud code execution and file creation.",
+        "en": "Anthropic’s admin help article (updated December 8) says unified Claude, where a chat continues in a Cowork cloud environment when needed, turned on by default for Team plans on December 1. The separate chat and Cowork experience ends February 1, 2027, and Cloud code execution and file creation turns on."
+      },
+      "why": {
+        "cs": "Před 1. únorem řekni uživatelům, ať v každém místním úkolu Coworku, který chtějí zachovat, napíšou /export. Vlastník přepínač Chat and Cowork unified najde v Organization settings > Capabilities; neplatí pro nulové uchování dat.",
+        "en": "Before February 1, tell users to type /export in each local Cowork task they want to keep. Owners find the Chat and Cowork unified switch in Organization settings > Capabilities; ZDR organizations are exempt."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/18342806-set-up-and-manage-the-new-unified-claude-experience-for-your-team-organization"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-czech-ctu-ai-act-deployer-obligations",
+      "kind": "news",
+      "category": "policy",
+      "verified": true,
+      "eventDate": "2026-12-01",
+      "title": {
+        "cs": "ČTÚ: povinnosti AI Actu platí i bez českého zákona",
+        "en": "Czech regulator: AI Act duties apply without Czech law"
+      },
+      "summary": {
+        "cs": "Český telekomunikační úřad (ČTÚ) 1. prosince připomněl, že povinnosti z AI Actu platí, i když český adaptační zákon ještě nebyl přijat. Firmy nasazující AI musí označovat deepfaky a ani obecnými nástroji nesmějí vytvářet intimní snímky lidí bez souhlasu. Už od 2. srpna má platit, že lidé musí vědět, že komunikují s AI.",
+        "en": "On December 1, the Czech Telecommunication Office (ČTÚ) said AI Act obligations apply even though the Czech implementing law hasn’t been adopted. Organizations deploying AI must label deepfakes and may not use even general-purpose AI tools to create intimate images of people without consent. Since August 2, people must know they’re interacting with AI."
+      },
+      "why": {
+        "cs": "Do firemních pravidel pro AI doplň označování obsahu, který napodobuje skutečné lidi, místa nebo události, a upozornění, že zákazník mluví s AI, třeba u zákaznického chatbota.",
+        "en": "Add to company AI policies the labeling of content that imitates real people, places, or events, and a notice that customers are talking to AI, for example in a customer chatbot."
+      },
+      "sources": [
+        {
+          "name": "Český telekomunikační úřad",
+          "url": "https://ctu.gov.cz/tiskova-zprava-eu-zakazuje-svlekaci-aplikace-zprisnuje-ochranu-deti-pravidla-pro-oznacovani-obsahu"
+        }
+      ],
+      "followsUp": {
+        "date": "2026-12-03",
+        "id": "2026-12-03-eu-nudification-apps-ban-applies-sites-still-reachable",
+        "title": {
+          "cs": "EU: zákaz „svlékacích“ AI aplikací platí; výzkumníci: weby dostupné",
+          "en": "EU nudifier ban applies; researchers say sites remain reachable"
+        }
+      }
+    },
+    {
+      "id": "2026-12-09-claude-tag-slack-generally-available",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-08",
+      "title": {
+        "cs": "Claude Tag ve Slacku: ostrý provoz, platba za spotřebu",
+        "en": "Claude Tag in Slack goes GA with usage-based billing"
+      },
+      "summary": {
+        "cs": "Anthropic 8. prosince ukončil betu Claude Tag ve Slacku pro tarify Team a Enterprise. Claude přidaný do kanálu převezme úkol po označení @Claude, podle kontextu se zapojí i sám a umí hlídat výstrahy. Za uživatele se neplatí; práce v kanálech se účtuje podle spotřeby v rámci limitů, Team kupuje kredity předem.",
+        "en": "On December 8, Anthropic made Claude Tag in Slack generally available on Team and Enterprise plans. In a channel, Claude takes work when tagged @Claude, can join in untagged based on context, and can watch alerts. No per-seat charge: channel work bills by usage under spend limits; Team plans buy credits first."
+      },
+      "why": {
+        "cs": "Funguje jen ve Slacku. Nejde s nulovým uchováním dat, vlastními šifrovacími klíči ani konfigurací HIPAA a nepodporuje rezidenci dat. Správce nově může dát Claudovi k repozitáři GitHub jen čtení.",
+        "en": "Slack only. It’s unavailable with zero data retention, customer-managed keys, or the HIPAA configuration, and doesn’t support data residency. Admins can now give Claude read-only access to a GitHub repository."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/claude-tag-read-only-github-access"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-copilot-cowork-external-email-admin-setting",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-07",
+      "title": {
+        "cs": "Copilot Cowork: správce určí, jak posílá e-maily mimo firmu",
+        "en": "Copilot Cowork: admins control how it emails externally"
+      },
+      "summary": {
+        "cs": "Microsoft 7. prosince zdokumentoval nastavení External email in Microsoft Copilot. Ve výchozím stavu Cowork před odesláním e-mailu mimo firmu požádá o schválení, u naplánovaných úloh jen jednou při nastavení. Správce může vyžadovat schválení u každého odeslání, nebo e-maily jen ukládat do konceptů v Outlooku s výjimkami pro důvěryhodné domény.",
+        "en": "On December 7, Microsoft documented the External email in Microsoft Copilot setting. By default, Cowork asks before emailing outside the organization, and scheduled tasks ask only once at setup. Admins can require approval for every send, or have Cowork save external email to Outlook Drafts, with exceptions for trusted domains."
+      },
+      "why": {
+        "cs": "Nastavení je v centru pro správu (Copilot > Settings > View all), platí pro celou organizaci a mění ho AI či Global Administrator. Kde naplánované úlohy píšou klientům, rozhodni o něm před pilotem.",
+        "en": "It’s in the admin center (Copilot > Settings > View all), applies to the whole organization, and needs the AI or Global Administrator role. Where scheduled tasks email customers, decide before a pilot."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/copilot/manage/copilot-external-email"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-copilot-cowork-admin-local-browser-controls",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-01",
+      "title": {
+        "cs": "Copilot Cowork: správce určí, kdo smí ovládat prohlížeč",
+        "en": "Copilot Cowork: admins control who can use the browser"
+      },
+      "summary": {
+        "cs": "Microsoft v prosincovém přehledu novinek Copilot Cowork (stránka z 1. prosince) popsal, jak správce řídí akce v místním prohlížeči Edge: v centru pro správu Microsoft 365 je povolí všem nebo vybraným skupinám, zásadou Edge (od verze 152) určí, zda je uživatel smí měnit, a od Edge 158 omezí weby seznamem povolených a blokovaných adres.",
+        "en": "Microsoft’s December Copilot Cowork what’s-new (page dated December 1) describes admin controls for actions in the local Edge browser: enable them for all users or chosen groups in Microsoft 365 admin center, set whether users can change the Edge preference by policy (Edge 152+), and restrict sites with allow and block lists from Edge 158."
+      },
+      "why": {
+        "cs": "Zapíná se v centru pro správu: Copilot > Cowork > Settings > Browser use in Microsoft Copilot. Povolit to musí i profil Edge; nastavený, ale prázdný seznam povolených adres zablokuje všechny weby.",
+        "en": "Turn it on in the admin center: Copilot > Cowork > Settings > Browser use in Microsoft Copilot. The Edge profile must allow it too; a configured but empty allow list blocks all websites."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/copilot/cowork/cowork-manage-local-browser"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/copilot/cowork/whats-new"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-claude-enterprise-plugins-page-rollout",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-07",
+      "title": {
+        "cs": "Claude Enterprise: stránka Plugins nahrazuje Customize",
+        "en": "Claude Enterprise: Plugins page replaces Customize"
+      },
+      "summary": {
+        "cs": "Anthropic 7. prosince začal zavádět stránku Plugins i v tarifu Enterprise, na webu i v desktopové aplikaci, ve výchozím stavu zapnutou. V postranním panelu nahrazuje Customize; skills a konektory na ní najdeš jako pluginy, vlastní pluginy nahoře. Přepínač Skills se teď jmenuje Plugins and skills.",
+        "en": "On December 7, Anthropic began rolling out the Plugins page to Enterprise plans, on web and desktop, on by default. It replaces Customize in the sidebar; skills and connectors appear there as plugins, with your own plugins listed first. The Skills switch is now called Plugins and skills."
+      },
+      "why": {
+        "cs": "Aktualizuj návody a snímky pro uživatele Enterprise: Customize zmizí. Když má organizace přepínač Plugins and skills vypnutý, pluginy nejdou ani v desktopu; vlastník je vrátí spolu s Cloud code execution and file creation.",
+        "en": "Update Enterprise guides and screenshots: Customize is gone. With the Plugins and skills switch off, plugins are blocked on desktop too; Owners restore them by also turning on Cloud code execution and file creation."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/plugins-page-on-enterprise-plans"
+        }
+      ],
+      "followsUp": {
+        "date": "2026-12-08",
+        "id": "2026-12-08-tip-claude-plugins-page-team",
+        "title": {
+          "cs": "Claude: skills, konektory a pluginy spravuješ na jedné stránce",
+          "en": "Claude: manage skills, connectors, and plugins on one page"
+        }
+      }
+    },
+    {
+      "id": "2026-12-09-claude-enterprise-inference-hooks-file-checks",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-04",
+      "title": {
+        "cs": "Claude Enterprise: firemní server může odmítnout nahrané soubory",
+        "en": "Claude Enterprise: your security server can refuse file uploads"
+      },
+      "summary": {
+        "cs": "Anthropic 4. prosince rozšířil v betě Inference hooks, kterými Claude Enterprise posílá prompty ke schválení na bezpečnostní server firmy: kontrolují i soubory nahrané do chatu či klasického projektu na claude.ai. Server je podle údajů, štítku citlivosti Purview nebo obsahu povolí, nebo odmítne dřív, než se uloží. Ve výchozím stavu je to vypnuté.",
+        "en": "On December 4, Anthropic extended Inference hooks, which send Claude Enterprise prompts to a company’s security server for approval, to check files uploaded to chats and classic projects on claude.ai, in beta. The server allows or denies them by details, Purview sensitivity label, or content before they’re stored. It’s off by default."
+      },
+      "why": {
+        "cs": "Zapíná vlastník: Organization settings > Data and privacy > Inference hooks > Check files. Kontrola nepokrývá Claude Code, Cowork, Claude Tag ani vložený text, ten hlídá jen kontrola promptů.",
+        "en": "An Owner turns it on: Organization settings > Data and privacy > Inference hooks > Check files. It doesn’t cover Claude Code, Cowork, Claude Tag, or pasted text; only prompt checks see that."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/inference-hooks-check-uploaded-files"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://platform.claude.com/docs/en/manage-claude/inference-hooks-file-checks"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-tip-m365-copilot-sharepoint-html-dashboard-views",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-03",
+      "title": {
+        "cs": "SharePoint: Copilot postaví ze seznamu živý dashboard",
+        "en": "SharePoint: Copilot turns a list into a live dashboard"
+      },
+      "summary": {
+        "cs": "Microsoft 3. prosince v přehledu novinek Copilota v SharePointu představil HTML zobrazení seznamů: Copilot z dat seznamu nebo knihovny vytvoří interaktivní dashboard či report a uloží ho jako zobrazení napojené na živá data. Licenci Copilota potřebuje jen ten, kdo zobrazení vytváří; používat ho může každý, kdo seznam otevře.",
+        "en": "In its December 3 Copilot in SharePoint roundup, Microsoft introduced HTML list views: Copilot turns a list or library into an interactive dashboard or report and saves it as a view connected to live data. Only the person building the view needs a Copilot license; anyone who can open the list can use it."
+      },
+      "why": {
+        "cs": "V seznamu klikni na Add view > Dashboard a Copilot připraví prompt, nebo zadej vlastní. Hodí se na školení: třeba přehled projektů s prošlými termíny nahoře pro celý tým. Jen komerční prostředí (Worldwide).",
+        "en": "In a list, select Add view > Dashboard and Copilot drafts a prompt, or write your own. Handy in user workshops, such as a project tracker with overdue work first. Worldwide (commercial) environments only."
+      },
+      "sources": [
+        {
+          "name": "Microsoft",
+          "url": "https://techcommunity.microsoft.com/t5/microsoft-sharepoint-blog/what-s-new-in-copilot-in-sharepoint-december-2026/ba-p/4535424"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-tip-m365-copilot-dashboard-metrics-export",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-09",
+      "title": {
+        "cs": "Copilot Dashboard: metriky adopce si vyexportuješ pro vlastní reporty",
+        "en": "Copilot Dashboard: export adoption metrics for your own reports"
+      },
+      "summary": {
+        "cs": "Microsoft 9. prosince na roadmapě posunul export metrik z Copilot Dashboardu do zavádění pro všechny. Stáhneš týdenní metriky po uživatelích s anonymními ID za šest měsíců, včetně Copilot Chatu bez licence. Denní export za 28 dní je zatím v náhledu, obecně dostupný má být v lednu.",
+        "en": "On December 9, Microsoft’s roadmap moved Copilot Dashboard metrics export to rolling out for everyone. You can download six months of weekly per-user metrics with anonymized IDs, including Copilot Chat without a license. Daily export for 28 days stays in preview, with general availability planned for January."
+      },
+      "why": {
+        "cs": "V dashboardu vyber Export data. Potřebuješ globální přístup a tenant s aspoň 50 licencemi Copilota či Viva Insights. Správce může zapnout i export s identifikačními údaji, ten posuď kvůli GDPR.",
+        "en": "In the dashboard, select Export data. You need global access and a tenant with at least 50 Copilot or Viva Insights licenses. Admins can also enable identifiable exports; review those for GDPR."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/viva/insights/org-team-insights/export-copilot-metrics"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?id=500872"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?id=547749"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-tip-claude-mobile-quiz-translation-link-cards",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-11-24",
+      "title": {
+        "cs": "Claude v mobilu umí kvízové, překladové a odkazové karty",
+        "en": "Claude mobile apps get quiz, translation, and link cards"
+      },
+      "summary": {
+        "cs": "Aplikace Claude pro iPhone a Android od 24. listopadu umí odpovídat kartami, kvízovou, překladovou a odkazovou, stejně jako na webu claude.ai. Funkce je dostupná v tarifech Free, Pro, Max a Team v nejnovější verzi aplikace a zavádí se postupně.",
+        "en": "Since November 24, the Claude apps for iPhone and Android can answer with quiz, translation, and link cards, as on claude.ai. The feature is available on Free, Pro, Max, and Team plans in the latest app version and is rolling out."
+      },
+      "why": {
+        "cs": "Aktualizuj aplikaci. Karta s odkazem načte jen ikonu webu, ne stránku, a před otevřením mimo aplikaci se zeptá. Správci týmů mohou karty vypnout stejným nastavením jako na webu.",
+        "en": "Update the app. A link card loads only the site’s icon, not the page, and asks before opening outside the app. Team admins can turn cards off with the same setting as on the web."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/cards-come-to-iphone-and-android"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "date": "2026-12-11",
+      "title": {
+        "cs": "ChatGPT: 11. prosince končí vlastní GPT; autoři je mohou převést na pluginy",
+        "en": "ChatGPT: custom GPTs retire December 11; creators can migrate them to plugins"
+      },
+      "note": {
+        "cs": "Vlastní GPT (chatboti s vlastním nastavením) skončí, rozhovory zůstanou. Převod na plugin nemusí jít všem; vlastní akce (napojení na služby) se nepřenesou. Vybrané prostory: odklad do 28. 2. 2027.",
+        "en": "Custom GPTs (custom chatbots) end; chats stay. Plugin migration may not work for everyone; custom actions (links to other services) don’t transfer. Selected workspaces: deferral to Feb 28, 2027."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-14",
+      "title": {
+        "cs": "Claude Design: 14. prosince se zavře samostatný web claude.ai/design",
+        "en": "Claude Design: standalone claude.ai/design closes December 14"
+      },
+      "note": {
+        "cs": "Projekt přesune jeho vlastník volbou Move to Claude nebo ho stáhne jako ZIP; chaty a komentáře se nepřenesou, přesun nejde vrátit. Claude Design je teď typ artefaktu ve všech tarifech.",
+        "en": "A project’s owner moves it via Move to Claude or downloads a ZIP; chats and comments don’t carry over; moves are final. It’s now an artifact type on every plan."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/claude-design-has-moved-into-claude"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-17",
+      "title": {
+        "cs": "Claude projects: od 17. prosince se u způsobilých Team organizací zapnou samy",
+        "en": "Claude projects: default-on for eligible Team orgs from December 17"
+      },
+      "note": {
+        "cs": "Termín se podle nápovědy Claude posunul z 9. na 17. prosince. Kdo nechce, zvolí vlastník předtím v Organization settings > Projects Keep disabled; v Enterprise zůstávají vypnuté.",
+        "en": "Per Claude’s Help Center, the date moved from December 9 to 17. To opt out, an Owner selects Keep disabled in Organization settings > Projects first; Enterprise stays off."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/18672918-turn-on-the-new-version-of-projects-for-your-team-or-enterprise-organization"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/claude-projects-beta-team-enterprise"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-31",
+      "title": {
+        "cs": "Copilot: staré naplánované prompty přestanou 31. prosince běžet",
+        "en": "Copilot: legacy scheduled prompts stop running December 31"
+      },
+      "note": {
+        "cs": "Staré naplánované prompty (běží přes Power Platform) skončí. Plán, který má běžet dál, musí uživatel založit znovu jako naplánovanou úlohu (10 aktivních, 50 celkem). Historie zůstane, správce nic nastavovat nemusí.",
+        "en": "Old scheduled prompts (running on Power Platform) retire. Users must recreate schedules they want to keep as scheduled tasks (10 active, 50 total). History stays; no admin action needed."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/copilot/manage/scheduled-prompts"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-15",
+      "title": {
+        "cs": "Purview: od 15. ledna staré zásady Teams přestanou platit pro interakce Copilota",
+        "en": "Purview: legacy Teams policies stop covering Copilot interactions January 15"
+      },
+      "note": {
+        "cs": "Zásady „Teams chats and Copilot interactions“ budou platit jen pro Teams; interakce Copilota, i dřív uchované, jimi už nebudou uchovávány ani mazány. Založ novou zásadu s umístěním Microsoft Copilot Experiences.",
+        "en": "‘Teams chats and Copilot interactions’ policies become Teams-only; Copilot interactions, including previously retained ones, are no longer retained or deleted by them. Create a policy for Microsoft Copilot Experiences location."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/purview/create-retention-policies"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-15",
+      "title": {
+        "cs": "Power BI: 15. ledna skončí samostatný Copilot a App Copilot",
+        "en": "Power BI: standalone Copilot and App Copilot retire January 15"
+      },
+      "note": {
+        "cs": "Zmizí z levého menu, Power BI Home, Teams i mobilu; znovu zapnutý vydrží jen do tohoto data. Náhradou je Microsoft Copilot v Power BI a Fabric.",
+        "en": "It disappears from the left navigation, Power BI Home, Teams, and mobile; re-enabling it only lasts until then. The replacement is Microsoft Copilot in Power BI and Fabric."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/fabric/iq/connectors/copilot-power-bi-fabric"
+        }
+      ],
+      "tentative": false
+    }
+  ]
+}
