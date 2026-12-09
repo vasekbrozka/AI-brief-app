@@ -8496,8 +8496,8 @@
         "en": "SharePoint: Copilot turns a list into a live dashboard"
       },
       "summary": {
-        "cs": "Microsoft 3. prosince v přehledu novinek Copilota v SharePointu představil HTML zobrazení seznamů: Copilot z dat seznamu nebo knihovny vytvoří interaktivní dashboard či report a uloží ho jako zobrazení napojené na živá data. Licenci Copilota potřebuje jen ten, kdo zobrazení vytváří; používat ho může každý, kdo seznam otevře.",
-        "en": "In its December 3 Copilot in SharePoint roundup, Microsoft introduced HTML list views: Copilot turns a list or library into an interactive dashboard or report and saves it as a view connected to live data. Only the person building the view needs a Copilot license; anyone who can open the list can use it."
+        "cs": "Microsoft 3. prosince v přehledu novinek Copilota v SharePointu představil HTML zobrazení seznamů: Copilot z dat seznamu nebo knihovny vytvoří interaktivní dashboard či report a uloží ho jako zobrazení napojené na živá data. Licenci Microsoft 365 Copilot potřebuje jen ten, kdo zobrazení vytváří; používat ho může každý, kdo seznam otevře.",
+        "en": "Microsoft’s December 3 SharePoint roundup introduced HTML list views: Copilot turns a list or library into an interactive dashboard or report and saves it as a view connected to live data. Only the person building the view needs a Microsoft 365 Copilot license; anyone who can open the list can use it."
       },
       "why": {
         "cs": "V seznamu klikni na Add view > Dashboard a Copilot připraví prompt, nebo zadej vlastní. Hodí se na školení: třeba přehled projektů s prošlými termíny nahoře pro celý tým. Jen komerční prostředí (Worldwide).",
@@ -8523,12 +8523,12 @@
         "en": "Copilot Dashboard: export adoption metrics for your own reports"
       },
       "summary": {
-        "cs": "Microsoft 9. prosince na roadmapě posunul export metrik z Copilot Dashboardu do zavádění pro všechny. Stáhneš týdenní metriky po uživatelích s anonymními ID za šest měsíců, včetně Copilot Chatu bez licence. Denní export za 28 dní je zatím v náhledu, obecně dostupný má být v lednu.",
-        "en": "On December 9, Microsoft’s roadmap moved Copilot Dashboard metrics export to rolling out for everyone. You can download six months of weekly per-user metrics with anonymized IDs, including Copilot Chat without a license. Daily export for 28 days stays in preview, with general availability planned for January."
+        "cs": "Microsoft 9. prosince na roadmapě přepnul export metrik z Copilot Dashboardu do stavu Rolling out (postupné zavádění); dokumentace ho zatím vede jako náhled. Stáhneš týdenní metriky po uživatelích s anonymizovanými ID za šest měsíců, včetně Copilot Chatu bez licence. Denní export za 28 dní má být obecně dostupný v lednu.",
+        "en": "On December 9, Microsoft’s roadmap moved Copilot Dashboard metrics export to Rolling out (gradual rollout); the documentation still calls it a preview. You can download six months of weekly per-user metrics with anonymized IDs, including Copilot Chat without a license. Daily 28-day export should be generally available in January."
       },
       "why": {
-        "cs": "V dashboardu vyber Export data. Potřebuješ globální přístup a tenant s aspoň 50 licencemi Copilota či Viva Insights. Správce může zapnout i export s identifikačními údaji, ten posuď kvůli GDPR.",
-        "en": "In the dashboard, select Export data. You need global access and a tenant with at least 50 Copilot or Viva Insights licenses. Admins can also enable identifiable exports; review those for GDPR."
+        "cs": "V dashboardu vyber Export data. Potřebuješ globální přístup (k datům celé firmy, ne jen týmu) a organizaci s aspoň 50 licencemi Copilota či Viva Insights. Export zpracovává osobní údaje, posuď ho kvůli GDPR.",
+        "en": "In the dashboard, select Export data. You need global access (company-wide data, not just your team) and an organization with at least 50 Copilot or Viva Insights licenses. The export involves personal data; review GDPR."
       },
       "sources": [
         {
@@ -8558,12 +8558,12 @@
         "en": "Claude mobile apps get quiz, translation, and link cards"
       },
       "summary": {
-        "cs": "Aplikace Claude pro iPhone a Android od 24. listopadu umí odpovídat kartami, kvízovou, překladovou a odkazovou, stejně jako na webu claude.ai. Funkce je dostupná v tarifech Free, Pro, Max a Team v nejnovější verzi aplikace a zavádí se postupně.",
+        "cs": "Aplikace Claude pro iPhone a Android od 24. listopadu umí odpovídat kvízovými, překladovými a odkazovými kartami jako web claude.ai. Funkce je dostupná v tarifech Free, Pro, Max a Team v nejnovější verzi aplikace a zavádí se postupně.",
         "en": "Since November 24, the Claude apps for iPhone and Android can answer with quiz, translation, and link cards, as on claude.ai. The feature is available on Free, Pro, Max, and Team plans in the latest app version and is rolling out."
       },
       "why": {
-        "cs": "Aktualizuj aplikaci. Karta s odkazem načte jen ikonu webu, ne stránku, a před otevřením mimo aplikaci se zeptá. Správci týmů mohou karty vypnout stejným nastavením jako na webu.",
-        "en": "Update the app. A link card loads only the site’s icon, not the page, and asks before opening outside the app. Team admins can turn cards off with the same setting as on the web."
+        "cs": "Aktualizuj aplikaci. Odkazová karta načte jen ikonu webu, ne stránku; název a text píše Claude a před otevřením mimo aplikaci se zeptá. Správci v tarifu Team mohou karty vypnout.",
+        "en": "Update the app. A link card loads only the site’s icon, not the page; Claude writes its title and text, and it asks before opening outside the app. Team plan admins can turn cards off."
       },
       "sources": [
         {
