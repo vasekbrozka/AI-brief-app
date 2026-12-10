@@ -28,32 +28,6 @@
       }
     },
     {
-      "slug": "tip-claude-carplay",
-      "category": "tools",
-      "theme": "claude",
-      "verified": true,
-      "title": {
-        "cs": "Claude teď mluví s tebou i přes CarPlay v autě",
-        "en": "Claude now talks to you through CarPlay in your car"
-      },
-      "summary": {
-        "cs": "Claude na iPhonu od 4. září podporuje Apple CarPlay — z displeje auta spustíš hlasový rozhovor bez dotýkání telefonu, se zapnutím/vypnutím mikrofonu i vizuálním náznakem, kdy Claude poslouchá nebo mluví. Ovládat auto nebo telefon zatím neumí, appku musíš spustit ručně. Je pátým velkým chatbotem s podporou CarPlay.",
-        "en": "Since September 4, Claude on iPhone supports Apple CarPlay — start a hands-free voice chat from your car's display, with mute controls and visual cues for when Claude is listening or talking. It cannot control the car or phone yet, and you must open the app manually — the fifth major chatbot with CarPlay support."
-      },
-      "sources": [
-        {
-          "name": "MacRumors",
-          "url": "https://www.macrumors.com/2026/09/04/anthropics-claude-is-coming-to-carplay/"
-        },
-        {
-          "name": "NewsBytes",
-          "url": "https://www.newsbytesapp.com/news/science/anthropic-claude-integrates-with-carplay-for-hands-free-chat/story"
-        }
-      ],
-      "added": "2026-09-10",
-      "used": "2026-09-10"
-    },
-    {
       "slug": "tip-perplexity-portable-computer-windows",
       "category": "tools",
       "theme": "other",
@@ -8575,6 +8549,41 @@
       "used": "2026-12-09"
     },
     {
+      "slug": "tip-m365-copilot-adoption-hub-role-pages",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-11-17",
+      "title": {
+        "cs": "Copilot hub na Microsoft Adoption: podklady podle rolí",
+        "en": "Microsoft Adoption’s Copilot hub now has role-based pages"
+      },
+      "summary": {
+        "cs": "Microsoft 17. listopadu na webu Microsoft Adoption spustil přepracovaný Copilot hub se stránkami pro čtyři role: uživatele, lídry, šampiony a správce IT. Každá shromažďuje scénáře, prompty a podklady pro danou roli; galerie promptů nabízí hotová zadání pro Copilot Chat i Copilot Cowork podle role a úkolu.",
+        "en": "On November 17, Microsoft launched a redesigned Copilot hub on Microsoft Adoption with pages for four roles: users, leaders, champions, and IT admins. Each collects scenarios, prompts, and resources for that role; the Prompt Gallery offers ready-made prompts for Copilot Chat and Copilot Cowork by role and task."
+      },
+      "why": {
+        "cs": "Stránku Users pošli uživatelům jako rozcestník ke školení. Na stránce Champions jsou šablona úvodního e-mailu, 30denní aktivační sprint, podklady pro workshop s prompty i měření dopadu šampionů.",
+        "en": "Send users the Users page as a starting point for workshops. The Champions page has a kick-off email template, a 30-day activation sprint, a toolkit for prompt workshops, and guidance on measuring champions’ impact."
+      },
+      "sources": [
+        {
+          "name": "Microsoft",
+          "url": "https://adoption.microsoft.com/en-us/copilot/"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://adoption.microsoft.com/en-us/copilot/champions/"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://adoption.microsoft.com/en-us/release-notes/"
+        }
+      ],
+      "added": "2026-12-10",
+      "used": "2026-12-10"
+    },
+    {
       "slug": "tip-m365-copilot-insights-agent-agent-adoption",
       "category": "tools",
       "theme": "copilot",
@@ -8585,12 +8594,12 @@
         "en": "Insights Agent: ask Copilot how well agents are adopted"
       },
       "summary": {
-        "cs": "Microsoft v listopadu zavedl Microsoft 365 Insights Agent: v Copilot Chatu odpovídá na otázky o využití agentů v tenantu, třeba denní, týdenní a měsíční aktivní uživatele, udržení, trendy adopce a srovnání agentů. Vlastník agenta vidí i hodnocení a komentáře, pokud sdílení zpětné vazby povolí správce.",
-        "en": "In November, Microsoft rolled out the Microsoft 365 Insights Agent: in Copilot Chat it answers questions about agent usage in your tenant, such as daily, weekly, and monthly active users, retention, adoption trends, and agent comparisons. Agent owners also see ratings and comments if an admin enables feedback sharing."
+        "cs": "Microsoft v listopadu zavedl agenta Microsoft 365 Insights Agent: v Copilot Chatu odpovídá na otázky o využití agentů v tenantu, třeba denní, týdenní a měsíční aktivní uživatele, udržení, trendy adopce a srovnání agentů. Vlastník agenta vidí i hodnocení a komentáře, pokud sdílení zpětné vazby povolí správce.",
+        "en": "In November, Microsoft rolled out an agent called Microsoft 365 Insights Agent: in Copilot Chat it answers questions about agent usage in your tenant, such as daily, weekly, and monthly active users, retention, adoption trends, and agent comparisons. Agent owners also see ratings and comments if an admin enables feedback sharing."
       },
       "why": {
         "cs": "V Copilot Chatu najdi v nabídce agentů Insights Agent a zeptej se třeba Provide all usage insights for (název agenta). Stačí licence Microsoft 365 Copilot; výsledky jsou souhrnné, bez jmen uživatelů.",
-        "en": "In Copilot Chat, find Insights Agent in the agent picker and ask, for example, Provide all usage insights for (agent name). A Microsoft 365 Copilot license is enough; results are aggregate, without user names."
+        "en": "In Copilot Chat, open the agent picker, find Insights Agent, and ask, for example, Provide all usage insights for (agent name). A Microsoft 365 Copilot license is enough; results are aggregate, without user names."
       },
       "sources": [
         {
@@ -8607,6 +8616,64 @@
         }
       ],
       "added": "2026-12-09",
+      "used": "2026-12-10"
+    },
+    {
+      "slug": "tip-claude-academy-ask-claude-in-lessons",
+      "category": "tools",
+      "theme": "claude",
+      "verified": true,
+      "eventDate": "2026-12-10",
+      "title": {
+        "cs": "Claude Academy: s lekcemi ti nově pomůže Claude",
+        "en": "Claude Academy: Claude now helps you with lessons"
+      },
+      "summary": {
+        "cs": "Od 10. prosince se v tarifech Team a Enterprise zapíná Claude in Academy, pokud vlastník nezvolil jinak: při kurzech v Claude Academy se můžeš Clauda ptát na látku, nechat si úsek lekce převést na diagram nebo z něj udělat kvíz. Dotazy se počítají do běžného využití Clauda.",
+        "en": "From December 10, Claude in Academy turns on for Team and Enterprise plans unless an owner chose otherwise: while taking Claude Academy courses, you can ask Claude about the material, turn a lesson passage into a diagram, or quiz yourself on it. Questions count toward your normal Claude usage."
+      },
+      "why": {
+        "cs": "V lekci stiskni Ctrl+K (na Macu ⌘K), nebo označ úsek a zvol Quiz me či Visualize. Dotazy se neukládají do historie; firemní reporty ukazují zápis do kurzů a dokončení, ne dotazy.",
+        "en": "In a lesson, press Ctrl+K (⌘K on Mac), or select a passage and choose Quiz me or Visualize. Questions aren’t saved to chat history; company reports show course enrollment and completion, not questions."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/18692342-manage-claude-in-academy-for-your-organization"
+        }
+      ],
+      "added": "2026-12-10",
+      "used": "2026-12-10"
+    },
+    {
+      "slug": "tip-m365-copilot-studio-maker-credentials-sharing-control",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-11-03",
+      "title": {
+        "cs": "Copilot Studio: správce zablokuje sdílení agentů s účtem tvůrce",
+        "en": "Copilot Studio: admins can block agents sharing maker credentials"
+      },
+      "summary": {
+        "cs": "Microsoft v listopadu (stránka ze 3. 11.) přidal do Copilot Studia nastavení prostředí Sharing agents with embedded maker credentials. Agent, který při běhu používá přihlášení svého tvůrce, může po sdílení jednat s jeho oprávněními. Režim All sharing allowed tvůrce jen upozorní, Safe sharing enforced nové sdílení i publikování zablokuje.",
+        "en": "In November (page dated November 3), Microsoft added the Sharing agents with embedded maker credentials environment setting to Copilot Studio. An agent that runs with its maker’s sign-in can act with the maker’s access once shared. All sharing allowed only warns makers; Safe sharing enforced blocks new sharing and publishing."
+      },
+      "why": {
+        "cs": "V Power Platform admin center > Manage > Environments > Settings > Features začni na vývojovém prostředí režimem All sharing allowed. Už sdílené agenty nastavení zpětně nezruší.",
+        "en": "In Power Platform admin center > Manage > Environments > Settings > Features, start with All sharing allowed in a development environment. It doesn’t unshare agents that are already shared."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/microsoft-copilot-studio/configure-sharing-agents-embedded-maker-credentials"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/microsoft-copilot-studio/whats-new"
+        }
+      ],
+      "added": "2026-12-10",
       "used": null
     }
   ]

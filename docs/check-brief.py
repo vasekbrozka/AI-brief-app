@@ -130,6 +130,8 @@ CANONICAL_NAMES = {
     "edpb.europa.eu": "EDPB", "digital-strategy.ec.europa.eu": "European Commission",
     # 8. 12.: primární zdroj subjektu zprávy — vlastní zpráva neziskové organizace TechEquity (průzkum mezi pracovníky v technologiích)
     "techequity.us": "TechEquity",
+    # 10. 12.: primární zdroj subjektu zprávy — vlastní zpráva poradenské firmy EY (průzkum Work Reimagined 2026)
+    "ey.com": "EY",
 }
 
 # --- zdroje: tiery důvěryhodnosti (viz recept, sekce Zdroje) ------------------
@@ -183,6 +185,8 @@ T1_DOMAINS = [
     "srovname.cz",
     # 8. 12.: primární zdroj subjektu zprávy — vlastní zpráva neziskové organizace TechEquity (průzkum „Tech Workers Speak Out“, T1 pro vlastní zjištění)
     "techequity.us",
+    # 10. 12.: primární zdroj subjektu zprávy — vlastní zpráva EY o průzkumu Work Reimagined 2026 (T1 jen pro vlastní zjištění průzkumu)
+    "ey.com",
 ]
 T1_SUFFIXES = [".gov", ".gov.uk", "europa.eu"]
 # Tier 2 = reputabilní média.

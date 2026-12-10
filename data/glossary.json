@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "terms": [
     {
       "id": "quantization",
@@ -2792,8 +2792,8 @@
         "Microsoft EU Data Boundary"
       ],
       "short": {
-        "cs": "Smluvní závazek Microsoftu ukládat a zpracovávat data zákazníků z EU a EFTA ve službách jako Microsoft 365 uvnitř EU a EFTA, bez zapínání a příplatku. Výjimky, třeba dosud modely Claude v Copilotu, uvádí v dokumentaci.",
-        "en": "Microsoft’s contractual commitment to store and process EU and EFTA customers’ data for services like Microsoft 365 within the EU and EFTA. Documented exceptions so far include Claude models in Copilot."
+        "cs": "Smluvní závazek Microsoftu ukládat a zpracovávat data zákazníků z EU a EFTA ve službách jako Microsoft 365 uvnitř EU a EFTA, bez zapínání a příplatku. Výjimky (část modelů Claude, flex routing) uvádí v dokumentaci.",
+        "en": "Microsoft’s contractual commitment to store and process EU and EFTA customers’ data for services like Microsoft 365 within the EU and EFTA. Documented exceptions include some Claude models in Copilot and flex routing."
       }
     },
     {
@@ -2811,6 +2811,56 @@
       "short": {
         "cs": "Záruka, že data zůstanou uložená, případně i zpracovaná, ve zvolené zemi či regionu, třeba v EU. Firmy ji často potřebují kvůli regulaci nebo smlouvám se zákazníky.",
         "en": "A guarantee that data stays stored, and sometimes processed, in a chosen country or region, such as the EU. Organizations often need it for regulation or customer contracts."
+      }
+    },
+    {
+      "id": "flex-routing",
+      "term": {
+        "cs": "Flex routing (EU a EFTA)",
+        "en": "Flex routing (EU and EFTA)"
+      },
+      "aliases": [
+        "flex routing",
+        "flex routingu",
+        "flex routingem"
+      ],
+      "short": {
+        "cs": "Nastavení Copilota v EU a EFTA: ve špičce smí model zpracovat dotaz i mimo EU Data Boundary (USA, Kanada, Austrálie). Uložená data až na výjimky zůstávají v EU; správce ho může vypnout.",
+        "en": "A Copilot setting for the EU and EFTA: at peak demand, models may process requests outside the EU Data Boundary (US, Canada, Australia). Stored data mostly stays in the EU; admins can turn it off."
+      }
+    },
+    {
+      "id": "copilot-credits",
+      "term": {
+        "cs": "Copilot Credits",
+        "en": "Copilot Credits"
+      },
+      "aliases": [
+        "Copilot Credits",
+        "Copilot Credit",
+        "kredity Copilota",
+        "kreditů Copilota",
+        "kredity Copilot Credits"
+      ],
+      "short": {
+        "cs": "Jednotka, kterou Microsoft účtuje spotřebu Copilota placenou podle využití, třeba agentů v Copilot Studiu nebo práce Copilot Cowork. Platí se průběžně, nebo předem v předplaceném plánu.",
+        "en": "The unit Microsoft uses to bill usage-based Copilot consumption, such as agents in Copilot Studio or Copilot Cowork work. You pay as you go or in advance with a pre-purchase plan."
+      }
+    },
+    {
+      "id": "enterprise-agreement",
+      "term": {
+        "cs": "Enterprise Agreement (EA)",
+        "en": "Enterprise Agreement (EA)"
+      },
+      "aliases": [
+        "Enterprise Agreement",
+        "Enterprise Agreements",
+        "Enterprise Agreementu"
+      ],
+      "short": {
+        "cs": "Multilicenční smlouva Microsoftu pro organizace s centrálním nákupem: licence a cloudové služby kupují ve velkém se slevou, obvykle přes licenčního partnera. Jiné cesty nákupu jsou třeba CSP nebo MCA-E.",
+        "en": "Microsoft’s volume licensing agreement for organizations with centralized purchasing: they buy licenses and cloud services in volume at discounted rates, usually through a licensing partner. Other routes include CSP or MCA-E."
       }
     }
   ]

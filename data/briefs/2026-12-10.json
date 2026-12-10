@@ -1,0 +1,446 @@
+{
+  "date": "2026-12-10",
+  "sample": false,
+  "headline": {
+    "cs": "Copilot: Claude Opus a Sonnet 5.5 nově v EU",
+    "en": "Copilot: EU-hosted Claude Opus and Sonnet 5.5 now available"
+  },
+  "items": [
+    {
+      "id": "2026-12-10-microsoft-copilot-claude-eu-data-boundary-hosting",
+      "kind": "news",
+      "category": "tools",
+      "highlight": true,
+      "verified": true,
+      "eventDate": "2026-12-09",
+      "title": {
+        "cs": "Copilot: Claude Opus a Sonnet 5.5 nově v EU",
+        "en": "Copilot: EU-hosted Claude Opus and Sonnet 5.5 now available"
+      },
+      "summary": {
+        "cs": "Microsoft od 9. prosince nabízí zákazníkům v EU Data Boundary Claude Opus 5.5 a Sonnet 5.5 se zpracováním v EU. Správce musí zvolit nastavení Models hosted within the EU; kde byl Claude zapnutý před 9. prosincem, je nastaveno zpracování i mimo EU. Při zapnutém flex routingu může zpracování ve špičce i tak odejít mimo EU.",
+        "en": "From December 9, Microsoft offers eligible EU Data Boundary customers Claude Opus 5.5 and Sonnet 5.5 processed in the EU. Admins must pick Models hosted within the EU setting; where Claude was on before December 9, it’s set to within and outside the EU. With flex routing on, peak-time processing can still leave the EU."
+      },
+      "why": {
+        "cs": "Volbu najdeš v Copilot > Settings > View all > AI providers operating as Microsoft subprocessors > Anthropic. Uživatelé pak uvidí jen tyto dva modely Claude; vypnutí flex routingu platí pro celý Copilot.",
+        "en": "Find it in Copilot > Settings > View all > AI providers operating as Microsoft subprocessors > Anthropic. Users then see only these two Claude models; turning off flex routing affects all of Copilot."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/copilot/implement/connect-to-ai-subprocessor"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/copilot/implement/copilot-anthropic-apps"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/copilot/manage/copilot-flex-routing"
+        }
+      ],
+      "followsUp": {
+        "date": "2026-12-09",
+        "id": "2026-12-09-microsoft-copilot-eu-claude-default-on",
+        "title": {
+          "cs": "Copilot v EU: Claude od 9. prosince všem, kdo nezvolili jinak",
+          "en": "EU Copilot: Claude for all from December 9 unless set otherwise"
+        }
+      }
+    },
+    {
+      "id": "2026-12-10-claude-microsoft-365-write-tools-default-always-ask",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-09",
+      "title": {
+        "cs": "Claude: zápis do Microsoft 365 se zapíná s potvrzením",
+        "en": "Claude: Microsoft 365 write tools turn on with approval"
+      },
+      "summary": {
+        "cs": "Anthropic od 9. prosince postupně zapíná v konektoru Microsoft 365 nástroje pro zápis, které byly ve výchozím stavu vypnuté a správce je nezablokoval; Claude se před každým použitím zeptá (Always ask). Týká se způsobilých organizací Team a Enterprise s konektorem přidaným před 9. listopadem. Nástroje posílají e-maily a zprávy v Teams, mění kalendář a soubory.",
+        "en": "From December 9, Anthropic is gradually turning on Microsoft 365 connector write tools that were off by default and that no admin blocked, set to Always ask. It applies to eligible Team and Enterprise organizations that added the connector before November 9. The tools send email and Teams messages and change calendar events and files."
+      },
+      "why": {
+        "cs": "V Organization settings > Connectors > Microsoft 365 zvol u každého nástroje Always allow, Always ask, nebo Blocked; s Always allow Claude jedná bez dotazu. Starší souhlas v Entra musí globální správce obnovit.",
+        "en": "In Organization settings > Connectors > Microsoft 365, set each tool to Always allow, Always ask, or Blocked; with Always allow, Claude acts without asking. A Global Administrator must renew older Entra consent."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-microsoft-copilot-credit-prepurchase-plans-ea-only",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-07",
+      "title": {
+        "cs": "Copilot Credits: předplacené plány od ledna jen přes EA",
+        "en": "Copilot Credit pre-purchase plans go EA-only in January"
+      },
+      "summary": {
+        "cs": "Podle dokumentace Microsoftu (aktualizace 7. prosince) půjdou od 1. ledna 2027 předplacené plány Copilot Credit a Microsoft Agent nově koupit jen přes Enterprise Agreement, ne přes CSP, MCA-E ani online. Obnovy končí ve všech kanálech včetně EA a odpadnou stupňovité slevy. Stávající plány platí do konce období.",
+        "en": "Per Microsoft’s documentation (updated December 7), from January 1, 2027, Copilot Credit and Microsoft Agent pre-purchase plans can be bought only through Enterprise Agreements, not CSP, MCA-E, or online. Renewals end in every channel, including EA, and tiered volume discounts no longer apply. Existing plans stay valid through their terms."
+      },
+      "why": {
+        "cs": "Kdo kupuje kredity pro Copilot Studio či Copilot Cowork se slevou přes CSP, má poslední šanci do 31. prosince; zákazníkům MCA-E Microsoft nabízí AI Flex Plan. Automatická obnova plánu už neproběhne.",
+        "en": "Clients buying discounted credits for Copilot Studio or Copilot Cowork through CSP have until December 31; Microsoft points eligible MCA-E customers to AI Flex Plan. Plans won’t auto-renew anymore."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/azure/cost-management-billing/reservations/copilot-credit-p3"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/azure/cost-management-billing/reservations/agent-pre-purchase"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-ey-work-reimagined-2026-daily-ai-use-redesign-gap",
+      "kind": "news",
+      "category": "research",
+      "verified": true,
+      "eventDate": "2026-12-09",
+      "title": {
+        "cs": "EY: AI denně používá 68 % zaměstnanců, přestavba práce vázne",
+        "en": "EY: 68% use AI daily, but work redesign lags"
+      },
+      "summary": {
+        "cs": "EY 9. prosince zveřejnila průzkum mezi 21 500 zaměstnanci ze 70+ zemí (srpen–září 2026). AI používá 95 % z nich, denně 68 % (v roce 2024 jen 23 %). Přepracování postupů kvůli AI ale zažilo jen 35 %, ačkoli 63 % ho považuje za nutné pro plný přínos AI.",
+        "en": "On December 9, EY published a survey of 21,500 employees in 70+ countries (August–September 2026). AI adoption is 95%, and 68% use it daily (23% in 2024). Yet only 35% have seen workflows redesigned alongside AI, while 63% say redesign is needed to get AI’s full value."
+      },
+      "why": {
+        "cs": "Do plánu adopce: přínos podle EY nedávají samotné nástroje, ale přestavba postupů. Pozor na stínovou AI: 54 % nejjistějších uživatelů AI použilo pro práci soukromý účet. Podle The Register EY takovou přestavbu sama prodává.",
+        "en": "For adoption plans: per EY, value comes from redesigning work, not tools alone. Watch shadow AI: 54% of the most AI-confident staff used personal AI accounts for work. The Register notes EY sells such redesign."
+      },
+      "sources": [
+        {
+          "name": "EY",
+          "url": "https://www.ey.com/en_gl/insights/workforce/work-reimagined-survey"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-claude-explore-shared-artifacts-beta",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-09",
+      "title": {
+        "cs": "Claude: stránka Explore ukáže artefakty, které sdílejí kolegové",
+        "en": "Claude: Explore shows artifacts your coworkers share"
+      },
+      "summary": {
+        "cs": "Anthropic 9. prosince spustil v betě stránku Explore pro tarify Team a Enterprise na webu a v desktopové aplikaci. Najdeš na ní artefakty, které kolegové sdílejí s firmou, třeba dashboardy či kalkulačky; použiješ je, nebo přes Make your own získáš vlastní kopii k úpravám. V Team je zapnutá, v Enterprise ji zapíná vlastník.",
+        "en": "On December 9, Anthropic launched Explore in beta for Team and Enterprise plans on web and desktop. It lists artifacts coworkers share with the company, like dashboards or calculators; use one as is, or choose Make your own for a private copy to change. It’s on for Team; on Enterprise, an owner turns it on."
+      },
+      "why": {
+        "cs": "Pro adopci: nejlepší artefakty může správce připnout nahoru, třeba pro nováčky. Kopie ale může nést soubory a uložená data originálu, které kolega vidí; před sdílením je zkontroluj.",
+        "en": "For adoption: admins can feature the best artifacts at the top, for example for new hires. A copy may carry the original’s files and saved data the coworker can see; check before sharing."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/explore-is-now-in-beta"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/resources/articles/explore-artifacts"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-claude-enterprise-unified-claude-custom-roles",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-08",
+      "title": {
+        "cs": "Claude Enterprise: sjednocený Claude zapnut i vlastním rolím",
+        "en": "Claude Enterprise: unified Claude turned on for custom roles"
+      },
+      "summary": {
+        "cs": "Anthropic v nápovědě (aktualizace 9. prosince) uvádí, že 8. prosince se sjednocený Claude, kde chat podle potřeby pokračuje v cloudovém prostředí Coworku, zapnul i vlastním rolím s povoleným chatem a spouštěním kódu, a to i tam, kde ho správce pro roli vypnul. Týká se organizací Enterprise, které nastavení nechaly ve výchozím stavu.",
+        "en": "Anthropic’s help article (updated December 9) says on December 8, unified Claude, where a chat continues in a Cowork cloud environment when needed, turned on for custom roles with chat and code execution selected, even where an admin had turned it off for that role. It applies to Enterprise organizations still on the default setting."
+      },
+      "why": {
+        "cs": "Zkontroluj Organization settings > Roles: po rolích to jde vypnout do data ukončení odděleného chatu a Coworku (je v e-mailu správcům). Potom pomůže jen odebrat chat ze všech vlastních rolí člena.",
+        "en": "Check Organization settings > Roles: you can turn it off per role until your deprecation date (see the admin email). After that, only removing chat from all of a member’s custom roles keeps them out."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/17444462-set-up-and-manage-the-new-unified-claude-experience-for-your-enterprise-organization"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/13930452-manage-custom-roles-on-enterprise-plans"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-claude-enterprise-security-center-generally-available",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-09",
+      "title": {
+        "cs": "Claude Enterprise: Security Center shrne nastavení zabezpečení",
+        "en": "Claude Enterprise: Security Center sums up security settings"
+      },
+      "summary": {
+        "cs": "Anthropic 9. prosince uvolnil pro Claude Enterprise Security Center: na jedné stránce ukáže nastavení zabezpečení chatu, Coworku a Claude Code, u každého aktuální hodnotu, a kde je jedna volba zjevně lepší, i doporučenou. U nevyhovujícího nastavení vysvětlí proč a kde ho změnit. Jde o doporučení Anthropicu, ne certifikaci.",
+        "en": "On December 9, Anthropic made Security Center generally available on Claude Enterprise: one page shows chat, Cowork, and Claude Code security settings, each with its current value and, where one option is clearly better, a recommended one. Failing controls explain why and where to change them. It’s guidance, not certification."
+      },
+      "why": {
+        "cs": "Otevře ho vlastník nebo člen s vlastní rolí Security posture v Organization settings > Security posture na webu. Od 8. prosince je obecně dostupná i centrální správa více organizací Claude; zapojení nejde vrátit.",
+        "en": "Owners or members with a Security posture custom role open it in Organization settings > Security posture on the web. Centralized management of multiple Claude organizations is GA since December 8; enrollment can’t be undone."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/security-center-is-generally-available"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/centralized-management-is-generally-available"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-google-gemini-agent-workspace-business-rollout",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-09",
+      "title": {
+        "cs": "Google: Gemini agent míří do Workspace Business",
+        "en": "Google brings the Gemini agent to Workspace Business"
+      },
+      "summary": {
+        "cs": "Google 9. prosince začal postupně zavádět Gemini agenta pro nové zákazníky Workspace Business Standard a Plus: v Gmailu, Dokumentech či Tabulkách zvládne vícekrokovou práci napříč aplikacemi, Business Starter dostane jen samostatnou aplikaci. Stávající firemní zákazníci přijdou na řadu v příštích týdnech. Podle Googlu může správce přidat i modely Claude.",
+        "en": "On December 9, Google began rolling out the Gemini agent to new Workspace Business Standard and Plus customers: in Gmail, Docs, or Sheets it handles multi-step work across apps, while Business Starter gets only the standalone app. Existing business customers follow in coming weeks. Per Google, admins can also add Claude models."
+      },
+      "why": {
+        "cs": "Pro klienty, kteří srovnávají s Copilotem: agent se přes MCP napojí i na Microsoft 365, Jira či Salesforce a identity agentů jde spravovat v Entra ID. Vlastní pravidla DLP Google teprve chystá.",
+        "en": "For clients comparing it with Copilot: the agent connects via MCP to Microsoft 365, Jira, or Salesforce, and agent identities can be managed in Entra ID. Custom DLP policies are still coming."
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+        },
+        {
+          "name": "Google",
+          "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-tip-m365-copilot-adoption-hub-role-pages",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-11-17",
+      "title": {
+        "cs": "Copilot hub na Microsoft Adoption: podklady podle rolí",
+        "en": "Microsoft Adoption’s Copilot hub now has role-based pages"
+      },
+      "summary": {
+        "cs": "Microsoft 17. listopadu na webu Microsoft Adoption spustil přepracovaný Copilot hub se stránkami pro čtyři role: uživatele, lídry, šampiony a správce IT. Každá shromažďuje scénáře, prompty a podklady pro danou roli; galerie promptů nabízí hotová zadání pro Copilot Chat i Copilot Cowork podle role a úkolu.",
+        "en": "On November 17, Microsoft launched a redesigned Copilot hub on Microsoft Adoption with pages for four roles: users, leaders, champions, and IT admins. Each collects scenarios, prompts, and resources for that role; the Prompt Gallery offers ready-made prompts for Copilot Chat and Copilot Cowork by role and task."
+      },
+      "why": {
+        "cs": "Stránku Users pošli uživatelům jako rozcestník ke školení. Na stránce Champions jsou šablona úvodního e-mailu, 30denní aktivační sprint, podklady pro workshop s prompty i měření dopadu šampionů.",
+        "en": "Send users the Users page as a starting point for workshops. The Champions page has a kick-off email template, a 30-day activation sprint, a toolkit for prompt workshops, and guidance on measuring champions’ impact."
+      },
+      "sources": [
+        {
+          "name": "Microsoft",
+          "url": "https://adoption.microsoft.com/en-us/copilot/"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://adoption.microsoft.com/en-us/copilot/champions/"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://adoption.microsoft.com/en-us/release-notes/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-tip-m365-copilot-insights-agent-agent-adoption",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-11-20",
+      "title": {
+        "cs": "Insights Agent: zeptej se Copilota, jak se ujímají agenti",
+        "en": "Insights Agent: ask Copilot how well agents are adopted"
+      },
+      "summary": {
+        "cs": "Microsoft v listopadu zavedl agenta Microsoft 365 Insights Agent: v Copilot Chatu odpovídá na otázky o využití agentů v tenantu, třeba denní, týdenní a měsíční aktivní uživatele, udržení, trendy adopce a srovnání agentů. Vlastník agenta vidí i hodnocení a komentáře, pokud sdílení zpětné vazby povolí správce.",
+        "en": "In November, Microsoft rolled out an agent called Microsoft 365 Insights Agent: in Copilot Chat it answers questions about agent usage in your tenant, such as daily, weekly, and monthly active users, retention, adoption trends, and agent comparisons. Agent owners also see ratings and comments if an admin enables feedback sharing."
+      },
+      "why": {
+        "cs": "V Copilot Chatu najdi v nabídce agentů Insights Agent a zeptej se třeba Provide all usage insights for (název agenta). Stačí licence Microsoft 365 Copilot; výsledky jsou souhrnné, bez jmen uživatelů.",
+        "en": "In Copilot Chat, open the agent picker, find Insights Agent, and ask, for example, Provide all usage insights for (agent name). A Microsoft 365 Copilot license is enough; results are aggregate, without user names."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/plugins/insights-agent-overview"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/plugins/insights-agent-quickstart"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/what-s-new-in-microsoft-copilot-november-2026/ba-p/4576395"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-tip-claude-academy-ask-claude-in-lessons",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-10",
+      "title": {
+        "cs": "Claude Academy: s lekcemi ti nově pomůže Claude",
+        "en": "Claude Academy: Claude now helps you with lessons"
+      },
+      "summary": {
+        "cs": "Od 10. prosince se v tarifech Team a Enterprise zapíná Claude in Academy, pokud vlastník nezvolil jinak: při kurzech v Claude Academy se můžeš Clauda ptát na látku, nechat si úsek lekce převést na diagram nebo z něj udělat kvíz. Dotazy se počítají do běžného využití Clauda.",
+        "en": "From December 10, Claude in Academy turns on for Team and Enterprise plans unless an owner chose otherwise: while taking Claude Academy courses, you can ask Claude about the material, turn a lesson passage into a diagram, or quiz yourself on it. Questions count toward your normal Claude usage."
+      },
+      "why": {
+        "cs": "V lekci stiskni Ctrl+K (na Macu ⌘K), nebo označ úsek a zvol Quiz me či Visualize. Dotazy se neukládají do historie; firemní reporty ukazují zápis do kurzů a dokončení, ne dotazy.",
+        "en": "In a lesson, press Ctrl+K (⌘K on Mac), or select a passage and choose Quiz me or Visualize. Questions aren’t saved to chat history; company reports show course enrollment and completion, not questions."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/18692342-manage-claude-in-academy-for-your-organization"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "date": "2026-12-11",
+      "title": {
+        "cs": "ChatGPT: 11. prosince končí vlastní GPT; autoři je mohou převést na pluginy",
+        "en": "ChatGPT: custom GPTs retire December 11; creators can migrate them to plugins"
+      },
+      "note": {
+        "cs": "Vlastní GPT (chatboti s vlastním nastavením) skončí, rozhovory zůstanou. Převod na plugin nemusí jít všem; vlastní akce (napojení na služby) se nepřenesou. Vybrané prostory: odklad do 28. 2. 2027.",
+        "en": "Custom GPTs (custom chatbots) end; chats stay. Plugin migration may not work for everyone; custom actions (links to other services) don’t transfer. Selected workspaces: deferral to Feb 28, 2027."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-14",
+      "title": {
+        "cs": "Claude Design: 14. prosince se zavře samostatný web claude.ai/design",
+        "en": "Claude Design: standalone claude.ai/design closes December 14"
+      },
+      "note": {
+        "cs": "Projekt přesune jeho vlastník volbou Move to Claude nebo ho stáhne jako ZIP; chaty a komentáře se nepřenesou, přesun nejde vrátit. Claude Design je teď typ artefaktu ve všech tarifech.",
+        "en": "A project’s owner moves it via Move to Claude or downloads a ZIP; chats and comments don’t carry over; moves are final. It’s now an artifact type on every plan."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/claude-design-has-moved-into-claude"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-17",
+      "title": {
+        "cs": "Claude projects: od 17. prosince se u způsobilých Team organizací začnou zapínat",
+        "en": "Claude projects: start turning on for eligible Team orgs December 17"
+      },
+      "note": {
+        "cs": "Nápověda Claude (aktualizace 3. 12.) uvádí 17., ne 9. prosince. Kdo nové projekty nechce, ať vlastník předem zvolí Keep disabled v Organization settings > Projects; v Enterprise zůstávají vypnuté.",
+        "en": "Claude’s Help Center (updated December 3) says December 17, not 9. To opt out, an Owner selects Keep disabled in Organization settings > Projects beforehand; Enterprise stays off."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/18672918-turn-on-the-new-version-of-projects-for-your-team-or-enterprise-organization"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/claude-projects-beta-team-enterprise"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-31",
+      "title": {
+        "cs": "Copilot: staré naplánované prompty přestanou 31. prosince běžet",
+        "en": "Copilot: legacy scheduled prompts stop running December 31"
+      },
+      "note": {
+        "cs": "Staré naplánované prompty (běží přes Power Platform) skončí. Plán, který má běžet dál, musí uživatel založit znovu jako naplánovanou úlohu (10 aktivních, 50 celkem). Historie zůstane, správce nic nastavovat nemusí.",
+        "en": "Old scheduled prompts (running on Power Platform) retire. Users must recreate schedules they want to keep as scheduled tasks (10 active, 50 total). History stays; no admin action needed."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/copilot/manage/scheduled-prompts"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-15",
+      "title": {
+        "cs": "Purview: od 15. ledna staré zásady Teams přestanou platit pro interakce Copilota",
+        "en": "Purview: legacy Teams policies stop covering Copilot interactions January 15"
+      },
+      "note": {
+        "cs": "Zásady „Teams chats and Copilot interactions“ budou platit jen pro Teams; interakce Copilota, i dřív uchované, jimi už nebudou uchovávány ani mazány. Založ novou zásadu s umístěním Microsoft Copilot Experiences.",
+        "en": "‘Teams chats and Copilot interactions’ policies become Teams-only; Copilot interactions, including previously retained ones, are no longer retained or deleted by them. Create a policy for Microsoft Copilot Experiences location."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/purview/create-retention-policies"
+        }
+      ],
+      "tentative": false
+    }
+  ]
+}

@@ -1,36 +1,6 @@
 {
   "published": [
     {
-      "slug": "2026-10-10-google-gemini-free-tier-model-limits",
-      "date": "2026-10-10",
-      "topic": "Google omezil zdarma přístup k modelům Gemini"
-    },
-    {
-      "slug": "2026-10-10-anthropic-2026-usage-policy-update",
-      "date": "2026-10-10",
-      "topic": "Anthropic aktualizoval pravidla používání Claude pro 2026"
-    },
-    {
-      "slug": "2026-10-10-openai-decisions-api-public-beta",
-      "date": "2026-10-10",
-      "topic": "OpenAI otevřelo Decisions API všem vývojářům"
-    },
-    {
-      "slug": "2026-10-10-github-copilot-model-deprecation-october",
-      "date": "2026-10-10",
-      "topic": "GitHub vyřadil z Copilota čtyři starší modely"
-    },
-    {
-      "slug": "2026-10-10-tip-nvidia-pair-personal-ai-router",
-      "date": "2026-10-10",
-      "topic": "tip: NVIDIA propojí domácí počítače do jedné AI sítě"
-    },
-    {
-      "slug": "2026-10-10-tip-cursor-remote-control-ios",
-      "date": "2026-10-10",
-      "topic": "tip: Cursor teď hlídáš agenty i z telefonu"
-    },
-    {
       "slug": "2026-10-11-wikimedia-openai-rogue-agents",
       "date": "2026-10-11",
       "topic": "Wikimedia nahlásila neschválené zásahy AI agentů OpenAI"
@@ -2934,7 +2904,62 @@
       "slug": "2026-12-09-tip-claude-mobile-quiz-translation-link-cards",
       "date": "2026-12-09",
       "topic": "tip: Claude — kvízové, překladové a odkazové karty v aplikacích pro iPhone a Android (changelog claude.com 24. 11., T1; z banky, znovu ověřeno 9. 12.): GA ve Free, Pro, Max a Team v nejnovější verzi aplikace, zavádí se postupně; odkazová karta načte jen ikonu webu, před otevřením mimo aplikaci se zeptá (Android: zapamatované weby bez dotazu); na Team je správce vypne stejným nastavením jako na webu"
+    },
+    {
+      "slug": "2026-12-10-microsoft-copilot-claude-eu-data-boundary-hosting",
+      "date": "2026-12-10",
+      "topic": "Microsoft — Learn connect-to-ai-subprocessor, copilot-anthropic-apps a copilot-flex-routing (všechny ms.date 9. 12., updated_at 9. 12. 06:07 UTC, T1 ×3; 9. 12. v 03:56 UTC byla stránka ještě z 20. 11.): od 9. 12. 2026 mohou způsobilí zákazníci EU Data Boundary používat Claude Opus 5.5 a Claude Sonnet 5.5 se zpracováním uvnitř EUDB; ostatní modely Claude zatím ne; nová volba pro EU a EFTA Models hosted within the EU (jen modely v EUDB, dnes Opus 5.5 a Sonnet 5.5) / Models hosted within and outside the EU (všechny modely, zpracování i mimo EUDB); kdo měl Claude zapnutý před 9. 12., má within and outside; s flex routingem (výchozí zapnuto u tenantů založených po 25. 3. 2026; inferencing ve špičce v USA, Kanadě nebo Austrálii) může zpracování odejít mimo EUDB i při volbě within the EU — pro úplné zpracování v EUDB zvolit within the EU a vypnout flex routing (Copilot > Settings > View all > Flex routing during peak load periods; platí pro Microsoft Copilot a Copilot Chat, PPAC zvlášť); UK a Multi-Geo mimo EUDB; cesta Copilot > Settings > View all > AI providers operating as Microsoft subprocessors > Anthropic, role AI Administrator nebo Global Administrator; navazuje na 2026-12-09-microsoft-copilot-eu-claude-default-on (tehdy přesun do EUDB jen jako plán)"
+    },
+    {
+      "slug": "2026-12-10-claude-microsoft-365-write-tools-default-always-ask",
+      "date": "2026-12-10",
+      "topic": "Anthropic 9. 12. (changelog claude.com „Microsoft 365 connector write tools turning on by default“, T1; nápověda support.claude.com 12542951 „Set up the Microsoft 365 connector“, dateModified 9. 12. 18:24 UTC, T1): od 9. 12. se v konektoru Microsoft 365 postupně zapínají nástroje pro zápis, které byly ve výchozím stavu vypnuté a správce je nezablokoval, s volbou Always ask — u způsobilých organizací Team a Enterprise, které konektor poprvé přidaly před 9. 11. 2026; uložená nastavení zůstávají (Blocked zůstává), celý zablokovaný konektor zůstává zablokovaný, HIPAA organizace vyňaty; Anthropic ruší limit u 11 nástrojů (Outlook: odeslat, přeposlat, odeslat koncept, automatické odpovědi; Calendar: vytvořit, změnit, smazat, odpovědět; Teams: zpráva v chatu, příspěvek a odpověď v kanálu) — s Always allow může Claude jednat bez dotazu i v režimu Automatically approve a v některých naplánovaných úlohách; nastavení Organization settings > Connectors > Microsoft 365 (Always allow / Always ask / Blocked, ukládá se hned; Enterprise i přes vlastní role); pokud souhlas v Entra předchází nástrojům pro zápis, musí globální správce schválit novou sadu oprávnění; e-maily nesou hlavičku agenta (soubory, kalendář a Teams ne), zápis do kalendáře rozesílá pozvánky, přílohy nepodporované; nástroje: e-mail, koncepty, kalendář, nastavení schránky, soubory v OneDrivu a SharePointu, zprávy v Teams"
+    },
+    {
+      "slug": "2026-12-10-microsoft-copilot-credit-prepurchase-plans-ea-only",
+      "date": "2026-12-10",
+      "topic": "Microsoft — Learn „Optimize Copilot Credit costs with a pre-purchase plan“ (copilot-credit-p3) a „… Microsoft Agent prepurchase plan“ (agent-pre-purchase), obě ms.date 7. 12., updated_at 7. 12. 23:11 UTC, T1 ×2; datum prvního oznámení neověřeno (licenseq.com T3 psal 1. 12., Partner Center nenalezen): od 1. 1. 2027 nové nákupy předplacených plánů Copilot Credit a Microsoft Agent jen přes způsobilé Enterprise Agreements (EA), ne přes MCA-E, CSP ani online; obnovy stávajících plánů končí ve všech kanálech včetně EA; vestavěné stupňovité slevy pro nové nákupy končí; stávající plány platí do konce období, nevyčerpaný zůstatek propadá; MCA-E zákazníkům Microsoft doporučuje AI Flex Plan; Agent P3 kryje Foundry, Copilot Studio, Copilot Cowork, Fabric a GitHub (Copilot Credits pro Copilot Studio, agenty Dynamics 365 a Copilot); plány se ve výchozím stavu obnovují automaticky — od 1. 1. už ne"
+    },
+    {
+      "slug": "2026-12-10-ey-work-reimagined-2026-daily-ai-use-redesign-gap",
+      "date": "2026-12-10",
+      "topic": "EY 9. 12. (2026 EY Work Reimagined Survey, ey.com/en_gl/insights/workforce/work-reimagined-survey, 9. 12., T1 jako vlastní zpráva autora průzkumu; The Register 9. 12., T2 — titulek o „babysitting“ agentů, upozorňuje na střet zájmů poradenské firmy, část čísel uvádí jinak): 21 500 zaměstnanců, 19 odvětví, 70+ zemí, srpen–září 2026 (50 % řadoví, 30 % střední management, 20 % lídři); adopce AI 95 % (2025: 88 %), denní používání 68 % (2024: 23 %); přepracování postupů zažilo 35 %, za nutné ho má 63 %; segmenty AI-confident (horních 18 %) a AI-cautious (dolních 19 %): dohled nad agenty náročnější než práce sama 75 % vs. 43 %; soukromý účet AI pro práci 54 % vs. 25 %, veřejné nástroje s pracovními daty 42 % vs. 10 %, neschválené nástroje 36 % vs. 17 %; jasno ve vizi AI 46 % (lídři 58 % vs. řadoví 40 %); 71 % vidí přínos agentů; 68 % potřebu dalšího vzdělávání; 54 % se bojí, že agenti omezí učení v práci; číslo 16 % o viditelnosti nákladů je z jiné studie (EY CEO Outlook) — nepoužito"
+    },
+    {
+      "slug": "2026-12-10-claude-explore-shared-artifacts-beta",
+      "date": "2026-12-10",
+      "topic": "Anthropic 9. 12. (changelog claude.com „Explore is now in beta“ a článek claude.com/resources/articles/explore-artifacts, datePublished 9. 12., T1 ×2; TechCrunch a 9to5Mac 9. 12. při průzkumu — TechCrunch mylně píše, že celé Explore není v EU a UK): stránka Explore v betě na webu a v desktopu pro způsobilé tarify Team a Enterprise — artefakty sdílené s firmou (dashboardy, kalkulačky), použít nebo Make your own (soukromá kopie k úpravě s Claudem); vypsání vyžaduje sdílení s firmou a zapnuté Show on Explore; firemní stránka ukazuje jen artefakty, které uživatel smí otevřít; kopie může obsahovat soubory a uložená data originálu, která kolega vidí; Team zapnuto, Enterprise vypnuto do zapnutí vlastníkem; nedostupné pro HIPAA-ready; vlastníci, správci a jimi určení lidé mohou artefakty připnout nahoru; veřejná stránka claude.ai/explore bez přihlášení, ne v EU a UK (kopie z veřejné stránky bez uložených dat); Klaviyo přes 7 000 artefaktů letos (tvrzení zákazníka)"
+    },
+    {
+      "slug": "2026-12-10-claude-enterprise-unified-claude-custom-roles",
+      "date": "2026-12-10",
+      "topic": "Anthropic — nápověda support.claude.com 17444462 „Set up and manage the new unified Claude experience for your Enterprise organization“ (dateModified 9. 12. 23:43 UTC, T1) a 13930452 „Manage custom roles on Enterprise plans“ (dateModified 9. 12. 23:16 UTC, T1): 8. 12. 2026 se u organizací Enterprise, které byly stále ve výchozím stavu, zapnul sjednocený Claude (Chat and Cowork unified) i pro vlastní role s povoleným chatem a spouštěním kódu (Code execution and file creation), i když ho správce pro roli vypnul; po rolích jde znovu vypnout do data ukončení odděleného chatu a Coworku (datum v e-mailu správcům); kdo už nastavení zvolil nebo dal Keep current role settings, beze změny; po tom datu nebudou Cowork, Cowork in the cloud a Chat and Cowork unified samostatné schopnosti rolí — člen s Chat v jakékoli vlastní roli dostane sjednocený Claude včetně agentních funkcí, jediná cesta ven je odebrat Chat ze všech jeho vlastních rolí; Enterprise organizace měly výchozí zapnutí 16. 11.; navazuje na 2026-10-24-claude-enterprise-chat-cowork-unified (mimo 14 dní) a 2026-12-09 (Team)"
+    },
+    {
+      "slug": "2026-12-10-claude-enterprise-security-center-generally-available",
+      "date": "2026-12-10",
+      "topic": "Anthropic 9. 12. (changelog claude.com „Security Center is now generally available“, T1) a 8. 12. (changelog „Centralized management is now generally available“, T1): Security Center GA v Claude Enterprise — jedna stránka s bezpečnostními nastaveními chatu, Coworku a Claude Code, u každého aktuální hodnota a případně doporučená, u nevyhovujícího proč a kde změnit; vodítko podle doporučení Anthropicu, ne certifikace ani záruka souladu; u HIPAA-ready ve výchozím stavu vypnutý; otevírají Owners, Primary Owner a vlastní role s Security posture v Organization settings > Security posture na webu; centrální správa GA (admin.claude.com): nadřazená organizace spravuje domény, SSO, SCIM a bezpečnostní nastavení organizací Claude Enterprise a způsobilých Claude Platform, zapojení nejde vrátit, klíče Compliance API nadřazené organizace čtou (a se scope delete mažou) data všech organizací, HIPAA-ready se mohou zapojit se souhlasem Primary Owner, více poskytovatelů identit na firmu"
+    },
+    {
+      "slug": "2026-12-10-google-gemini-agent-workspace-business-rollout",
+      "date": "2026-12-10",
+      "topic": "Google 9. 12. (blog Workspace „Welcome to the agentic workspace: introducing the Gemini agent and minis in Google Workspace“ a blog Googlu — Sundar Pichai „Bringing the Gemini agent to businesses everywhere“, datePublished 9. 12., T1 ×2; The Verge při průzkumu): Gemini agent se postupně zavádí novým self-service zákazníkům Workspace Business Standard a Plus (v aplikacích Workspace i samostatně na webu a mobilu) a Business Starter (jen samostatně); stávající zákazníci Business a Enterprise v příštích týdnech nebo přes Gemini Beta; mimo Enterprise Starter, Education a Google One; kontroly rezidence a souladu pro regulované firmy postupně začátkem 2027; minis v náhledu (nejdřív týmové, vlastní účet name@agents…, tvorba týmových minis pro enterprise ve výchozím stavu vypnutá); MCP připojení k Jira, Microsoft 365, Salesforce, ServiceNow, Slack; konzole gemini.admin.google.com; identity agentů i v Microsoft Entra ID; vlastní DLP „coming soon“; podle Pichaie může správce přidat Claude Opus 5.5 a Sonnet 5.5 (modely OpenAI v náhledu příští týden) — v textu jen s atribucí Googlu"
+    },
+    {
+      "slug": "2026-12-10-tip-m365-copilot-adoption-hub-role-pages",
+      "date": "2026-12-10",
+      "topic": "tip: Microsoft Adoption — přepracovaný Microsoft Copilot Hub se stránkami pro role Users, Leaders, Champions, IT admins (release notes adoption.microsoft.com, záznam 17. 11. 2026, T1; stránka hubu a stránka Champions staženy 10. 12., T1): scénáře, prompty a podklady podle role; Prompt Gallery s hotovými prompty pro Copilot Chat a Copilot Cowork podle role a úkolu (129 promptů v galerii); stránka Champions: role charter, strategie, šablona kick-off e-mailu, 30denní Copilot Activation Sprint, Prompt-a-thon toolkit, komunita, Activation motion decision guide, knihovna úspěchů, měření dopadu šampionů, obnova programu; nalezeno scoutem A+B"
+    },
+    {
+      "slug": "2026-12-10-tip-m365-copilot-insights-agent-agent-adoption",
+      "date": "2026-12-10",
+      "topic": "tip: Microsoft 365 Insights Agent (Learn insights-agent-overview a quickstart, ms.date 20. 11., T1, znovu ověřeno přes MCP Microsoft Learn 10. 12.; Tech Community „What's New in Microsoft Copilot | November 2026“): v Copilot Chatu (agent picker) souhrnné metriky využití agentů — DAU/WAU/MAU, unikátní uživatelé, rolling retention proxy, stickiness, trend adopce, nejrychleji rostoucí agent, srovnání dvou agentů; hodnocení a komentáře jen ověřenému vlastníkovi agenta a jen se zapnutým Agent feedback sharing (centrum pro správu > Agents > Settings); licence Microsoft 365 Copilot, v produktu bez příplatku (Work IQ programově za Copilot Credits); výsledky bez identity uživatelů; z banky (přidáno 9. 12.)"
+    },
+    {
+      "slug": "2026-12-10-tip-claude-academy-ask-claude-in-lessons",
+      "date": "2026-12-10",
+      "topic": "tip: Claude in Academy (nápověda support.claude.com 18692342 „Manage Claude in Academy for your organization“, dateModified 1. 12., T1; nalezeno scoutem A+B): od 10. 12. 2026 zapnuto ve výchozím stavu v tarifech Team a Enterprise, kde vlastník nezvolil jinak (Organization settings > Products > Claude Academy; Keep disabled / Enable now); ne pro HIPAA-ready a provoz přes vlastního cloudového poskytovatele, CMEK a K-12 s FERPA zůstávají vypnuté; funkce Ask Claude (⌘K / Ctrl+K), Chat with Claude, Visualize, Quiz me, Knowledge checks; bez zvláštního poplatku, dotazy se počítají do běžného využití (u usage-based Enterprise jako spotřeba); dotazy se neukládají do historie ani paměti, netrénuje se na nich; firemní reporty (i CSV) ukazují kurzy, stav, e-mail či ID a data zápisu, dokončení a odznaku, ne dotazy"
     }
   ],
-  "updated": "2026-12-09T03:59:13Z"
+  "updated": "2026-12-10T03:28:44Z"
 }
