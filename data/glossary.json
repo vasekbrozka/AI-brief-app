@@ -671,7 +671,9 @@
       },
       "aliases": [
         "Claude Cowork",
-        "Cowork"
+        "Cowork",
+        "Coworku",
+        "Coworkem"
       ],
       "short": {
         "cs": "Režim Claude pro delší samostatnou práci: když úkol vyžaduje spuštění kódu nebo práci se soubory, Claude ho dokončí v cloudu a vrátí hotový dokument, analýzu či prezentaci.",
@@ -1353,7 +1355,9 @@
         "en": "Copilot Cowork (Microsoft)"
       },
       "aliases": [
-        "Copilot Cowork"
+        "Copilot Cowork",
+        "Copilot Coworku",
+        "Copilot Coworkem"
       ],
       "short": {
         "cs": "Agent v Microsoft 365 Copilot, který převezme vícekrokový úkol a dělá ho za tebe; u citlivých kroků čeká na tvůj souhlas. Nezaměňuj s Claude Cowork od Anthropicu.",
@@ -2347,11 +2351,14 @@
         "Fable",
         "Opus",
         "Opusu",
-        "Opusem"
+        "Opusem",
+        "Sonnet",
+        "Sonnetu",
+        "Sonnetem"
       ],
       "short": {
-        "cs": "Fable a Opus jsou názvy řad jazykových modelů Claude od Anthropicu; číslo za názvem označuje verzi, například Fable 5.2 nebo Opus 5.5.",
-        "en": "Fable and Opus are names of Anthropic’s Claude language-model lines; the number after the name is the version, for example Fable 5.2 or Opus 5.5."
+        "cs": "Fable, Opus a Sonnet jsou názvy řad jazykových modelů Claude od Anthropicu; číslo za názvem označuje verzi, například Fable 5.2, Opus 5.5 nebo Sonnet 5.5.",
+        "en": "Fable, Opus, and Sonnet are names of Anthropic’s Claude language-model lines; the number after the name is the version, for example Fable 5.2, Opus 5.5, or Sonnet 5.5."
       }
     },
     {
@@ -2792,8 +2799,8 @@
         "Microsoft EU Data Boundary"
       ],
       "short": {
-        "cs": "Smluvní závazek Microsoftu ukládat a zpracovávat data zákazníků z EU a EFTA ve službách jako Microsoft 365 uvnitř EU a EFTA, bez zapínání a příplatku. Výjimky (část modelů Claude, flex routing) uvádí v dokumentaci.",
-        "en": "Microsoft’s contractual commitment to store and process EU and EFTA customers’ data for services like Microsoft 365 within the EU and EFTA. Documented exceptions include some Claude models in Copilot and flex routing."
+        "cs": "Smluvní závazek Microsoftu ukládat a zpracovávat data zákazníků z EU a EFTA (Norsko, Island, Lichtenštejnsko, Švýcarsko) ve službách jako Microsoft 365 jen tam, automaticky a zdarma. Výjimky (část modelů Claude, flex routing) uvádí v dokumentaci.",
+        "en": "Microsoft’s contractual commitment to store and process EU and EFTA (Norway, Iceland, Liechtenstein, Switzerland) customers’ data for services like Microsoft 365 only there, at no extra cost. Exceptions include some Claude models and flex routing."
       }
     },
     {
@@ -2825,8 +2832,8 @@
         "flex routingem"
       ],
       "short": {
-        "cs": "Nastavení Copilota v EU a EFTA: ve špičce smí model zpracovat dotaz i mimo EU Data Boundary (USA, Kanada, Austrálie). Uložená data až na výjimky zůstávají v EU; správce ho může vypnout.",
-        "en": "A Copilot setting for the EU and EFTA: at peak demand, models may process requests outside the EU Data Boundary (US, Canada, Australia). Stored data mostly stays in the EU; admins can turn it off."
+        "cs": "Nastavení Copilota v EU a EFTA: ve špičce smí model zpracovat dotaz i v USA, Kanadě či Austrálii. Uložená data až na výjimky zůstávají v EU; správce ho může vypnout pro Copilot i Copilot Chat.",
+        "en": "Copilot setting for the EU and EFTA: at peak demand, requests may run in the US, Canada, or Australia. Stored data mostly stays in the EU; admins can disable it for Copilot and Copilot Chat."
       }
     },
     {
@@ -2843,7 +2850,7 @@
         "kredity Copilot Credits"
       ],
       "short": {
-        "cs": "Jednotka, kterou Microsoft účtuje spotřebu Copilota placenou podle využití, třeba agentů v Copilot Studiu nebo práce Copilot Cowork. Platí se průběžně, nebo předem v předplaceném plánu.",
+        "cs": "Jednotka, ve které Microsoft účtuje Copilot placený podle spotřeby, třeba agenty v Copilot Studiu nebo práci Copilot Cowork. Platí se průběžně, nebo předem v předplaceném plánu.",
         "en": "The unit Microsoft uses to bill usage-based Copilot consumption, such as agents in Copilot Studio or Copilot Cowork work. You pay as you go or in advance with a pre-purchase plan."
       }
     },

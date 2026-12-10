@@ -8594,12 +8594,12 @@
         "en": "Microsoft Adoption’s Copilot hub now has role-based pages"
       },
       "summary": {
-        "cs": "Microsoft 17. listopadu na webu Microsoft Adoption spustil přepracovaný Copilot hub se stránkami pro čtyři role: uživatele, lídry, šampiony a správce IT. Každá shromažďuje scénáře, prompty a podklady pro danou roli; galerie promptů nabízí hotová zadání pro Copilot Chat i Copilot Cowork podle role a úkolu.",
-        "en": "On November 17, Microsoft launched a redesigned Copilot hub on Microsoft Adoption with pages for four roles: users, leaders, champions, and IT admins. Each collects scenarios, prompts, and resources for that role; the Prompt Gallery offers ready-made prompts for Copilot Chat and Copilot Cowork by role and task."
+        "cs": "Microsoft 17. listopadu na webu Microsoft Adoption spustil přepracovaný Copilot hub se stránkami pro čtyři role: uživatele, lídry, šampiony (kolegy, kteří s Copilotem pomáhají ostatním) a správce IT. Každá shromažďuje scénáře, prompty a podklady pro danou roli; galerie promptů nabízí hotová zadání pro Copilot Chat i Copilot Cowork podle role a úkolu.",
+        "en": "On November 17, Microsoft launched a redesigned Copilot hub on Microsoft Adoption with pages for four roles: users, leaders, champions (colleagues who help others with Copilot), and IT admins. Each collects scenarios, prompts, and resources for that role; the Prompt Gallery offers ready-made prompts for Copilot Chat and Copilot Cowork by role and task."
       },
       "why": {
-        "cs": "Stránku Users pošli uživatelům jako rozcestník ke školení. Na stránce Champions jsou šablona úvodního e-mailu, 30denní aktivační sprint, podklady pro workshop s prompty i měření dopadu šampionů.",
-        "en": "Send users the Users page as a starting point for workshops. The Champions page has a kick-off email template, a 30-day activation sprint, a toolkit for prompt workshops, and guidance on measuring champions’ impact."
+        "cs": "Stránku Users pošli uživatelům ke školení. Na stránce Champions jsou šablona úvodního e-mailu, 30denní aktivační sprint, podklady pro workshop s prompty i měření dopadu šampionů. Copilot Cowork potřebuje licenci Copilota a účtování podle využití.",
+        "en": "Send users the Users page as a starting point. The Champions page offers a kick-off email template, a 30-day activation sprint, prompt workshop materials, and impact measurement. Copilot Cowork needs a license with usage-based billing."
       },
       "sources": [
         {
@@ -8625,16 +8625,16 @@
       "verified": true,
       "eventDate": "2026-11-17",
       "title": {
-        "cs": "SharePoint Admin Agent: přesdílené weby najdeš jedním dotazem",
-        "en": "SharePoint Admin Agent: find overshared sites with one prompt"
+        "cs": "SharePoint Admin Agent: přesdílené weby zjistíš dotazem v běžné řeči",
+        "en": "SharePoint Admin Agent: find overshared sites in plain language"
       },
       "summary": {
-        "cs": "Microsoft 17. listopadu uvolnil SharePoint Admin Agent: správce se ho v Copilotu, Teams nebo v centru pro správu SharePointu ptá běžnou řečí na přesdílený obsah, neaktivní weby, weby bez vlastníka nebo úložiště a dostane seznam k řešení. V prosinci přibyl obecně dostupný Governance Hub, který spojí nálezy a akce v centru pro správu.",
-        "en": "On November 17, Microsoft made SharePoint Admin Agent generally available: admins ask it in plain language, in Copilot, Teams, or the SharePoint admin center, about overshared content, inactive or ownerless sites, or storage, and get a list to act on. In December, a generally available Governance Hub joined findings and actions in the admin center."
+        "cs": "Microsoft 17. listopadu uvolnil SharePoint Admin Agent: správce se ho v Copilotu, Teams nebo v centru pro správu SharePointu ptá běžnou řečí na přesdílený obsah, neaktivní weby, weby bez vlastníka nebo využití úložiště a dostane seznam k řešení. V prosinci přibyl obecně dostupný Content Governance Hub, který spojí nálezy a akce v centru pro správu.",
+        "en": "SharePoint Admin Agent became generally available on November 17: admins ask it in plain language, in Copilot, Teams, or the SharePoint admin center, about overshared content, inactive or ownerless sites, or storage use, and get a list to act on. December added a generally available Content Governance Hub joining findings and admin actions."
       },
       "why": {
-        "cs": "Před nasazením Copilota zkus dotaz Which sites are overshared and what are the risk levels for these sites? Potřebuješ roli SharePoint Administrator a SharePoint Advanced Management (součást licence Microsoft 365 Copilot, jinak doplněk).",
-        "en": "Before deploying Copilot, try Which sites are overshared and what are the risk levels for these sites? You need the SharePoint Administrator role and SharePoint Advanced Management (in Microsoft 365 Copilot or an add-on)."
+        "cs": "V Copilotu rozbal Agents, najdi SharePoint Admin Agent a zkus „Which sites are overshared and what are the risk levels for these sites?“. Nutná je role SharePoint Administrator a SharePoint Advanced Management z licence Copilota.",
+        "en": "In Copilot, expand Agents, find SharePoint Admin Agent, and try “Which sites are overshared and what are the risk levels for these sites?” You need SharePoint Administrator role and SharePoint Advanced Management, included with Copilot."
       },
       "sources": [
         {
@@ -8660,16 +8660,16 @@
       "verified": true,
       "eventDate": "2026-12-10",
       "title": {
-        "cs": "Claude Academy: s lekcemi ti nově pomůže Claude",
-        "en": "Claude Academy: Claude now helps you with lessons"
+        "cs": "Claude Academy: Claude v lekcích se ve firmách zapíná sám",
+        "en": "Claude Academy: Claude in lessons turns on for businesses"
       },
       "summary": {
-        "cs": "Od 10. prosince se v tarifech Team a Enterprise zapíná Claude in Academy, pokud vlastník nezvolil jinak: při kurzech v Claude Academy se můžeš Clauda ptát na látku, nechat si úsek lekce převést na diagram nebo z něj udělat kvíz. Dotazy se počítají do běžného využití Clauda.",
-        "en": "From December 10, Claude in Academy turns on for Team and Enterprise plans unless an owner chose otherwise: while taking Claude Academy courses, you can ask Claude about the material, turn a lesson passage into a diagram, or quiz yourself on it. Questions count toward your normal Claude usage."
+        "cs": "Od 10. prosince se v tarifech Team a Enterprise zapíná Claude in Academy, pokud vlastník nezvolil jinak (mimo HIPAA, CMEK a provoz přes vlastní cloud): při kurzech v Claude Academy se můžeš Clauda ptát na látku, nechat si úsek lekce převést na diagram nebo z něj udělat kvíz. Dotazy se počítají do běžného využití.",
+        "en": "From December 10, Claude in Academy turns on for Team and Enterprise plans unless an owner chose otherwise (not HIPAA, CMEK, or own-cloud setups): while taking Claude Academy courses, you can ask Claude about the material, turn a lesson passage into a diagram, or quiz yourself on it. Questions count toward normal usage."
       },
       "why": {
-        "cs": "V lekci stiskni Ctrl+K (na Macu ⌘K), nebo označ úsek a zvol Quiz me či Visualize. Dotazy se neukládají do historie; firemní reporty ukazují zápis do kurzů a dokončení, ne dotazy.",
-        "en": "In a lesson, press Ctrl+K (⌘K on Mac), or select a passage and choose Quiz me or Visualize. Questions aren’t saved to chat history; company reports show course enrollment and completion, not questions."
+        "cs": "V lekci stiskni Ctrl+K (na Macu ⌘K), nebo označ úsek a zvol Quiz me či Visualize. Dotazy se ukládají jen krátce kvůli bezpečnosti a firemní reporty je neukazují, jen kurzy a jejich dokončení.",
+        "en": "In a lesson, press Ctrl+K (⌘K on Mac), or select a passage and choose Quiz me or Visualize. Questions are kept only briefly for safety, and company reports don’t show them, only courses and completion."
       },
       "sources": [
         {
