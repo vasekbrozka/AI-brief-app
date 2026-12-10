@@ -285,35 +285,35 @@
       ]
     },
     {
-      "id": "2026-12-10-tip-m365-copilot-insights-agent-agent-adoption",
+      "id": "2026-12-10-tip-m365-copilot-sharepoint-admin-agent-oversharing",
       "kind": "tip",
       "category": "tools",
       "verified": true,
-      "eventDate": "2026-11-20",
+      "eventDate": "2026-11-17",
       "title": {
-        "cs": "Insights Agent: zeptej se Copilota, jak se ujímají agenti",
-        "en": "Insights Agent: ask Copilot how well agents are adopted"
+        "cs": "SharePoint Admin Agent: přesdílené weby najdeš jedním dotazem",
+        "en": "SharePoint Admin Agent: find overshared sites with one prompt"
       },
       "summary": {
-        "cs": "Microsoft v listopadu zavedl agenta Microsoft 365 Insights Agent: v Copilot Chatu odpovídá na otázky o využití agentů v tenantu, třeba denní, týdenní a měsíční aktivní uživatele, udržení, trendy adopce a srovnání agentů. Vlastník agenta vidí i hodnocení a komentáře, pokud sdílení zpětné vazby povolí správce.",
-        "en": "In November, Microsoft rolled out an agent called Microsoft 365 Insights Agent: in Copilot Chat it answers questions about agent usage in your tenant, such as daily, weekly, and monthly active users, retention, adoption trends, and agent comparisons. Agent owners also see ratings and comments if an admin enables feedback sharing."
+        "cs": "Microsoft 17. listopadu uvolnil SharePoint Admin Agent: správce se ho v Copilotu, Teams nebo v centru pro správu SharePointu ptá běžnou řečí na přesdílený obsah, neaktivní weby, weby bez vlastníka nebo úložiště a dostane seznam k řešení. V prosinci přibyl obecně dostupný Governance Hub, který spojí nálezy a akce v centru pro správu.",
+        "en": "On November 17, Microsoft made SharePoint Admin Agent generally available: admins ask it in plain language, in Copilot, Teams, or the SharePoint admin center, about overshared content, inactive or ownerless sites, or storage, and get a list to act on. In December, a generally available Governance Hub joined findings and actions in the admin center."
       },
       "why": {
-        "cs": "V Copilot Chatu najdi v nabídce agentů Insights Agent a zeptej se třeba Provide all usage insights for (název agenta). Stačí licence Microsoft 365 Copilot; výsledky jsou souhrnné, bez jmen uživatelů.",
-        "en": "In Copilot Chat, open the agent picker, find Insights Agent, and ask, for example, Provide all usage insights for (agent name). A Microsoft 365 Copilot license is enough; results are aggregate, without user names."
+        "cs": "Před nasazením Copilota zkus dotaz Which sites are overshared and what are the risk levels for these sites? Potřebuješ roli SharePoint Administrator a SharePoint Advanced Management (součást licence Microsoft 365 Copilot, jinak doplněk).",
+        "en": "Before deploying Copilot, try Which sites are overshared and what are the risk levels for these sites? You need the SharePoint Administrator role and SharePoint Advanced Management (in Microsoft 365 Copilot or an add-on)."
       },
       "sources": [
         {
           "name": "Microsoft Learn",
-          "url": "https://learn.microsoft.com/plugins/insights-agent-overview"
-        },
-        {
-          "name": "Microsoft Learn",
-          "url": "https://learn.microsoft.com/plugins/insights-agent-quickstart"
+          "url": "https://learn.microsoft.com/sharepoint/content-governance-agent"
         },
         {
           "name": "Microsoft",
-          "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/what-s-new-in-microsoft-copilot-november-2026/ba-p/4576395"
+          "url": "https://techcommunity.microsoft.com/blog/spblog/microsoft-365-copilot-and-ai-agent-readiness-and-resiliency-with-sharepoint-cont/4573034"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/secure-and-govern-microsoft-copilot-and-cowork-ignite-2026/ba-p/4580096"
         }
       ]
     },
@@ -420,6 +420,24 @@
         {
           "name": "Microsoft Learn",
           "url": "https://learn.microsoft.com/copilot/manage/scheduled-prompts"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-31",
+      "title": {
+        "cs": "Copilot Business: akční ceny v CSP platí do 31. prosince",
+        "en": "Copilot Business: CSP promotional pricing ends December 31"
+      },
+      "note": {
+        "cs": "V CSP lze do 31. 12. objednat samostatný Copilot Business se slevou 15 % a balíček Business Basic + Copilot Business se slevou 25 % (1–300 licencí, roční předplatné).",
+        "en": "Through December 31, CSP offers standalone Copilot Business at 15% off and the Business Basic + Copilot Business bundle at 25% off (1–300 seats, annual subscription)."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/partner-center/announcements/2026-october"
         }
       ],
       "tentative": false

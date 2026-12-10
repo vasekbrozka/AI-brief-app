@@ -2848,19 +2848,24 @@
       }
     },
     {
-      "id": "enterprise-agreement",
+      "id": "oversharing",
       "term": {
-        "cs": "Enterprise Agreement (EA)",
-        "en": "Enterprise Agreement (EA)"
+        "cs": "Přesdílení (oversharing)",
+        "en": "Oversharing"
       },
       "aliases": [
-        "Enterprise Agreement",
-        "Enterprise Agreements",
-        "Enterprise Agreementu"
+        "přesdílený obsah",
+        "přesdíleného obsahu",
+        "přesdílené weby",
+        "přesdílených webů",
+        "přesdílení",
+        "oversharing",
+        "overshared content",
+        "overshared sites"
       ],
       "short": {
-        "cs": "Multilicenční smlouva Microsoftu pro organizace s centrálním nákupem: licence a cloudové služby kupují ve velkém se slevou, obvykle přes licenčního partnera. Jiné cesty nákupu jsou třeba CSP nebo MCA-E.",
-        "en": "Microsoft’s volume licensing agreement for organizations with centralized purchasing: they buy licenses and cloud services in volume at discounted rates, usually through a licensing partner. Other routes include CSP or MCA-E."
+        "cs": "Když k souborům nebo webům v SharePointu a OneDrivu má přístup víc lidí, než by mělo, třeba celá firma. Copilot pak takový obsah může najít a použít v odpovědích.",
+        "en": "When more people than intended, sometimes the whole organization, can open files or sites in SharePoint and OneDrive. Copilot can then find that content and use it in answers."
       }
     }
   ]
