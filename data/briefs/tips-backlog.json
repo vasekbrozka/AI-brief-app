@@ -8722,7 +8722,7 @@
       "verified": true,
       "eventDate": "2026-12-11",
       "title": {
-        "cs": "Copilot v SharePointu: vlastní dovednosti jsou teď obecně dostupné",
+        "cs": "Copilot v SharePointu: osobní dovednosti jsou teď obecně dostupné",
         "en": "Copilot in SharePoint: personal skills now generally available"
       },
       "summary": {
@@ -8730,8 +8730,8 @@
         "en": "On December 11, Microsoft’s roadmap marked personal skills in Copilot in SharePoint as generally available, after a preview since August. A skill saves a repeatable workflow, such as reviewing documents against your own checklist, as a Markdown file in your OneDrive and works across sites. Site skills live in the site’s Agent Assets library."
       },
       "why": {
-        "cs": "V SharePointu otevři panel Copilota a požádej o vytvoření dovednosti; /skills ukáže vestavěné. Přepínač pro správce chybí, oprávnění se nerozšiřují; dovednosti webu smí ve výchozím stavu tvořit každý s právem úprav.",
-        "en": "Open the Copilot pane in SharePoint and ask it to create a skill; /skills lists built-in ones. There’s no admin toggle and permissions don’t expand; by default anyone with Edit rights can create site skills."
+        "cs": "V SharePointu otevři panel Copilota a požádej o vytvoření dovednosti (skill); potřebuješ licenci Microsoft 365 Copilot. Dovednost ti nedá přístup, který nemáš; dovednosti webu ve výchozím stavu tvoří každý s právem úprav.",
+        "en": "Open the Copilot pane in SharePoint and ask it to create a skill (Microsoft 365 Copilot license needed). Skills grant no extra access; by default anyone with Edit rights can create site skills."
       },
       "sources": [
         {
@@ -8741,6 +8741,10 @@
         {
           "name": "Microsoft",
           "url": "https://www.microsoft.com/microsoft-365/roadmap?id=567668"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/sharepoint/copilot-in-sharepoint-get-started"
         }
       ],
       "added": "2026-12-11",
@@ -8757,7 +8761,7 @@
         "en": "Teams mobile: ask Copilot straight from search"
       },
       "summary": {
-        "cs": "Podle přehledu novinek Teams ze 4. prosince nabídne vyhledávání v mobilní aplikaci Teams pro iOS a Android volbu Ask Copilot už při psaní dotazu nebo nahoře ve výsledcích. Dotaz se přenese do konverzace s Copilotem, takže se můžeš rovnou doptávat.",
+        "cs": "Podle přehledu novinek Teams ze 4. prosince nabízí vyhledávání v mobilní aplikaci Teams pro iOS a Android volbu Ask Copilot už při psaní dotazu nebo nahoře ve výsledcích. Dotaz se přenese do konverzace s Copilotem, takže se můžeš rovnou doptávat.",
         "en": "Per Microsoft’s December 4 Teams roundup, search in the Teams mobile app for iOS and Android offers Ask Copilot as you type or at the top of the results. Your query carries over into a Copilot conversation, so you can ask follow-ups right away."
       },
       "why": {
@@ -8788,8 +8792,8 @@
         "en": "Per Claude’s help center (updated December 10), Team and Enterprise plans are getting a new Organization settings menu. Pages are grouped into Organization, Spend, People, Products and Library; Billing and Usage sit under Spend, and History becomes Billing history. Settings, permissions and saved links don’t change."
       },
       "why": {
-        "cs": "Nové menu máš, když je vyhledávání nahoře na stránce. Data and privacy či Capabilities jsou v oddílu Organization; nastavení najdeš i přes Cmd+K (Ctrl+K).",
-        "en": "You have it if search sits at the top of the page. Data and privacy and Capabilities are under Organization; find any setting with Cmd+K (Ctrl+K)."
+        "cs": "Nové menu máš, když je vyhledávání nahoře na stránce. Data and privacy či Capabilities jsou v oddílu Organization; nastavení podle názvu najdeš na většině stránek přes Cmd+K (Ctrl+K).",
+        "en": "You have it if search sits at the top of the page. Data and privacy and Capabilities are under Organization; on most pages, Cmd+K (Ctrl+K) finds settings by name."
       },
       "sources": [
         {

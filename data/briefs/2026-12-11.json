@@ -18,12 +18,12 @@
         "en": "Copilot: Salesforce connector (Copilotforce) enters public preview"
       },
       "summary": {
-        "cs": "Microsoft 8. prosince zveřejnil návod k federovanému konektoru Salesforce, kterému říká Copilotforce. Ve veřejném náhledu přináší do Copilot Chatu a Coworku živá data z CRM a 39 dovedností Salesforce, třeba přípravu na schůzku. Každý se přihlásí vlastním účtem Salesforce a vidí jen data, na která má oprávnění. Obecná dostupnost má přijít v lednu.",
-        "en": "On December 8, Microsoft documented its Salesforce federated connector, dubbed Copilotforce. In public preview, it brings live CRM data and 39 Salesforce skills, such as call prep, into Copilot Chat and Cowork. Each user signs in with their own Salesforce account and sees only data they’re authorized for. General availability is planned for January."
+        "cs": "Microsoft 8. prosince zveřejnil návod k federovanému konektoru Salesforce, kterému říká Copilotforce. Ve veřejném náhledu přináší do Copilot Chatu a Copilot Coworku živá data o zákaznících a 39 dovedností od Salesforce, třeba přípravu na schůzku. Každý se přihlásí vlastním účtem a vidí jen data, na která má oprávnění. Ostrý provoz Microsoft plánuje na leden.",
+        "en": "On December 8, Microsoft documented its Salesforce federated connector, dubbed Copilotforce. In public preview, it brings live customer data and 39 Salesforce skills, such as call prep, into Copilot Chat and Copilot Cowork. Each user signs in with their own account and sees only data they’re authorized for. Microsoft plans general availability for January."
       },
       "why": {
-        "cs": "Zapíná se v centru pro správu Microsoft 365 > Copilot > Connectors, v Salesforce je potřeba External Client App. Začni pilotem: uživatelé můžou podle svých práv záznamy i měnit a mazat.",
-        "en": "Turn it on in the Microsoft 365 admin center > Copilot > Connectors; Salesforce needs an External Client App. Start with a pilot: depending on their rights, users can also edit and delete records."
+        "cs": "Konektor zapíná správce v centru pro správu Microsoft 365 > Copilot > Connectors, v Salesforce potřebuje External Client App. Začni pilotem: uživatelé můžou podle svých práv záznamy i měnit a mazat.",
+        "en": "An admin turns it on in Microsoft 365 admin center > Copilot > Connectors; Salesforce needs an External Client App. Pilot first: depending on their rights, users can also edit and delete records."
       },
       "sources": [
         {
@@ -43,16 +43,16 @@
       "verified": true,
       "eventDate": "2026-12-09",
       "title": {
-        "cs": "Claude Enterprise: Compliance API ukáže štítky Purview nahraných souborů",
-        "en": "Claude Enterprise: Compliance API shows Purview labels of uploads"
+        "cs": "Claude Enterprise: Compliance API v betě ukáže štítky Purview",
+        "en": "Claude Enterprise: Compliance API shows Purview labels in beta"
       },
       "summary": {
-        "cs": "Anthropic 9. prosince v betě rozšířil Compliance API o štítky citlivosti Microsoft Purview. U souborů Word, Excel, PowerPoint a PDF nahraných do chatu nebo projektu vrátí ID štítku, třeba když někdo nahraje tabulku označenou Confidential. Nic se nezapíná ani nenastavuje v Purview; organizace HIPAA-ready a s nulovým uchováváním dat štítky nedostanou.",
-        "en": "On December 9, Anthropic added Microsoft Purview sensitivity labels to the Compliance API in beta. For Word, Excel, PowerPoint and PDF files uploaded to a chat or project, it returns the label ID, say for a spreadsheet labeled Confidential. Nothing to turn on or set up in Purview; HIPAA-ready and zero-data-retention organizations don’t get labels."
+        "cs": "Anthropic 9. prosince v betě rozšířil Compliance API o štítky citlivosti Microsoft Purview u souborů Word, Excel, PowerPoint a PDF nahraných do chatu nebo projektu, třeba tabulky označené Confidential. Nic se nezapíná ani nenastavuje v Purview. Štítky chybí u textu z konektorů a u Wordu a PowerPointu v projektech či v chatu bez spouštění kódu.",
+        "en": "On December 9, Anthropic added Microsoft Purview sensitivity labels to the Compliance API in beta, for Word, Excel, PowerPoint and PDF files uploaded to a chat or project. Nothing to turn on or set up in Purview. Labels are missing for connector text and Word and PowerPoint in projects or chats with code execution off."
       },
       "why": {
-        "cs": "Bezpečnostní tým tak v auditu uvidí, kdo do Clauda nahrál důvěrné soubory. API vrací jen ID štítku, názvy dohledáš v Purview; text z konektorů štítek nenese.",
-        "en": "Security teams can see in audits who uploaded confidential files to Claude. The API returns only label IDs, so look up names in Purview; connector text carries no labels."
+        "cs": "Bezpečnostní tým tak v auditu uvidí jen část nahraných důvěrných souborů. Compliance API vrací jen ID štítku, názvy dohledáš v Purview; organizace HIPAA-ready (zdravotní data v USA) a s nulovou retencí (ZDR) štítky nedostanou.",
+        "en": "Security teams see only part of confidential uploads in audits. The Compliance API returns only label IDs; look up names in Purview. HIPAA-ready (US health data) and zero data retention (ZDR) organizations don’t get labels."
       },
       "sources": [
         {
@@ -84,17 +84,21 @@
         "en": "Viva Insights: Copilot Agent Dashboard view ends January 15"
       },
       "summary": {
-        "cs": "Podle dokumentace Microsoftu aktualizované 10. prosince skončí 15. ledna 2027 pohled Copilot Agent Dashboard ve Viva Insights, dosud ve zkušební verzi, i s exportem. Pohled ukazuje adopci agentů a s ní spojenou spotřebu Copilot Credits. Hlášení o agentech zůstane v pohledu Agent 365 Dashboard, jehož historie ale začíná až přijetím podmínek Agent 365.",
-        "en": "Per Microsoft’s documentation updated December 10, the Copilot Agent Dashboard view in Viva Insights, still a trial version, ends January 15, 2027, export included. The view shows agent adoption and related Copilot Credit usage. Agent reporting stays in the Agent 365 Dashboard view, but its history only starts when you accept the Agent 365 terms."
+        "cs": "Podle dokumentace Microsoftu aktualizované 10. prosince skončí 15. ledna 2027 veřejný náhled pohledu Copilot Agent Dashboard ve Viva Insights i s jeho exportem. Pohled ukazuje, jak lidé agenty používají, a s tím spojenou spotřebu Copilot Credits. Hlášení o agentech zůstane jen v pohledu Agent 365 Dashboard.",
+        "en": "Per Microsoft’s documentation updated December 10, the public preview of the Copilot Agent Dashboard view in Viva Insights ends January 15, 2027, export included. The view shows how people use agents and the related Copilot Credit usage. Agent reporting stays only in the Agent 365 Dashboard view."
       },
       "why": {
-        "cs": "Historii adopce agentů si vyexportuj do 15. ledna, pak zmizí. Agent Dashboard najdeš ve webové aplikaci Viva Insights; vyžaduje aspoň 50 přidělených licencí Copilota a aktivitu agentů.",
-        "en": "Export agent adoption history by January 15 or lose it. Find Agent Dashboard in the Viva Insights web app; it needs at least 50 assigned Copilot licenses and agent activity."
+        "cs": "Data vyexportuj před 15. lednem, Agent 365 Dashboard má historii až od přijetí podmínek Agent 365. Návod k exportu ale zatím popisuje jen pohled Agent 365 s licencí Agent 365.",
+        "en": "Export the data before January 15; Agent 365 Dashboard history starts only when you accept the Agent 365 terms. The export guide so far covers only the Agent 365 view, with its license."
       },
       "sources": [
         {
           "name": "Microsoft Learn",
           "url": "https://learn.microsoft.com/en-us/viva/insights/org-team-insights/agent-dashboard"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/viva/insights/org-team-insights/export-agent-data"
         }
       ]
     },
@@ -105,16 +109,16 @@
       "verified": true,
       "eventDate": "2026-12-09",
       "title": {
-        "cs": "Copilot Studio: starší modely Claude skončí v únoru 2027",
-        "en": "Copilot Studio: older Claude models retire in February 2027"
+        "cs": "Copilot Studio: starší modely Claude končí od 15. ledna",
+        "en": "Copilot Studio: older Claude models retire from January 15"
       },
       "summary": {
-        "cs": "Podle dokumentace Copilot Studia z 9. prosince skončí u agentů s harnessem Microsoft Copilot 15. února 2027 Claude Opus 4.8, Opus 5 a Sonnet 5 (náhradou Opus 5.5 a Sonnet 5.5), Sonnet 4.6 1. února. Ve standardním harnessu končí Sonnet 4.6 15. ledna a nahradí ho GPT-6 Luna Think deeper; prodloužit lze o 30 dní.",
-        "en": "Per Copilot Studio docs updated December 9, Microsoft Copilot harness agents lose Claude Opus 4.8, Opus 5 and Sonnet 5 on February 15, 2027 (replacements: Opus 5.5, Sonnet 5.5) and Sonnet 4.6 on February 1. On the standard harness, Sonnet 4.6 ends January 15 for GPT-6 Luna Think deeper, extendable 30 days."
+        "cs": "Podle dokumentace z 9. prosince skončí v harnessu Microsoft Copilot 15. února 2027 Claude Opus 4.8, Opus 5 a Sonnet 5 (náhradou Opus 5.5 a Sonnet 5.5) a Sonnet 4.6 už 1. února. Ve standardním harnessu končí Sonnet 4.6 15. ledna a nahradí ho GPT-6 Luna Think deeper; prodloužit lze až o 30 dní.",
+        "en": "Per Copilot Studio docs updated December 9, the Microsoft Copilot harness loses Claude Opus 4.8, Opus 5 and Sonnet 5 on February 15, 2027 (replacements: Opus 5.5, Sonnet 5.5) and Sonnet 4.6 already on February 1. On the standard harness, Sonnet 4.6 ends January 15 for GPT-6 Luna Think deeper, extendable up to 30 days."
       },
       "why": {
-        "cs": "U harnessu Microsoft Copilot určení náhrady podle Microsoftu samo neznamená automatický přechod, agenty včas otestuj. Ve standardním zapneš prodloužení v Settings > Model > Continue using retired models.",
-        "en": "On the Microsoft Copilot harness, a named replacement doesn’t by itself mean automatic migration, Microsoft says; test agents early. On the standard harness, enable Settings > Model > Continue using retired models."
+        "cs": "Microsoft radí přepnout agenty na náhradu ještě před termínem a otestovat je. Ve standardním harnessu zapneš prodloužení v nastavení agenta: Settings > Model > Continue using retired models.",
+        "en": "Microsoft advises switching agents to the replacement before the date and testing them. On the standard harness, enable the extension in agent settings: Settings > Model > Continue using retired models."
       },
       "sources": [
         {
@@ -138,12 +142,12 @@
         "en": "Claude Duet exits research preview; Czechia must wait"
       },
       "summary": {
-        "cs": "Anthropic 10. prosince ukončil výzkumný náhled Claude Duet, proaktivního agenta, který sám prochází e-mail a kalendář a přebírá úkoly. Bez čekací listiny je pro tarify Pro, Max, Ultra a Team ve více než 150 zemích, ne však v Evropském hospodářském prostoru (EHP), Spojeném království a Švýcarsku. Enterprise může požádat o soukromou betu.",
-        "en": "On December 10, Anthropic took Claude Duet, a proactive agent that checks email and calendar and picks up tasks on its own, out of research preview. With no waitlist, it’s on Pro, Max, Ultra and Team plans in 150+ countries, except the European Economic Area (EEA), UK and Switzerland. Enterprise can request a private beta."
+        "cs": "Anthropic 10. prosince ukončil výzkumnou fázi Claude Duet, proaktivního agenta, který sám prochází e-mail a kalendář a přebírá úkoly. Bez čekací listiny je pro tarify Pro, Max, Ultra a Team ve více než 150 zemích, ne však v Evropském hospodářském prostoru (EHP), Spojeném království a Švýcarsku. Enterprise může požádat o uzavřený testovací přístup.",
+        "en": "On December 10, Anthropic ended the research phase of Claude Duet, a proactive agent that checks email and calendar and picks up tasks on its own. With no waitlist, it’s on Pro, Max, Ultra and Team plans in 150+ countries, except the European Economic Area (EEA), UK and Switzerland. Enterprise can request private early access."
       },
       "why": {
-        "cs": "V Česku ho zatím nedostaneš; Anthropic podporu pro EHP chystá. Mimo EHP se v tarifu Team zapne 17. prosince, pokud vlastník nerozhodne jinak; před důležitými kroky se ptá, ale ne vždy.",
-        "en": "Czech teams can’t use it yet; Anthropic is working on EEA support. Outside the EEA, Team plans get it on December 17 unless an owner decides otherwise; it asks before important actions, but not always."
+        "cs": "V Česku ho zatím nedostaneš; Anthropic podporu pro EHP chystá. Mimo EHP se Duet v tarifu Team zapne 17. prosince, pokud vlastník nerozhodne jinak; před důležitými kroky se podle Anthropicu ptá, ale ne vždy.",
+        "en": "Not in Czechia yet; EEA support is in the works. Outside the EEA, Team plans get Duet on December 17 unless an owner decides otherwise; Anthropic says it asks before key actions, though not always."
       },
       "sources": [
         {
@@ -167,21 +171,25 @@
       "verified": true,
       "eventDate": "2026-12-08",
       "title": {
-        "cs": "Český průmysl: 38 % dotázaných firem nemá vlastníka AI",
-        "en": "Czech industry: 38% of surveyed firms lack AI owners"
+        "cs": "Český průmysl: 38 % dotázaných firem nemá jasného vlastníka AI",
+        "en": "Czech industry: 38% of surveyed firms lack a clear AI owner"
       },
       "summary": {
         "cs": "Národní centrum Průmyslu 4.0 zveřejnilo 8. prosince Analýzu českého průmyslu 2026 (102 organizací, z toho 95 výrobních, sběr červenec–říjen). Běžné provozní nasazení AI uvádí 21 %, piloty nebo ověření konceptu dalších 24 %. Ve 38 % firem není jasné, kdo za AI odpovídá; pravomoci a rozpočet má vlastník jen ve 4 %.",
         "en": "On December 8, the National Centre of Industry 4.0 published its Czech Industry Analysis 2026 (102 organizations, 95 of them manufacturers, surveyed July–October). 21% report routine use of AI in operations, another 24% run pilots or proofs of concept. In 38% it’s unclear who owns AI; only 4% have an owner with authority and budget."
       },
       "why": {
-        "cs": "Výsledky nejde zobecnit na celý průmysl. Autoři pro adopci AI doporučují určit vlastníka přínosu i provozu a propojit výrobu, IT a vedení. Kvalitu či dostupnost dat za překážku označilo 48 %.",
-        "en": "Results can’t be generalized to all industry. For AI adoption, the authors advise naming an owner of benefits and operations and linking production, IT and management; 48% see data as a barrier."
+        "cs": "Výsledky nejde zobecnit a 21 % nejde srovnávat s průzkumy, které počítají i osobní používání veřejných AI nástrojů. Autoři radí určit, kdo odpovídá za přínos AI a kdo za provoz.",
+        "en": "Results can’t be generalized, and the 21% can’t be compared with surveys that count personal use of public AI tools. The authors advise deciding who owns AI benefits and who owns operations."
       },
       "sources": [
         {
           "name": "Národní centrum Průmyslu 4.0",
           "url": "https://www.ncp40.cz/files/2026-ncp-analyza-ceskeho-prumyslu.pdf"
+        },
+        {
+          "name": "PROTEXT (ČTK)",
+          "url": "https://www.ceskenoviny.cz/zpravy/2912138"
         }
       ]
     },
@@ -192,21 +200,25 @@
       "verified": true,
       "eventDate": "2026-12-01",
       "title": {
-        "cs": "KPMG v USA: manažeři o používání AI mluví méně",
-        "en": "KPMG US survey: managers talk less about using AI"
+        "cs": "KPMG: méně zaměstnanců v USA uvádí, že jim manažer vysvětluje AI",
+        "en": "KPMG: fewer US employees say managers explain how to use AI"
       },
       "summary": {
-        "cs": "Podle průzkumu KPMG mezi americkými zaměstnanci z 1. prosince používají AI více než dvě třetiny několikrát týdně, 40 % denně. Podíl těch, s nimiž manažer mluví o tom, jak AI používat, ale meziročně klesl z 68,8 na 55,5 %. Další školení chce 72 %. Velikost vzorku tisková zpráva neuvádí.",
-        "en": "In KPMG’s American Worker Survey, published December 1, over two-thirds of US workers use AI several times a week and 40% daily. But the share reporting manager communication on how to use AI fell from 68.8% to 55.5% year over year. 72% want more upskilling. The release doesn’t state the sample size."
+        "cs": "Podle průzkumu KPMG zveřejněného 1. prosince (přes 2 100 zaměstnanců amerických firem s 5 000 a více lidmi) používají AI více než dvě třetiny několikrát týdně, 40 % denně. Podíl těch, s nimiž manažer mluví o tom, jak AI používat, meziročně klesl z 68,8 na 55,5 %. Další školení chce 72 %.",
+        "en": "In KPMG’s survey published December 1 (2,100+ employees of US firms with 5,000+ staff), over two-thirds use AI several times a week and 40% daily. The share reporting manager communication on how to use AI fell from 68.8% to 55.5% year over year. 72% want more upskilling."
       },
       "why": {
-        "cs": "Podle KPMG firmy musí lidem víc pomoct AI používat efektivně. Pro adopci to znamená zapojit manažery do komunikace a nabídnout školení; data jsou jen z USA.",
-        "en": "KPMG says firms must do more to help people use AI effectively. For adoption, that means involving managers in communication and offering upskilling; the data are US-only."
+        "cs": "Podle KPMG firmy musí lidem víc pomoct AI používat efektivně. Pro adopci to znamená zapojit manažery do komunikace a nabídnout školení; data jsou jen z velkých firem v USA.",
+        "en": "KPMG says firms must do more to help people use AI effectively. For adoption, that means involving managers in communication and offering upskilling; the data cover only large US firms."
       },
       "sources": [
         {
           "name": "KPMG",
           "url": "https://kpmg.com/us/en/media/news/kpmg-american-worker-survey-2026.html"
+        },
+        {
+          "name": "KPMG",
+          "url": "https://kpmg.com/kpmg-us/content/dam/kpmg/corporate-communications/pdf/2026/AmericanWorkerSurvey.pdf"
         }
       ]
     },
@@ -217,7 +229,7 @@
       "verified": true,
       "eventDate": "2026-12-11",
       "title": {
-        "cs": "Copilot v SharePointu: vlastní dovednosti jsou teď obecně dostupné",
+        "cs": "Copilot v SharePointu: osobní dovednosti jsou teď obecně dostupné",
         "en": "Copilot in SharePoint: personal skills now generally available"
       },
       "summary": {
@@ -225,8 +237,8 @@
         "en": "On December 11, Microsoft’s roadmap marked personal skills in Copilot in SharePoint as generally available, after a preview since August. A skill saves a repeatable workflow, such as reviewing documents against your own checklist, as a Markdown file in your OneDrive and works across sites. Site skills live in the site’s Agent Assets library."
       },
       "why": {
-        "cs": "V SharePointu otevři panel Copilota a požádej o vytvoření dovednosti; /skills ukáže vestavěné. Přepínač pro správce chybí, oprávnění se nerozšiřují; dovednosti webu smí ve výchozím stavu tvořit každý s právem úprav.",
-        "en": "Open the Copilot pane in SharePoint and ask it to create a skill; /skills lists built-in ones. There’s no admin toggle and permissions don’t expand; by default anyone with Edit rights can create site skills."
+        "cs": "V SharePointu otevři panel Copilota a požádej o vytvoření dovednosti (skill); potřebuješ licenci Microsoft 365 Copilot. Dovednost ti nedá přístup, který nemáš; dovednosti webu ve výchozím stavu tvoří každý s právem úprav.",
+        "en": "Open the Copilot pane in SharePoint and ask it to create a skill (Microsoft 365 Copilot license needed). Skills grant no extra access; by default anyone with Edit rights can create site skills."
       },
       "sources": [
         {
@@ -236,6 +248,10 @@
         {
           "name": "Microsoft",
           "url": "https://www.microsoft.com/microsoft-365/roadmap?id=567668"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/sharepoint/copilot-in-sharepoint-get-started"
         }
       ]
     },
@@ -250,7 +266,7 @@
         "en": "Teams mobile: ask Copilot straight from search"
       },
       "summary": {
-        "cs": "Podle přehledu novinek Teams ze 4. prosince nabídne vyhledávání v mobilní aplikaci Teams pro iOS a Android volbu Ask Copilot už při psaní dotazu nebo nahoře ve výsledcích. Dotaz se přenese do konverzace s Copilotem, takže se můžeš rovnou doptávat.",
+        "cs": "Podle přehledu novinek Teams ze 4. prosince nabízí vyhledávání v mobilní aplikaci Teams pro iOS a Android volbu Ask Copilot už při psaní dotazu nebo nahoře ve výsledcích. Dotaz se přenese do konverzace s Copilotem, takže se můžeš rovnou doptávat.",
         "en": "Per Microsoft’s December 4 Teams roundup, search in the Teams mobile app for iOS and Android offers Ask Copilot as you type or at the top of the results. Your query carries over into a Copilot conversation, so you can ask follow-ups right away."
       },
       "why": {
@@ -279,8 +295,8 @@
         "en": "Per Claude’s help center (updated December 10), Team and Enterprise plans are getting a new Organization settings menu. Pages are grouped into Organization, Spend, People, Products and Library; Billing and Usage sit under Spend, and History becomes Billing history. Settings, permissions and saved links don’t change."
       },
       "why": {
-        "cs": "Nové menu máš, když je vyhledávání nahoře na stránce. Data and privacy či Capabilities jsou v oddílu Organization; nastavení najdeš i přes Cmd+K (Ctrl+K).",
-        "en": "You have it if search sits at the top of the page. Data and privacy and Capabilities are under Organization; find any setting with Cmd+K (Ctrl+K)."
+        "cs": "Nové menu máš, když je vyhledávání nahoře na stránce. Data and privacy či Capabilities jsou v oddílu Organization; nastavení podle názvu najdeš na většině stránek přes Cmd+K (Ctrl+K).",
+        "en": "You have it if search sits at the top of the page. Data and privacy and Capabilities are under Organization; on most pages, Cmd+K (Ctrl+K) finds settings by name."
       },
       "sources": [
         {
@@ -323,7 +339,7 @@
         "en": "ChatGPT: custom GPTs retire December 11; creators can migrate them to plugins"
       },
       "note": {
-        "cs": "Vlastní GPT (chatboti s vlastním nastavením) skončí, rozhovory zůstanou. Převod na plugin nemusí jít všem; vlastní akce (napojení na služby) se nepřenesou. Vybrané prostory: odklad do 28. 2. 2027.",
+        "cs": "Vlastní GPT (chatboti s vlastním nastavením) skončí, rozhovory zůstanou. Převod na plugin nemusí jít všem; vlastní akce (napojení na služby) se nepřenesou. Vybrané pracovní prostory: odklad do 28. 2. 2027.",
         "en": "Custom GPTs (custom chatbots) end; chats stay. Plugin migration may not work for everyone; custom actions (links to other services) don’t transfer. Selected workspaces: deferral to Feb 28, 2027."
       },
       "sources": [
@@ -359,12 +375,12 @@
     {
       "date": "2026-12-15",
       "title": {
-        "cs": "Eurostat: 15. prosince vyjdou data o ICT ve firmách za 2026",
-        "en": "Eurostat: 2026 data on ICT use in enterprises out December 15"
+        "cs": "Eurostat: 15. prosince vyjdou data o IT ve firmách za 2026",
+        "en": "Eurostat: 2026 data on enterprise ICT use out December 15"
       },
       "note": {
-        "cs": "Šetření zahrnuje i používání AI. Za Česko ČSÚ už 5. 11. uvedl 35 % firem s 10+ zaměstnanci (dvojnásobek proti 2025); Eurostat přidá srovnání se zbytkem EU.",
-        "en": "The survey covers AI use too. For Czechia, the statistics office already reported 35% of firms with 10+ staff (double 2025); Eurostat adds EU-wide comparison."
+        "cs": "Šetření zahrnuje i používání AI. Za Česko ČSÚ 5. 11. uvedl, že AI používá 35 % firem s 10+ zaměstnanci (dvojnásobek proti 2025); Eurostat vydá data a článek za EU.",
+        "en": "The survey covers AI too. Czechia’s statistics office reported on November 5 that 35% of firms with 10+ staff use AI (double 2025’s share); Eurostat publishes EU data."
       },
       "sources": [
         {
@@ -385,8 +401,8 @@
         "en": "Claude projects: start turning on for eligible Team orgs December 17"
       },
       "note": {
-        "cs": "Kdo nové projekty nechce, ať vlastník do 17. 12. zvolí Keep disabled v Organization settings > Projects (nápověda Claude, aktualizace 3. 12.); v Enterprise zůstávají vypnuté, dokud je vlastník nezapne.",
-        "en": "To opt out, an Owner selects Keep disabled in Organization settings > Projects by December 17 (Help Center, updated December 3); Enterprise stays off until an Owner turns it on."
+        "cs": "Kdo nové projekty nechce, ať vlastník před 17. 12. zvolí Keep disabled v Organization settings > Projects (nápověda Claude, aktualizace 3. 12.); v Enterprise zůstávají vypnuté, dokud je vlastník nezapne.",
+        "en": "To opt out, an Owner selects Keep disabled in Organization settings > Projects before December 17 (Help Center, updated December 3); Enterprise stays off until an Owner turns it on."
       },
       "sources": [
         {
@@ -407,8 +423,8 @@
         "en": "Copilot: legacy scheduled prompts stop running December 31"
       },
       "note": {
-        "cs": "Staré naplánované prompty (přes Power Platform) skončí. Plán, který má běžet dál, musí uživatel založit jako naplánovanou úlohu (10 aktivních, 50 celkem na uživatele). Historie zůstane, správce nic nastavovat nemusí.",
-        "en": "Old scheduled prompts (on Power Platform) retire. Users must recreate schedules they want to keep as scheduled tasks (10 active, 50 total per user). History stays; no admin action needed."
+        "cs": "Kdo má v Copilotu staré naplánované prompty, musí plán, který má běžet dál, založit znovu jako naplánovanou úlohu (10 aktivních, 50 celkem na uživatele). Historie zůstane, správce nic nastavovat nemusí.",
+        "en": "If you have old scheduled prompts in Copilot, recreate any you want to keep as scheduled tasks (10 active, 50 total per user). History stays; no admin action needed."
       },
       "sources": [
         {
