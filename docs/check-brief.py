@@ -132,6 +132,8 @@ CANONICAL_NAMES = {
     "techequity.us": "TechEquity",
     # 10. 12.: primární zdroj subjektu zprávy — vlastní zpráva poradenské firmy EY (průzkum Work Reimagined 2026)
     "ey.com": "EY",
+    # 11. 12.: primární zdroje subjektů zpráv — Analýza českého průmyslu 2026 (Národní centrum Průmyslu 4.0) a American Worker Survey (KPMG)
+    "ncp40.cz": "Národní centrum Průmyslu 4.0", "kpmg.com": "KPMG",
 }
 
 # --- zdroje: tiery důvěryhodnosti (viz recept, sekce Zdroje) ------------------
@@ -187,6 +189,9 @@ T1_DOMAINS = [
     "techequity.us",
     # 10. 12.: primární zdroj subjektu zprávy — vlastní zpráva EY o průzkumu Work Reimagined 2026 (T1 jen pro vlastní zjištění průzkumu)
     "ey.com",
+    # 11. 12.: primární zdroje subjektů zpráv — vlastní analýza Národního centra Průmyslu 4.0 (PDF) a tisková zpráva KPMG
+    # k American Worker Survey 2026 (T1 jen pro vlastní zjištění průzkumů)
+    "ncp40.cz", "kpmg.com",
 ]
 T1_SUFFIXES = [".gov", ".gov.uk", "europa.eu"]
 # Tier 2 = reputabilní média.

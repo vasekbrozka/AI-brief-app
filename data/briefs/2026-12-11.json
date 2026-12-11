@@ -1,0 +1,458 @@
+{
+  "date": "2026-12-11",
+  "sample": false,
+  "headline": {
+    "cs": "Copilot: konektor Salesforce (Copilotforce) je ve veřejném náhledu",
+    "en": "Copilot: Salesforce connector (Copilotforce) enters public preview"
+  },
+  "items": [
+    {
+      "id": "2026-12-11-microsoft-copilot-salesforce-connector-copilotforce-preview",
+      "kind": "news",
+      "category": "tools",
+      "highlight": true,
+      "verified": true,
+      "eventDate": "2026-12-08",
+      "title": {
+        "cs": "Copilot: konektor Salesforce (Copilotforce) je ve veřejném náhledu",
+        "en": "Copilot: Salesforce connector (Copilotforce) enters public preview"
+      },
+      "summary": {
+        "cs": "Microsoft 8. prosince zveřejnil návod k federovanému konektoru Salesforce, kterému říká Copilotforce. Ve veřejném náhledu přináší do Copilot Chatu a Coworku živá data z CRM a 39 dovedností Salesforce, třeba přípravu na schůzku. Každý se přihlásí vlastním účtem Salesforce a vidí jen data, na která má oprávnění. Obecná dostupnost má přijít v lednu.",
+        "en": "On December 8, Microsoft documented its Salesforce federated connector, dubbed Copilotforce. In public preview, it brings live CRM data and 39 Salesforce skills, such as call prep, into Copilot Chat and Cowork. Each user signs in with their own Salesforce account and sees only data they’re authorized for. General availability is planned for January."
+      },
+      "why": {
+        "cs": "Zapíná se v centru pro správu Microsoft 365 > Copilot > Connectors, v Salesforce je potřeba External Client App. Začni pilotem: uživatelé můžou podle svých práv záznamy i měnit a mazat.",
+        "en": "Turn it on in the Microsoft 365 admin center > Copilot > Connectors; Salesforce needs an External Client App. Start with a pilot: depending on their rights, users can also edit and delete records."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583107"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-claude-enterprise-compliance-api-purview-labels-beta",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-09",
+      "title": {
+        "cs": "Claude Enterprise: Compliance API ukáže štítky Purview nahraných souborů",
+        "en": "Claude Enterprise: Compliance API shows Purview labels of uploads"
+      },
+      "summary": {
+        "cs": "Anthropic 9. prosince v betě rozšířil Compliance API o štítky citlivosti Microsoft Purview. U souborů Word, Excel, PowerPoint a PDF nahraných do chatu nebo projektu vrátí ID štítku, třeba když někdo nahraje tabulku označenou Confidential. Nic se nezapíná ani nenastavuje v Purview; organizace HIPAA-ready a s nulovým uchováváním dat štítky nedostanou.",
+        "en": "On December 9, Anthropic added Microsoft Purview sensitivity labels to the Compliance API in beta. For Word, Excel, PowerPoint and PDF files uploaded to a chat or project, it returns the label ID, say for a spreadsheet labeled Confidential. Nothing to turn on or set up in Purview; HIPAA-ready and zero-data-retention organizations don’t get labels."
+      },
+      "why": {
+        "cs": "Bezpečnostní tým tak v auditu uvidí, kdo do Clauda nahrál důvěrné soubory. API vrací jen ID štítku, názvy dohledáš v Purview; text z konektorů štítek nenese.",
+        "en": "Security teams can see in audits who uploaded confidential files to Claude. The API returns only label IDs, so look up names in Purview; connector text carries no labels."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/compliance-api-sensitivity-labels-beta"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://platform.claude.com/docs/en/manage-claude/compliance-content-data#sensitivity-labels"
+        }
+      ],
+      "followsUp": {
+        "date": "2026-12-08",
+        "id": "2026-12-08-claude-enterprise-sensitivity-label-blocking-ga",
+        "title": {
+          "cs": "Claude Enterprise může blokovat soubory podle štítků citlivosti",
+          "en": "Claude Enterprise can block files by sensitivity label"
+        }
+      }
+    },
+    {
+      "id": "2026-12-11-microsoft-viva-copilot-agent-dashboard-view-ends-january",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-10",
+      "title": {
+        "cs": "Viva Insights: pohled Copilot Agent Dashboard skončí 15. ledna",
+        "en": "Viva Insights: Copilot Agent Dashboard view ends January 15"
+      },
+      "summary": {
+        "cs": "Podle dokumentace Microsoftu aktualizované 10. prosince skončí 15. ledna 2027 pohled Copilot Agent Dashboard ve Viva Insights, dosud ve zkušební verzi, i s exportem. Pohled ukazuje adopci agentů a s ní spojenou spotřebu Copilot Credits. Hlášení o agentech zůstane v pohledu Agent 365 Dashboard, jehož historie ale začíná až přijetím podmínek Agent 365.",
+        "en": "Per Microsoft’s documentation updated December 10, the Copilot Agent Dashboard view in Viva Insights, still a trial version, ends January 15, 2027, export included. The view shows agent adoption and related Copilot Credit usage. Agent reporting stays in the Agent 365 Dashboard view, but its history only starts when you accept the Agent 365 terms."
+      },
+      "why": {
+        "cs": "Historii adopce agentů si vyexportuj do 15. ledna, pak zmizí. Agent Dashboard najdeš ve webové aplikaci Viva Insights; vyžaduje aspoň 50 přidělených licencí Copilota a aktivitu agentů.",
+        "en": "Export agent adoption history by January 15 or lose it. Find Agent Dashboard in the Viva Insights web app; it needs at least 50 assigned Copilot licenses and agent activity."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/viva/insights/org-team-insights/agent-dashboard"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-microsoft-copilot-studio-claude-models-retire-february-2027",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-09",
+      "title": {
+        "cs": "Copilot Studio: starší modely Claude skončí v únoru 2027",
+        "en": "Copilot Studio: older Claude models retire in February 2027"
+      },
+      "summary": {
+        "cs": "Podle dokumentace Copilot Studia z 9. prosince skončí u agentů s harnessem Microsoft Copilot 15. února 2027 Claude Opus 4.8, Opus 5 a Sonnet 5 (náhradou Opus 5.5 a Sonnet 5.5), Sonnet 4.6 1. února. Ve standardním harnessu končí Sonnet 4.6 15. ledna a nahradí ho GPT-6 Luna Think deeper; prodloužit lze o 30 dní.",
+        "en": "Per Copilot Studio docs updated December 9, Microsoft Copilot harness agents lose Claude Opus 4.8, Opus 5 and Sonnet 5 on February 15, 2027 (replacements: Opus 5.5, Sonnet 5.5) and Sonnet 4.6 on February 1. On the standard harness, Sonnet 4.6 ends January 15 for GPT-6 Luna Think deeper, extendable 30 days."
+      },
+      "why": {
+        "cs": "U harnessu Microsoft Copilot určení náhrady podle Microsoftu samo neznamená automatický přechod, agenty včas otestuj. Ve standardním zapneš prodloužení v Settings > Model > Continue using retired models.",
+        "en": "On the Microsoft Copilot harness, a named replacement doesn’t by itself mean automatic migration, Microsoft says; test agents early. On the standard harness, enable Settings > Model > Continue using retired models."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-select-agent-model"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-anthropic-claude-duet-out-of-research-preview-not-eea",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-10",
+      "title": {
+        "cs": "Claude Duet opustil výzkumný náhled, Česko zatím čeká",
+        "en": "Claude Duet exits research preview; Czechia must wait"
+      },
+      "summary": {
+        "cs": "Anthropic 10. prosince ukončil výzkumný náhled Claude Duet, proaktivního agenta, který sám prochází e-mail a kalendář a přebírá úkoly. Bez čekací listiny je pro tarify Pro, Max, Ultra a Team ve více než 150 zemích, ne však v Evropském hospodářském prostoru (EHP), Spojeném království a Švýcarsku. Enterprise může požádat o soukromou betu.",
+        "en": "On December 10, Anthropic took Claude Duet, a proactive agent that checks email and calendar and picks up tasks on its own, out of research preview. With no waitlist, it’s on Pro, Max, Ultra and Team plans in 150+ countries, except the European Economic Area (EEA), UK and Switzerland. Enterprise can request a private beta."
+      },
+      "why": {
+        "cs": "V Česku ho zatím nedostaneš; Anthropic podporu pro EHP chystá. Mimo EHP se v tarifu Team zapne 17. prosince, pokud vlastník nerozhodne jinak; před důležitými kroky se ptá, ale ne vždy.",
+        "en": "Czech teams can’t use it yet; Anthropic is working on EEA support. Outside the EEA, Team plans get it on December 17 unless an owner decides otherwise; it asks before important actions, but not always."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+        },
+        {
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-czech-industry-ncp-analysis-2026-ai-owner-gap",
+      "kind": "news",
+      "category": "research",
+      "verified": true,
+      "eventDate": "2026-12-08",
+      "title": {
+        "cs": "Český průmysl: 38 % dotázaných firem nemá vlastníka AI",
+        "en": "Czech industry: 38% of surveyed firms lack AI owners"
+      },
+      "summary": {
+        "cs": "Národní centrum Průmyslu 4.0 zveřejnilo 8. prosince Analýzu českého průmyslu 2026 (102 organizací, z toho 95 výrobních, sběr červenec–říjen). Běžné provozní nasazení AI uvádí 21 %, piloty nebo ověření konceptu dalších 24 %. Ve 38 % firem není jasné, kdo za AI odpovídá; pravomoci a rozpočet má vlastník jen ve 4 %.",
+        "en": "On December 8, the National Centre of Industry 4.0 published its Czech Industry Analysis 2026 (102 organizations, 95 of them manufacturers, surveyed July–October). 21% report routine use of AI in operations, another 24% run pilots or proofs of concept. In 38% it’s unclear who owns AI; only 4% have an owner with authority and budget."
+      },
+      "why": {
+        "cs": "Výsledky nejde zobecnit na celý průmysl. Autoři pro adopci AI doporučují určit vlastníka přínosu i provozu a propojit výrobu, IT a vedení. Kvalitu či dostupnost dat za překážku označilo 48 %.",
+        "en": "Results can’t be generalized to all industry. For AI adoption, the authors advise naming an owner of benefits and operations and linking production, IT and management; 48% see data as a barrier."
+      },
+      "sources": [
+        {
+          "name": "Národní centrum Průmyslu 4.0",
+          "url": "https://www.ncp40.cz/files/2026-ncp-analyza-ceskeho-prumyslu.pdf"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-kpmg-american-worker-survey-2026-manager-ai-communication",
+      "kind": "news",
+      "category": "research",
+      "verified": true,
+      "eventDate": "2026-12-01",
+      "title": {
+        "cs": "KPMG v USA: manažeři o používání AI mluví méně",
+        "en": "KPMG US survey: managers talk less about using AI"
+      },
+      "summary": {
+        "cs": "Podle průzkumu KPMG mezi americkými zaměstnanci z 1. prosince používají AI více než dvě třetiny několikrát týdně, 40 % denně. Podíl těch, s nimiž manažer mluví o tom, jak AI používat, ale meziročně klesl z 68,8 na 55,5 %. Další školení chce 72 %. Velikost vzorku tisková zpráva neuvádí.",
+        "en": "In KPMG’s American Worker Survey, published December 1, over two-thirds of US workers use AI several times a week and 40% daily. But the share reporting manager communication on how to use AI fell from 68.8% to 55.5% year over year. 72% want more upskilling. The release doesn’t state the sample size."
+      },
+      "why": {
+        "cs": "Podle KPMG firmy musí lidem víc pomoct AI používat efektivně. Pro adopci to znamená zapojit manažery do komunikace a nabídnout školení; data jsou jen z USA.",
+        "en": "KPMG says firms must do more to help people use AI effectively. For adoption, that means involving managers in communication and offering upskilling; the data are US-only."
+      },
+      "sources": [
+        {
+          "name": "KPMG",
+          "url": "https://kpmg.com/us/en/media/news/kpmg-american-worker-survey-2026.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-tip-m365-copilot-sharepoint-personal-skills-ga",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-11",
+      "title": {
+        "cs": "Copilot v SharePointu: vlastní dovednosti jsou teď obecně dostupné",
+        "en": "Copilot in SharePoint: personal skills now generally available"
+      },
+      "summary": {
+        "cs": "Microsoft 11. prosince v roadmapě označil osobní dovednosti (skills) v Copilotu v SharePointu za obecně dostupné, v náhledu byly od srpna. Dovednost uloží opakovaný postup, třeba kontrolu dokumentů podle vlastního seznamu, jako soubor Markdown ve tvém OneDrivu a funguje napříč weby. Dovednosti webu leží v jeho knihovně Agent Assets.",
+        "en": "On December 11, Microsoft’s roadmap marked personal skills in Copilot in SharePoint as generally available, after a preview since August. A skill saves a repeatable workflow, such as reviewing documents against your own checklist, as a Markdown file in your OneDrive and works across sites. Site skills live in the site’s Agent Assets library."
+      },
+      "why": {
+        "cs": "V SharePointu otevři panel Copilota a požádej o vytvoření dovednosti; /skills ukáže vestavěné. Přepínač pro správce chybí, oprávnění se nerozšiřují; dovednosti webu smí ve výchozím stavu tvořit každý s právem úprav.",
+        "en": "Open the Copilot pane in SharePoint and ask it to create a skill; /skills lists built-in ones. There’s no admin toggle and permissions don’t expand; by default anyone with Edit rights can create site skills."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/sharepoint/copilot-in-sharepoint-skills"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?id=567668"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-tip-m365-copilot-teams-mobile-ask-from-search",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-04",
+      "title": {
+        "cs": "Teams v mobilu: z hledání se rovnou zeptáš Copilota",
+        "en": "Teams mobile: ask Copilot straight from search"
+      },
+      "summary": {
+        "cs": "Podle přehledu novinek Teams ze 4. prosince nabídne vyhledávání v mobilní aplikaci Teams pro iOS a Android volbu Ask Copilot už při psaní dotazu nebo nahoře ve výsledcích. Dotaz se přenese do konverzace s Copilotem, takže se můžeš rovnou doptávat.",
+        "en": "Per Microsoft’s December 4 Teams roundup, search in the Teams mobile app for iOS and Android offers Ask Copilot as you type or at the top of the results. Your query carries over into a Copilot conversation, so you can ask follow-ups right away."
+      },
+      "why": {
+        "cs": "V Teams na telefonu začni psát do vyhledávání a vyber Ask Copilot, nebo ho najdi nahoře ve výsledcích. Hodí se jako rychlá ukázka Copilota na školení.",
+        "en": "In Teams on your phone, start typing in search and pick Ask Copilot, or find it at the top of the results. It makes a quick Copilot demo in workshops."
+      },
+      "sources": [
+        {
+          "name": "Microsoft",
+          "url": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-october-december-2026/ba-p/4572650"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-tip-claude-organization-settings-new-menu",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-10",
+      "title": {
+        "cs": "Claude: nastavení organizace dostává nové menu",
+        "en": "Claude: Organization settings get a new menu"
+      },
+      "summary": {
+        "cs": "Podle nápovědy Claude aktualizované 10. prosince dostávají tarify Team a Enterprise nové menu v Organization settings. Stránky třídí do oddílů Organization, Spend, People, Products a Library; Billing a Usage jsou ve Spend, History se mění na Billing history. Nastavení, oprávnění ani uložené odkazy se nemění.",
+        "en": "Per Claude’s help center (updated December 10), Team and Enterprise plans are getting a new Organization settings menu. Pages are grouped into Organization, Spend, People, Products and Library; Billing and Usage sit under Spend, and History becomes Billing history. Settings, permissions and saved links don’t change."
+      },
+      "why": {
+        "cs": "Nové menu máš, když je vyhledávání nahoře na stránce. Data and privacy či Capabilities jsou v oddílu Organization; nastavení najdeš i přes Cmd+K (Ctrl+K).",
+        "en": "You have it if search sits at the top of the page. Data and privacy and Capabilities are under Organization; find any setting with Cmd+K (Ctrl+K)."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/18926031-find-your-way-around-organization-settings"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-tip-google-meet-take-notes-czech",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-08",
+      "title": {
+        "cs": "Google Meet: poznámky a přepisy nově i česky",
+        "en": "Google Meet: notes and transcripts now in Czech"
+      },
+      "summary": {
+        "cs": "Google 8. prosince rozšířil funkci Take notes for me, přepisy schůzek a titulky v nahrávkách z 8 na 25 jazyků, včetně češtiny. Zavádí se postupně až 15 dní pro Google Workspace Business Standard a Plus i Enterprise Standard a Plus. Česky vznikají jen poznámky standardní délky, bez Quick notes.",
+        "en": "On December 8, Google expanded Take notes for me, meeting transcripts and recording captions in Meet from 8 to 25 languages, including Czech. It’s rolling out over up to 15 days to Google Workspace Business Standard and Plus and Enterprise Standard and Plus. Czech meetings get Standard-length notes only, without Quick notes."
+      },
+      "why": {
+        "cs": "Jazyk schůzky zvolíš v nastavení Meet nebo Kalendáře, na schůzce platí jeden. Správce nic nového nenastavuje, platí stávající nastavení; nahrávání nejde spustit z iOS.",
+        "en": "Set the meeting language in Meet or Calendar settings; one language per meeting. No new admin control, existing settings apply; recording can’t be started on iOS."
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "date": "2026-12-11",
+      "title": {
+        "cs": "ChatGPT: 11. prosince končí vlastní GPT; autoři je mohou převést na pluginy",
+        "en": "ChatGPT: custom GPTs retire December 11; creators can migrate them to plugins"
+      },
+      "note": {
+        "cs": "Vlastní GPT (chatboti s vlastním nastavením) skončí, rozhovory zůstanou. Převod na plugin nemusí jít všem; vlastní akce (napojení na služby) se nepřenesou. Vybrané prostory: odklad do 28. 2. 2027.",
+        "en": "Custom GPTs (custom chatbots) end; chats stay. Plugin migration may not work for everyone; custom actions (links to other services) don’t transfer. Selected workspaces: deferral to Feb 28, 2027."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-14",
+      "title": {
+        "cs": "Claude Design: 14. prosince se zavře samostatný web claude.ai/design",
+        "en": "Claude Design: standalone claude.ai/design closes December 14"
+      },
+      "note": {
+        "cs": "Projekt přesune jeho vlastník volbou Move to Claude nebo ho stáhne jako ZIP; chaty a komentáře se nepřenesou, přesun nejde vrátit. Claude Design je teď typ artefaktu ve všech tarifech.",
+        "en": "A project’s owner moves it via Move to Claude or downloads a ZIP; chats and comments don’t carry over; moves are final. It’s now an artifact type on every plan."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/claude-design-has-moved-into-claude"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-15",
+      "title": {
+        "cs": "Eurostat: 15. prosince vyjdou data o ICT ve firmách za 2026",
+        "en": "Eurostat: 2026 data on ICT use in enterprises out December 15"
+      },
+      "note": {
+        "cs": "Šetření zahrnuje i používání AI. Za Česko ČSÚ už 5. 11. uvedl 35 % firem s 10+ zaměstnanci (dvojnásobek proti 2025); Eurostat přidá srovnání se zbytkem EU.",
+        "en": "The survey covers AI use too. For Czechia, the statistics office already reported 35% of firms with 10+ staff (double 2025); Eurostat adds EU-wide comparison."
+      },
+      "sources": [
+        {
+          "name": "European Commission",
+          "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar"
+        },
+        {
+          "name": "Český statistický úřad",
+          "url": "https://csu.gov.cz/produkty/ai-pouzivaji-v-cesku-tri-ctvrtiny-velkych-firem"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-17",
+      "title": {
+        "cs": "Claude projects: od 17. prosince se u způsobilých Team organizací začnou zapínat",
+        "en": "Claude projects: start turning on for eligible Team orgs December 17"
+      },
+      "note": {
+        "cs": "Kdo nové projekty nechce, ať vlastník do 17. 12. zvolí Keep disabled v Organization settings > Projects (nápověda Claude, aktualizace 3. 12.); v Enterprise zůstávají vypnuté, dokud je vlastník nezapne.",
+        "en": "To opt out, an Owner selects Keep disabled in Organization settings > Projects by December 17 (Help Center, updated December 3); Enterprise stays off until an Owner turns it on."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/18672918-turn-on-the-new-version-of-projects-for-your-team-or-enterprise-organization"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/claude-projects-beta-team-enterprise"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-31",
+      "title": {
+        "cs": "Copilot: staré naplánované prompty přestanou 31. prosince běžet",
+        "en": "Copilot: legacy scheduled prompts stop running December 31"
+      },
+      "note": {
+        "cs": "Staré naplánované prompty (přes Power Platform) skončí. Plán, který má běžet dál, musí uživatel založit jako naplánovanou úlohu (10 aktivních, 50 celkem na uživatele). Historie zůstane, správce nic nastavovat nemusí.",
+        "en": "Old scheduled prompts (on Power Platform) retire. Users must recreate schedules they want to keep as scheduled tasks (10 active, 50 total per user). History stays; no admin action needed."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/copilot/manage/scheduled-prompts"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-31",
+      "title": {
+        "cs": "Copilot Business: akční ceny přes partnery CSP platí do 31. prosince",
+        "en": "Copilot Business: CSP promotional pricing ends December 31"
+      },
+      "note": {
+        "cs": "V CSP lze do 31. 12. koupit samostatný Copilot Business s 15% slevou (1–300 licencí, roční předplatné i platba); způsobilí ušetří 25 % na balíčku Business Basic + Copilot Business.",
+        "en": "Through December 31, CSP sells standalone Copilot Business at 15% off (1–300 seats, annual term and billing); eligible customers save 25% on Business Basic + Copilot Business."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/partner-center/announcements/2026-october"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-15",
+      "title": {
+        "cs": "Purview: od 15. ledna staré zásady Teams přestanou platit pro interakce Copilota",
+        "en": "Purview: legacy Teams policies stop covering Copilot interactions January 15"
+      },
+      "note": {
+        "cs": "Zásady „Teams chats and Copilot interactions“ budou platit jen pro Teams a na interakce Copilota, i dřív uchované, se nevztahují. Založ novou zásadu s umístěním Microsoft Copilot Experiences.",
+        "en": "‘Teams chats and Copilot interactions’ policies become Teams-only and stop applying to Copilot interactions, including previously retained ones. Create a policy for Microsoft Copilot Experiences location."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/purview/create-retention-policies"
+        }
+      ],
+      "tentative": false
+    }
+  ]
+}

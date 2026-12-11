@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "terms": [
     {
       "id": "quantization",
@@ -2543,7 +2543,8 @@
         "federovaný konektor",
         "federated connectors",
         "federated Copilot connectors",
-        "federated connector"
+        "federated connector",
+        "federovanému konektoru"
       ],
       "short": {
         "cs": "Federovaný konektor čte data ve službě třetí strany naživo, místo aby je kopíroval do Microsoftu. Copilot jedná s právy přihlášeného uživatele a změny dat vyžadují jeho schválení.",
@@ -2873,6 +2874,52 @@
       "short": {
         "cs": "Když k souborům nebo webům v SharePointu a OneDrivu má přístup víc lidí, než by mělo, třeba celá firma. Copilot pak takový obsah může najít a použít v odpovědích.",
         "en": "When more people than intended, sometimes the whole organization, can open files or sites in SharePoint and OneDrive. Copilot can then find that content and use it in answers."
+      }
+    },
+    {
+      "id": "compliance-api",
+      "term": {
+        "cs": "Compliance API (Claude)",
+        "en": "Compliance API (Claude)"
+      },
+      "aliases": [
+        "Compliance API"
+      ],
+      "short": {
+        "cs": "Rozhraní Claude Enterprise, přes které bezpečnostní a compliance nástroje firmy čtou aktivitu a obsah organizace — chaty, soubory a projekty — kvůli auditu či archivaci a umí data i mazat.",
+        "en": "A Claude Enterprise interface that lets a company’s security and compliance tools read the organization’s activity and content — chats, files and projects — for audits or archiving, and delete data too."
+      }
+    },
+    {
+      "id": "agent-365",
+      "term": {
+        "cs": "Agent 365",
+        "en": "Agent 365"
+      },
+      "aliases": [
+        "Agent 365",
+        "Microsoft Agent 365"
+      ],
+      "short": {
+        "cs": "Služba Microsoftu pro správu AI agentů ve firmě: na jednom místě je eviduje, řídí jejich přístupy, ukazuje rizika a měří využití. Licencuje se na uživatele zvlášť, nebo je součástí Microsoft 365 E7.",
+        "en": "Microsoft’s service for managing AI agents in an organization: one registry of agents, control over their access, risk signals and usage measurement. Licensed per user on its own or included in Microsoft 365 E7."
+      }
+    },
+    {
+      "id": "markdown",
+      "term": {
+        "cs": "Markdown",
+        "en": "Markdown"
+      },
+      "aliases": [
+        "Markdown",
+        "Markdownu",
+        "markdownový",
+        "markdownové"
+      ],
+      "short": {
+        "cs": "Jednoduchý textový formát: nadpisy, odrážky nebo tučné písmo se píšou běžnými znaky (#, *). AI nástroje v něm často ukládají pokyny a dovednosti, protože ho přečte člověk i model.",
+        "en": "A simple text format where headings, bullets or bold are written with ordinary characters (#, *). AI tools often store instructions and skills in it because both people and models can read it."
       }
     }
   ]

@@ -8406,33 +8406,6 @@
       "used": null
     },
     {
-      "slug": "tip-m365-copilot-teams-mobile-ask-from-search",
-      "category": "tools",
-      "theme": "copilot",
-      "verified": true,
-      "eventDate": "2026-12-04",
-      "title": {
-        "cs": "Teams v mobilu: z hledání se rovnou zeptáš Copilota",
-        "en": "Teams mobile: ask Copilot straight from search"
-      },
-      "summary": {
-        "cs": "Podle přehledu novinek Teams ze 4. prosince nabídne vyhledávání v mobilní aplikaci Teams pro iOS a Android volbu Ask Copilot už při psaní dotazu nebo nahoře ve výsledcích. Dotaz se přenese do konverzace s Copilotem, takže se můžeš rovnou doptávat.",
-        "en": "Per Microsoft’s December 4 Teams roundup, search in the Teams mobile app for iOS and Android offers Ask Copilot as you type or at the top of the results. Your query carries over into a Copilot conversation, so you can ask follow-ups right away."
-      },
-      "why": {
-        "cs": "V Teams na telefonu začni psát do vyhledávání a vyber Ask Copilot, nebo ho najdi nahoře ve výsledcích. Hodí se jako rychlá ukázka Copilota na školení.",
-        "en": "In Teams on your phone, start typing in search and pick Ask Copilot, or find it at the top of the results. It makes a quick Copilot demo in training."
-      },
-      "sources": [
-        {
-          "name": "Microsoft",
-          "url": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-october-december-2026/ba-p/4572650"
-        }
-      ],
-      "added": "2026-12-08",
-      "used": null
-    },
-    {
       "slug": "tip-copilot-cowork-implementation-guidance",
       "category": "tools",
       "theme": "copilot",
@@ -8741,6 +8714,118 @@
       ],
       "added": "2026-12-10",
       "used": null
+    },
+    {
+      "slug": "tip-m365-copilot-sharepoint-personal-skills-ga",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-12-11",
+      "title": {
+        "cs": "Copilot v SharePointu: vlastní dovednosti jsou teď obecně dostupné",
+        "en": "Copilot in SharePoint: personal skills now generally available"
+      },
+      "summary": {
+        "cs": "Microsoft 11. prosince v roadmapě označil osobní dovednosti (skills) v Copilotu v SharePointu za obecně dostupné, v náhledu byly od srpna. Dovednost uloží opakovaný postup, třeba kontrolu dokumentů podle vlastního seznamu, jako soubor Markdown ve tvém OneDrivu a funguje napříč weby. Dovednosti webu leží v jeho knihovně Agent Assets.",
+        "en": "On December 11, Microsoft’s roadmap marked personal skills in Copilot in SharePoint as generally available, after a preview since August. A skill saves a repeatable workflow, such as reviewing documents against your own checklist, as a Markdown file in your OneDrive and works across sites. Site skills live in the site’s Agent Assets library."
+      },
+      "why": {
+        "cs": "V SharePointu otevři panel Copilota a požádej o vytvoření dovednosti; /skills ukáže vestavěné. Přepínač pro správce chybí, oprávnění se nerozšiřují; dovednosti webu smí ve výchozím stavu tvořit každý s právem úprav.",
+        "en": "Open the Copilot pane in SharePoint and ask it to create a skill; /skills lists built-in ones. There’s no admin toggle and permissions don’t expand; by default anyone with Edit rights can create site skills."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/sharepoint/copilot-in-sharepoint-skills"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?id=567668"
+        }
+      ],
+      "added": "2026-12-11",
+      "used": "2026-12-11"
+    },
+    {
+      "slug": "tip-m365-copilot-teams-mobile-ask-from-search",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-12-04",
+      "title": {
+        "cs": "Teams v mobilu: z hledání se rovnou zeptáš Copilota",
+        "en": "Teams mobile: ask Copilot straight from search"
+      },
+      "summary": {
+        "cs": "Podle přehledu novinek Teams ze 4. prosince nabídne vyhledávání v mobilní aplikaci Teams pro iOS a Android volbu Ask Copilot už při psaní dotazu nebo nahoře ve výsledcích. Dotaz se přenese do konverzace s Copilotem, takže se můžeš rovnou doptávat.",
+        "en": "Per Microsoft’s December 4 Teams roundup, search in the Teams mobile app for iOS and Android offers Ask Copilot as you type or at the top of the results. Your query carries over into a Copilot conversation, so you can ask follow-ups right away."
+      },
+      "why": {
+        "cs": "V Teams na telefonu začni psát do vyhledávání a vyber Ask Copilot, nebo ho najdi nahoře ve výsledcích. Hodí se jako rychlá ukázka Copilota na školení.",
+        "en": "In Teams on your phone, start typing in search and pick Ask Copilot, or find it at the top of the results. It makes a quick Copilot demo in workshops."
+      },
+      "sources": [
+        {
+          "name": "Microsoft",
+          "url": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-october-december-2026/ba-p/4572650"
+        }
+      ],
+      "added": "2026-12-08",
+      "used": "2026-12-11"
+    },
+    {
+      "slug": "tip-claude-organization-settings-new-menu",
+      "category": "tools",
+      "theme": "claude",
+      "verified": true,
+      "eventDate": "2026-12-10",
+      "title": {
+        "cs": "Claude: nastavení organizace dostává nové menu",
+        "en": "Claude: Organization settings get a new menu"
+      },
+      "summary": {
+        "cs": "Podle nápovědy Claude aktualizované 10. prosince dostávají tarify Team a Enterprise nové menu v Organization settings. Stránky třídí do oddílů Organization, Spend, People, Products a Library; Billing a Usage jsou ve Spend, History se mění na Billing history. Nastavení, oprávnění ani uložené odkazy se nemění.",
+        "en": "Per Claude’s help center (updated December 10), Team and Enterprise plans are getting a new Organization settings menu. Pages are grouped into Organization, Spend, People, Products and Library; Billing and Usage sit under Spend, and History becomes Billing history. Settings, permissions and saved links don’t change."
+      },
+      "why": {
+        "cs": "Nové menu máš, když je vyhledávání nahoře na stránce. Data and privacy či Capabilities jsou v oddílu Organization; nastavení najdeš i přes Cmd+K (Ctrl+K).",
+        "en": "You have it if search sits at the top of the page. Data and privacy and Capabilities are under Organization; find any setting with Cmd+K (Ctrl+K)."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/18926031-find-your-way-around-organization-settings"
+        }
+      ],
+      "added": "2026-12-11",
+      "used": "2026-12-11"
+    },
+    {
+      "slug": "tip-google-meet-take-notes-czech",
+      "category": "tools",
+      "theme": "gemini",
+      "verified": true,
+      "eventDate": "2026-12-08",
+      "title": {
+        "cs": "Google Meet: poznámky a přepisy nově i česky",
+        "en": "Google Meet: notes and transcripts now in Czech"
+      },
+      "summary": {
+        "cs": "Google 8. prosince rozšířil funkci Take notes for me, přepisy schůzek a titulky v nahrávkách z 8 na 25 jazyků, včetně češtiny. Zavádí se postupně až 15 dní pro Google Workspace Business Standard a Plus i Enterprise Standard a Plus. Česky vznikají jen poznámky standardní délky, bez Quick notes.",
+        "en": "On December 8, Google expanded Take notes for me, meeting transcripts and recording captions in Meet from 8 to 25 languages, including Czech. It’s rolling out over up to 15 days to Google Workspace Business Standard and Plus and Enterprise Standard and Plus. Czech meetings get Standard-length notes only, without Quick notes."
+      },
+      "why": {
+        "cs": "Jazyk schůzky zvolíš v nastavení Meet nebo Kalendáře, na schůzce platí jeden. Správce nic nového nenastavuje, platí stávající nastavení; nahrávání nejde spustit z iOS.",
+        "en": "Set the meeting language in Meet or Calendar settings; one language per meeting. No new admin control, existing settings apply; recording can’t be started on iOS."
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html"
+        }
+      ],
+      "added": "2026-12-11",
+      "used": "2026-12-11"
     }
   ]
 }
