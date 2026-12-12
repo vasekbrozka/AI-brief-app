@@ -8379,33 +8379,6 @@
       "used": null
     },
     {
-      "slug": "tip-m365-copilot-excel-read-only-workbooks",
-      "category": "tools",
-      "theme": "copilot",
-      "verified": true,
-      "eventDate": "2026-11-24",
-      "title": {
-        "cs": "Excel: Copilot odpoví i v sešitu jen pro čtení",
-        "en": "Excel: Copilot now works in read-only workbooks"
-      },
-      "summary": {
-        "cs": "Microsoft 24. listopadu v přehledu novinek Excelu oznámil, že Copilot funguje i v sešitech otevřených jen pro čtení: v chatu se můžeš ptát, co data ukazují nebo která čísla vyčnívají. Zavádí se pro Excel na Windows, Macu a webu.",
-        "en": "In its November 24 Excel roundup, Microsoft said Copilot now works in workbooks opened as read-only: ask in chat what the data shows or which figures stand out. It is rolling out to Excel for Windows, Mac, and the web."
-      },
-      "why": {
-        "cs": "Otevři sdílený report jen pro čtení a vyber Copilot. Na Windows (verze 2611 a novější) nabídne karta chyby ve vzorci i Fix this error: Copilot vzorec rozebere a opraví.",
-        "en": "Open a shared read-only report and select Copilot. On Windows (version 2611 or later), formula error cards also offer Fix this error, where Copilot diagnoses and repairs the formula."
-      },
-      "sources": [
-        {
-          "name": "Microsoft",
-          "url": "https://techcommunity.microsoft.com/t5/excel-blog/what-s-new-in-excel-november-2026/ba-p/4573867"
-        }
-      ],
-      "added": "2026-12-08",
-      "used": null
-    },
-    {
       "slug": "tip-copilot-cowork-implementation-guidance",
       "category": "tools",
       "theme": "copilot",
@@ -8520,41 +8493,6 @@
       ],
       "added": "2026-12-07",
       "used": "2026-12-09"
-    },
-    {
-      "slug": "tip-m365-copilot-insights-agent-agent-adoption",
-      "category": "tools",
-      "theme": "copilot",
-      "verified": true,
-      "eventDate": "2026-11-20",
-      "title": {
-        "cs": "Insights Agent: zeptej se Copilota, jak se ujímají agenti",
-        "en": "Insights Agent: ask Copilot how well agents are adopted"
-      },
-      "summary": {
-        "cs": "Microsoft v listopadu zavedl Microsoft 365 Insights Agent: v Copilot Chatu odpovídá na otázky o využití agentů v tenantu, třeba denní, týdenní a měsíční aktivní uživatele, udržení, trendy adopce a srovnání agentů. Vlastník agenta vidí i hodnocení a komentáře, pokud sdílení zpětné vazby povolí správce.",
-        "en": "In November, Microsoft rolled out the Microsoft 365 Insights Agent: in Copilot Chat it answers questions about agent usage in your tenant, such as daily, weekly, and monthly active users, retention, adoption trends, and agent comparisons. Agent owners also see ratings and comments if an admin enables feedback sharing."
-      },
-      "why": {
-        "cs": "V Copilot Chatu najdi v nabídce agentů Insights Agent a zeptej se třeba Provide all usage insights for (název agenta). Stačí licence Microsoft 365 Copilot; výsledky jsou souhrnné, bez jmen uživatelů.",
-        "en": "In Copilot Chat, find Insights Agent in the agent picker and ask, for example, Provide all usage insights for (agent name). A Microsoft 365 Copilot license is enough; results are aggregate, without user names."
-      },
-      "sources": [
-        {
-          "name": "Microsoft Learn",
-          "url": "https://learn.microsoft.com/plugins/insights-agent-overview"
-        },
-        {
-          "name": "Microsoft Learn",
-          "url": "https://learn.microsoft.com/plugins/insights-agent-quickstart"
-        },
-        {
-          "name": "Microsoft",
-          "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/what-s-new-in-microsoft-copilot-november-2026/ba-p/4576395"
-        }
-      ],
-      "added": "2026-12-09",
-      "used": null
     },
     {
       "slug": "tip-m365-copilot-adoption-hub-role-pages",
@@ -8685,37 +8623,6 @@
       "used": null
     },
     {
-      "slug": "tip-claude-desktop-limit-allowed-organizations",
-      "category": "tools",
-      "theme": "claude",
-      "verified": true,
-      "eventDate": "2026-11-05",
-      "title": {
-        "cs": "Claude Desktop: zablokuj osobní účty na firemních počítačích",
-        "en": "Claude Desktop: block personal accounts on managed computers"
-      },
-      "summary": {
-        "cs": "Anthropic 5. listopadu v betě pro Claude Enterprise umožnil vlastníkům nastavit nejčastější volby Claude Desktop z Organization settings, bez nástroje pro správu zařízení. Volba Limit Claude Desktop to allowed organizations po přihlášení do firemní organizace zablokuje na daném počítači osobní a jiné nepovolené účty.",
-        "en": "On November 5, Anthropic let Claude Enterprise owners set the most-used Claude Desktop options from Organization settings, in beta, without device management tools. Limit Claude Desktop to allowed organizations blocks personal and other unapproved accounts on a computer after a member signs in to the organization."
-      },
-      "why": {
-        "cs": "Zapneš ji v Organization settings > Organization and access > Security. Blok ale není trvalý: skončí po 30 dnech bez firemního přihlášení a uživatel ho může zrušit; napevno jen přes MDM (forceLoginOrgUUID).",
-        "en": "Turn it on in Organization settings > Organization and access > Security. The block isn’t permanent: it ends after 30 days without an organization sign-in and users can remove it; enforce it via MDM (forceLoginOrgUUID)."
-      },
-      "sources": [
-        {
-          "name": "Anthropic",
-          "url": "https://claude.com/changelog/desktop-admin-controls"
-        },
-        {
-          "name": "Anthropic",
-          "url": "https://support.claude.com/en/articles/12622667-enterprise-configuration-for-claude-desktop"
-        }
-      ],
-      "added": "2026-12-10",
-      "used": null
-    },
-    {
       "slug": "tip-m365-copilot-sharepoint-personal-skills-ga",
       "category": "tools",
       "theme": "copilot",
@@ -8830,6 +8737,211 @@
       ],
       "added": "2026-12-11",
       "used": "2026-12-11"
+    },
+    {
+      "slug": "tip-m365-copilot-insights-agent-agent-adoption",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-11-20",
+      "title": {
+        "cs": "Insights Agent: zeptej se Copilota, jak se ujímají agenti",
+        "en": "Insights Agent: ask Copilot how well agents are adopted"
+      },
+      "summary": {
+        "cs": "Microsoft v listopadu zavedl Microsoft 365 Insights Agent: v Copilot Chatu odpovídá na otázky o využití agentů v tenantu, třeba denní, týdenní a měsíční aktivní uživatele, udržení, trendy adopce a srovnání agentů. Vlastník agenta vidí i hodnocení a komentáře, pokud sdílení zpětné vazby povolí správce.",
+        "en": "In November, Microsoft rolled out the Microsoft 365 Insights Agent: in Copilot Chat it answers questions about agent usage in your tenant, such as daily, weekly, and monthly active users, retention, adoption trends, and agent comparisons. Agent owners also see ratings and comments if an admin enables feedback sharing."
+      },
+      "why": {
+        "cs": "V Copilot Chatu najdi v nabídce agentů Insights Agent a zeptej se třeba Provide all usage insights for (název agenta). Stačí licence Microsoft 365 Copilot; výsledky jsou souhrnné, bez jmen uživatelů.",
+        "en": "In Copilot Chat, find Insights Agent in the agent picker and ask, for example, Provide all usage insights for (agent name). A Microsoft 365 Copilot license is enough; results are aggregate, without user names."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/plugins/insights-agent-overview"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/plugins/insights-agent-quickstart"
+        }
+      ],
+      "added": "2026-12-09",
+      "used": "2026-12-12"
+    },
+    {
+      "slug": "tip-m365-copilot-excel-read-only-workbooks",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-11-24",
+      "title": {
+        "cs": "Excel: Copilot odpoví i v sešitu jen pro čtení",
+        "en": "Excel: Copilot now works in read-only workbooks"
+      },
+      "summary": {
+        "cs": "Microsoft 24. listopadu v přehledu novinek Excelu oznámil, že Copilot funguje i v sešitech otevřených jen pro čtení: v chatu se můžeš ptát, co data ukazují nebo která čísla vyčnívají. Zavádí se pro Excel na Windows, Macu a webu.",
+        "en": "In its November 24 Excel roundup, Microsoft said Copilot now works in workbooks opened as read-only: ask in chat what the data shows or which figures stand out. It is rolling out to Excel for Windows, Mac, and the web."
+      },
+      "why": {
+        "cs": "Otevři sdílený report jen pro čtení a vyber Copilot. Na Windows (verze 2611 a novější) nabídne karta chyby ve vzorci i Fix this error: Copilot vzorec rozebere a opraví.",
+        "en": "Open a shared read-only report and select Copilot. On Windows (version 2611 or later), formula error cards also offer Fix this error, where Copilot diagnoses and repairs the formula."
+      },
+      "sources": [
+        {
+          "name": "Microsoft",
+          "url": "https://techcommunity.microsoft.com/t5/excel-blog/what-s-new-in-excel-november-2026/ba-p/4573867"
+        }
+      ],
+      "added": "2026-12-08",
+      "used": "2026-12-12"
+    },
+    {
+      "slug": "tip-claude-desktop-limit-allowed-organizations",
+      "category": "tools",
+      "theme": "claude",
+      "verified": true,
+      "eventDate": "2026-11-05",
+      "title": {
+        "cs": "Claude Desktop: zablokuj osobní účty na firemních počítačích",
+        "en": "Claude Desktop: block personal accounts on managed computers"
+      },
+      "summary": {
+        "cs": "Anthropic 5. listopadu v betě pro Claude Enterprise umožnil vlastníkům nastavit nejčastější volby Claude Desktop z Organization settings, bez nástroje pro správu zařízení. Volba Limit Claude Desktop to allowed organizations po přihlášení do firemní organizace zablokuje na daném počítači osobní a jiné nepovolené účty.",
+        "en": "On November 5, Anthropic let Claude Enterprise owners set the most-used Claude Desktop options from Organization settings, in beta, without device management tools. Limit Claude Desktop to allowed organizations blocks personal and other unapproved accounts on a computer after a member signs in to the organization."
+      },
+      "why": {
+        "cs": "Zapneš ji v Organization settings > Organization and access > Security. Blok ale není trvalý: skončí po 30 dnech bez firemního přihlášení a uživatel ho může zrušit; napevno jen přes MDM (forceLoginOrgUUID).",
+        "en": "Turn it on in Organization settings > Organization and access > Security. The block isn’t permanent: it ends after 30 days without an organization sign-in and users can remove it; enforce it via MDM (forceLoginOrgUUID)."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/desktop-admin-controls"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/12622667-enterprise-configuration-for-claude-desktop"
+        }
+      ],
+      "added": "2026-12-10",
+      "used": "2026-12-12"
+    },
+    {
+      "slug": "tip-claude-docs-export-any-access",
+      "category": "tools",
+      "theme": "claude",
+      "verified": true,
+      "eventDate": "2026-12-02",
+      "title": {
+        "cs": "Claude Docs: sdílený dokument si příjemce vyexportuje do Wordu",
+        "en": "Claude Docs: recipients can export shared docs to Word"
+      },
+      "summary": {
+        "cs": "Anthropic 2. prosince umožnil, aby si většinu sdílených dokumentů Claude Docs vyexportoval každý, s kým je sdílíš, při jakékoli úrovni přístupu, i lidé mimo firmu. Na výběr je Word, PDF, Markdown, HTML, prostý text nebo Google Docs. Claude Docs mají tarify Free až Enterprise.",
+        "en": "On December 2, Anthropic let anyone you share most Claude Docs with export them at any access level, including people outside your organization. Options are Word, PDF, Markdown, HTML, plain text or Google Docs. Claude Docs is on Free through Enterprise plans."
+      },
+      "why": {
+        "cs": "Kdo dokument jen čte nebo komentuje a lidé zvenčí musí každý export potvrdit. Příjemce si tak citlivý dokument může uložit; sdílení mimo firmu v Team a Enterprise povoluje vlastník.",
+        "en": "Viewers, commenters and outside people must confirm each export. Recipients can thus keep a copy of sensitive docs; on Team and Enterprise, an Owner decides whether sharing outside is allowed."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/docs-export-any-access"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/16923645"
+        }
+      ],
+      "added": "2026-12-12",
+      "used": "2026-12-12"
+    },
+    {
+      "slug": "tip-google-sheets-canvas-czech",
+      "category": "tools",
+      "theme": "gemini",
+      "verified": true,
+      "eventDate": "2026-12-02",
+      "title": {
+        "cs": "Google Tabulky: Sheets canvas teď rozumí i česky",
+        "en": "Google Sheets: Sheets canvas now works in Czech"
+      },
+      "summary": {
+        "cs": "Google od 2. prosince postupně (až 15 dní) rozšiřuje Sheets canvas, kde Gemini z dat tabulky postaví interaktivní miniaplikaci, z angličtiny na dalších 28 jazyků včetně češtiny. Canvas vznikne v jazyce zadání; data v tabulce se nepřekládají. Platí pro Google Workspace Business Standard a Plus i Enterprise Standard a Plus.",
+        "en": "Since December 2, Google has been rolling out (up to 15 days) Sheets canvas, where Gemini turns spreadsheet data into an interactive mini-app, from English to 28 more languages, including Czech. The canvas follows your prompt’s language; spreadsheet data isn’t translated. It covers Google Workspace Business Standard and Plus and Enterprise Standard and Plus."
+      },
+      "why": {
+        "cs": "V Tabulkách napiš Gemini česky, jaký přehled chceš, třeba kanban nebo dashboard obchodů. Potřebuješ zapnuté chytré funkce Workspace a jazyk účtu Google v češtině či angličtině; tvorba má limity na uživatele.",
+        "en": "In Sheets, tell Gemini in Czech what view you want, such as a kanban board or sales dashboard. You need Workspace smart features on and a Czech or English account language; creation has per-user limits."
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html"
+        }
+      ],
+      "added": "2026-12-12",
+      "used": "2026-12-12"
+    },
+    {
+      "slug": "tip-m365-copilot-chat-projects",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-12-11",
+      "title": {
+        "cs": "Copilot Chat: projekty drží úkoly, pokyny a kontext pohromadě",
+        "en": "Copilot Chat: projects keep tasks, instructions and context together"
+      },
+      "summary": {
+        "cs": "Microsoft v prosinci rozšířil projekty z Copilot Coworku i do Copilot Chatu (přehled novinek Coworku z 11. 12.): projekt drží pohromadě související úkoly, pokyny a kontext a vidí ho jen jeho tvůrce. Pokyny projektu mají přednost před globálními pokyny pro Copilot Cowork či Chat.",
+        "en": "In December, Microsoft extended projects from Copilot Cowork to Copilot Chat (Cowork what’s new, December 11): a project keeps related tasks, instructions and context together and is private to its creator. Project instructions take precedence over global Copilot Cowork or Chat instructions."
+      },
+      "why": {
+        "cs": "Na kartě Home najdeš v levém menu nadpis Projects a vybereš +. Hodí se na opakované reporty; licenci návod neuvádí a Copilot Cowork se platí podle využití.",
+        "en": "On the Home tab, find Projects in the left menu and select +. Good for recurring reports; the guide doesn’t state licensing, and Copilot Cowork is billed by usage."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-projects"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/copilot/cowork/whats-new"
+        }
+      ],
+      "added": "2026-12-12",
+      "used": null
+    },
+    {
+      "slug": "tip-m365-copilot-ubb-access-requests",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-11-12",
+      "title": {
+        "cs": "Copilot: správce určí, kdo smí žádat o Cowork",
+        "en": "Copilot: admins decide who can request Cowork access"
+      },
+      "summary": {
+        "cs": "Microsoft v listopadu (stránka z 12. 11.) popsal nastavení Access to usage-based billing experiences: určuje, co uvidí uživatel bez výdajové zásady, když narazí na funkci placenou podle využití, třeba Copilot Cowork. Ve výchozím stavu smí o přístup požádat každý (All users).",
+        "en": "In November (page dated November 12), Microsoft documented the Access to usage-based billing experiences setting: it controls what users without a spending policy see when they hit a usage-billed feature such as Copilot Cowork. By default, anyone can request access (All users)."
+      },
+      "why": {
+        "cs": "Najdeš ho v centru pro správu Microsoft 365 > Copilot > Settings > All Settings; měnit ho smí globální správce. Před spuštěním Coworku urči, kdo žádosti vyřizuje.",
+        "en": "Find it in Microsoft 365 admin center > Copilot > Settings > All Settings; a Global Administrator can change it. Before launching Cowork, decide who handles the requests."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/copilot/implement/request-access-usage-based-billing-experiences"
+        }
+      ],
+      "added": "2026-12-12",
+      "used": null
     }
   ]
 }

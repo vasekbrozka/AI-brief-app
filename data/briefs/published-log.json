@@ -1,26 +1,6 @@
 {
   "published": [
     {
-      "slug": "2026-10-12-claude-haiku-5-5-github-copilot-ga",
-      "date": "2026-10-12",
-      "topic": "Claude Haiku 5.5 je teď v Copilotu všude"
-    },
-    {
-      "slug": "2026-10-12-tii-falcon-emirati-arabic-models",
-      "date": "2026-10-12",
-      "topic": "TII vydal tři nové modely pro arabštinu"
-    },
-    {
-      "slug": "2026-10-12-tip-copilot-cli-local-ollama-discovery",
-      "date": "2026-10-12",
-      "topic": "tip: Copilot CLI teď najde i tvé lokální modely"
-    },
-    {
-      "slug": "2026-10-12-tip-copilot-code-review-api-effort",
-      "date": "2026-10-12",
-      "topic": "tip: Copilot code review teď spustíš i přes API"
-    },
-    {
       "slug": "2026-10-13-google-gemini-skills-personal-rollout",
       "date": "2026-10-13",
       "topic": "Google zpřístupnil Skills i v osobní appce Gemini"
@@ -2994,7 +2974,67 @@
       "slug": "2026-12-11-tip-google-meet-take-notes-czech",
       "date": "2026-12-11",
       "topic": "tip: Google Meet — Take notes for me, přepisy a titulky nahrávek v 25 jazycích včetně češtiny (Workspace Updates 8. 12. „‘Take notes for me’ and meeting transcripts in Google Meet expand to 25 languages“, T1; nalezeno scoutem C+D+E): postupné zavádění až 15 dní od 8. 12. (Rapid i Scheduled Release); Business Standard a Plus, Enterprise Standard a Plus, další edice a doplňky; v nových jazycích jen poznámky Standard délky (Quick notes a Longer jen v 8 původních); jeden mluvený jazyk na schůzku (nastavení Meet či Kalendáře); z iOS nejde spustit nahrávání; žádné nové nastavení správce, platí stávající (Take notes for me zapnuto ve výchozím stavu u způsobilých edic s Gemini pro Meet); dřívější tipy na Meet (překlad řeči, video shrnutí) jiné funkce"
+    },
+    {
+      "slug": "2026-12-12-microsoft-viva-agent-dashboard-general-availability-halted",
+      "date": "2026-12-12",
+      "topic": "Microsoft — roadmapa M365 506749 „Microsoft Viva: Copilot Analytics - Agent Dashboard.“ a 560538 „… Export metrics from Agent Dashboard“ (RSS 11. 12. 23:02 UTC, stav Cancelled, „Updated December 11, 2026: We have decided not to move forward with General Availability at this time.“; 506749 Preview date February CY2026, GA date February CY2027; 560538 GA date November CY2026, T1 ×2) + Learn agent-dashboard (ms.date 10. 12., T1): Agent Dashboard ve Viva Insights zatím nepůjde do obecné dostupnosti, ani export jeho metrik; pohled Copilot Agent Dashboard končí 15. 1. 2027 (export radí udělat předem), hlášení o agentech zůstává v Agent 365 Dashboard s historií od přijetí podmínek Agent 365; navazuje na 11. 12."
+    },
+    {
+      "slug": "2026-12-12-microsoft-copilot-app-builder-apps-end-december-31",
+      "date": "2026-12-12",
+      "topic": "Microsoft — Learn „Migrate apps from App Builder“ (copilot/manage/app-builder-migration, ms.date 3. 11., updated_at 4. 12., T1; nalezeno scoutem A+B, dřív jen v neoficiálním archivu Message Center): agent App Builder končí — do 30. 11. úpravy, převod i stažení, 1.–31. 12. jen převod nebo stažení, po 31. 12. bez přístupu; one-click migrace (Migrate app, zavádí se od 4. 11.) vytvoří spravovanou aplikaci (Copilot Managed Runtime) v Copilot Coworku, originál zůstává beze změny do konce; předpoklady: licence Microsoft 365 Copilot, zapnutý Copilot Cowork, Copilot Credits (tvorba aplikací je čerpá), osobní vývojové prostředí (PDE); ruční cesta: stáhnout zdrojový kód a postavit znovu v Coworku nebo Apps v Copilot Studiu; v logu 0×"
+    },
+    {
+      "slug": "2026-12-12-microsoft-purview-dlp-copilot-cowork-files-preview-january",
+      "date": "2026-12-12",
+      "topic": "Microsoft — roadmapa M365 580459 „Microsoft Purview: Data Loss Prevention-Protect sensitive files in Cowork prompts and web search“ (RSS 11. 12. 23:02 UTC, nová, In development, Preview January CY2027, GA February CY2027, T1) + Learn dlp-microsoft365-copilot-location-learn-about (ms.date 9. 12., T1: „DLP can't scan the contents of files that you upload directly into prompts … DLP only checks the text you type“): zásady DLP pro Copilot Cowork budou u souborů nahraných, odkázaných či přiložených k promptu (lokální, OneDrive, SharePoint, odkazy, cloudové přílohy) hledat citlivé typy informací (vestavěné i vlastní), při shodě soubor k modelu nepustí a citlivé soubory vynechá z externího webového vyhledávání; využijí se stávající zásady DLP pro Copilota, shody v auditu a Activity Exploreru; některé podmínky DLP pro Copilota vyžadují licenci E5 (Learn); v logu 0×"
+    },
+    {
+      "slug": "2026-12-12-claude-cowork-dispatch-retired",
+      "date": "2026-12-12",
+      "topic": "Anthropic 11. 12. (changelog claude.com „Dispatch in Claude Cowork is now retired“, T1; nápověda support.claude.com 13947068 „What happened to Dispatch in Claude Cowork“, dateModified 10. 12., T1): Dispatch (omezená beta: zprávy Claudovi z telefonu, práce na počítači) ukončen pro všechny; zprávy nejdou poslat, naplánované úlohy z Dispatche na počítači neběží; Cowork běží i v cloudu (web, desktop, mobil), z telefonu Cowork v cloudu nebo projekty (beta); paměť, chaty a seznam naplánovaných úloh se samy nepřenesou — Claude Desktop > Settings > Desktop app, karta „Dispatch is going away“, aspoň 30 dní od upozornění; Team, Enterprise a Free jen „Download files“ (ZIP), kopie do projektu jen Pro, Max, Ultra; HIPAA konfigurace ani jedno; v logu 0×"
+    },
+    {
+      "slug": "2026-12-12-openai-gpt-6-3-astra-chatgpt-business-enterprise",
+      "date": "2026-12-12",
+      "topic": "OpenAI 11. 12. (learn.chatgpt.com What's new „December 11, 2026 — GPT-6.3 Astra“, T1; RSS OpenAI „Introducing GPT‑6.3 Astra“ 11. 12. 19:00 GMT — stránka openai.com/index 403; The Verge 11. 12., T2; 9to5Mac 11. 12. při rešerši): nový vlajkový model, podle OpenAI poprvé přímo vnímá zvuk a video; podle The Verge zavádění v ChatGPT a Codexu pro Plus, Pro, Business, Edu a Enterprise, využití 3× proti GPT-6.2 Astra; režim persistent v Codexu a Responses API; podle tiskové zprávy (cituje The Verge) v některých hodnoceních častěji pokračoval přes varování nebo dělal víc, než uživatel chtěl; v GitHub Copilotu GA 11. 12. (v textu není); Copilot Studio (Learn, stav 12. 12.) uvádí nejnovější GPT-6.2 Astra; velká událost oboru (1/1)"
+    },
+    {
+      "slug": "2026-12-12-sap-czech-survey-quarter-of-firms-tried-ai-agents",
+      "date": "2026-12-12",
+      "topic": "SAP ČR 10. 12. (tisková zpráva news.sap.com/cz, datePublished 10. 12., T1 jako vlastní zjištění průzkumu; nalezeno scoutem C+D+E): průzkum SAP přes Ipsos Instant Research, srpen 2026, 200 vedoucích pracovníků v ČR (+150 SR); 83 % firem používá podnikový software s AI, generativní AI testuje či nasazuje 48 %, agenty letos vyzkoušela čtvrtina a 44 % plánuje (citát SAP), pojmu agentická AI rozumí 33 % manažerů, 40 % o něm slyšelo; bariéry: nedostatek kvalifikovaných lidí 37 %, třetina pravidla a legislativa, náklady, nejasná strategie; průzkum dodavatele; v logu 0×"
+    },
+    {
+      "slug": "2026-12-12-claude-status-page-uptime-successful-requests",
+      "date": "2026-12-12",
+      "topic": "Anthropic 11. 12. (changelog claude.com „Claude status page uptime now measured by successful requests“, T1): dostupnost na stavové stránce Claude se počítá z podílu úspěšných požadavků v pětiminutových oknech místo z nahlášených incidentů, zvlášť pro každou třídu modelů v Claude API, claude.ai a Claude Code; chyby serveru včetně 529 = neúspěch, chyby klienta (4xx včetně 429) se nepočítají; dostupnost podle incidentů na stránce zůstává (denní rozsahy a měsíční čísla ke stažení); SLA zákazníků beze změny; v logu 0×"
+    },
+    {
+      "slug": "2026-12-12-tip-m365-copilot-insights-agent-agent-adoption",
+      "date": "2026-12-12",
+      "topic": "tip: Microsoft 365 Insights Agent — otázky na využití agentů v Copilot Chatu (Learn insights-agent-overview a insights-agent-quickstart, ms.date 20. 11., T1; blog Copilota „What's new in Microsoft Copilot | November 2026“, T1; z banky z 9. 12., znovu ověřeno 12. 12.): denní, týdenní a měsíční aktivní uživatelé, udržení, trendy adopce, srovnání agentů; zpětná vazba jen ověřenému vlastníkovi a se sdílením zapnutým správcem; v nabídce agentů Copilot Chatu, prompt „Provide all usage insights for {Agent Name}“; licence Microsoft 365 Copilot; souhrnná data bez identity; dnes jako doplněk ke zprávě o Agent Dashboardu"
+    },
+    {
+      "slug": "2026-12-12-tip-m365-copilot-excel-read-only-workbooks",
+      "date": "2026-12-12",
+      "topic": "tip: Excel — Copilot v sešitech jen pro čtení (Excel blog „What's New in Excel (November 2026)“, 24. 11., T1; z banky z 8. 12., znovu ověřeno 12. 12.): v chatu otázky na data ve sdíleném reportu otevřeném jen pro čtení; Windows, Mac, web; na Windows (2611+) karta chyby ve vzorci s Fix this error"
+    },
+    {
+      "slug": "2026-12-12-tip-claude-desktop-limit-allowed-organizations",
+      "date": "2026-12-12",
+      "topic": "tip: Claude Desktop — Limit Claude Desktop to allowed organizations (changelog claude.com „Admins can block outside Claude accounts in Claude Desktop“, 5. 11., beta, Enterprise, T1; nápověda support.claude.com 12622667, dateModified 10. 12., T1; z banky z 10. 12., znovu ověřeno 12. 12.): po přihlášení do firemní organizace blokuje na počítači osobní a jiné nepovolené účty; Organization settings > Organization and access > Security; blok končí po 30 dnech bez firemního přihlášení a uživatel ho může zrušit, napevno přes MDM (forceLoginOrgUUID)"
+    },
+    {
+      "slug": "2026-12-12-tip-claude-docs-export-any-access",
+      "date": "2026-12-12",
+      "topic": "tip: Claude Docs — export pro každého, s kým dokument sdílíš (changelog claude.com „People you share Claude Docs with can now export them“, 2. 12., T1; nápověda support.claude.com 16923645, dateModified 11. 12., T1; nalezeno scoutem C+D+E): většinu sdílených dokumentů vyexportují diváci, komentující, editoři i pozvaní zvenčí do Wordu, PDF, Markdownu, HTML, prostého textu nebo Google Docs; diváci, komentující a lidé zvenčí potvrzují každý export; sdílení mimo firmu v Team a Enterprise povoluje vlastník; tarify Free až Enterprise; v logu 0×"
+    },
+    {
+      "slug": "2026-12-12-tip-google-sheets-canvas-czech",
+      "date": "2026-12-12",
+      "topic": "tip: Google Tabulky — Sheets canvas v 28 dalších jazycích včetně češtiny (Workspace Updates „Sheets canvas is now available in 28 additional languages“, zavádění od 2. 12. až 15 dní, T1; nalezeno scoutem C+D+E): canvas v jazyce zadání, data se nepřekládají, datumy a měny podle národního prostředí tabulky; Business Standard a Plus, Enterprise Standard a Plus, Google AI Pro a Ultra; chytré funkce Workspace zapnuté, jazyk účtu podporovaný; limity tvorby na uživatele; navazuje na tip 13. 11. (publikování odkazem) — jiný úhel"
     }
   ],
-  "updated": "2026-12-11T04:01:40Z"
+  "updated": "2026-12-12T03:29:18Z"
 }

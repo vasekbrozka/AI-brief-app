@@ -134,6 +134,8 @@ CANONICAL_NAMES = {
     "ey.com": "EY",
     # 11. 12.: primární zdroje subjektů zpráv — Analýza českého průmyslu 2026 (Národní centrum Průmyslu 4.0) a American Worker Survey (KPMG)
     "ncp40.cz": "Národní centrum Průmyslu 4.0", "kpmg.com": "KPMG",
+    # 12. 12.: primární zdroj subjektu zprávy — tisková zpráva SAP ČR k vlastnímu průzkumu (news.sap.com)
+    "sap.com": "SAP",
 }
 
 # --- zdroje: tiery důvěryhodnosti (viz recept, sekce Zdroje) ------------------
@@ -192,6 +194,8 @@ T1_DOMAINS = [
     # 11. 12.: primární zdroje subjektů zpráv — vlastní analýza Národního centra Průmyslu 4.0 (PDF) a tisková zpráva KPMG
     # k American Worker Survey 2026 (T1 jen pro vlastní zjištění průzkumů)
     "ncp40.cz", "kpmg.com",
+    # 12. 12.: primární zdroj subjektu zprávy — vlastní průzkum SAP (Ipsos) v newsroomu SAP ČR (T1 jen pro vlastní zjištění)
+    "sap.com",
 ]
 T1_SUFFIXES = [".gov", ".gov.uk", "europa.eu"]
 # Tier 2 = reputabilní média.

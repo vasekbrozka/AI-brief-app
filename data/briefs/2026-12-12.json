@@ -1,0 +1,495 @@
+{
+  "date": "2026-12-12",
+  "sample": false,
+  "headline": {
+    "cs": "Viva Insights: Microsoft zatím nevydá Agent Dashboard naostro",
+    "en": "Viva Insights: Microsoft halts Agent Dashboard general availability"
+  },
+  "items": [
+    {
+      "id": "2026-12-12-microsoft-viva-agent-dashboard-general-availability-halted",
+      "kind": "news",
+      "category": "tools",
+      "highlight": true,
+      "verified": true,
+      "eventDate": "2026-12-11",
+      "title": {
+        "cs": "Viva Insights: Microsoft zatím nevydá Agent Dashboard naostro",
+        "en": "Viva Insights: Microsoft halts Agent Dashboard general availability"
+      },
+      "summary": {
+        "cs": "Microsoft 11. prosince v roadmapě uvedl, že Agent Dashboard ve Viva Insights (náhled od února, obecná dostupnost plánovaná na únor 2027) zatím do ostrého provozu nepřevede, stejně jako export jeho metrik. Den předtím dokumentace oznámila konec pohledu Copilot Agent Dashboard k 15. lednu; hlášení o agentech zůstává v Agent 365 Dashboard.",
+        "en": "On December 11, Microsoft’s roadmap said it won’t move the Viva Insights Agent Dashboard (in preview since February, GA planned for February 2027) to general availability for now, nor its metrics export. A day earlier, documentation announced the Copilot Agent Dashboard view ends January 15; agent reporting stays in the Agent 365 Dashboard."
+      },
+      "why": {
+        "cs": "Měření adopce agentů ve Viva Insights pro klienty přeplánuj: Microsoft radí data vyexportovat před 15. lednem a Agent 365 Dashboard má historii až od přijetí podmínek Agent 365.",
+        "en": "Re-plan agent adoption reporting in Viva Insights for clients: Microsoft advises exporting data before January 15, and Agent 365 Dashboard history only starts once you accept the Agent 365 terms."
+      },
+      "sources": [
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?id=506749"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?id=560538"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/viva/insights/org-team-insights/agent-dashboard"
+        }
+      ],
+      "followsUp": {
+        "date": "2026-12-11",
+        "id": "2026-12-11-microsoft-viva-copilot-agent-dashboard-view-ends-january",
+        "title": {
+          "cs": "Viva Insights: pohled Copilot Agent Dashboard skončí 15. ledna",
+          "en": "Viva Insights: Copilot Agent Dashboard view ends January 15"
+        }
+      }
+    },
+    {
+      "id": "2026-12-12-microsoft-copilot-app-builder-apps-end-december-31",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-01",
+      "title": {
+        "cs": "Copilot: aplikace z App Builderu zmizí po 31. prosinci",
+        "en": "Copilot: App Builder apps disappear after December 31"
+      },
+      "summary": {
+        "cs": "Microsoft ukončuje agenta App Builder v Microsoft 365 Copilotu: od 1. prosince v něm aplikace nejde upravovat, jen převést nebo stáhnout, a po 31. prosinci k nim už nebude přístup. Doporučený převod jedním kliknutím (Migrate app) vytvoří spravovanou aplikaci v Copilot Coworku, původní zůstane do konce beze změny.",
+        "en": "Microsoft is retiring the App Builder agent in Microsoft 365 Copilot: since December 1, apps can no longer be edited there, only migrated or downloaded, and after December 31 they can’t be accessed. The recommended one-click migration (Migrate app) creates a managed app in Copilot Cowork; the original stays unchanged until then."
+      },
+      "why": {
+        "cs": "Tvůrcům aplikací to řekni hned. Převod potřebuje licenci Microsoft 365 Copilot, zapnutý Copilot Cowork a Copilot Credits; druhá cesta je stáhnout zdrojový kód a aplikaci znovu postavit v Copilot Coworku či Copilot Studiu.",
+        "en": "Tell app makers now. Migration needs a Microsoft 365 Copilot license, Copilot Cowork turned on and Copilot Credits; the other path is downloading the source code and rebuilding in Copilot Cowork or Copilot Studio."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/copilot/manage/app-builder-migration"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-microsoft-purview-dlp-copilot-cowork-files-preview-january",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-11",
+      "title": {
+        "cs": "Purview: DLP začne kontrolovat soubory v promptech Copilot Coworku",
+        "en": "Purview DLP will check files in Copilot Cowork prompts"
+      },
+      "summary": {
+        "cs": "Microsoft 11. prosince přidal do roadmapy rozšíření zásad DLP v Purview pro Copilot Cowork: na citlivé typy informací posoudí i soubory, které uživatel nahraje, odkáže nebo přiloží k promptu. Při shodě se soubor k modelu nedostane a citlivé soubory se vynechají z webového vyhledávání. Náhled je plánovaný na leden, obecná dostupnost na únor 2027.",
+        "en": "Microsoft’s roadmap (December 11) extends Purview DLP policies for Copilot Cowork to files users upload, reference or attach in prompts, checked for sensitive information types. On a match, the file never reaches the model, and sensitive files are excluded from web search. Preview is planned for January, general availability for February 2027."
+      },
+      "why": {
+        "cs": "Dnes DLP obsah souborů nahraných přímo do promptu neprověřuje, kontroluje jen napsaný text (dokumentace Purview). Do náhledu s tím počítej; využijí se stávající zásady DLP pro Copilota a shody uvidíš v auditu a Activity Exploreru.",
+        "en": "Today, DLP doesn’t scan files uploaded into prompts, only the typed text (Purview documentation). Plan for that gap until the preview; existing Copilot DLP policies are reused, and matches show in audit and Activity Explorer."
+      },
+      "sources": [
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580459"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/purview/dlp-microsoft365-copilot-location-learn-about"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-claude-cowork-dispatch-retired",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-11",
+      "title": {
+        "cs": "Claude Cowork: Dispatch skončil, jeho naplánované úlohy už neběží",
+        "en": "Claude Cowork retires Dispatch; its scheduled tasks stop running"
+      },
+      "summary": {
+        "cs": "Anthropic 11. prosince ukončil Dispatch v Claude Coworku, omezeně testovanou funkci, přes kterou šlo z telefonu zadávat Claudovi práci na počítači. Zprávy už nejdou poslat a naplánované úlohy z Dispatche na počítači neběží. Cowork teď běží i v cloudu, na webu, desktopu i mobilu.",
+        "en": "On December 11, Anthropic retired Dispatch in Claude Cowork, a limited test feature that let you message Claude from your phone to work on your computer. Messages can’t be sent anymore, and Dispatch’s scheduled tasks no longer run on your computer. Cowork now also runs in the cloud, across web, desktop and mobile."
+      },
+      "why": {
+        "cs": "Paměť, chaty a seznam naplánovaných úloh se samy nepřenesou. V tarifech Team a Enterprise je jde jen stáhnout jako ZIP: Claude Desktop > Settings > Desktop app, karta Dispatch is going away, aspoň 30 dní.",
+        "en": "Memory, chats and the task list don’t transfer. Team and Enterprise can only download a ZIP: Claude Desktop > Settings > Desktop app, card Dispatch is going away, for 30+ days."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/dispatch-is-now-retired"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/13947068-assign-tasks-from-anywhere-in-claude-cowork"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-openai-gpt-6-3-astra-chatgpt-business-enterprise",
+      "kind": "news",
+      "category": "models",
+      "verified": true,
+      "eventDate": "2026-12-11",
+      "title": {
+        "cs": "OpenAI vydal GPT-6.3 Astra pro ChatGPT Business a Enterprise",
+        "en": "OpenAI releases GPT-6.3 Astra for ChatGPT Business and Enterprise"
+      },
+      "summary": {
+        "cs": "OpenAI 11. prosince vydal GPT-6.3 Astra, nový vlajkový model, který podle firmy poprvé přímo vnímá zvuk a video. Podle The Verge ho dostávají ChatGPT a Codex v tarifech Plus, Pro, Business, Edu a Enterprise a OpenAI zvyšuje limity jeho využití na trojnásobek GPT-6.2 Astra.",
+        "en": "On December 11, OpenAI released GPT-6.3 Astra, its new flagship model, which it says perceives audio and video natively for the first time. Per The Verge, it’s rolling out in ChatGPT and Codex on Plus, Pro, Business, Edu and Enterprise, and OpenAI is tripling its usage limits versus GPT-6.2 Astra."
+      },
+      "why": {
+        "cs": "Klientům, kteří Copilot srovnávají s ChatGPT Enterprise, řekni, že Copilot Studio ho zatím v seznamu modelů nemá. Podle OpenAI model v některých testech častěji pokračoval přes varování; u agentů drž schvalování kroků.",
+        "en": "If clients compare Copilot with ChatGPT Enterprise: Copilot Studio doesn’t list it yet. OpenAI says the model more often continued past warnings in some evaluations, so keep step approvals for agents."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://learn.chatgpt.com/docs/whats-new"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-sap-czech-survey-quarter-of-firms-tried-ai-agents",
+      "kind": "news",
+      "category": "research",
+      "verified": true,
+      "eventDate": "2026-12-10",
+      "title": {
+        "cs": "SAP: agenty AI vyzkoušela čtvrtina firem v Česku",
+        "en": "SAP: a quarter of Czech firms tried AI agents"
+      },
+      "summary": {
+        "cs": "Podle průzkumu SAP zveřejněného 10. prosince (Ipsos, srpen 2026, 200 vedoucích pracovníků v Česku) letos agenty AI vyzkoušela čtvrtina firem a dalších 44 % jejich zavedení plánuje. Generativní AI testuje nebo nasazuje 48 % podniků. Pojmu agentická AI rozumí jen 33 % manažerů, dalších 40 % o něm slyšelo.",
+        "en": "Per an SAP survey published December 10 (Ipsos, August 2026, 200 managers in Czechia), a quarter of firms tried AI agents this year and another 44% plan to deploy them. 48% test or use generative AI. Only 33% of managers understand the term agentic AI; another 40% have heard of it."
+      },
+      "why": {
+        "cs": "Jde o průzkum dodavatele, který AI prodává. Pro adopci se hodí bariéry: nedostatek lidí s dovednostmi uvedlo 37 %, třetina chybějící pravidla, náklady nebo strategii.",
+        "en": "It’s a survey by a vendor that sells AI. Useful for adoption are the barriers: 37% cite a lack of skilled people, a third missing rules, costs or strategy."
+      },
+      "sources": [
+        {
+          "name": "SAP",
+          "url": "https://news.sap.com/cz/2026/12/agentickou-ai-testuje-ctvrtina-firem-v-cesku-vetsina-manazeru-se-s-ni-teprve-seznamuje/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-claude-status-page-uptime-successful-requests",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-11",
+      "title": {
+        "cs": "Claude: stavová stránka počítá dostupnost z úspěšných požadavků",
+        "en": "Claude status page now measures uptime by successful requests"
+      },
+      "summary": {
+        "cs": "Anthropic 11. prosince změnil výpočet dostupnosti na stavové stránce Claude: místo z nahlášených incidentů se počítá z podílu úspěšných požadavků v každém pětiminutovém okně, zvlášť pro třídy modelů v Claude API, claude.ai a Claude Code. Chyby serveru včetně 529 se počítají jako neúspěch, chyby klienta (4xx, i 429) ne.",
+        "en": "On December 11, Anthropic changed how the Claude status page calculates uptime: instead of posted incidents, it uses the share of successful requests in each five-minute window, separately for each Claude API model class, claude.ai and Claude Code. Server errors, including 529, count as failures; client errors (4xx, including 429) don’t."
+      },
+      "why": {
+        "cs": "Když klientům vysvětluješ výpadek, sleduj claude.ai zvlášť od API a Claude Code. Smluvní úrovně služeb (SLA) se nemění a dostupnost podle incidentů jde na stránce dál stáhnout.",
+        "en": "When explaining an outage to clients, check claude.ai separately from the API and Claude Code. Service level agreements (SLAs) don’t change, and incident-based uptime can still be downloaded."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/status-page-uptime-from-requests"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-tip-m365-copilot-insights-agent-agent-adoption",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-11-20",
+      "title": {
+        "cs": "Insights Agent: zeptej se Copilota, jak se ujímají agenti",
+        "en": "Insights Agent: ask Copilot how well agents are adopted"
+      },
+      "summary": {
+        "cs": "Microsoft v listopadu zavedl Microsoft 365 Insights Agent: v Copilot Chatu odpovídá na otázky o využití agentů v tenantu, třeba denní, týdenní a měsíční aktivní uživatele, udržení, trendy adopce a srovnání agentů. Vlastník agenta vidí i hodnocení a komentáře, pokud sdílení zpětné vazby povolí správce.",
+        "en": "In November, Microsoft rolled out the Microsoft 365 Insights Agent: in Copilot Chat it answers questions about agent usage in your tenant, such as daily, weekly, and monthly active users, retention, adoption trends, and agent comparisons. Agent owners also see ratings and comments if an admin enables feedback sharing."
+      },
+      "why": {
+        "cs": "V Copilot Chatu najdi v nabídce agentů Insights Agent a zeptej se třeba Provide all usage insights for (název agenta). Stačí licence Microsoft 365 Copilot; výsledky jsou souhrnné, bez jmen uživatelů.",
+        "en": "In Copilot Chat, find Insights Agent in the agent picker and ask, for example, Provide all usage insights for (agent name). A Microsoft 365 Copilot license is enough; results are aggregate, without user names."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/plugins/insights-agent-overview"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/plugins/insights-agent-quickstart"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-tip-m365-copilot-excel-read-only-workbooks",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-11-24",
+      "title": {
+        "cs": "Excel: Copilot odpoví i v sešitu jen pro čtení",
+        "en": "Excel: Copilot now works in read-only workbooks"
+      },
+      "summary": {
+        "cs": "Microsoft 24. listopadu v přehledu novinek Excelu oznámil, že Copilot funguje i v sešitech otevřených jen pro čtení: v chatu se můžeš ptát, co data ukazují nebo která čísla vyčnívají. Zavádí se pro Excel na Windows, Macu a webu.",
+        "en": "In its November 24 Excel roundup, Microsoft said Copilot now works in workbooks opened as read-only: ask in chat what the data shows or which figures stand out. It is rolling out to Excel for Windows, Mac, and the web."
+      },
+      "why": {
+        "cs": "Otevři sdílený report jen pro čtení a vyber Copilot. Na Windows (verze 2611 a novější) nabídne karta chyby ve vzorci i Fix this error: Copilot vzorec rozebere a opraví.",
+        "en": "Open a shared read-only report and select Copilot. On Windows (version 2611 or later), formula error cards also offer Fix this error, where Copilot diagnoses and repairs the formula."
+      },
+      "sources": [
+        {
+          "name": "Microsoft",
+          "url": "https://techcommunity.microsoft.com/t5/excel-blog/what-s-new-in-excel-november-2026/ba-p/4573867"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-tip-claude-desktop-limit-allowed-organizations",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-11-05",
+      "title": {
+        "cs": "Claude Desktop: zablokuj osobní účty na firemních počítačích",
+        "en": "Claude Desktop: block personal accounts on managed computers"
+      },
+      "summary": {
+        "cs": "Anthropic 5. listopadu v betě pro Claude Enterprise umožnil vlastníkům nastavit nejčastější volby Claude Desktop z Organization settings, bez nástroje pro správu zařízení. Volba Limit Claude Desktop to allowed organizations po přihlášení do firemní organizace zablokuje na daném počítači osobní a jiné nepovolené účty.",
+        "en": "On November 5, Anthropic let Claude Enterprise owners set the most-used Claude Desktop options from Organization settings, in beta, without device management tools. Limit Claude Desktop to allowed organizations blocks personal and other unapproved accounts on a computer after a member signs in to the organization."
+      },
+      "why": {
+        "cs": "Zapneš ji v Organization settings > Organization and access > Security. Blok ale není trvalý: skončí po 30 dnech bez firemního přihlášení a uživatel ho může zrušit; napevno jen přes MDM (forceLoginOrgUUID).",
+        "en": "Turn it on in Organization settings > Organization and access > Security. The block isn’t permanent: it ends after 30 days without an organization sign-in and users can remove it; enforce it via MDM (forceLoginOrgUUID)."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/desktop-admin-controls"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/12622667-enterprise-configuration-for-claude-desktop"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-tip-claude-docs-export-any-access",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-02",
+      "title": {
+        "cs": "Claude Docs: sdílený dokument si příjemce vyexportuje do Wordu",
+        "en": "Claude Docs: recipients can export shared docs to Word"
+      },
+      "summary": {
+        "cs": "Anthropic 2. prosince umožnil, aby si většinu sdílených dokumentů Claude Docs vyexportoval každý, s kým je sdílíš, při jakékoli úrovni přístupu, i lidé mimo firmu. Na výběr je Word, PDF, Markdown, HTML, prostý text nebo Google Docs. Claude Docs mají tarify Free až Enterprise.",
+        "en": "On December 2, Anthropic let anyone you share most Claude Docs with export them at any access level, including people outside your organization. Options are Word, PDF, Markdown, HTML, plain text or Google Docs. Claude Docs is on Free through Enterprise plans."
+      },
+      "why": {
+        "cs": "Kdo dokument jen čte nebo komentuje a lidé zvenčí musí každý export potvrdit. Příjemce si tak citlivý dokument může uložit; sdílení mimo firmu v Team a Enterprise povoluje vlastník.",
+        "en": "Viewers, commenters and outside people must confirm each export. Recipients can thus keep a copy of sensitive docs; on Team and Enterprise, an Owner decides whether sharing outside is allowed."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/docs-export-any-access"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/16923645"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-tip-google-sheets-canvas-czech",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-02",
+      "title": {
+        "cs": "Google Tabulky: Sheets canvas teď rozumí i česky",
+        "en": "Google Sheets: Sheets canvas now works in Czech"
+      },
+      "summary": {
+        "cs": "Google od 2. prosince postupně (až 15 dní) rozšiřuje Sheets canvas, kde Gemini z dat tabulky postaví interaktivní miniaplikaci, z angličtiny na dalších 28 jazyků včetně češtiny. Canvas vznikne v jazyce zadání; data v tabulce se nepřekládají. Platí pro Google Workspace Business Standard a Plus i Enterprise Standard a Plus.",
+        "en": "Since December 2, Google has been rolling out (up to 15 days) Sheets canvas, where Gemini turns spreadsheet data into an interactive mini-app, from English to 28 more languages, including Czech. The canvas follows your prompt’s language; spreadsheet data isn’t translated. It covers Google Workspace Business Standard and Plus and Enterprise Standard and Plus."
+      },
+      "why": {
+        "cs": "V Tabulkách napiš Gemini česky, jaký přehled chceš, třeba kanban nebo dashboard obchodů. Potřebuješ zapnuté chytré funkce Workspace a jazyk účtu Google v češtině či angličtině; tvorba má limity na uživatele.",
+        "en": "In Sheets, tell Gemini in Czech what view you want, such as a kanban board or sales dashboard. You need Workspace smart features on and a Czech or English account language; creation has per-user limits."
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "date": "2026-12-14",
+      "title": {
+        "cs": "Claude Design: 14. prosince se zavře samostatný web claude.ai/design",
+        "en": "Claude Design: standalone claude.ai/design closes December 14"
+      },
+      "note": {
+        "cs": "Projekt přesune jeho vlastník volbou Move to Claude nebo ho stáhne jako ZIP; chaty a komentáře se nepřenesou, přesun nejde vrátit. Claude Design je teď typ artefaktu ve všech tarifech.",
+        "en": "A project’s owner moves it via Move to Claude or downloads a ZIP; chats and comments don’t carry over; moves are final. It’s now an artifact type on every plan."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/claude-design-has-moved-into-claude"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-15",
+      "title": {
+        "cs": "Eurostat: 15. prosince vyjdou data o IT ve firmách za 2026",
+        "en": "Eurostat: 2026 data on enterprise ICT use out December 15"
+      },
+      "note": {
+        "cs": "Šetření zahrnuje i používání AI. Za Česko ČSÚ 5. 11. uvedl, že AI používá 35 % firem s 10+ zaměstnanci (dvojnásobek proti 2025); Eurostat vydá data a článek za EU.",
+        "en": "The survey covers AI too. Czechia’s statistics office reported on November 5 that 35% of firms with 10+ staff use AI (double 2025’s share); Eurostat publishes EU data."
+      },
+      "sources": [
+        {
+          "name": "European Commission",
+          "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar"
+        },
+        {
+          "name": "Český statistický úřad",
+          "url": "https://csu.gov.cz/produkty/ai-pouzivaji-v-cesku-tri-ctvrtiny-velkych-firem"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-15",
+      "title": {
+        "cs": "EU: Komise má 15. prosince představit Quality Jobs Act",
+        "en": "EU: Commission due to present Quality Jobs Act on December 15"
+      },
+      "note": {
+        "cs": "Termín je z orientačního plánu Komise. Zákon má aktualizovat ochranu zaměstnanců; konzultace se týkaly i algoritmického řízení a AI v práci.",
+        "en": "The date comes from the Commission’s indicative planning. The law is to update worker protections; consultations covered algorithmic management and AI at work."
+      },
+      "sources": [
+        {
+          "name": "European Commission",
+          "url": "https://ec.europa.eu/transparency/documents-register/api/files/preview/090166e536f26473"
+        },
+        {
+          "name": "European Commission",
+          "url": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/rights-work/quality-jobs-companies-and-workers-europe_en"
+        }
+      ],
+      "tentative": true
+    },
+    {
+      "date": "2026-12-17",
+      "title": {
+        "cs": "Claude projects: od 17. prosince se u způsobilých Team organizací začnou zapínat",
+        "en": "Claude projects: start turning on for eligible Team orgs December 17"
+      },
+      "note": {
+        "cs": "Kdo nové projekty nechce, ať vlastník před 17. 12. zvolí Keep disabled v Organization settings > Projects (nápověda Claude, aktualizace 3. 12.); v Enterprise zůstávají vypnuté, dokud je vlastník nezapne.",
+        "en": "To opt out, an Owner selects Keep disabled in Organization settings > Projects before December 17 (Help Center, updated December 3); Enterprise stays off until an Owner turns it on."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/18672918-turn-on-the-new-version-of-projects-for-your-team-or-enterprise-organization"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/claude-projects-beta-team-enterprise"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-31",
+      "title": {
+        "cs": "Copilot: staré naplánované prompty přestanou 31. prosince běžet",
+        "en": "Copilot: legacy scheduled prompts stop running December 31"
+      },
+      "note": {
+        "cs": "Kdo má v Copilotu staré naplánované prompty, musí plán, který má běžet dál, založit znovu jako naplánovanou úlohu (10 aktivních, 50 celkem na uživatele). Historie zůstane, správce nic nastavovat nemusí.",
+        "en": "If you have old scheduled prompts in Copilot, recreate any you want to keep as scheduled tasks (10 active, 50 total per user). History stays; no admin action needed."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/copilot/manage/scheduled-prompts"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-31",
+      "title": {
+        "cs": "Copilot Business: akční ceny přes partnery CSP platí do 31. prosince",
+        "en": "Copilot Business: CSP promotional pricing ends December 31"
+      },
+      "note": {
+        "cs": "V CSP lze do 31. 12. koupit samostatný Copilot Business s 15% slevou (1–300 licencí, roční předplatné i platba); způsobilí ušetří 25 % na balíčku Business Basic + Copilot Business.",
+        "en": "Through December 31, CSP sells standalone Copilot Business at 15% off (1–300 seats, annual term and billing); eligible customers save 25% on Business Basic + Copilot Business."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/partner-center/announcements/2026-october"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-15",
+      "title": {
+        "cs": "Purview: od 15. ledna staré zásady Teams přestanou platit pro interakce Copilota",
+        "en": "Purview: legacy Teams policies stop covering Copilot interactions January 15"
+      },
+      "note": {
+        "cs": "Zásady „Teams chats and Copilot interactions“ budou platit jen pro Teams a na interakce Copilota, i dřív uchované, se nevztahují. Založ novou zásadu s umístěním Microsoft Copilot Experiences.",
+        "en": "‘Teams chats and Copilot interactions’ policies become Teams-only and stop applying to Copilot interactions, including previously retained ones. Create a policy for Microsoft Copilot Experiences location."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/purview/create-retention-policies"
+        }
+      ],
+      "tentative": false
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "terms": [
     {
       "id": "quantization",
@@ -2920,6 +2920,22 @@
       "short": {
         "cs": "Jednoduchý textový formát: nadpisy, odrážky nebo tučné písmo se píšou běžnými znaky (#, *). AI nástroje v něm často ukládají pokyny a dovednosti, protože ho přečte člověk i model.",
         "en": "A simple text format where headings, bullets or bold are written with ordinary characters (#, *). AI tools often store instructions and skills in it because both people and models can read it."
+      }
+    },
+    {
+      "id": "dlp",
+      "term": {
+        "cs": "DLP (prevence ztráty dat)",
+        "en": "DLP (data loss prevention)"
+      },
+      "aliases": [
+        "DLP",
+        "data loss prevention",
+        "prevence ztráty dat"
+      ],
+      "short": {
+        "cs": "Pravidla, která hlídají citlivé údaje — čísla karet, osobní údaje, označené dokumenty — a zablokují jejich sdílení nebo zpracování. V Microsoft 365 je nastavuje správce v Purview, platí i pro Copilota.",
+        "en": "Rules that watch for sensitive data — card numbers, personal data, labeled documents — and block it from being shared or processed. In Microsoft 365, admins set them in Purview; they apply to Copilot."
       }
     }
   ]
