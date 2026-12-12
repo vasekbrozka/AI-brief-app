@@ -2937,6 +2937,51 @@
         "cs": "Pravidla, která hlídají citlivé údaje — čísla karet, osobní údaje, označené dokumenty — a zablokují jejich sdílení nebo zpracování. V Microsoft 365 je nastavuje správce v Purview, platí i pro Copilota.",
         "en": "Rules that watch for sensitive data — card numbers, personal data, labeled documents — and block it from being shared or processed. In Microsoft 365, admins set them in Purview; they apply to Copilot."
       }
+    },
+    {
+      "id": "tenant",
+      "term": {
+        "cs": "Tenant (prostředí firmy v Microsoft 365)",
+        "en": "Tenant (an organization’s Microsoft 365 environment)"
+      },
+      "aliases": [
+        "tenant",
+        "tenantu",
+        "tenantem",
+        "tenanty",
+        "tenantů",
+        "tenantech",
+        "tenantům",
+        "tenants"
+      ],
+      "short": {
+        "cs": "Vlastní prostředí firmy v cloudu Microsoftu: její uživatelé, licence, data a nastavení. Správci v něm zapínají a omezují funkce, třeba Copilota a jeho agenty, pro celou organizaci.",
+        "en": "A company’s own space in Microsoft’s cloud: its users, licenses, data and settings. Admins turn features on or off there, such as Copilot and its agents, for the whole organization."
+      }
+    },
+    {
+      "id": "general-availability",
+      "term": {
+        "cs": "Obecná dostupnost (GA)",
+        "en": "General availability (GA)"
+      },
+      "aliases": [
+        "obecná dostupnost",
+        "obecné dostupnosti",
+        "obecnou dostupnost",
+        "obecnou dostupností",
+        "obecně dostupný",
+        "obecně dostupná",
+        "obecně dostupné",
+        "obecně dostupných",
+        "general availability",
+        "generally available",
+        "GA"
+      ],
+      "short": {
+        "cs": "Fáze, kdy je funkce hotová, má plnou podporu a dostanou ji všichni zákazníci v daných tarifech. Obvykle jí předchází veřejný náhled; plánovaný termín se ale může posunout i zrušit.",
+        "en": "The stage when a feature is finished, fully supported and available to all customers on eligible plans. It usually follows public preview; planned dates can still slip or be cancelled."
+      }
     }
   ]
 }

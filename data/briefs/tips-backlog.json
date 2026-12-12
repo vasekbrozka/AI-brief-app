@@ -8749,12 +8749,12 @@
         "en": "Insights Agent: ask Copilot how well agents are adopted"
       },
       "summary": {
-        "cs": "Microsoft v listopadu zavedl Microsoft 365 Insights Agent: v Copilot Chatu odpovídá na otázky o využití agentů v tenantu, třeba denní, týdenní a měsíční aktivní uživatele, udržení, trendy adopce a srovnání agentů. Vlastník agenta vidí i hodnocení a komentáře, pokud sdílení zpětné vazby povolí správce.",
-        "en": "In November, Microsoft rolled out the Microsoft 365 Insights Agent: in Copilot Chat it answers questions about agent usage in your tenant, such as daily, weekly, and monthly active users, retention, adoption trends, and agent comparisons. Agent owners also see ratings and comments if an admin enables feedback sharing."
+        "cs": "Na otázky o využití agentů ve firemním tenantu odpovídá v Copilot Chatu Microsoft 365 Insights Agent (dokumentace z 20. listopadu): denní, týdenní a měsíční aktivní uživatelé, orientační udržení (zda se lidé k agentovi vracejí), trendy adopce a srovnání agentů. Vlastník agenta vidí i hodnocení a komentáře, pokud sdílení zpětné vazby povolí správce.",
+        "en": "Per November 20 documentation, Copilot Chat answers agent usage questions for your tenant via Microsoft 365 Insights Agent: daily, weekly and monthly active users, approximate retention (whether people come back), adoption trends and agent comparisons. Agent owners also see ratings and comments if an admin enables feedback sharing."
       },
       "why": {
-        "cs": "V Copilot Chatu najdi v nabídce agentů Insights Agent a zeptej se třeba Provide all usage insights for (název agenta). Stačí licence Microsoft 365 Copilot; výsledky jsou souhrnné, bez jmen uživatelů.",
-        "en": "In Copilot Chat, find Insights Agent in the agent picker and ask, for example, Provide all usage insights for (agent name). A Microsoft 365 Copilot license is enough; results are aggregate, without user names."
+        "cs": "V Copilot Chatu najdi v nabídce agentů Insights Agent a zeptej se třeba Provide all usage insights for (název agenta). Potřebuješ licenci Microsoft 365 Copilot, nasazeného agenta a pár dní jeho aktivity; výsledky jsou souhrnné.",
+        "en": "In Copilot Chat’s agent picker, find Insights Agent and ask Provide all usage insights for (agent name). You need a Microsoft 365 Copilot license, a deployed agent and a few days of activity."
       },
       "sources": [
         {
@@ -8784,8 +8784,8 @@
         "en": "In its November 24 Excel roundup, Microsoft said Copilot now works in workbooks opened as read-only: ask in chat what the data shows or which figures stand out. It is rolling out to Excel for Windows, Mac, and the web."
       },
       "why": {
-        "cs": "Otevři sdílený report jen pro čtení a vyber Copilot. Na Windows (verze 2611 a novější) nabídne karta chyby ve vzorci i Fix this error: Copilot vzorec rozebere a opraví.",
-        "en": "Open a shared read-only report and select Copilot. On Windows (version 2611 or later), formula error cards also offer Fix this error, where Copilot diagnoses and repairs the formula."
+        "cs": "Otevři sdílený report jen pro čtení a vyber Copilot. Samostatná novinka pro Windows (2611+): u podporovaných chyb ve vzorci nabídne karta Fix this error a Copilot vzorec rozebere a opraví.",
+        "en": "Open a shared read-only report and select Copilot. Separately, on Windows (2611+), formula error cards offer Fix this error for supported errors: Copilot diagnoses and repairs the formula."
       },
       "sources": [
         {
@@ -8807,12 +8807,12 @@
         "en": "Claude Desktop: block personal accounts on managed computers"
       },
       "summary": {
-        "cs": "Anthropic 5. listopadu v betě pro Claude Enterprise umožnil vlastníkům nastavit nejčastější volby Claude Desktop z Organization settings, bez nástroje pro správu zařízení. Volba Limit Claude Desktop to allowed organizations po přihlášení do firemní organizace zablokuje na daném počítači osobní a jiné nepovolené účty.",
-        "en": "On November 5, Anthropic let Claude Enterprise owners set the most-used Claude Desktop options from Organization settings, in beta, without device management tools. Limit Claude Desktop to allowed organizations blocks personal and other unapproved accounts on a computer after a member signs in to the organization."
+        "cs": "Anthropic 5. listopadu v betě pro Claude Enterprise umožnil vlastníkům organizace nastavit nejčastější volby Claude Desktop z Organization settings, bez nástroje pro správu zařízení (MDM). Volba Limit Claude Desktop to allowed organizations po přihlášení do firemní organizace zablokuje na daném počítači osobní a jiné nepovolené účty, a to od dalšího spuštění aplikace.",
+        "en": "On November 5, Anthropic let Claude Enterprise organization owners set the most-used Claude Desktop options from Organization settings, in beta, without device management (MDM) tools. Limit Claude Desktop to allowed organizations blocks personal and other unapproved accounts on a computer after a member signs in to the organization, from the app’s next launch."
       },
       "why": {
-        "cs": "Zapneš ji v Organization settings > Organization and access > Security. Blok ale není trvalý: skončí po 30 dnech bez firemního přihlášení a uživatel ho může zrušit; napevno jen přes MDM (forceLoginOrgUUID).",
-        "en": "Turn it on in Organization settings > Organization and access > Security. The block isn’t permanent: it ends after 30 days without an organization sign-in and users can remove it; enforce it via MDM (forceLoginOrgUUID)."
+        "cs": "Zapneš ji v Organization settings > Organization and access > Security. Blok ale není trvalý: skončí po 30 dnech bez firemního přihlášení a uživatel ho může zrušit. Ještě před prvním přihlášením blokuje jen MDM (forceLoginOrgUUID).",
+        "en": "Turn it on in Organization settings > Organization and access > Security. The block isn’t permanent: 30 days without organization sign-in ends it, and users can remove it. MDM (forceLoginOrgUUID) alone blocks before first sign-in."
       },
       "sources": [
         {
@@ -8838,12 +8838,12 @@
         "en": "Claude Docs: recipients can export shared docs to Word"
       },
       "summary": {
-        "cs": "Anthropic 2. prosince umožnil, aby si většinu sdílených dokumentů Claude Docs vyexportoval každý, s kým je sdílíš, při jakékoli úrovni přístupu, i lidé mimo firmu. Na výběr je Word, PDF, Markdown, HTML, prostý text nebo Google Docs. Claude Docs mají tarify Free až Enterprise.",
+        "cs": "Anthropic 2. prosince umožnil, aby si většinu sdílených dokumentů Claude Docs vyexportoval každý, s kým je sdílíš, při jakékoli úrovni přístupu, i lidé mimo firmu. Na výběr je Word, PDF, Markdown, HTML, prostý text nebo Google Docs. Claude Docs jsou ve všech tarifech od Free po Enterprise.",
         "en": "On December 2, Anthropic let anyone you share most Claude Docs with export them at any access level, including people outside your organization. Options are Word, PDF, Markdown, HTML, plain text or Google Docs. Claude Docs is on Free through Enterprise plans."
       },
       "why": {
-        "cs": "Kdo dokument jen čte nebo komentuje a lidé zvenčí musí každý export potvrdit. Příjemce si tak citlivý dokument může uložit; sdílení mimo firmu v Team a Enterprise povoluje vlastník.",
-        "en": "Viewers, commenters and outside people must confirm each export. Recipients can thus keep a copy of sensitive docs; on Team and Enterprise, an Owner decides whether sharing outside is allowed."
+        "cs": "Čtenáři, komentující i lidé mimo firmu musí každý export potvrdit. Příjemce si tak citlivý dokument může uložit; sdílení mimo firmu v Team a Enterprise povoluje vlastník organizace (role Owner).",
+        "en": "Viewers, commenters and outside people must confirm each export. Recipients can thus keep a copy of sensitive docs; on Team and Enterprise, an organization Owner decides whether sharing outside is allowed."
       },
       "sources": [
         {
@@ -8853,33 +8853,6 @@
         {
           "name": "Anthropic",
           "url": "https://support.claude.com/en/articles/16923645"
-        }
-      ],
-      "added": "2026-12-12",
-      "used": "2026-12-12"
-    },
-    {
-      "slug": "tip-google-sheets-canvas-czech",
-      "category": "tools",
-      "theme": "gemini",
-      "verified": true,
-      "eventDate": "2026-12-02",
-      "title": {
-        "cs": "Google Tabulky: Sheets canvas teď rozumí i česky",
-        "en": "Google Sheets: Sheets canvas now works in Czech"
-      },
-      "summary": {
-        "cs": "Google od 2. prosince postupně (až 15 dní) rozšiřuje Sheets canvas, kde Gemini z dat tabulky postaví interaktivní miniaplikaci, z angličtiny na dalších 28 jazyků včetně češtiny. Canvas vznikne v jazyce zadání; data v tabulce se nepřekládají. Platí pro Google Workspace Business Standard a Plus i Enterprise Standard a Plus.",
-        "en": "Since December 2, Google has been rolling out (up to 15 days) Sheets canvas, where Gemini turns spreadsheet data into an interactive mini-app, from English to 28 more languages, including Czech. The canvas follows your prompt’s language; spreadsheet data isn’t translated. It covers Google Workspace Business Standard and Plus and Enterprise Standard and Plus."
-      },
-      "why": {
-        "cs": "V Tabulkách napiš Gemini česky, jaký přehled chceš, třeba kanban nebo dashboard obchodů. Potřebuješ zapnuté chytré funkce Workspace a jazyk účtu Google v češtině či angličtině; tvorba má limity na uživatele.",
-        "en": "In Sheets, tell Gemini in Czech what view you want, such as a kanban board or sales dashboard. You need Workspace smart features on and a Czech or English account language; creation has per-user limits."
-      },
-      "sources": [
-        {
-          "name": "Google",
-          "url": "https://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html"
         }
       ],
       "added": "2026-12-12",
