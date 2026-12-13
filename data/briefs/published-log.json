@@ -1,21 +1,6 @@
 {
   "published": [
     {
-      "slug": "2026-10-13-google-gemini-skills-personal-rollout",
-      "date": "2026-10-13",
-      "topic": "Google zpřístupnil Skills i v osobní appce Gemini"
-    },
-    {
-      "slug": "2026-10-13-nvidia-vera-rubin-ocp-open-designs",
-      "date": "2026-10-13",
-      "topic": "NVIDIA otevřela konstrukci racků Vera Rubin"
-    },
-    {
-      "slug": "2026-10-13-tip-copilot-local-sandboxing-ga",
-      "date": "2026-10-13",
-      "topic": "tip: Lokální sandbox pro Copilota je teď naplno dostupný"
-    },
-    {
       "slug": "2026-10-14-gemini-4-argon-github-copilot-ga",
       "date": "2026-10-14",
       "topic": "Gemini 4 Argon je teď dostupný v Copilotu"
@@ -3024,7 +3009,52 @@
       "slug": "2026-12-12-tip-claude-docs-export-any-access",
       "date": "2026-12-12",
       "topic": "tip: Claude Docs — export pro každého, s kým dokument sdílíš (changelog claude.com „People you share Claude Docs with can now export them“, 2. 12., T1; nápověda support.claude.com 16923645, dateModified 11. 12., T1; nalezeno scoutem C+D+E): většinu sdílených dokumentů vyexportují diváci, komentující, editoři i pozvaní zvenčí do Wordu, PDF, Markdownu, HTML, prostého textu nebo Google Docs; diváci, komentující a lidé zvenčí potvrzují každý export; sdílení mimo firmu v Team a Enterprise povoluje vlastník; tarify Free až Enterprise; v logu 0× | po kontrole 5c: sdílení mimo firmu povoluje vlastník organizace (role Owner), srozumitelnější čeština"
+    },
+    {
+      "slug": "2026-12-13-microsoft-copilot-chat-projects-from-cowork",
+      "date": "2026-12-13",
+      "topic": "Microsoft — Learn „What's new in Copilot Cowork“ (ms.date 11. 12., updated_at 12. 12., T1): sekce December 2026 „Use projects in Copilot Cowork and Chat“, projekty v Coworku od sekce October 2026; Learn cowork-projects (updated_at 9. 12., T1): projekt drží související úkoly, pokyny a kontext, „Projects are private to the individual creator“, pokyny mají přednost před globálními pokyny Cowork/Chat, karta Home, nadpis Projects a +, Add existing chats; licenci stránka neuvádí (grep licens 0×); z banky (tip-m365-copilot-chat-projects, přidáno 12. 12.) vydáno jako zpráva — záznam banky označen jako použitý"
+    },
+    {
+      "slug": "2026-12-13-microsoft-teams-copilot-refreshed-chat-centered-design",
+      "date": "2026-12-13",
+      "topic": "Microsoft — release notes Microsoft 365 Copilot, blok December 01, 2026 (Updates released between November 17 and December 01, T1): Teams „Refreshed Copilot experience in Teams [Windows, Web, Android, iOS, Mac]“ — rozhraní zaměřené na chat sladěné s aplikací Microsoft Copilot, jednodušší navigace, lepší chat, organizace práce; Try this: plná stránka a postranní panel v chatu; v dřívějších blocích stránky ani přes Learn MCP nenalezeno (redesign aplikace Microsoft 365 Copilot je z 25. 8., blog 28. 5.); z banky (tip-m365-copilot-teams-refreshed-experience, 12. 12. odložen kvůli neověřenému stáří) vydáno jako zpráva — záznam banky označen jako použitý"
+    },
+    {
+      "slug": "2026-12-13-claude-enterprise-retention-cowork-scheduled-task-runs",
+      "date": "2026-12-13",
+      "topic": "Anthropic 8. 12. (changelog claude.com „Custom data retention now covers most Cowork scheduled task runs“, Enterprise, T1; nápověda support.claude.com 10440198, dateModified 8. 12., T1; nalezeno scouty A+B i C+D+E): vlastní doba uchovávání (pro chaty, nebo kratší pro všechna data) maže většinu běhů naplánovaných úloh Coworku i s přepisy a soubory pracovního prostoru, počítáno od poslední aktivity běhu; minimum 30 dní; otevření běhu se nemusí počítat jako aktivita; soubory od 21. 10. 2026 se mažou téměř všechny; nastavují Owners a Primary Owners v Organization settings > Data and Privacy; neplatí pro samostatný Claude Design, Claude Tag, Managed Agents, Claude Code routines a Claude Code v cloudu; mazání běhů není v audit logu ani ve feedu Compliance API"
+    },
+    {
+      "slug": "2026-12-13-microsoft-copilot-servicenow-connector-it-incidents",
+      "date": "2026-12-13",
+      "topic": "Microsoft 10. 12. (blog Tech Community „Microsoft Copilot Connectors Update: November 2026“, datePublished 10. 12., T1; nalezeno scoutem A+B): konektor ServiceNow, který publikuje správce (ITSM MCP server instance, OAuth 2.0), v Copilotu a Coworku — stav incidentů a tiketů, podobné incidenty, kdo věc řeší, work notes, přeřazení, eskalace a vyřešení vlastních incidentů, nové incidenty a požadavky s kontrolou znalostní báze a duplicit, odkaz na záznam; nastavení Microsoft 365 admin center > Copilot > Connectors, publikum vybrané skupiny nebo celá organizace, k testu do 30 minut; týž blog uvádí i hromadné blokování konektorů (dnešní tip podle Learn z 15. 10.), zápis přes konektory GA (tip 3. 12.) a Copilotforce (11. 12.)"
+    },
+    {
+      "slug": "2026-12-13-microsoft-copilot-cowork-accounting-plugin-ga",
+      "date": "2026-12-13",
+      "topic": "Microsoft — Learn „What's new in Copilot Cowork“ (ms.date 11. 12., T1): sekce December 2026 „Accounting in Cowork is now generally available, and added new skills“, sekce October 2026 „Accounting for Cowork (Frontier Public)“; Learn cowork-available-plugins (ms.date 7. 12., T1): účetní úkoly (zaúčtování, odsouhlasení účtů, závěrka, rozpočty a prognózy, prezentace, daňové podklady, audit a compliance), výstupy s dohledatelnými výpočty ke kontrole, licence Microsoft 365 Copilot (komerční), Plugins > kategorie Roles & Industry, dostupnost řídí správce v Agents > Tools; výhrada Microsoftu: nejde o účetní, daňovou ani auditní radu, výstupy ověřit"
+    },
+    {
+      "slug": "2026-12-13-microsoft-dynamics-365-agents-copilot-credits-task-billing",
+      "date": "2026-12-13",
+      "topic": "Microsoft 10. 12. (Partner Center „December 2026 announcements“ — Copilot Credit billing for Dynamics 365 agents and tools, T1; nalezeno scoutem A+B, 12. 12. odloženo jako úzké publikum): od ledna 2027 čerpají agenti a funkce Dynamics 365 Copilot Credits podle náročnosti úlohy (modely a runtime) místo pevné částky za akci; fáze 1 4.–31. 1. (Business Central, Finance, Project Operations, Supply Chain Management, ERP MCP), fáze 2 21. 1.–28. 2. (Project Operations Approvals, Sales, Customer Service, Customer Insights, Commerce MCP); volání nástrojů MCP Business Central, ERP a Commerce za 0,1 kreditu, dřív v ceně Dynamics 365 Premium či jiných licencí; změna se zapne sama, ovládání kapacity a výdajů beze změny (Power Platform admin center)"
+    },
+    {
+      "slug": "2026-12-13-tip-copilot-cowork-implementation-guidance",
+      "date": "2026-12-13",
+      "topic": "tip: Copilot Cowork — průvodce zaváděním a pilotem (Learn „Plan and implement business processes with Copilot Cowork“, ms.date 16. 11., T1; přehled novinek Coworku, November 2026 „Added guidance documentation“; z banky z 8. 12., znovu ověřeno 13. 12.): jeden proces, zdroje a jejich vlastníci, co smí Cowork a co rozhodují lidé, měřítka úspěchu, řízený pilot a rozhodnutí go/hold/pivot; čtyři dohody (uživatelé a výsledek, zdroje, hranice akcí, kritéria rozhodnutí); role sponzor, vlastník procesu, tvůrci, IT; navazuje na Copilot Cowork Implementation Playbook"
+    },
+    {
+      "slug": "2026-12-13-tip-m365-copilot-connectors-bulk-block-staged-rollout",
+      "date": "2026-12-13",
+      "topic": "tip: Copilot — hromadné blokování a postupné zpřístupnění federovaných konektorů (Learn „Manage federated connector availability“, ms.date 15. 10., T1; stopa scouta A+B z blogu konektorů 10. 12.): Agents > Settings > Agent and plugin access vypne konektory podle typu vydavatele (Microsoft, vlastní organizace, externí) včetně budoucích, vybrané zapne staged rollout v Copilot > Connectors > Your connections, User access je strop (All users / Specific users or groups / No users), role Global Administrator nebo Search Administrator; v logu 0×"
+    },
+    {
+      "slug": "2026-12-13-tip-m365-targeted-release-retirement-release-preferences",
+      "date": "2026-12-13",
+      "topic": "tip: Microsoft 365 — konec Targeted release v lednu 2027 (Learn „Plan for the retirement of Targeted release in Microsoft 365“, ms.date 7. 10., T1; stopa scouta C+D+E): od listopadu nejde měnit zápis, nahradí ho Frontier, Standard release a Deferred release (hlavní funkce zhruba o 30 dní později); pro Targeted release jen pro vybrané Microsoft radí Deferred release a pilotní uživatele do Assign users or groups for standard release; týká se centra pro správu, Teams, OneDrive, SharePointu, nového Outlooku, Outlooku na webu a Office na webu, ne kanálů Microsoft 365 Apps ani Windows; upozornit týmy změn a podpory; v logu 0×"
     }
   ],
-  "updated": "2026-12-12T03:55:59Z"
+  "updated": "2026-12-13T03:40:26Z"
 }

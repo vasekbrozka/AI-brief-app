@@ -8376,34 +8376,7 @@
         }
       ],
       "added": "2026-12-08",
-      "used": null
-    },
-    {
-      "slug": "tip-copilot-cowork-implementation-guidance",
-      "category": "tools",
-      "theme": "copilot",
-      "verified": true,
-      "eventDate": "2026-11-16",
-      "title": {
-        "cs": "Copilot Cowork: Microsoft vydal průvodce zaváděním a pilotem",
-        "en": "Copilot Cowork: Microsoft publishes implementation and pilot guidance"
-      },
-      "summary": {
-        "cs": "Microsoft v listopadu (stránka ze 16. 11.) doplnil k Copilot Cowork průvodce zaváděním: jak vybrat jeden proces, určit zdroje dat, co smí agent dělat a co rozhodují lidé, jak měřit úspěch a jak řízeným pilotem rozhodnout o rozšíření. Navazuje na Copilot Cowork Implementation Playbook.",
-        "en": "In November (page dated November 16), Microsoft added implementation guidance for Copilot Cowork: pick one process, identify data sources, decide what the agent may do and what people decide, define success measures, and use a controlled pilot to decide on expansion. It builds on the Copilot Cowork Implementation Playbook."
-      },
-      "why": {
-        "cs": "Pro workshop se sponzorem a vlastníkem procesu: na začátku dohodněte uživatele a výsledek, zdroje, hranice akcí a kritéria rozhodnutí. Průvodce je pro sponzory, vlastníky procesů, tvůrce i IT.",
-        "en": "For a workshop with the sponsor and process owner: agree up front on users and outcome, evidence, action boundaries, and decision criteria. It targets sponsors, process owners, makers, and IT."
-      },
-      "sources": [
-        {
-          "name": "Microsoft Learn",
-          "url": "https://learn.microsoft.com/en-us/copilot/cowork/guidance/"
-        }
-      ],
-      "added": "2026-12-08",
-      "used": null
+      "used": "2026-12-13"
     },
     {
       "slug": "tip-m365-copilot-sharepoint-html-dashboard-views",
@@ -8887,7 +8860,7 @@
         }
       ],
       "added": "2026-12-12",
-      "used": null
+      "used": "2026-12-13"
     },
     {
       "slug": "tip-m365-copilot-ubb-access-requests",
@@ -8914,6 +8887,114 @@
         }
       ],
       "added": "2026-12-12",
+      "used": null
+    },
+    {
+      "slug": "tip-copilot-cowork-implementation-guidance",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-11-16",
+      "title": {
+        "cs": "Copilot Cowork: Microsoft vydal průvodce zaváděním a pilotem",
+        "en": "Copilot Cowork: Microsoft publishes implementation and pilot guidance"
+      },
+      "summary": {
+        "cs": "Microsoft v listopadu (stránka ze 16. 11.) doplnil k Copilot Cowork průvodce zaváděním: jak vybrat jeden proces, určit zdroje dat, co smí agent dělat a co rozhodují lidé, jak měřit úspěch a jak řízeným pilotem rozhodnout o rozšíření. Navazuje na Copilot Cowork Implementation Playbook.",
+        "en": "In November (page dated November 16), Microsoft added implementation guidance for Copilot Cowork: pick one process, identify data sources, decide what the agent may do and what people decide, define success measures, and use a controlled pilot to decide on expansion. It builds on the Copilot Cowork Implementation Playbook."
+      },
+      "why": {
+        "cs": "Pro workshop se sponzorem a vlastníkem procesu: na začátku dohodněte uživatele a výsledek, zdroje, hranice akcí a kritéria rozhodnutí. Průvodce je pro sponzory, vlastníky procesů, tvůrce i IT.",
+        "en": "For a workshop with the sponsor and process owner: agree up front on users and outcome, evidence, action boundaries, and decision criteria. It targets sponsors, process owners, makers, and IT."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/copilot/cowork/guidance/"
+        }
+      ],
+      "added": "2026-12-08",
+      "used": "2026-12-13"
+    },
+    {
+      "slug": "tip-m365-copilot-connectors-bulk-block-staged-rollout",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-10-15",
+      "title": {
+        "cs": "Copilot: správce vypne konektory hromadně a pustí je postupně",
+        "en": "Copilot: admins block connectors in bulk and stage them"
+      },
+      "summary": {
+        "cs": "Microsoft v říjnu (stránka z 15. 10.) popsal, jak správce řídí dostupnost federovaných konektorů Copilota: v nastavení přístupu agentů a pluginů (Agent and plugin access) vypne najednou všechny konektory jednoho typu vydavatele (Microsoft, vlastní organizace, externí), a to i budoucí. Vybrané konektory pak zapne a pustí jen určeným uživatelům či skupinám.",
+        "en": "In October (page dated October 15), Microsoft documented how admins control federated Copilot connectors: in the access settings for agents and plugins (Agent and plugin access), they turn off all connectors of one publisher type (Microsoft, your organization, external) at once, including future ones, then turn on selected connectors for specific users or groups."
+      },
+      "why": {
+        "cs": "Před pilotem s konektory a agenty: centrum pro správu Microsoft 365 > Agents > Settings > Agent and plugin access (role Global nebo Search Administrator). Kdo smí konektory používat vůbec, omezíš v User access.",
+        "en": "Before a connector and agent pilot: Microsoft 365 admin center > Agents > Settings > Agent and plugin access (Global or Search Administrator role). Limit who may use connectors at all in User access."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/manage-federated-connectors"
+        }
+      ],
+      "added": "2026-12-13",
+      "used": "2026-12-13"
+    },
+    {
+      "slug": "tip-m365-targeted-release-retirement-release-preferences",
+      "category": "tools",
+      "theme": "other",
+      "verified": true,
+      "eventDate": "2026-10-07",
+      "title": {
+        "cs": "Microsoft 365: Targeted release v lednu končí, přenastav piloty",
+        "en": "Microsoft 365: Targeted release ends in January; reset pilots"
+      },
+      "summary": {
+        "cs": "Microsoft v říjnu (stránka ze 7. 10.) oznámil, že v lednu 2027 ruší Targeted release pro služby Microsoft 365, mimo jiné Teams, SharePoint, OneDrive a nový Outlook. Od listopadu už zápis do něj nejde měnit. Nahradí ho volby Frontier (předběžný přístup), Standard release a Deferred release (hlavní funkce zhruba o 30 dní později).",
+        "en": "In October (page dated October 7), Microsoft said it is retiring Targeted release for Microsoft 365 services in January 2027, including Teams, SharePoint, OneDrive and new Outlook. Since November, enrollment can’t be changed. Frontier (early access), Standard release and Deferred release (major features about 30 days later) replace it."
+      },
+      "why": {
+        "cs": "Měl-li klient Targeted release jen pro vybrané, Microsoft radí: v předvolbách vydání v centru pro správu zvol Deferred release a pilotní uživatele přidej ke Standard release. Řekni to týmu podpory.",
+        "en": "If a client used Targeted release for select users, Microsoft advises choosing Deferred release in admin center release preferences and adding pilot users to Standard release. Tell the support team."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/microsoft-365/admin/manage/targeted-release-retirement?view=o365-worldwide"
+        }
+      ],
+      "added": "2026-12-13",
+      "used": "2026-12-13"
+    },
+    {
+      "slug": "tip-claude-code-lock-effort-level",
+      "category": "tools",
+      "theme": "claude",
+      "verified": true,
+      "eventDate": "2026-12-08",
+      "title": {
+        "cs": "Pro vývojáře: Claude Code zamkne úroveň úsilí celé firmě",
+        "en": "For developers: lock Claude Code’s effort level org-wide"
+      },
+      "summary": {
+        "cs": "Anthropic 8. prosince umožnil správcům zamknout v Claude Code jednu úroveň úsilí pro celou organizaci přes spravovaná nastavení (managed settings). Zámek funguje od Claude Code 2.1.340.",
+        "en": "On December 8, Anthropic let admins lock one effort level for their whole organization in Claude Code through managed settings. The lock works in Claude Code 2.1.340 and later."
+      },
+      "why": {
+        "cs": "Do spravovaných nastavení přidej lockedEffortLevel s úrovní, kterou mají všichni používat. Nainstalovanou verzi zjistíš příkazem claude --version.",
+        "en": "Add lockedEffortLevel with the level everyone should use to your managed settings. Check the installed version with claude --version."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/lock-effort-level"
+        }
+      ],
+      "added": "2026-12-13",
       "used": null
     }
   ]
