@@ -18,12 +18,12 @@
         "en": "Copilot Chat gets projects for tasks, instructions and context"
       },
       "summary": {
-        "cs": "Microsoft v přehledu novinek Copilot Coworku z 11. prosince uvedl, že projekty, které Copilot Cowork má od října, fungují nově i v Copilot Chatu. Projekt drží pohromadě související úkoly, pokyny a kontext a vidí ho jen jeho tvůrce; pokyny projektu mají přednost před globálními pokyny pro Copilot Cowork či Chat.",
-        "en": "In its Copilot Cowork what’s new list dated December 11, Microsoft said projects, which Copilot Cowork has had since October, now also work in Copilot Chat. A project keeps related tasks, instructions and context together and is private to its creator; project instructions override global Copilot Cowork or Chat instructions."
+        "cs": "Copilot Chat má nově projekty, které Copilot Cowork zná od října, uvedl Microsoft v přehledu novinek Copilot Coworku z 11. prosince. Projekt drží pohromadě související úkoly, pokyny a kontext a vidí ho jen jeho tvůrce; pokyny projektu mají přednost před obecnými pokyny pro celý Copilot Cowork či Chat.",
+        "en": "Copilot Chat now has projects, which Copilot Cowork has had since October, Microsoft said in its Copilot Cowork what’s new list dated December 11. A project keeps related tasks, instructions and context together and is private to its creator; project instructions override global Copilot Cowork or Chat instructions."
       },
       "why": {
-        "cs": "Na kartě Home najdeš v levém menu nadpis Projects a vybereš +; stávající chaty přidáš přes Add existing chats. Ukaž to na opakované práci, třeba reportu o stavu projektu; licenci návod neuvádí.",
-        "en": "On the Home tab, select + next to Projects in the left menu; add existing chats via Add existing chats. Demo it on recurring work, like a status report; the guide doesn’t state licensing."
+        "cs": "V Copilotu na kartě Home vyber v levém menu + u nadpisu Projects; chaty do projektu přidáš přes add from existing (někde Add existing chats). Ukaž to na pravidelném statusovém reportu; licenci návod neuvádí.",
+        "en": "In Copilot, on the Home tab, select + next to Projects in the left menu; add chats via add from existing (sometimes Add existing chats). Demo it on a recurring status report; licensing isn’t stated."
       },
       "sources": [
         {
@@ -43,12 +43,12 @@
       "verified": true,
       "eventDate": "2026-12-01",
       "title": {
-        "cs": "Copilot v Teams má nový vzhled zaměřený na chat",
+        "cs": "Copilot v Teams dostává nový vzhled zaměřený na chat",
         "en": "Copilot in Teams gets a refreshed, chat-centered design"
       },
       "summary": {
-        "cs": "Podle poznámek k vydání Microsoft 365 Copilot z 1. prosince (změny od 17. listopadu) dostal Copilot v Teams přepracované rozhraní zaměřené na chat, sladěné s novou aplikací Microsoft Copilot: jednodušší navigace, lepší chat a nové možnosti, jak si uspořádat práci. Platí pro Teams na Windows, webu, Androidu, iOS i Macu.",
-        "en": "Per the Microsoft 365 Copilot release notes of December 1 (changes since November 17), Copilot in Teams has a refreshed, chat-centered design aligned with the new Microsoft Copilot app: simpler navigation, a better chat experience and new ways to organize work. It covers Teams on Windows, web, Android, iOS and Mac."
+        "cs": "Podle poznámek k vydání Microsoft 365 Copilot z 1. prosince dostává Copilot v Teams přepracované rozhraní zaměřené na chat, sladěné s obnoveným vzhledem aplikace Microsoft Copilot: jednodušší navigace, lepší chat a nové možnosti, jak si uspořádat práci. Microsoft novinky zavádí postupně; platí pro Teams na Windows, webu, Androidu, iOS i Macu.",
+        "en": "Per the Microsoft 365 Copilot release notes of December 1, Copilot in Teams is getting a streamlined, chat-centered design aligned with the refreshed Microsoft Copilot app design: simpler navigation, a better chat experience and new ways to organize work. Microsoft rolls features out gradually; it covers Teams on Windows, web, Android, iOS and Mac."
       },
       "why": {
         "cs": "Než se uživatelé začnou ptát, otevři Copilot v Teams na celou stránku i v postranním panelu chatu, jak radí Microsoft, a aktualizuj návody a snímky obrazovky ve školicích materiálech.",
@@ -68,16 +68,16 @@
       "verified": true,
       "eventDate": "2026-12-08",
       "title": {
-        "cs": "Claude Enterprise: uchovávání dat maže i běhy naplánovaných úloh",
-        "en": "Claude Enterprise: data retention now deletes scheduled task runs"
+        "cs": "Claude Enterprise: uchovávání dat maže i většinu naplánovaných běhů",
+        "en": "Claude Enterprise: retention now covers most scheduled task runs"
       },
       "summary": {
-        "cs": "Anthropic 8. prosince rozšířil vlastní dobu uchovávání dat v tarifu Enterprise na většinu běhů naplánovaných úloh v Claude Coworku. Běhy se i s přepisy a soubory v pracovním prostoru trvale smažou podle doby pro chaty, nebo podle kratší doby pro všechna data, počítáno od poslední aktivity běhu. Minimum je 30 dní.",
-        "en": "On December 8, Anthropic extended custom data retention on Enterprise plans to most Claude Cowork scheduled task runs. Runs are permanently deleted with their transcripts and workspace files under the chat retention period, or the shorter all-data period, counted from each run’s last activity. The minimum is 30 days."
+        "cs": "Anthropic 8. prosince rozšířil vlastní dobu uchovávání dat v tarifu Enterprise na většinu běhů naplánovaných úloh v Claude Coworku. Běhy se i s přepisy a soubory v pracovním prostoru trvale smažou po uplynutí kratší z lhůt pro chaty a pro všechna data, počítáno od poslední aktivity běhu. Nejkratší nastavitelná lhůta je 30 dní.",
+        "en": "On December 8, Anthropic extended custom data retention on Enterprise plans to most Claude Cowork scheduled task runs. Runs are permanently deleted with their transcripts and workspace files after the shorter of the chat and all-data retention periods, counted from each run’s last activity. The shortest period you can set is 30 days."
       },
       "why": {
-        "cs": "Pro compliance: mazání běhů se neobjeví v auditních logech ani ve feedu Compliance API a otevření běhu se nemusí počítat jako aktivita. Neplatí pro Claude Tag, Claude Code v cloudu ani spravované agenty (Managed Agents).",
-        "en": "For compliance: deletions don’t appear in audit logs or the Compliance API activity feed, and opening a run may not count as activity. Not for Claude Tag, cloud Claude Code or managed agents (Managed Agents)."
+        "cs": "Pro compliance: mazání běhů auditní log ani Compliance API nezachytí a otevření běhu nemusí odložit jeho smazání, důležité výstupy si proto ulož. Neplatí pro Claude Tag, Claude Code v cloudu ani spravované agenty (Managed Agents).",
+        "en": "For compliance: audit logs and the Compliance API don’t record deletions, and opening a run may not postpone its deletion, so save outputs you need. Not for Claude Tag, cloud Claude Code or managed agents."
       },
       "sources": [
         {
@@ -101,12 +101,12 @@
         "en": "Copilot: ServiceNow connector handles IT incidents in chat"
       },
       "summary": {
-        "cs": "Microsoft 10. prosince v přehledu novinek konektorů oznámil konektor ServiceNow, který zveřejňuje správce: Copilot a Copilot Cowork z něj berou incidenty a požadavky v reálném čase. Uživatelé zjistí stav svých tiketů, najdou podobné incidenty, přidají poznámku nebo založí nový požadavek; každá odpověď odkazuje na záznam v ServiceNow.",
+        "cs": "Microsoft 10. prosince v přehledu novinek konektorů oznámil konektor ServiceNow, který zpřístupní správce: Copilot a Copilot Cowork z něj berou incidenty a požadavky v reálném čase. Uživatelé zjistí stav svých tiketů, najdou podobné incidenty, přidají poznámku nebo založí nový požadavek; každá odpověď odkazuje na záznam v ServiceNow.",
         "en": "On December 10, in its connectors update, Microsoft announced an admin-published ServiceNow connector: Copilot and Copilot Cowork pull incidents and requests from it in real time. Users can check their tickets, find similar incidents, add work notes or raise new requests; every answer links back to the ServiceNow record."
       },
       "why": {
-        "cs": "Nastavuje ho správce v centru pro správu Microsoft 365 (Copilot > Connectors) s adresou MCP serveru a údaji OAuth a pouští ho vybraným skupinám. Začni pilotem s IT podporou: uživatelé můžou své incidenty i uzavírat.",
-        "en": "An admin sets it up in Microsoft 365 admin center (Copilot > Connectors) with MCP and OAuth details for chosen groups. Pilot with IT support: users can resolve their own incidents."
+        "cs": "Konektor zapne správce v centru pro správu Microsoft 365 (Copilot > Connectors) s adresou MCP serveru a údaji OAuth, pro skupiny či celou firmu. Pilotuj s IT podporou: své incidenty můžou uživatelé eskalovat i vyřešit.",
+        "en": "An admin sets up the connector in Microsoft 365 admin center (Copilot > Connectors) with MCP and OAuth details, for groups or everyone. Pilot with IT support: users can escalate or resolve incidents they own."
       },
       "sources": [
         {
@@ -126,12 +126,12 @@
         "en": "Copilot Cowork: Accounting plugin is now generally available"
       },
       "summary": {
-        "cs": "Microsoft v přehledu novinek Copilot Coworku z 11. prosince uvedl, že oborový plugin Accounting, od října ve Frontier, je obecně dostupný a má nové dovednosti. Pomáhá účetním s návrhy zaúčtování, odsouhlasením účtů, závěrkou, rozpočty a daňovými podklady; výstupy připraví ke kontrole s dohledatelnými výpočty.",
-        "en": "In its Copilot Cowork what’s new list dated December 11, Microsoft said the Accounting role plugin, in Frontier since October, is now generally available with new skills. It helps accountants draft journal entries, reconcile accounts, close the books, build budgets and prepare tax workpapers; outputs come ready for review with source-linked calculations."
+        "cs": "Microsoft v přehledu novinek Copilot Coworku z 11. prosince uvedl, že oborový plugin Accounting, od října v předběžném přístupu Frontier, je obecně dostupný a má nové dovednosti. Pomáhá účetním s návrhy zaúčtování, odsouhlasením účtů, závěrkou, rozpočty a daňovými podklady; výstupy připraví ke kontrole s dohledatelnými výpočty.",
+        "en": "In its Copilot Cowork what’s new list dated December 11, Microsoft said the Accounting role plugin, in Frontier early access since October, is now generally available with new skills. It helps accountants draft journal entries, reconcile accounts, close the books, build budgets and prepare tax workpapers; outputs come ready for review with source-linked calculations."
       },
       "why": {
-        "cs": "Ukaž ho finančním týmům: uživatel ho přidá v Copilot Coworku > Plugins (kategorie Roles & Industry), potřebuje licenci Microsoft 365 Copilot. Microsoft výslovně píše, že nejde o odbornou radu a výstupy je nutné ověřit.",
-        "en": "Show it to finance teams: users add it in Copilot Cowork > Plugins (Roles & Industry category) and need a Microsoft 365 Copilot license. Microsoft states it isn’t professional advice and outputs must be verified."
+        "cs": "Ukaž plugin finančním týmům: pokud ho správce povolil, uživatel ho přidá v Copilot Coworku pod Plugins (Roles & Industry) s licencí Microsoft 365 Copilot. Podle Microsoftu výstupy nejsou odborná rada a je nutné je ověřit.",
+        "en": "Show finance teams the plugin: if an admin allows it, users add it in Copilot Cowork under Plugins (Roles & Industry) with a Microsoft 365 Copilot license. Microsoft says outputs aren’t professional advice; verify them."
       },
       "sources": [
         {
@@ -155,12 +155,12 @@
         "en": "Dynamics 365 agents to bill credits by task complexity"
       },
       "summary": {
-        "cs": "Microsoft 10. prosince oznámil partnerům, že agenti Dynamics 365 budou od ledna 2027 čerpat Copilot Credits podle náročnosti úlohy místo pevné částky za akci; první vlna 4.–31. ledna, druhá 21. ledna až 28. února. Volání nástrojů MCP, dřív v ceně Dynamics 365 Premium či jiných licencí, stojí 0,1 kreditu.",
-        "en": "On December 10, Microsoft told partners that Dynamics 365 agents will use Copilot Credits by task complexity from January 2027 instead of a fixed amount per action: phase 1 runs January 4–31, phase 2 January 21 to February 28. MCP tool calls, previously included with Dynamics 365 Premium or other licenses, cost 0.1 credits."
+        "cs": "Microsoft 10. prosince oznámil partnerům, že agenti Dynamics 365 budou od ledna 2027 čerpat Copilot Credits podle náročnosti úlohy, ne pevný počet za akci; zavádění poběží do konce února. Nástroje MCP v Business Central, ERP a Commerce, dosud v ceně Dynamics 365 Premium či jiných licencí, budou od začátku 2027 stát 0,1 kreditu za volání.",
+        "en": "On December 10, Microsoft told partners that Dynamics 365 agents will use Copilot Credits by task complexity from January 2027, not a fixed number per action; rollout runs through February. Business Central, ERP and Commerce MCP tools, previously included with Dynamics 365 Premium or other licenses, will cost 0.1 credits per call from early 2027."
       },
       "why": {
-        "cs": "Klientům s agenty Dynamics 365 projdi před lednem využití, odhad nákladů a výdajové limity; změna se zapne sama. Kredity přidělíš prostředím v Power Platform admin center, stávající ovládání se nemění.",
-        "en": "For clients with Dynamics 365 agents, review usage, cost estimates and spending limits before January; the change applies automatically. Allocate credits to environments in Power Platform admin center; existing controls stay."
+        "cs": "Klientům s agenty Dynamics 365 projdi před lednem využití, odhad nákladů a výdajové limity; změna se zapne sama. Nástroje pro řízení kapacity a výdajů zůstávají: kredity přidělíš prostředím v Power Platform admin center.",
+        "en": "For clients with Dynamics 365 agents, review usage, cost estimates and spending limits before January; the change applies automatically. Capacity and spending controls stay the same: allocate credits to environments in Power Platform admin center."
       },
       "sources": [
         {
@@ -184,8 +184,8 @@
         "en": "In November (page dated November 16), Microsoft added implementation guidance for Copilot Cowork: pick one process, identify data sources, decide what the agent may do and what people decide, define success measures, and use a controlled pilot to decide on expansion. It builds on the Copilot Cowork Implementation Playbook."
       },
       "why": {
-        "cs": "Pro workshop se sponzorem a vlastníkem procesu: na začátku dohodněte uživatele a výsledek, zdroje, hranice akcí a kritéria rozhodnutí. Průvodce je pro sponzory, vlastníky procesů, tvůrce i IT.",
-        "en": "For a workshop with the sponsor and process owner: agree up front on users and outcome, evidence, action boundaries, and decision criteria. It targets sponsors, process owners, makers, and IT."
+        "cs": "Použij průvodce jako osnovu prvního workshopu se sponzorem a vlastníkem procesu. U pilotu Microsoft radí přístup k Copilot Coworku řídit rozsahem výdajové zásady (koho zahrnuje), ne nízkým limitem kreditů.",
+        "en": "Use the guidance as the outline for a first workshop with the sponsor and process owner. For the pilot, Microsoft advises controlling Copilot Cowork access by spending policy scope, not a low credit limit."
       },
       "sources": [
         {
@@ -205,12 +205,12 @@
         "en": "Copilot: admins block connectors in bulk and stage them"
       },
       "summary": {
-        "cs": "Microsoft v říjnu (stránka z 15. 10.) popsal, jak správce řídí dostupnost federovaných konektorů Copilota: v nastavení přístupu agentů a pluginů (Agent and plugin access) vypne najednou všechny konektory jednoho typu vydavatele (Microsoft, vlastní organizace, externí), a to i budoucí. Vybrané konektory pak zapne a pustí jen určeným uživatelům či skupinám.",
-        "en": "In October (page dated October 15), Microsoft documented how admins control federated Copilot connectors: in the access settings for agents and plugins (Agent and plugin access), they turn off all connectors of one publisher type (Microsoft, your organization, external) at once, including future ones, then turn on selected connectors for specific users or groups."
+        "cs": "Microsoft v říjnu (stránka z 15. 10.) popsal, jak správce řídí dostupnost federovaných konektorů Copilota: v nastavení přístupu agentů a pluginů (Agent and plugin access) zablokuje celý typ vydavatele (Microsoft, vlastní organizace, externí), i s jeho agenty, pluginy a budoucími konektory. Vybrané konektory pak pustí jen určeným uživatelům či skupinám.",
+        "en": "In October (page dated October 15), Microsoft documented how admins control federated connectors: in the access settings for agents and plugins (Agent and plugin access), they block a whole publisher type (Microsoft, your organization, external), including its agents, plugins and future connectors, then stage chosen connectors to specific users or groups."
       },
       "why": {
-        "cs": "Před pilotem s konektory a agenty: centrum pro správu Microsoft 365 > Agents > Settings > Agent and plugin access (role Global nebo Search Administrator). Kdo smí konektory používat vůbec, omezíš v User access.",
-        "en": "Before a connector and agent pilot: Microsoft 365 admin center > Agents > Settings > Agent and plugin access (Global or Search Administrator role). Limit who may use connectors at all in User access."
+        "cs": "Před pilotem konektorů: agenty, pluginy i konektory řídíš v centru pro správu Microsoft 365 > Agents > Settings (role Global či Search Administrator). Kdo smí kterýkoli z nich používat, omezíš v User access.",
+        "en": "Before a connector pilot: manage agents, plugins and connectors in Microsoft 365 admin center > Agents > Settings (Global or Search Administrator role). Limit who may use any of them in User access."
       },
       "sources": [
         {
@@ -230,12 +230,12 @@
         "en": "Microsoft 365: Targeted release ends in January; reset pilots"
       },
       "summary": {
-        "cs": "Microsoft v říjnu (stránka ze 7. 10.) oznámil, že v lednu 2027 ruší Targeted release pro služby Microsoft 365, mimo jiné Teams, SharePoint, OneDrive a nový Outlook. Od listopadu už zápis do něj nejde měnit. Nahradí ho volby Frontier (předběžný přístup), Standard release a Deferred release (hlavní funkce zhruba o 30 dní později).",
-        "en": "In October (page dated October 7), Microsoft said it is retiring Targeted release for Microsoft 365 services in January 2027, including Teams, SharePoint, OneDrive and new Outlook. Since November, enrollment can’t be changed. Frontier (early access), Standard release and Deferred release (major features about 30 days later) replace it."
+        "cs": "Microsoft v říjnu (stránka ze 7. 10.) oznámil, že v lednu 2027 ruší Targeted release, dřívější vydání novinek Microsoft 365 (mimo jiné Teams a nového Outlooku). Od listopadu nejde měnit, kdo je do něj zařazen. Nahradí ho Frontier (předběžný přístup), Standard release (při obecné dostupnosti) a Deferred release (hlavní funkce zhruba o 30 dní později).",
+        "en": "In October (page dated October 7), Microsoft said it is retiring Targeted release, early delivery of Microsoft 365 features (including Teams and new Outlook), in January 2027. Since November, admins can’t change who is enrolled. Frontier (early access), Standard release (at general availability) and Deferred release (major features about 30 days later) replace it."
       },
       "why": {
-        "cs": "Měl-li klient Targeted release jen pro vybrané, Microsoft radí: v předvolbách vydání v centru pro správu zvol Deferred release a pilotní uživatele přidej ke Standard release. Řekni to týmu podpory.",
-        "en": "If a client used Targeted release for select users, Microsoft advises choosing Deferred release in admin center release preferences and adding pilot users to Standard release. Tell the support team."
+        "cs": "Měl-li klient Targeted release jen pro vybrané, Microsoft radí: v předvolbách vydání dej firmě Deferred release a pilotní uživatele přidej ke Standard release, ať novinky vidí dřív. Informuj podporu i change management.",
+        "en": "If a client used Targeted release for select users, Microsoft advises, in release preferences, Deferred release for the organization and Standard release for pilot users, who then see features first. Notify support and change management."
       },
       "sources": [
         {
@@ -253,8 +253,8 @@
         "en": "Claude Design: standalone claude.ai/design closes December 14"
       },
       "note": {
-        "cs": "Projekt přesune jeho vlastník volbou Move to Claude nebo ho stáhne jako ZIP; chaty a komentáře se nepřenesou, přesun nejde vrátit. Claude Design je teď typ artefaktu ve všech tarifech.",
-        "en": "A project’s owner moves it via Move to Claude or downloads a ZIP; chats and comments don’t carry over; moves are final. It’s now an artifact type on every plan."
+        "cs": "Vlastník projekt přesune volbou Move to Claude, nebo stáhne jako ZIP; chaty a komentáře se nepřenesou, přesun nejde vrátit. Claude Design je teď přímo v Claude ve všech tarifech.",
+        "en": "A project’s owner moves it via Move to Claude or downloads a ZIP; chats and comments don’t carry over; moves are final. It now lives inside Claude on every plan."
       },
       "sources": [
         {
@@ -271,7 +271,7 @@
         "en": "Eurostat: 2026 data on enterprise ICT use out December 15"
       },
       "note": {
-        "cs": "Šetření zahrnuje i používání AI. Za Česko ČSÚ 5. 11. uvedl, že AI používá 35 % firem s 10+ zaměstnanci (dvojnásobek proti 2025); Eurostat vydá data a článek za EU.",
+        "cs": "Šetření zahrnuje i používání AI. Za Česko ČSÚ 5. 11. uvedl, že AI používá 35 % firem s 10+ zaměstnanci (dvojnásobek proti 2025); Eurostat vydá data za EU.",
         "en": "The survey covers AI too. Czechia’s statistics office reported on November 5 that 35% of firms with 10+ staff use AI (double 2025’s share); Eurostat publishes EU data."
       },
       "sources": [
@@ -315,8 +315,8 @@
         "en": "Claude projects: start turning on for eligible Team orgs December 17"
       },
       "note": {
-        "cs": "Kdo nové projekty nechce, ať vlastník před 17. 12. zvolí Keep disabled v Organization settings > Projects (nápověda Claude, aktualizace 3. 12.); v Enterprise zůstávají vypnuté, dokud je vlastník nezapne.",
-        "en": "To opt out, an Owner selects Keep disabled in Organization settings > Projects before December 17 (Help Center, updated December 3); Enterprise stays off until an Owner turns it on."
+        "cs": "Nová verze projektů (veřejná beta): kdo ji nechce, ať vlastník před 17. 12. zvolí Keep disabled v Organization settings > Projects. Enterprise ji má vypnutou, dokud ji vlastník nezapne.",
+        "en": "New version of projects (public beta). To opt out, an Owner picks Keep disabled in Organization settings > Projects before December 17; Enterprise stays off until an Owner enables it."
       },
       "sources": [
         {
@@ -337,8 +337,8 @@
         "en": "Copilot: legacy scheduled prompts stop running December 31"
       },
       "note": {
-        "cs": "Plány, které mají běžet dál, založ znovu jako naplánované úlohy (10 aktivních, 50 celkem na uživatele). Dřívější odpovědi zůstanou v historii chatu; správce nic nenastavuje.",
-        "en": "Recreate any schedules you want to keep as scheduled tasks (10 active, 50 total per user). Earlier responses stay in Copilot chat history; no admin action needed."
+        "cs": "Kdo chce, aby plán běžel dál, musí ho sám znovu založit jako naplánovanou úlohu (10 aktivních, 50 celkem na uživatele). Dřívější odpovědi zůstanou v historii chatu; správce nic nenastavuje.",
+        "en": "Users who want a schedule kept must recreate it themselves as a scheduled task (10 active, 50 total per user). Earlier responses stay in chat history; no admin action needed."
       },
       "sources": [
         {
@@ -355,8 +355,8 @@
         "en": "Copilot Business: CSP promotional pricing ends December 31"
       },
       "note": {
-        "cs": "V CSP lze do 31. 12. koupit samostatný Copilot Business s 15% slevou (1–300 licencí, roční předplatné i platba); způsobilí ušetří 25 % na balíčku Business Basic + Copilot Business.",
-        "en": "Through December 31, CSP sells standalone Copilot Business at 15% off (1–300 seats, annual term and billing); eligible customers save 25% on Business Basic + Copilot Business."
+        "cs": "Do 31. 12. mají způsobilí zákazníci v CSP (nákup přes partnera) Copilot Business o 15 % levněji (1–300 licencí, roční předplatné i platba), s Business Basic o 25 %.",
+        "en": "Through December 31, eligible CSP customers get standalone Copilot Business at 15% off (1–300 seats, annual term and billing) and 25% off Business Basic + Copilot Business."
       },
       "sources": [
         {
@@ -373,8 +373,8 @@
         "en": "Purview: legacy Teams policies stop covering Copilot interactions January 15"
       },
       "note": {
-        "cs": "Zásady uchovávání „Teams chats and Copilot interactions“ budou platit jen pro Teams; interakce Copilota, i dřív uchované, jimi nebudou uchovány ani mazány. Založ zásadu s umístěním Microsoft Copilot Experiences.",
-        "en": "‘Teams chats and Copilot interactions’ retention policies become Teams-only; Copilot interactions, including previously retained ones, are no longer retained or deleted by them. Create a Microsoft Copilot Experiences policy."
+        "cs": "Zásady uchovávání „Teams chats and Copilot interactions“ pokryjí jen Teams; interakce Copilota, i dřív uchované, jimi nebudou uchovány ani mazány. Správce má včas založit zásadu s umístěním Microsoft Copilot Experiences.",
+        "en": "‘Teams chats and Copilot interactions’ retention policies become Teams-only and stop retaining or deleting Copilot interactions, even earlier ones. Admins should create a Microsoft Copilot Experiences policy early."
       },
       "sources": [
         {
@@ -394,8 +394,8 @@
         "en": "Copilot: EU-hosted Claude Opus and Sonnet 5.5 now available"
       },
       "note": {
-        "cs": "Od 9. 12. může správce nechat Claude v Copilotu zpracovávat v EU, ale jen Opus a Sonnet 5.5; dřívější nastavení povoluje i zpracování mimo EU.",
-        "en": "From December 9, admins can keep Claude in Copilot in the EU, but only Opus and Sonnet 5.5; earlier setups also allow processing outside."
+        "cs": "Od 9. 12. mohou způsobilí zákazníci EU Data Boundary nechat Claude Opus a Sonnet 5.5 zpracovávat v EU; dřívější nastavení povoluje i zpracování mimo EU.",
+        "en": "From December 9, eligible EU Data Boundary customers can keep Claude Opus and Sonnet 5.5 in the EU; earlier setups also allow non-EU processing."
       }
     },
     {
@@ -406,8 +406,8 @@
         "en": "Viva Insights: Agent Dashboard won’t become generally available yet"
       },
       "note": {
-        "cs": "Microsoft 11. 12. oznámil, že přehled využití agentů ve Viva Insights zatím nepřevede do ostrého provozu; pohled Copilot Agent Dashboard 15. ledna skončí.",
-        "en": "On December 11, Microsoft said Viva Insights’ agent usage dashboard won’t reach general availability for now; the Copilot Agent Dashboard view ends January 15."
+        "cs": "Microsoft přehled agentů ve Viva Insights zatím nepřevede do ostrého provozu (11. 12.); pohled Copilot Agent Dashboard 15. ledna skončí, zůstane Agent 365 Dashboard.",
+        "en": "On December 11, Microsoft said Viva Insights’ agent dashboard won’t reach general availability for now; Copilot Agent Dashboard ends January 15, Agent 365 Dashboard stays."
       }
     },
     {
@@ -418,7 +418,7 @@
         "en": "Copilot Credit pre-purchase plans go EA-only in January"
       },
       "note": {
-        "cs": "Od 1. ledna půjdou předplacené plány Copilot Credit koupit jen přes Enterprise Agreement a obnovy končí všude; přes CSP do 31. prosince.",
+        "cs": "Předplacené plány Copilot Credit půjdou od 1. ledna koupit jen přes Enterprise Agreement, obnovy končí všude; přes CSP lze nový koupit do 31. prosince.",
         "en": "From January 1, Copilot Credit pre-purchase plans are sold only through Enterprise Agreements and renewals end everywhere; CSP sells new plans until December 31."
       }
     },
@@ -442,8 +442,8 @@
         "en": "Claude Team: chat and Cowork merge for good on February 1"
       },
       "note": {
-        "cs": "V tarifu Team skončí 1. února oddělený chat a Cowork; uživatelé si mají místní úkoly Coworku předem uložit příkazem /export.",
-        "en": "On Team plans, the separate chat and Cowork experience ends February 1; users should save local Cowork tasks first with /export."
+        "cs": "V tarifu Team od 1. února nepůjde chat a Cowork používat odděleně (mimo organizace s nulovým uchováním dat); místní úkoly Coworku ulož předem příkazem /export.",
+        "en": "On Team plans, the separate chat and Cowork experience ends February 1, except for zero data retention organizations; save local Cowork tasks first with /export."
       }
     },
     {
@@ -454,8 +454,8 @@
         "en": "Czech regulator: AI Act duties apply without Czech law"
       },
       "note": {
-        "cs": "Český úřad připomněl, že firmy používající AI musí označovat deepfaky a lidé musí vědět, že mluví s AI, i bez českého zákona.",
-        "en": "The Czech regulator reminded firms using AI that they must label deepfakes and tell people they’re talking to AI, even without Czech law."
+        "cs": "ČTÚ připomněl, že firmy používající AI musí označovat deepfaky a lidé musí vědět, že mluví s AI, i když český adaptační zákon ještě nebyl přijat.",
+        "en": "Czech regulator ČTÚ reminded firms using AI they must label deepfakes and tell people they’re talking to AI, though Czech implementing law is pending."
       }
     }
   ]

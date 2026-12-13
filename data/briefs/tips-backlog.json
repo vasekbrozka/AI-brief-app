@@ -8904,8 +8904,8 @@
         "en": "In November (page dated November 16), Microsoft added implementation guidance for Copilot Cowork: pick one process, identify data sources, decide what the agent may do and what people decide, define success measures, and use a controlled pilot to decide on expansion. It builds on the Copilot Cowork Implementation Playbook."
       },
       "why": {
-        "cs": "Pro workshop se sponzorem a vlastníkem procesu: na začátku dohodněte uživatele a výsledek, zdroje, hranice akcí a kritéria rozhodnutí. Průvodce je pro sponzory, vlastníky procesů, tvůrce i IT.",
-        "en": "For a workshop with the sponsor and process owner: agree up front on users and outcome, evidence, action boundaries, and decision criteria. It targets sponsors, process owners, makers, and IT."
+        "cs": "Použij průvodce jako osnovu prvního workshopu se sponzorem a vlastníkem procesu. U pilotu Microsoft radí přístup k Copilot Coworku řídit rozsahem výdajové zásady (koho zahrnuje), ne nízkým limitem kreditů.",
+        "en": "Use the guidance as the outline for a first workshop with the sponsor and process owner. For the pilot, Microsoft advises controlling Copilot Cowork access by spending policy scope, not a low credit limit."
       },
       "sources": [
         {
@@ -8927,12 +8927,12 @@
         "en": "Copilot: admins block connectors in bulk and stage them"
       },
       "summary": {
-        "cs": "Microsoft v říjnu (stránka z 15. 10.) popsal, jak správce řídí dostupnost federovaných konektorů Copilota: v nastavení přístupu agentů a pluginů (Agent and plugin access) vypne najednou všechny konektory jednoho typu vydavatele (Microsoft, vlastní organizace, externí), a to i budoucí. Vybrané konektory pak zapne a pustí jen určeným uživatelům či skupinám.",
-        "en": "In October (page dated October 15), Microsoft documented how admins control federated Copilot connectors: in the access settings for agents and plugins (Agent and plugin access), they turn off all connectors of one publisher type (Microsoft, your organization, external) at once, including future ones, then turn on selected connectors for specific users or groups."
+        "cs": "Microsoft v říjnu (stránka z 15. 10.) popsal, jak správce řídí dostupnost federovaných konektorů Copilota: v nastavení přístupu agentů a pluginů (Agent and plugin access) zablokuje celý typ vydavatele (Microsoft, vlastní organizace, externí), i s jeho agenty, pluginy a budoucími konektory. Vybrané konektory pak pustí jen určeným uživatelům či skupinám.",
+        "en": "In October (page dated October 15), Microsoft documented how admins control federated connectors: in the access settings for agents and plugins (Agent and plugin access), they block a whole publisher type (Microsoft, your organization, external), including its agents, plugins and future connectors, then stage chosen connectors to specific users or groups."
       },
       "why": {
-        "cs": "Před pilotem s konektory a agenty: centrum pro správu Microsoft 365 > Agents > Settings > Agent and plugin access (role Global nebo Search Administrator). Kdo smí konektory používat vůbec, omezíš v User access.",
-        "en": "Before a connector and agent pilot: Microsoft 365 admin center > Agents > Settings > Agent and plugin access (Global or Search Administrator role). Limit who may use connectors at all in User access."
+        "cs": "Před pilotem konektorů: agenty, pluginy i konektory řídíš v centru pro správu Microsoft 365 > Agents > Settings (role Global či Search Administrator). Kdo smí kterýkoli z nich používat, omezíš v User access.",
+        "en": "Before a connector pilot: manage agents, plugins and connectors in Microsoft 365 admin center > Agents > Settings (Global or Search Administrator role). Limit who may use any of them in User access."
       },
       "sources": [
         {
@@ -8954,12 +8954,12 @@
         "en": "Microsoft 365: Targeted release ends in January; reset pilots"
       },
       "summary": {
-        "cs": "Microsoft v říjnu (stránka ze 7. 10.) oznámil, že v lednu 2027 ruší Targeted release pro služby Microsoft 365, mimo jiné Teams, SharePoint, OneDrive a nový Outlook. Od listopadu už zápis do něj nejde měnit. Nahradí ho volby Frontier (předběžný přístup), Standard release a Deferred release (hlavní funkce zhruba o 30 dní později).",
-        "en": "In October (page dated October 7), Microsoft said it is retiring Targeted release for Microsoft 365 services in January 2027, including Teams, SharePoint, OneDrive and new Outlook. Since November, enrollment can’t be changed. Frontier (early access), Standard release and Deferred release (major features about 30 days later) replace it."
+        "cs": "Microsoft v říjnu (stránka ze 7. 10.) oznámil, že v lednu 2027 ruší Targeted release, dřívější vydání novinek Microsoft 365 (mimo jiné Teams a nového Outlooku). Od listopadu nejde měnit, kdo je do něj zařazen. Nahradí ho Frontier (předběžný přístup), Standard release (při obecné dostupnosti) a Deferred release (hlavní funkce zhruba o 30 dní později).",
+        "en": "In October (page dated October 7), Microsoft said it is retiring Targeted release, early delivery of Microsoft 365 features (including Teams and new Outlook), in January 2027. Since November, admins can’t change who is enrolled. Frontier (early access), Standard release (at general availability) and Deferred release (major features about 30 days later) replace it."
       },
       "why": {
-        "cs": "Měl-li klient Targeted release jen pro vybrané, Microsoft radí: v předvolbách vydání v centru pro správu zvol Deferred release a pilotní uživatele přidej ke Standard release. Řekni to týmu podpory.",
-        "en": "If a client used Targeted release for select users, Microsoft advises choosing Deferred release in admin center release preferences and adding pilot users to Standard release. Tell the support team."
+        "cs": "Měl-li klient Targeted release jen pro vybrané, Microsoft radí: v předvolbách vydání dej firmě Deferred release a pilotní uživatele přidej ke Standard release, ať novinky vidí dřív. Informuj podporu i change management.",
+        "en": "If a client used Targeted release for select users, Microsoft advises, in release preferences, Deferred release for the organization and Standard release for pilot users, who then see features first. Notify support and change management."
       },
       "sources": [
         {
