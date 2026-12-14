@@ -2529,8 +2529,8 @@
         "C2PA"
       ],
       "short": {
-        "cs": "C2PA je otevřený standard, který do souboru (fotky, videa, zvuku) zapíše ověřitelné údaje o původu a úpravách. Podle něj lze poznat, že obsah vznikl nebo se změnil pomocí AI; chybějící údaje ale nic nedokazují.",
-        "en": "C2PA is an open standard that writes verifiable details about origin and edits into a file (photo, video, audio). It can show that content was made or changed with AI; missing details prove nothing, though."
+        "cs": "C2PA je otevřený standard, který do souboru (fotky, videa, zvuku či dokumentu) zapíše ověřitelné údaje o původu a úpravách. Lze tak poznat, že obsah vznikl nebo se změnil pomocí AI; chybějící údaje ale nic nedokazují.",
+        "en": "C2PA is an open standard that writes verifiable details about origin and edits into a file (photo, video, audio or document). It can show content was made or changed with AI; missing details prove nothing."
       }
     },
     {
@@ -3006,20 +3006,6 @@
       "short": {
         "cs": "Nastavení v centru pro správu Microsoft 365, které určuje, kdo smí používat funkce Copilota placené podle spotřeby, třeba Copilot Cowork nebo Code, a kolik kreditů smí měsíčně utratit.",
         "en": "A Microsoft 365 admin center setting that decides who can use Copilot’s pay-as-you-go features, such as Copilot Cowork or Code, and how many credits they may spend each month."
-      }
-    },
-    {
-      "id": "scim",
-      "term": {
-        "cs": "SCIM (synchronizace uživatelů)",
-        "en": "SCIM (user provisioning)"
-      },
-      "aliases": [
-        "SCIM"
-      ],
-      "short": {
-        "cs": "Standard, kterým se uživatelé a skupiny automaticky přenášejí z firemního adresáře, třeba Microsoft Entra ID, do jiné aplikace, takže v ní platí stejné týmy a oddělení.",
-        "en": "A standard that automatically syncs users and groups from a company directory, such as Microsoft Entra ID, into another app, so the same teams and departments apply there."
       }
     }
   ]

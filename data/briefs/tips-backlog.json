@@ -8946,16 +8946,16 @@
       "verified": true,
       "eventDate": "2026-11-03",
       "title": {
-        "cs": "Copilot Studio: správce zablokuje sdílení agentů s účtem tvůrce",
-        "en": "Copilot Studio: admins can block agents sharing maker credentials"
+        "cs": "Copilot Studio: správce omezí sdílení agentů s přihlášením tvůrce",
+        "en": "Copilot Studio: admins can block sharing of maker-credential agents"
       },
       "summary": {
-        "cs": "Microsoft v listopadu (stránka ze 3. 11.) přidal do Copilot Studia nastavení prostředí Sharing agents with embedded maker credentials. Agent, který při běhu používá přihlášení svého tvůrce, může po sdílení jednat s jeho oprávněními. Režim All sharing allowed tvůrce jen upozorní, Safe sharing enforced nové sdílení i publikování zablokuje.",
-        "en": "In November (page dated November 3), Microsoft added the Sharing agents with embedded maker credentials environment setting to Copilot Studio. An agent that runs with its maker’s sign-in can act with the maker’s access once shared. All sharing allowed only warns makers; Safe sharing enforced blocks new sharing and publishing."
+        "cs": "Microsoft v listopadu (stránka ze 3. 11.) přidal do Copilot Studia nastavení prostředí pro sdílení agentů s vloženým přihlášením tvůrce (Sharing agents with embedded maker credentials). Takový agent může po sdílení jednat s oprávněními tvůrce. Režim All sharing allowed tvůrce jen upozorní, Safe sharing enforced nové sdílení i publikování rizikových agentů zablokuje.",
+        "en": "In November (page dated November 3), Microsoft added the Sharing agents with embedded maker credentials environment setting to Copilot Studio. An agent that runs with its maker’s sign-in can act with the maker’s access once shared. All sharing allowed only warns makers; Safe sharing enforced blocks new sharing and publishing of unsafe agents."
       },
       "why": {
-        "cs": "V Power Platform admin center > Manage > Environments > Settings > Features začni na vývojovém prostředí režimem All sharing allowed a po kontrole agentů zapni Safe sharing enforced. Už sdílené agenty to nezruší.",
-        "en": "In Power Platform admin center > Manage > Environments > Settings > Features, start with All sharing allowed in a development environment, then enforce after reviewing agents. Already shared agents stay shared."
+        "cs": "V Power Platform admin center > Manage > Environments > [prostředí] > Settings > Features začni na vývojovém prostředí s All sharing allowed, po kontrole zapni Safe sharing enforced. Dřívější sdílení nezruší, publikování blokovat může.",
+        "en": "In Power Platform admin center > Manage > Environments > [environment] > Settings > Features, start with All sharing allowed in a dev environment, then Safe sharing enforced. Existing shares stay; publishing can be blocked."
       },
       "sources": [
         {
@@ -8977,16 +8977,16 @@
       "verified": true,
       "eventDate": "2026-11-12",
       "title": {
-        "cs": "Copilot: správce určí, kdo smí žádat o Copilot Cowork",
-        "en": "Copilot: admins decide who can request Copilot Cowork"
+        "cs": "Copilot: správce určí, kdo smí žádat o výdajovou zásadu",
+        "en": "Copilot: admins decide who can request a spending policy"
       },
       "summary": {
-        "cs": "Microsoft v listopadu (stránka z 12. 11.) popsal nastavení Access to usage-based billing experiences: určuje, co uvidí uživatel bez výdajové zásady, když narazí na funkci placenou podle využití, třeba Copilot Cowork. Ve výchozím stavu smí o přístup požádat každý (All users).",
-        "en": "In November (page dated November 12), Microsoft documented the Access to usage-based billing experiences setting: it controls what users without a spending policy see when they hit a usage-billed feature such as Copilot Cowork. By default, anyone can request access (All users)."
+        "cs": "Microsoft v listopadu (stránka z 12. 11.) popsal nastavení Access to usage-based billing experiences: určuje, co uvidí uživatel bez výdajové zásady, když narazí na funkci placenou podle využití, třeba Copilot Cowork. Výchozí All users dovolí o výdajovou zásadu požádat každému, Specific users and groups jen vybraným, No users nikomu.",
+        "en": "In November (page dated November 12), Microsoft documented the Access to usage-based billing experiences setting: it controls what users without a spending policy see when they hit a usage-billed feature such as Copilot Cowork. The default, All users, lets anyone request a spending policy; Specific users and groups limits it, No users turns it off."
       },
       "why": {
-        "cs": "V Copilot > Settings > All Settings centra pro správu Microsoft 365 (jen globální správce) vyber All users, Specific users and groups, nebo No users. Účtování to samo nezapne; změna trvá až 24 hodin.",
-        "en": "Microsoft 365 admin center > Copilot > Settings > All Settings (Global Administrator only): pick All users, Specific users and groups, or No users. It doesn’t set up billing; changes take up to 24 hours."
+        "cs": "Nastavíš to jako globální správce v centru pro správu Microsoft 365 > Copilot > Settings > All Settings > Access to usage-based billing experiences. Účtování to samo nezapne; změna může trvat až 24 hodin.",
+        "en": "Global Administrators set it in Microsoft 365 admin center > Copilot > Settings > All Settings > Access to usage-based billing experiences. It doesn’t set up billing; changes can take up to 24 hours."
       },
       "sources": [
         {
@@ -8995,37 +8995,6 @@
         }
       ],
       "added": "2026-12-12",
-      "used": "2026-12-14"
-    },
-    {
-      "slug": "tip-chatgpt-enterprise-workspace-analytics-workplace-health",
-      "category": "tools",
-      "theme": "chatgpt",
-      "verified": true,
-      "eventDate": "2026-10-23",
-      "title": {
-        "cs": "ChatGPT Enterprise: Workplace health ukáže aktivovaná místa a WAU",
-        "en": "ChatGPT Enterprise: Workplace health shows seat activation and WAU"
-      },
-      "summary": {
-        "cs": "OpenAI 23. října rozšířil analytiku pracovního prostoru v ChatGPT Enterprise a Edu: Admin Console má sekce Usage a Insights a v Usage > Overview přibyl přehled Workplace health. Ukazuje přidělená a aktivovaná místa (aspoň jedna zpráva) a týdně aktivní uživatele (WAU) napříč ChatGPT, Codexem a Work; dotazníky nahradily záložku Impact.",
-        "en": "On October 23, OpenAI expanded workspace analytics in ChatGPT Enterprise and Edu: Admin Console now has Usage and Insights, and Usage > Overview adds Workplace health. It shows enabled and activated seats (at least one message) and weekly active users (WAU) across ChatGPT, Codex and Work; user surveys replaced the Impact tab."
-      },
-      "why": {
-        "cs": "V Admin Console otevři Usage > Overview (vlastník, správce nebo role analytics viewer); rozpad podle týmů dostaneš se skupinami SCIM. Export > Workspace reports dá report po uživatelích, dotazníky exportuješ zvlášť.",
-        "en": "In Admin Console, open Usage > Overview (owners, admins or the analytics viewer role); team breakdowns need SCIM groups. Export > Workspace reports gives a by-user report; survey results export separately."
-      },
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://help.openai.com/en/articles/10875114-workspace-analytics-for-chatgpt-enterprise-and-edu"
-        },
-        {
-          "name": "OpenAI",
-          "url": "https://help.openai.com/en/articles/10128477-chatgpt-enterprise-edu-release-notes"
-        }
-      ],
-      "added": "2026-12-14",
       "used": "2026-12-14"
     },
     {
@@ -9039,12 +9008,12 @@
         "en": "Claude Desktop on Bedrock or Foundry: Microsoft 365 connector adds OneNote"
       },
       "summary": {
-        "cs": "Anthropic 10. prosince v Claude Desktopu 19.9903.0 rozšířil vestavěný konektor Microsoft 365 pro nasazení přes poskytovatele třetích stran, například Amazon Bedrock nebo Microsoft Foundry: nově zvládá OneNote, sdílecí odkazy, kontakty ve vyhledávání lidí a seznamy a HTML stránky SharePointu, kde to rozsah dovolí. Před změnou či zveřejněním se Claude ve výchozím stavu ptá.",
-        "en": "On December 10, Claude Desktop 19.9903.0 expanded the built-in Microsoft 365 connector for third-party deployments, such as Amazon Bedrock or Microsoft Foundry: it now handles OneNote, sharing links, contact details in people search, and SharePoint lists and HTML pages, where scope allows. By default, Claude asks before changing or publishing anything."
+        "cs": "Anthropic 10. prosince v Claude Desktopu 19.9903.0 rozšířil vestavěný konektor Microsoft 365 pro nasazení přes poskytovatele třetích stran, například Amazon Bedrock nebo Microsoft Foundry: nově zvládá OneNote, sdílecí odkazy, kontakty ve vyhledávání lidí a seznamy a HTML stránky SharePointu, kde to dovolí oprávnění. Před změnou či zveřejněním v SharePointu se Claude ve výchozím stavu ptá.",
+        "en": "On December 10, Claude Desktop 19.9903.0 expanded the built-in Microsoft 365 connector for third-party deployments, such as Amazon Bedrock or Microsoft Foundry: it now handles OneNote, sharing links, contact details in people search, and SharePoint lists and HTML pages, where permissions allow. By default, Claude asks before changing or publishing anything in SharePoint."
       },
       "why": {
-        "cs": "Nová oprávnění přidej do rozsahu (scope), až budou mít tuto verzi všechny počítače. Seznamy a stránky SharePointu vypneš v toolPolicy (sharepoint_get_lists: blocked); mcpWriteToolsAlwaysAllowEnabled: false mimo Code zakáže Always allow u zapisujících nástrojů konektorů.",
-        "en": "Add the new permissions to scope only once every computer has this version. Block SharePoint lists and pages with toolPolicy (sharepoint_get_lists: blocked); mcpWriteToolsAlwaysAllowEnabled: false removes Always allow for connector write tools outside Code."
+        "cs": "Nová oprávnění přidej do scope až po aktualizaci všech počítačů; seznamy a stránky SharePointu vypne toolPolicy (sharepoint_get_lists: blocked). mcpWriteToolsAlwaysAllowEnabled: false zruší mimo Claude Code Always allow zapisujících nástrojů; uložená schválení zůstanou jen v naplánovaných úlohách.",
+        "en": "Add new scope permissions after every computer updates; toolPolicy (sharepoint_get_lists: blocked) turns off SharePoint lists and pages. mcpWriteToolsAlwaysAllowEnabled: false removes Always allow for write tools outside Claude Code; saved approvals survive only in scheduled tasks."
       },
       "sources": [
         {
@@ -9070,12 +9039,12 @@
         "en": "For developers: VS Code’s Claude Code reads your terminal"
       },
       "summary": {
-        "cs": "Anthropic 10. prosince ve verzi 2.1.345 přidal do rozšíření Claude Code pro VS Code nástroje, kterými Claude v chatu vidí nedávné příkazy z vestavěného terminálu i s výstupem a seznam otevřených karet. Na otázku „proč selhal build?“ tak nemusíš kopírovat chybu. V režimech Auto (výchozí), Plan a Bypass permissions se Claude nemusí ptát.",
-        "en": "On December 10, Anthropic’s Claude Code 2.1.345 added tools to the VS Code extension that let Claude see recent commands from the integrated terminal, with output, and your open tabs. Ask ‘why did my build fail?’ without pasting the error. In Auto (the default), Plan and Bypass permissions modes, Claude may not ask first."
+        "cs": "Rozšíření Claude Code pro VS Code (verze 2.1.345 z 10. prosince) nově dovoluje Claudovi v chatu vidět nedávné příkazy z terminálu i s výstupem a otevřené karty. Na otázku „proč selhal build?“ nemusíš kopírovat chybu. V režimech Auto (výchozí), Plan a Bypass permissions se nemusí ptát. Bez telemetrie či přes poskytovatele třetích stran nejde.",
+        "en": "On December 10, Claude Code 2.1.345 let Claude in the VS Code extension see recent terminal commands, with output, and your open tabs. Ask ‘why did my build fail?’ without pasting the error. In Auto (the default), Plan and Bypass permissions modes, it may not ask first. Unavailable with third-party providers or telemetry off."
       },
       "why": {
-        "cs": "Ptej se v panelu chatu. Pravidlo ask pro „mcp__claude-vscode__getTerminalCommands“ v ~/.claude/settings.json vynutí dotaz, deny pro „mcp__claude-vscode__getOpenEditors“ skryje karty. Pozor: tajné údaje v terminálu rozšíření maskuje, ale může některé přehlédnout.",
-        "en": "Ask in the chat panel. In ~/.claude/settings.json, an ask rule for ‘mcp__claude-vscode__getTerminalCommands’ makes Claude ask first; deny ‘mcp__claude-vscode__getOpenEditors’ to hide tabs. The extension masks likely secrets but may miss some."
+        "cs": "Ptej se v panelu chatu. Pravidlo ask pro „mcp__claude-vscode__getTerminalCommands“ v ~/.claude/settings.json vynutí dotaz, deny pro „mcp__claude-vscode__getOpenEditors“ skryje karty. Tajné údaje rozšíření maskuje, ale může některé přehlédnout; pravidla Read ani sandbox terminál nefiltrují.",
+        "en": "Ask in the chat panel. In ~/.claude/settings.json, an ask rule for ‘mcp__claude-vscode__getTerminalCommands’ makes Claude ask first; deny ‘mcp__claude-vscode__getOpenEditors’ to hide tabs. Secret masking can miss some; Read rules and sandbox don’t filter terminal text."
       },
       "sources": [
         {
@@ -9089,6 +9058,64 @@
       ],
       "added": "2026-12-14",
       "used": "2026-12-14"
+    },
+    {
+      "slug": "tip-m365-copilot-chat-blocked-custom-policy-link",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-09-23",
+      "title": {
+        "cs": "Copilot Chat: zablokovaní uživatelé uvidí odkaz na firemní pravidla",
+        "en": "Copilot Chat: show blocked users a company policy link"
+      },
+      "summary": {
+        "cs": "Podle poznámek k vydání Microsoft 365 Copilot z 23. září může správce, který zablokoval Copilot Chat v aplikaci Microsoft 365 Copilot přes Integrated Apps, zobrazit uživatelům odkaz na firemní zásady nebo interní návod. Na stránce o vypnutém Copilot Chatu uvidí text View info from your organization.",
+        "en": "Per the Microsoft 365 Copilot release notes of September 23, admins who block Copilot Chat in the Microsoft 365 Copilot app through Integrated Apps can show users a link to company policy or internal guidance. The turned-off page then shows View info from your organization."
+      },
+      "why": {
+        "cs": "V centru pro správu Microsoft 365 > Copilot > Settings > View all vyber Custom link for blocked Microsoft Copilot app a zadej adresu návodu. Platí jen pro blokování přes Integrated Apps.",
+        "en": "In Microsoft 365 admin center > Copilot > Settings > View all, select Custom link for blocked Microsoft Copilot app and enter your guidance URL. It only applies to blocking through Integrated Apps."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/copilot/manage/manage-copilot-chat"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes"
+        }
+      ],
+      "added": "2026-12-14",
+      "used": null
+    },
+    {
+      "slug": "tip-m365-copilot-studio-mistral-independent-processor",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-11-23",
+      "title": {
+        "cs": "Copilot Studio: Mistral Medium 3.5 běží mimo podmínky Microsoftu",
+        "en": "Copilot Studio: Mistral Medium 3.5 runs outside Microsoft’s terms"
+      },
+      "summary": {
+        "cs": "Microsoft 23. listopadu zpřístupnil v Copilot Studiu modely Mistral AI, zatím jen Mistral Medium 3.5 ve veřejném náhledu. Data zpracovává Mistral mimo prostředí Microsoftu, takže neplatí Product Terms ani dodatek o zpracování dat (DPA) a výstupy nemusí nést označení AI. Uživatelé potřebují licenci Microsoft 365 Copilot.",
+        "en": "On November 23, Microsoft made Mistral AI models available in Copilot Studio, for now only Mistral Medium 3.5 in public preview. Mistral processes the data outside Microsoft’s environments, so the Product Terms and Data Processing Addendum (DPA) don’t apply, and outputs may not be marked as AI-generated. Users need a Microsoft 365 Copilot license."
+      },
+      "why": {
+        "cs": "Zapíná ho AI nebo globální správce v centru pro správu Microsoft 365 > Copilot > Settings > AI providers operating as independent processors, pro vybrané uživatele či skupiny. Předtím to projdi s compliance.",
+        "en": "An AI or Global Administrator turns it on in Microsoft 365 admin center > Copilot > Settings > AI providers operating as independent processors, for chosen users or groups. Review it with compliance first."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/copilot/implement/connect-mistral-ai-models"
+        }
+      ],
+      "added": "2026-12-14",
+      "used": null
     }
   ]
 }

@@ -3,11 +3,11 @@
   "sample": false,
   "headline": {
     "cs": "Copilot Code se postupně zavádí pro pracovní účty",
-    "en": "Copilot Code starts rolling out to work accounts"
+    "en": "Copilot Code is rolling out gradually to work accounts"
   },
   "items": [
     {
-      "id": "2026-12-14-microsoft-copilot-code-rolling-out-work-accounts",
+      "id": "2026-12-14-microsoft-copilot-code-rolling-out-work-accounts-update",
       "kind": "news",
       "category": "tools",
       "highlight": true,
@@ -15,15 +15,15 @@
       "eventDate": "2026-12-10",
       "title": {
         "cs": "Copilot Code se postupně zavádí pro pracovní účty",
-        "en": "Copilot Code starts rolling out to work accounts"
+        "en": "Copilot Code is rolling out gradually to work accounts"
       },
       "summary": {
         "cs": "Microsoft 10. prosince aktualizoval dokumentaci k záložce Code v aplikaci Microsoft Copilot, která podle Microsoftu z popisu v běžné řeči postaví aplikaci, přehled, web či skript i bez znalosti programování. Copilot Code se zavádí postupně; pracovní účet potřebuje způsobilou licenci Microsoft 365 Copilot a výdajovou zásadu Copilot Credits, která Code zahrnuje.",
         "en": "On December 10, Microsoft updated its documentation for the Code tab in the Microsoft Copilot app, which Microsoft says turns plain-language descriptions into apps, dashboards, websites or scripts without coding. Copilot Code is rolling out gradually; work accounts need an eligible Microsoft 365 Copilot license and a Copilot Credits spending policy that includes Code."
       },
       "why": {
-        "cs": "Zkontroluj výdajové zásady: přepínač Auto-apply new services je ve výchozím stavu zapnutý, takže do nich nové služby jako Code přibydou samy. Uživatelé si navíc smějí zapnout auto-schvalování akcí (Auto-approve) a akce Code zapisuje audit.",
-        "en": "Check spending policies: Auto-apply new services is on by default, so new services like Code join them automatically. Users may also enable auto-approval of actions (Auto-approve), and Code’s actions are audit-logged."
+        "cs": "Zkontroluj výdajové zásady: přepínač Auto-apply new services je ve výchozím stavu zapnutý, takže do nich nové služby jako Code přibydou samy. Volba Auto-approve setting (výchozí On) dovolí uživatelům zapnout Always allow; akce Code zapisuje audit.",
+        "en": "Check spending policies: Auto-apply new services is on by default, so new services like Code join them automatically. The Auto-approve setting (default On) lets users turn on Always allow; Code’s actions are audit-logged."
       },
       "sources": [
         {
@@ -51,12 +51,12 @@
         "en": "Microsoft 365 marks Copilot text with hidden provenance data"
       },
       "summary": {
-        "cs": "Microsoft 30. listopadu popsal, jak Microsoft 365 a Office strojově označují text vytvořený či upravený AI, a uvedl, že tím podporuje požadavky na transparentnost včetně článku 50 AI Actu. Neupravené soubory z aplikace Copilot nesou podepsaná metadata C2PA, dokumenty upravené s Copilotem značku Office a text z modelu neviditelný vodoznak. Viditelné štítky nepřibydou.",
+        "cs": "Microsoft 30. listopadu popsal, jak Microsoft 365 a Office strojově označují text vytvořený či upravený AI, a uvedl, že tím podporuje požadavky na transparentnost včetně článku 50 AI Actu. Neupravené soubory z aplikace Copilot nesou podepsané údaje o původu (C2PA), dokumenty upravené s Copilotem značku Office a text z modelu neviditelný vodoznak. Viditelné štítky nepřibydou.",
         "en": "On November 30, Microsoft described how Microsoft 365 and Office mark AI-created or AI-altered text machine-readably, which it says supports transparency rules including EU AI Act Article 50. Untouched files from the Copilot app carry signed C2PA metadata, Copilot-edited documents an Office marker, and model text an invisible watermark. No visible labels are added."
       },
       "why": {
-        "cs": "Pro firemní pravidla AI: značka Office vydrží úpravy i spoluautorství, ale značky nedokládají správnost ani autorství a přepsání textu, převod formátu nebo uložení v aplikaci bez podpory metadat je může odstranit.",
-        "en": "For company AI policies: the Office marker survives edits and co-authoring, but markers don’t prove accuracy or authorship, and rewriting text, converting formats or saving in apps without metadata support can remove them."
+        "cs": "Pro firemní pravidla AI: značka Office vydrží úpravy i spoluautorství v aplikacích Microsoft 365, ale značky nedokládají správnost ani autorství a přepsání textu, převod formátu nebo uložení v aplikaci bez podpory metadat je může odstranit.",
+        "en": "For AI policies: the Office marker survives edits and co-authoring in Microsoft 365 apps, but markers don’t prove accuracy or authorship; rewriting text, converting formats or saving in apps without metadata support can remove them."
       },
       "sources": [
         {
@@ -76,12 +76,12 @@
         "en": "Copilot Cowork remembers your chosen reasoning effort level"
       },
       "summary": {
-        "cs": "Microsoft v přehledu novinek Copilot Coworku z 11. prosince uvedl, že zvolená úroveň uvažování teď platí i pro další úkoly, dokud ji uživatel nezmění. Na výběr je Light, výchozí Medium, High, Extra High a Max; vyšší úroveň je důkladnější, ale pomalejší a spotřebuje víc kreditů. Přepínač Auto adjust effort nechá volbu na Copilot Coworku.",
-        "en": "Microsoft’s Copilot Cowork what’s new list (December 11) says the chosen reasoning effort level now carries over to later tasks until changed. Options are Light, the default Medium, High, Extra High and Max; higher levels are more thorough but slower and use more credits. The Auto adjust effort toggle lets Copilot Cowork choose."
+        "cs": "Podle přehledu novinek Copilot Coworku z 11. prosince teď zvolená úroveň uvažování platí i pro další úkoly, dokud ji uživatel nezmění. Na výběr je Light, Medium (obvykle výchozí), High, Extra High a Max; vyšší úroveň je důkladnější, ale pomalejší a spotřebuje víc kreditů Copilota. Přepínač Auto adjust effort nechá volbu na Copilot Coworku.",
+        "en": "Microsoft’s Copilot Cowork what’s new list (December 11) says the chosen reasoning effort level now carries over to later tasks until changed. Options are Light, Medium (usually the default), High, Extra High and Max; higher levels are more thorough but slower and use more Copilot Credits. The Auto adjust effort toggle lets Copilot Cowork choose."
       },
       "why": {
-        "cs": "Na školení ukaž nabídku vedle výběru modelu (web, Windows, macOS): High až Max nech na náročné analýzy, běžnou práci zvládne Medium. Úroveň mění spotřebu kreditů, vysvětli ji proto i správcům rozpočtu.",
-        "en": "In workshops, show the menu next to the model picker (web, Windows, macOS): keep High to Max for demanding analysis; Medium handles everyday work. Levels change credit use, so brief budget owners too."
+        "cs": "Na školení ukaž nabídku vedle výběru modelu (web, Windows, macOS); kdo chce volit sám, vypne Auto adjust effort. Volba přetrvává, takže po náročné analýze na High až Max úroveň zase sniž, ať neplýtváš kredity.",
+        "en": "In workshops, show the menu by the model picker (web, Windows, macOS); turn off Auto adjust effort to choose manually. The choice persists, so lower it after demanding High–Max work to save credits."
       },
       "sources": [
         {
@@ -105,12 +105,12 @@
         "en": "Copilot Studio: October GPT Chat Latest retires December 23"
       },
       "summary": {
-        "cs": "Podle dokumentace Copilot Studia z 8. a 10. prosince se GPT Chat Latest ve standardním harnessu průběžně aktualizuje: tvůrci mají na test nové verze 30 dní, pak na ni agenti přejdou sami a lhůtu nejde prodloužit. Verzi Oct 2026 tak 23. prosince nahradí Nov 2026. GPT-6 Luna dává až 60 dní.",
-        "en": "Per Copilot Studio documentation from December 8 and 10, GPT Chat Latest on the standard harness updates continuously: makers get 30 days to test each new version before agents move automatically, and the window can’t be extended. So Nov 2026 replaces Oct 2026 on December 23. GPT-6 Luna allows up to 60 days."
+        "cs": "Podle dokumentace Copilot Studia z 8. a 10. prosince se GPT Chat Latest ve standardním harnessu průběžně aktualizuje: tvůrci mají na test nové verze 30 dní, pak na ni agenti přejdou sami a lhůtu nejde prodloužit. Verzi Oct 2026 tak 23. prosince nahradí Nov 2026.",
+        "en": "Per Copilot Studio documentation from December 8 and 10, GPT Chat Latest on the standard harness updates continuously: makers get 30 days to test each new version before agents move automatically, and the window can’t be extended. So Nov 2026 replaces Oct 2026 on December 23."
       },
       "why": {
-        "cs": "Veď si seznam agentů a jejich modelů a novou verzi testuj na neprodukční kopii, jak radí Microsoft. Kde schvalování trvá déle než 30 dní, zvaž GPT-6 Luna s prodloužením v Continue using retired models.",
-        "en": "Keep an inventory of agents and their models and test each new version on a nonproduction copy, as Microsoft advises. Where approval takes over 30 days, consider GPT-6 Luna with Continue using retired models."
+        "cs": "Veď seznam agentů a jejich modelů, novou verzi testuj na neprodukční kopii. Kde schvalování trvá přes 30 dní, zvaž GPT-6 Luna: upozornění přijde 30 dní předem a Continue using retired models přidá dalších 30.",
+        "en": "Inventory agents and their models; test each new version on a nonproduction copy. If approval takes over 30 days, consider GPT-6 Luna: 30 days’ notice, plus 30 more via Continue using retired models."
       },
       "sources": [
         {
@@ -138,16 +138,16 @@
       "verified": true,
       "eventDate": "2026-12-10",
       "title": {
-        "cs": "Anthropic: co chce od AI půl milionu uživatelů Clauda",
-        "en": "Anthropic: what half a million Claude users want"
+        "cs": "Anthropic: rozbor 490 tisíc rozhovorů s uživateli Clauda",
+        "en": "Anthropic analyzes 490,000 interviews with Claude users"
       },
       "summary": {
-        "cs": "Anthropic Institute 10. prosince zveřejnil rozbor 490 074 rozhovorů s uživateli Clauda ze 180 zemí, které od 29. září do 7. října vedl nástroj Anthropic Interviewer. Vzorek není reprezentativní, účastníci se přihlásili sami. Podle studie bylo 76 % zkušeností v osmi oblastech úkolů kladných a 215 038 lidí zmínilo přílišné spoléhání na AI.",
-        "en": "On December 10, the Anthropic Institute published an analysis of 490,074 interviews with Claude users in 180 countries, run by Anthropic Interviewer from September 29 to October 7. The sample isn’t representative; participants opted in. Overall, 76% of experiences across eight task categories were positive, and 215,038 people raised overreliance on AI."
+        "cs": "Anthropic Institute 10. prosince zveřejnil rozbor 490 074 rozhovorů s uživateli Clauda ze 180 zemí, které od 29. září do 7. října vedl nástroj Anthropic Interviewer. Vzorek není reprezentativní: jen dobrovolníci z tarifů Free, Pro a Max. Kladných bylo 76 % zkušeností v osmi oblastech úkolů a 215 038 lidí zmínilo přílišné spoléhání na AI.",
+        "en": "On December 10, the Anthropic Institute published an analysis of 490,074 interviews with Claude users in 180 countries, run by Anthropic Interviewer from September 29 to October 7. The sample isn’t representative: only opted-in Free, Pro and Max users. In eight task categories, 76% of experiences were positive, and 215,038 people raised overreliance on AI."
       },
       "why": {
-        "cs": "Pro školení: lidé hodnotí vlastní použití AI lépe než cizí a nejčastěji se zdráhají sdílet osobní údaje kvůli obavám, kde data skončí. Ukazuj proto ověřování výstupů a firemní pravidla pro data.",
-        "en": "For workshops: people rate their own AI use better than others’ and most often hold back personal details over worries about where data ends up. So demo checking outputs and your data rules."
+        "cs": "Pro školení: s AI lidé nejčastěji nesdílejí osobní údaje; obecně se nejvíc obávají, kam data skončí a zda výsledek obstojí. Ukazuj firemní pravidla pro data a ověřování výstupů jako pojistku proti přílišnému spoléhání.",
+        "en": "For workshops: people most often withhold personal details from AI; their main worries are where data ends up and whether results are good enough. Demo data rules and output checks as guards against overreliance."
       },
       "sources": [
         {
@@ -167,16 +167,16 @@
       "verified": true,
       "eventDate": "2026-11-03",
       "title": {
-        "cs": "Copilot Studio: správce zablokuje sdílení agentů s účtem tvůrce",
-        "en": "Copilot Studio: admins can block agents sharing maker credentials"
+        "cs": "Copilot Studio: správce omezí sdílení agentů s přihlášením tvůrce",
+        "en": "Copilot Studio: admins can block sharing of maker-credential agents"
       },
       "summary": {
-        "cs": "Microsoft v listopadu (stránka ze 3. 11.) přidal do Copilot Studia nastavení prostředí Sharing agents with embedded maker credentials. Agent, který při běhu používá přihlášení svého tvůrce, může po sdílení jednat s jeho oprávněními. Režim All sharing allowed tvůrce jen upozorní, Safe sharing enforced nové sdílení i publikování zablokuje.",
-        "en": "In November (page dated November 3), Microsoft added the Sharing agents with embedded maker credentials environment setting to Copilot Studio. An agent that runs with its maker’s sign-in can act with the maker’s access once shared. All sharing allowed only warns makers; Safe sharing enforced blocks new sharing and publishing."
+        "cs": "Microsoft v listopadu (stránka ze 3. 11.) přidal do Copilot Studia nastavení prostředí pro sdílení agentů s vloženým přihlášením tvůrce (Sharing agents with embedded maker credentials). Takový agent může po sdílení jednat s oprávněními tvůrce. Režim All sharing allowed tvůrce jen upozorní, Safe sharing enforced nové sdílení i publikování rizikových agentů zablokuje.",
+        "en": "In November (page dated November 3), Microsoft added the Sharing agents with embedded maker credentials environment setting to Copilot Studio. An agent that runs with its maker’s sign-in can act with the maker’s access once shared. All sharing allowed only warns makers; Safe sharing enforced blocks new sharing and publishing of unsafe agents."
       },
       "why": {
-        "cs": "V Power Platform admin center > Manage > Environments > Settings > Features začni na vývojovém prostředí režimem All sharing allowed a po kontrole agentů zapni Safe sharing enforced. Už sdílené agenty to nezruší.",
-        "en": "In Power Platform admin center > Manage > Environments > Settings > Features, start with All sharing allowed in a development environment, then enforce after reviewing agents. Already shared agents stay shared."
+        "cs": "V Power Platform admin center > Manage > Environments > [prostředí] > Settings > Features začni na vývojovém prostředí s All sharing allowed, po kontrole zapni Safe sharing enforced. Dřívější sdílení nezruší, publikování blokovat může.",
+        "en": "In Power Platform admin center > Manage > Environments > [environment] > Settings > Features, start with All sharing allowed in a dev environment, then Safe sharing enforced. Existing shares stay; publishing can be blocked."
       },
       "sources": [
         {
@@ -196,50 +196,21 @@
       "verified": true,
       "eventDate": "2026-11-12",
       "title": {
-        "cs": "Copilot: správce určí, kdo smí žádat o Copilot Cowork",
-        "en": "Copilot: admins decide who can request Copilot Cowork"
+        "cs": "Copilot: správce určí, kdo smí žádat o výdajovou zásadu",
+        "en": "Copilot: admins decide who can request a spending policy"
       },
       "summary": {
-        "cs": "Microsoft v listopadu (stránka z 12. 11.) popsal nastavení Access to usage-based billing experiences: určuje, co uvidí uživatel bez výdajové zásady, když narazí na funkci placenou podle využití, třeba Copilot Cowork. Ve výchozím stavu smí o přístup požádat každý (All users).",
-        "en": "In November (page dated November 12), Microsoft documented the Access to usage-based billing experiences setting: it controls what users without a spending policy see when they hit a usage-billed feature such as Copilot Cowork. By default, anyone can request access (All users)."
+        "cs": "Microsoft v listopadu (stránka z 12. 11.) popsal nastavení Access to usage-based billing experiences: určuje, co uvidí uživatel bez výdajové zásady, když narazí na funkci placenou podle využití, třeba Copilot Cowork. Výchozí All users dovolí o výdajovou zásadu požádat každému, Specific users and groups jen vybraným, No users nikomu.",
+        "en": "In November (page dated November 12), Microsoft documented the Access to usage-based billing experiences setting: it controls what users without a spending policy see when they hit a usage-billed feature such as Copilot Cowork. The default, All users, lets anyone request a spending policy; Specific users and groups limits it, No users turns it off."
       },
       "why": {
-        "cs": "V Copilot > Settings > All Settings centra pro správu Microsoft 365 (jen globální správce) vyber All users, Specific users and groups, nebo No users. Účtování to samo nezapne; změna trvá až 24 hodin.",
-        "en": "Microsoft 365 admin center > Copilot > Settings > All Settings (Global Administrator only): pick All users, Specific users and groups, or No users. It doesn’t set up billing; changes take up to 24 hours."
+        "cs": "Nastavíš to jako globální správce v centru pro správu Microsoft 365 > Copilot > Settings > All Settings > Access to usage-based billing experiences. Účtování to samo nezapne; změna může trvat až 24 hodin.",
+        "en": "Global Administrators set it in Microsoft 365 admin center > Copilot > Settings > All Settings > Access to usage-based billing experiences. It doesn’t set up billing; changes can take up to 24 hours."
       },
       "sources": [
         {
           "name": "Microsoft Learn",
           "url": "https://learn.microsoft.com/en-us/copilot/implement/request-access-usage-based-billing-experiences"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-14-tip-chatgpt-enterprise-workspace-analytics-workplace-health",
-      "kind": "tip",
-      "category": "tools",
-      "verified": true,
-      "eventDate": "2026-10-23",
-      "title": {
-        "cs": "ChatGPT Enterprise: Workplace health ukáže aktivovaná místa a WAU",
-        "en": "ChatGPT Enterprise: Workplace health shows seat activation and WAU"
-      },
-      "summary": {
-        "cs": "OpenAI 23. října rozšířil analytiku pracovního prostoru v ChatGPT Enterprise a Edu: Admin Console má sekce Usage a Insights a v Usage > Overview přibyl přehled Workplace health. Ukazuje přidělená a aktivovaná místa (aspoň jedna zpráva) a týdně aktivní uživatele (WAU) napříč ChatGPT, Codexem a Work; dotazníky nahradily záložku Impact.",
-        "en": "On October 23, OpenAI expanded workspace analytics in ChatGPT Enterprise and Edu: Admin Console now has Usage and Insights, and Usage > Overview adds Workplace health. It shows enabled and activated seats (at least one message) and weekly active users (WAU) across ChatGPT, Codex and Work; user surveys replaced the Impact tab."
-      },
-      "why": {
-        "cs": "V Admin Console otevři Usage > Overview (vlastník, správce nebo role analytics viewer); rozpad podle týmů dostaneš se skupinami SCIM. Export > Workspace reports dá report po uživatelích, dotazníky exportuješ zvlášť.",
-        "en": "In Admin Console, open Usage > Overview (owners, admins or the analytics viewer role); team breakdowns need SCIM groups. Export > Workspace reports gives a by-user report; survey results export separately."
-      },
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://help.openai.com/en/articles/10875114-workspace-analytics-for-chatgpt-enterprise-and-edu"
-        },
-        {
-          "name": "OpenAI",
-          "url": "https://help.openai.com/en/articles/10128477-chatgpt-enterprise-edu-release-notes"
         }
       ]
     },
@@ -254,12 +225,12 @@
         "en": "Claude Desktop on Bedrock or Foundry: Microsoft 365 connector adds OneNote"
       },
       "summary": {
-        "cs": "Anthropic 10. prosince v Claude Desktopu 19.9903.0 rozšířil vestavěný konektor Microsoft 365 pro nasazení přes poskytovatele třetích stran, například Amazon Bedrock nebo Microsoft Foundry: nově zvládá OneNote, sdílecí odkazy, kontakty ve vyhledávání lidí a seznamy a HTML stránky SharePointu, kde to rozsah dovolí. Před změnou či zveřejněním se Claude ve výchozím stavu ptá.",
-        "en": "On December 10, Claude Desktop 19.9903.0 expanded the built-in Microsoft 365 connector for third-party deployments, such as Amazon Bedrock or Microsoft Foundry: it now handles OneNote, sharing links, contact details in people search, and SharePoint lists and HTML pages, where scope allows. By default, Claude asks before changing or publishing anything."
+        "cs": "Anthropic 10. prosince v Claude Desktopu 19.9903.0 rozšířil vestavěný konektor Microsoft 365 pro nasazení přes poskytovatele třetích stran, například Amazon Bedrock nebo Microsoft Foundry: nově zvládá OneNote, sdílecí odkazy, kontakty ve vyhledávání lidí a seznamy a HTML stránky SharePointu, kde to dovolí oprávnění. Před změnou či zveřejněním v SharePointu se Claude ve výchozím stavu ptá.",
+        "en": "On December 10, Claude Desktop 19.9903.0 expanded the built-in Microsoft 365 connector for third-party deployments, such as Amazon Bedrock or Microsoft Foundry: it now handles OneNote, sharing links, contact details in people search, and SharePoint lists and HTML pages, where permissions allow. By default, Claude asks before changing or publishing anything in SharePoint."
       },
       "why": {
-        "cs": "Nová oprávnění přidej do rozsahu (scope), až budou mít tuto verzi všechny počítače. Seznamy a stránky SharePointu vypneš v toolPolicy (sharepoint_get_lists: blocked); mcpWriteToolsAlwaysAllowEnabled: false mimo Code zakáže Always allow u zapisujících nástrojů konektorů.",
-        "en": "Add the new permissions to scope only once every computer has this version. Block SharePoint lists and pages with toolPolicy (sharepoint_get_lists: blocked); mcpWriteToolsAlwaysAllowEnabled: false removes Always allow for connector write tools outside Code."
+        "cs": "Nová oprávnění přidej do scope až po aktualizaci všech počítačů; seznamy a stránky SharePointu vypne toolPolicy (sharepoint_get_lists: blocked). mcpWriteToolsAlwaysAllowEnabled: false zruší mimo Claude Code Always allow zapisujících nástrojů; uložená schválení zůstanou jen v naplánovaných úlohách.",
+        "en": "Add new scope permissions after every computer updates; toolPolicy (sharepoint_get_lists: blocked) turns off SharePoint lists and pages. mcpWriteToolsAlwaysAllowEnabled: false removes Always allow for write tools outside Claude Code; saved approvals survive only in scheduled tasks."
       },
       "sources": [
         {
@@ -283,12 +254,12 @@
         "en": "For developers: VS Code’s Claude Code reads your terminal"
       },
       "summary": {
-        "cs": "Anthropic 10. prosince ve verzi 2.1.345 přidal do rozšíření Claude Code pro VS Code nástroje, kterými Claude v chatu vidí nedávné příkazy z vestavěného terminálu i s výstupem a seznam otevřených karet. Na otázku „proč selhal build?“ tak nemusíš kopírovat chybu. V režimech Auto (výchozí), Plan a Bypass permissions se Claude nemusí ptát.",
-        "en": "On December 10, Anthropic’s Claude Code 2.1.345 added tools to the VS Code extension that let Claude see recent commands from the integrated terminal, with output, and your open tabs. Ask ‘why did my build fail?’ without pasting the error. In Auto (the default), Plan and Bypass permissions modes, Claude may not ask first."
+        "cs": "Rozšíření Claude Code pro VS Code (verze 2.1.345 z 10. prosince) nově dovoluje Claudovi v chatu vidět nedávné příkazy z terminálu i s výstupem a otevřené karty. Na otázku „proč selhal build?“ nemusíš kopírovat chybu. V režimech Auto (výchozí), Plan a Bypass permissions se nemusí ptát. Bez telemetrie či přes poskytovatele třetích stran nejde.",
+        "en": "On December 10, Claude Code 2.1.345 let Claude in the VS Code extension see recent terminal commands, with output, and your open tabs. Ask ‘why did my build fail?’ without pasting the error. In Auto (the default), Plan and Bypass permissions modes, it may not ask first. Unavailable with third-party providers or telemetry off."
       },
       "why": {
-        "cs": "Ptej se v panelu chatu. Pravidlo ask pro „mcp__claude-vscode__getTerminalCommands“ v ~/.claude/settings.json vynutí dotaz, deny pro „mcp__claude-vscode__getOpenEditors“ skryje karty. Pozor: tajné údaje v terminálu rozšíření maskuje, ale může některé přehlédnout.",
-        "en": "Ask in the chat panel. In ~/.claude/settings.json, an ask rule for ‘mcp__claude-vscode__getTerminalCommands’ makes Claude ask first; deny ‘mcp__claude-vscode__getOpenEditors’ to hide tabs. The extension masks likely secrets but may miss some."
+        "cs": "Ptej se v panelu chatu. Pravidlo ask pro „mcp__claude-vscode__getTerminalCommands“ v ~/.claude/settings.json vynutí dotaz, deny pro „mcp__claude-vscode__getOpenEditors“ skryje karty. Tajné údaje rozšíření maskuje, ale může některé přehlédnout; pravidla Read ani sandbox terminál nefiltrují.",
+        "en": "Ask in the chat panel. In ~/.claude/settings.json, an ask rule for ‘mcp__claude-vscode__getTerminalCommands’ makes Claude ask first; deny ‘mcp__claude-vscode__getOpenEditors’ to hide tabs. Secret masking can miss some; Read rules and sandbox don’t filter terminal text."
       },
       "sources": [
         {
@@ -310,8 +281,8 @@
         "en": "Claude Design: standalone claude.ai/design closes December 14"
       },
       "note": {
-        "cs": "Vlastník projekt přesune volbou Move to Claude, nebo stáhne jako ZIP; chaty a komentáře se nepřenesou, přesun nejde vrátit. Claude Design je teď přímo v Claude ve všech tarifech.",
-        "en": "A project’s owner moves it via Move to Claude or downloads a ZIP; chats and comments don’t carry over; moves are final. It now lives inside Claude on every plan."
+        "cs": "Přesunout (Move to Claude) či stáhnout projekt šlo jen před 14. 12.; chaty a komentáře se nepřenesly. Claude Design je teď přímo v Claude ve všech tarifech.",
+        "en": "Moving (Move to Claude) or downloading projects was possible only before December 14; chats and comments didn’t carry over. Claude Design now lives inside Claude on every plan."
       },
       "sources": [
         {
@@ -350,8 +321,8 @@
         "en": "EU: Commission may present Quality Jobs Act on December 15"
       },
       "note": {
-        "cs": "Termín je z orientačního plánu Komise. Návrh má aktualizovat ochranu zaměstnanců; konzultace se týkaly i algoritmického řízení (software přiděluje či hodnotí úkoly) a AI v práci.",
-        "en": "The date comes from the Commission’s indicative planning. The proposal is to update worker protections; consultations covered algorithmic management (software assigning or rating tasks) and AI at work."
+        "cs": "Termín je jen orientační (plán Komise) a může se posunout. Návrh má aktualizovat ochranu zaměstnanců; konzultace se týkaly i algoritmického řízení (software přiděluje či hodnotí úkoly) a AI v práci.",
+        "en": "The date is only indicative (Commission planning) and may slip. The proposal is to update worker protections; consultations covered algorithmic management (software assigning or rating tasks) and AI at work."
       },
       "sources": [
         {
@@ -372,7 +343,7 @@
         "en": "Microsoft 365 companion apps (Calendar, People, Files) retire December 16"
       },
       "note": {
-        "cs": "Správci je musí odebrat ze všech zařízení a zastavit instalace přes Intune; data nezmizí. Místo nich Outlook, Teams, vyhledávání ve Windows, OneDrive a Copilot.",
+        "cs": "Správci je musí odebrat ze všech zařízení a zastavit instalace přes Intune (správa firemních zařízení); data nezmizí. Místo nich Outlook, Teams, vyhledávání ve Windows, OneDrive a Copilot.",
         "en": "Admins must remove them from all devices and stop Intune installs; no data is lost. Use Outlook, Teams, Windows search, OneDrive and Copilot instead."
       },
       "sources": [
@@ -412,7 +383,7 @@
         "en": "Copilot: legacy scheduled prompts stop running December 31"
       },
       "note": {
-        "cs": "Kdo chce, aby plán běžel dál, musí ho sám znovu založit jako naplánovanou úlohu (10 aktivních, 50 celkem na uživatele). Dřívější odpovědi zůstanou v historii chatu; správce nic nenastavuje.",
+        "cs": "Kdo chce, aby naplánovaný prompt běžel dál, musí ho sám znovu založit jako naplánovanou úlohu (10 aktivních, 50 celkem na uživatele). Dřívější odpovědi zůstanou v historii chatu; správce nic nenastavuje.",
         "en": "Users who want a schedule kept must recreate it themselves as a scheduled task (10 active, 50 total per user). Earlier responses stay in chat history; no admin action needed."
       },
       "sources": [
@@ -430,7 +401,7 @@
         "en": "Copilot Business: CSP promotional pricing ends December 31"
       },
       "note": {
-        "cs": "Do 31. 12. mají způsobilí zákazníci v CSP (nákup přes partnera) Copilot Business o 15 % levněji (1–300 licencí, roční předplatné i platba), s Business Basic o 25 %.",
+        "cs": "Způsobilí zákazníci v CSP (nákup přes partnera) mají Copilot Business o 15 % levněji (1–300 licencí, roční předplatné i platba), v balíčku s Business Basic o 25 %.",
         "en": "Through December 31, eligible CSP customers get standalone Copilot Business at 15% off (1–300 seats, annual term and billing) and 25% off Business Basic + Copilot Business."
       },
       "sources": [
@@ -448,7 +419,7 @@
         "en": "Purview: legacy Teams policies stop covering Copilot interactions January 15"
       },
       "note": {
-        "cs": "Zásady uchovávání „Teams chats and Copilot interactions“ pokryjí jen Teams; interakce Copilota, i dřív uchované, jimi nebudou uchovány ani mazány. Správce má včas založit zásadu s umístěním Microsoft Copilot Experiences.",
+        "cs": "Zásady uchovávání „Teams chats and Copilot interactions“ pokryjí jen Teams; na konverzace s Copilotem (i starší) se přestanou vztahovat. Správce má včas založit zásadu s umístěním Microsoft Copilot Experiences.",
         "en": "‘Teams chats and Copilot interactions’ retention policies become Teams-only and stop retaining or deleting Copilot interactions, even earlier ones. Admins should create a Microsoft Copilot Experiences policy early."
       },
       "sources": [

@@ -3041,55 +3041,50 @@
       "topic": "tip: Microsoft 365 — konec Targeted release v lednu 2027 (Learn „Plan for the retirement of Targeted release in Microsoft 365“, ms.date 7. 10., T1; stopa scouta C+D+E): od listopadu nejde měnit zápis, nahradí ho Frontier, Standard release a Deferred release (hlavní funkce zhruba o 30 dní později); pro Targeted release jen pro vybrané Microsoft radí Deferred release a pilotní uživatele do Assign users or groups for standard release; týká se centra pro správu, Teams, OneDrive, SharePointu, nového Outlooku, Outlooku na webu a Office na webu, ne kanálů Microsoft 365 Apps ani Windows; upozornit týmy změn a podpory; v logu 0× | po kontrole 5c (běžný): Targeted release a Standard release vysvětlené, „nejde měnit, kdo je do něj zařazen“, Deferred release pro firmu a pilotní uživatelé ve Standard release, informovat podporu a change management"
     },
     {
-      "slug": "2026-12-14-microsoft-copilot-code-rolling-out-work-accounts",
+      "slug": "2026-12-14-microsoft-copilot-code-rolling-out-work-accounts-update",
       "date": "2026-12-14",
-      "topic": "Microsoft — Learn copilot/code/overview, code-requirements, code-admin (ms.date 10. 12., updated_at 10. 12. 20:18 UTC, T1; nalezeno scoutem A+B; dřív jen neoficiální archiv Message Center): záložka Code v aplikaci Microsoft Copilot se postupně zavádí („rolling out gradually“), pracovní účty potřebují způsobilou licenci Microsoft 365 Copilot a výdajovou zásadu Copilot Credits s Code; výchozí stavy Auto-approve On (uživatel smí zapnout), GitHub Off, audit akcí; Learn usage-based-billing-manage-copilot-credits (ms.date 30. 10.): Auto-apply new services ve výchozím stavu zapnuté"
+      "topic": "Microsoft — Learn copilot/code/overview, code-requirements, code-admin (ms.date 10. 12., updated_at 10. 12. 20:18 UTC, T1; nalezeno scoutem A+B; update k položce z 18. 11. (Ignite — text Code nezmínil, v logu jen „Code GA v příštích týdnech“), 11. 12. odloženo (roadmapa 571887 In development), 12. 12. vyřazeno (bez slova GA)): záložka Code v aplikaci Microsoft Copilot se postupně zavádí („rolling out gradually“), pracovní účty potřebují způsobilou licenci Microsoft 365 Copilot a výdajovou zásadu Copilot Credits s Code; výchozí stavy Auto-approve On (uživatel smí zapnout), GitHub Off, audit akcí; Learn usage-based-billing-manage-copilot-credits (ms.date 30. 10.): Auto-apply new services ve výchozím stavu zapnuté | po kontrole 5c: EN titulek „is rolling out gradually“; why rozlišuje volbu správce Auto-approve setting a uživatelské Always allow"
     },
     {
       "slug": "2026-12-14-microsoft-365-copilot-ai-text-provenance-ai-act",
       "date": "2026-12-14",
-      "topic": "Microsoft — Learn „Provenance for AI-Generated Text in Microsoft 365 Copilot and Office“ (copilot/manage/content-provenance-ai-generated, ms.date 30. 11., updated_at 1. 12., T1; nalezeno scoutem A+B): strojově čitelné značky textu od AI s odkazem na čl. 50 AI Actu — C2PA u neupravených souborů z aplikace Copilot, Office Provenance Marker (vydrží úpravy a spoluautorství), vodoznak textu z modelu; bez viditelných štítků, nedokládá správnost ani autorství, přepsání či převod formátu je může odstranit"
+      "topic": "Microsoft — Learn „Provenance for AI-Generated Text in Microsoft 365 Copilot and Office“ (copilot/manage/content-provenance-ai-generated, ms.date 30. 11., updated_at 1. 12., T1; nalezeno scoutem A+B): strojově čitelné značky textu od AI s odkazem na čl. 50 AI Actu — C2PA u neupravených souborů z aplikace Copilot, Office Provenance Marker (vydrží úpravy a spoluautorství), vodoznak textu z modelu; bez viditelných štítků, nedokládá správnost ani autorství, přepsání či převod formátu je může odstranit | po kontrole 5c: „podepsané údaje o původu (C2PA)“; značka Office vydrží úpravy a spoluautorství v aplikacích Microsoft 365"
     },
     {
       "slug": "2026-12-14-microsoft-copilot-cowork-reasoning-effort-persists",
       "date": "2026-12-14",
-      "topic": "Microsoft — Learn „What's new in Copilot Cowork“ (ms.date 11. 12., T1), sekce December 2026 › Enhancements; Learn cowork-models (updated_at 10. 12.): úroveň uvažování (Light, výchozí Medium, High, Extra High, Max) platí pro další úkoly, dokud se nezmění; vyšší úroveň je pomalejší a spotřebuje víc kreditů; přepínač Auto adjust effort; web, Windows, macOS"
+      "topic": "Microsoft — Learn „What's new in Copilot Cowork“ (ms.date 11. 12., T1), sekce December 2026 › Enhancements; Learn cowork-models (updated_at 10. 12.): úroveň uvažování (Light, výchozí Medium, High, Extra High, Max) platí pro další úkoly, dokud se nezmění; vyšší úroveň je pomalejší a spotřebuje víc kreditů; přepínač Auto adjust effort; web, Windows, macOS | po kontrole 5c: Medium „obvykle výchozí“ (liší se podle modelu), ruční volba jen s vypnutým Auto adjust effort, kredity Copilota"
     },
     {
       "slug": "2026-12-14-microsoft-copilot-studio-gpt-chat-latest-30-day-window",
       "date": "2026-12-14",
-      "topic": "Microsoft — Learn Copilot Studio authoring-select-agent-model (ms.date 8. 12., T1: GPT Chat Latest (Oct 2026) → Nov 2026, 23. 12. 2026, bez prodloužení) a guidance manage-agent-model-migration (ms.date 10. 12., T1: 30 dní na test nové verze, lhůtu nejde prodloužit, Continue using retired models neplatí; GPT-6 Luna až 60 dní; inventura agentů a test na neprodukční kopii); nalezeno scoutem C+D+E, navazuje na 11. 12."
+      "topic": "Microsoft — Learn Copilot Studio authoring-select-agent-model (ms.date 8. 12., T1: GPT Chat Latest (Oct 2026) → Nov 2026, 23. 12. 2026, bez prodloužení) a guidance manage-agent-model-migration (ms.date 10. 12., T1: 30 dní na test nové verze, lhůtu nejde prodloužit, Continue using retired models neplatí; GPT-6 Luna až 60 dní; inventura agentů a test na neprodukční kopii); nalezeno scoutem C+D+E, navazuje na 11. 12. | po kontrole 5c: GPT-6 Luna = upozornění 30 dní předem + 30 dní přes Continue using retired models (jen ve why)"
     },
     {
       "slug": "2026-12-14-anthropic-institute-half-million-users-what-they-want-from-ai",
       "date": "2026-12-14",
-      "topic": "Anthropic Institute 10. 12. (institute.anthropic.com/your-thoughts-on-ai/analysis „What half a million people want from AI“, Societal Impacts, T1; TechCrunch 13. 12., T2; stopa ze sweepu 14. 12.): rozbor 490 074 rozhovorů (Anthropic Interviewer, 29. 9.–7. 10. 2026, 180 zemí; nereprezentativní vzorek, dobrovolná účast), 76 % kladných zkušeností v osmi oblastech úkolů, 215 038 lidí zmínilo přílišné spoléhání na AI, vlastní použití hodnotí lépe než cizí, osobní údaje nesdílí kvůli obavám, kde data skončí"
+      "topic": "Anthropic Institute 10. 12. (institute.anthropic.com/your-thoughts-on-ai/analysis „What half a million people want from AI“, Societal Impacts, T1; TechCrunch 13. 12., T2; stopa ze sweepu 14. 12.): rozbor 490 074 rozhovorů (Anthropic Interviewer, 29. 9.–7. 10. 2026, 180 zemí; nereprezentativní vzorek, dobrovolná účast), 76 % kladných zkušeností v osmi oblastech úkolů, 215 038 lidí zmínilo přílišné spoléhání na AI, vlastní použití hodnotí lépe než cizí, osobní údaje nesdílí kvůli obavám, kde data skončí | po kontrole 5c: titulek podle počtu rozhovorů; vzorek jen dobrovolníci z tarifů Free, Pro a Max; co lidé nesdílejí a důvody obav odděleně"
     },
     {
       "slug": "2026-12-14-tip-m365-copilot-studio-maker-credentials-sharing-control",
       "date": "2026-12-14",
-      "topic": "tip: Copilot Studio — nastavení prostředí Sharing agents with embedded maker credentials (Learn configure-sharing-agents-embedded-maker-credentials, ms.date 3. 11., T1; What's new in Copilot Studio, November 2026; z banky z 10. 12., znovu ověřeno 14. 12.): All sharing allowed upozorní, Safe sharing enforced zablokuje nové sdílení a publikování, Power Platform admin center > Manage > Environments > Settings > Features, zpětně nezruší sdílení"
+      "topic": "tip: Copilot Studio — nastavení prostředí Sharing agents with embedded maker credentials (Learn configure-sharing-agents-embedded-maker-credentials, ms.date 3. 11., T1; What's new in Copilot Studio, November 2026; z banky z 10. 12., znovu ověřeno 14. 12.): All sharing allowed upozorní, Safe sharing enforced zablokuje nové sdílení a publikování, Power Platform admin center > Manage > Environments > Settings > Features, zpětně nezruší sdílení | po kontrole 5c: Safe sharing enforced blokuje jen rizikové agenty, nastavení po prostředích, publikování už sdíleného agenta zablokovat může"
     },
     {
       "slug": "2026-12-14-tip-m365-copilot-ubb-access-requests",
       "date": "2026-12-14",
-      "topic": "tip: Copilot — Access to usage-based billing experiences (Learn request-access-usage-based-billing-experiences, ms.date 12. 11., T1; z banky z 12. 12., znovu ověřeno 14. 12.): kdo bez výdajové zásady smí žádat o Copilot Cowork a další funkce placené podle využití — All users (výchozí), Specific users and groups, No users; jen globální správce, změna až 24 h, účtování samo nezapne"
-    },
-    {
-      "slug": "2026-12-14-tip-chatgpt-enterprise-workspace-analytics-workplace-health",
-      "date": "2026-12-14",
-      "topic": "tip: ChatGPT Enterprise a Edu — analytika pracovního prostoru (poznámky k vydání help.openai.com 10128477, blok 23. 10., T1; nápověda 10875114 „Workspace analytics for ChatGPT Enterprise and Edu“, T1; stopa scouta C+D+E): Usage a Insights v Admin Console, Workplace health (přidělená a aktivovaná místa, WAU napříč ChatGPT, Codexem a Work), dotazníky místo záložky Impact, export po uživatelích, SCIM skupiny"
+      "topic": "tip: Copilot — Access to usage-based billing experiences (Learn request-access-usage-based-billing-experiences, ms.date 12. 11., T1; z banky z 12. 12., znovu ověřeno 14. 12.): kdo bez výdajové zásady smí žádat o Copilot Cowork a další funkce placené podle využití — All users (výchozí), Specific users and groups, No users; jen globální správce, změna až 24 h, účtování samo nezapne | po kontrole 5c: uživatel žádá o výdajovou zásadu (ne o Copilot Cowork); plná cesta od centra pro správu po Access to usage-based billing experiences"
     },
     {
       "slug": "2026-12-14-tip-claude-desktop-3p-microsoft-365-connector-onenote",
       "date": "2026-12-14",
-      "topic": "tip: Claude Desktop 19.9903.0 (10. 12.; poznámky k vydání claude.com/docs/cowork/changelog, sekce 3P, T1; přehled „Also shipped this week: December 7–11“, T1) — vestavěný konektor Microsoft 365 pro nasazení přes Bedrock, Vertex AI či Foundry: OneNote, sdílecí odkazy, kontakty, seznamy a HTML stránky SharePointu; nová oprávnění do scope až po aktualizaci všech počítačů, toolPolicy sharepoint_get_lists: blocked, mcpWriteToolsAlwaysAllowEnabled"
+      "topic": "tip: Claude Desktop 19.9903.0 (10. 12.; poznámky k vydání claude.com/docs/cowork/changelog, sekce 3P, T1; přehled „Also shipped this week: December 7–11“, T1) — vestavěný konektor Microsoft 365 pro nasazení přes Bedrock, Vertex AI či Foundry: OneNote, sdílecí odkazy, kontakty, seznamy a HTML stránky SharePointu; nová oprávnění do scope až po aktualizaci všech počítačů, toolPolicy sharepoint_get_lists: blocked, mcpWriteToolsAlwaysAllowEnabled | po kontrole 5c: dotaz před změnou platí u SharePointu; uložená schválení zůstanou jen v naplánovaných úlohách"
     },
     {
       "slug": "2026-12-14-tip-claude-code-vscode-terminal-open-tabs",
       "date": "2026-12-14",
-      "topic": "tip: Claude Code 2.1.345 (changelog code.claude.com 10. 12.; changelog claude.com 13. 12. „Ask about your VS Code terminal“; dokumentace vs-code-guide, T1) — rozšíření pro VS Code: Claude vidí nedávné příkazy z terminálu s výstupem a otevřené karty; pravidla ask/deny pro mcp__claude-vscode__getTerminalCommands a getOpenEditors, maskování tajných údajů jen pravděpodobných"
+      "topic": "tip: Claude Code 2.1.345 (changelog code.claude.com 10. 12.; changelog claude.com 13. 12. „Ask about your VS Code terminal“; dokumentace vs-code-guide, T1) — rozšíření pro VS Code: Claude vidí nedávné příkazy z terminálu s výstupem a otevřené karty; pravidla ask/deny pro mcp__claude-vscode__getTerminalCommands a getOpenEditors, maskování tajných údajů jen pravděpodobných | po kontrole 5c: nejde bez telemetrie ani přes poskytovatele třetích stran; pravidla Read ani sandbox terminál nefiltrují"
     }
   ],
-  "updated": "2026-12-14T03:44:42Z"
+  "updated": "2026-12-14T04:15:30Z"
 }
