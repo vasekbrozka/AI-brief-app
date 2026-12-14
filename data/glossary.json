@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "terms": [
     {
       "id": "quantization",
@@ -1792,7 +1792,10 @@
         "úrovni nasazení",
         "Medium effort",
         "effort level",
-        "effort levels"
+        "effort levels",
+        "úroveň uvažování",
+        "úrovně uvažování",
+        "úrovní uvažování"
       ],
       "short": {
         "cs": "Nastavení, kolik času a „přemýšlení“ model věnuje odpovědi. Nižší úroveň je rychlejší a levnější, vyšší důkladnější, ale pomalejší a dražší.",
@@ -2981,6 +2984,42 @@
       "short": {
         "cs": "Fáze, kdy je funkce hotová, má plnou podporu a dostanou ji všichni zákazníci v daných tarifech. Obvykle jí předchází veřejný náhled; plánovaný termín se ale může posunout i zrušit.",
         "en": "The stage when a feature is finished, fully supported and available to all customers on eligible plans. It usually follows public preview; planned dates can still slip or be cancelled."
+      }
+    },
+    {
+      "id": "spending-policy",
+      "term": {
+        "cs": "Výdajová zásada (spending policy)",
+        "en": "Spending policy"
+      },
+      "aliases": [
+        "výdajová zásada",
+        "výdajové zásady",
+        "výdajovou zásadu",
+        "výdajovou zásadou",
+        "výdajových zásad",
+        "výdajových zásadách",
+        "výdajovým zásadám",
+        "spending policy",
+        "spending policies"
+      ],
+      "short": {
+        "cs": "Nastavení v centru pro správu Microsoft 365, které určuje, kdo smí používat funkce Copilota placené podle spotřeby, třeba Copilot Cowork nebo Code, a kolik kreditů smí měsíčně utratit.",
+        "en": "A Microsoft 365 admin center setting that decides who can use Copilot’s pay-as-you-go features, such as Copilot Cowork or Code, and how many credits they may spend each month."
+      }
+    },
+    {
+      "id": "scim",
+      "term": {
+        "cs": "SCIM (synchronizace uživatelů)",
+        "en": "SCIM (user provisioning)"
+      },
+      "aliases": [
+        "SCIM"
+      ],
+      "short": {
+        "cs": "Standard, kterým se uživatelé a skupiny automaticky přenášejí z firemního adresáře, třeba Microsoft Entra ID, do jiné aplikace, takže v ní platí stejné týmy a oddělení.",
+        "en": "A standard that automatically syncs users and groups from a company directory, such as Microsoft Entra ID, into another app, so the same teams and departments apply there."
       }
     }
   ]

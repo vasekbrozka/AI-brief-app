@@ -8565,37 +8565,6 @@
       "used": "2026-12-10"
     },
     {
-      "slug": "tip-m365-copilot-studio-maker-credentials-sharing-control",
-      "category": "tools",
-      "theme": "copilot",
-      "verified": true,
-      "eventDate": "2026-11-03",
-      "title": {
-        "cs": "Copilot Studio: správce zablokuje sdílení agentů s účtem tvůrce",
-        "en": "Copilot Studio: admins can block agents sharing maker credentials"
-      },
-      "summary": {
-        "cs": "Microsoft v listopadu (stránka ze 3. 11.) přidal do Copilot Studia nastavení prostředí Sharing agents with embedded maker credentials. Agent, který při běhu používá přihlášení svého tvůrce, může po sdílení jednat s jeho oprávněními. Režim All sharing allowed tvůrce jen upozorní, Safe sharing enforced nové sdílení i publikování zablokuje.",
-        "en": "In November (page dated November 3), Microsoft added the Sharing agents with embedded maker credentials environment setting to Copilot Studio. An agent that runs with its maker’s sign-in can act with the maker’s access once shared. All sharing allowed only warns makers; Safe sharing enforced blocks new sharing and publishing."
-      },
-      "why": {
-        "cs": "V Power Platform admin center > Manage > Environments > Settings > Features začni na vývojovém prostředí režimem All sharing allowed. Už sdílené agenty nastavení zpětně nezruší.",
-        "en": "In Power Platform admin center > Manage > Environments > Settings > Features, start with All sharing allowed in a development environment. It doesn’t unshare agents that are already shared."
-      },
-      "sources": [
-        {
-          "name": "Microsoft Learn",
-          "url": "https://learn.microsoft.com/microsoft-copilot-studio/configure-sharing-agents-embedded-maker-credentials"
-        },
-        {
-          "name": "Microsoft Learn",
-          "url": "https://learn.microsoft.com/microsoft-copilot-studio/whats-new"
-        }
-      ],
-      "added": "2026-12-10",
-      "used": null
-    },
-    {
       "slug": "tip-m365-copilot-sharepoint-personal-skills-ga",
       "category": "tools",
       "theme": "copilot",
@@ -8863,33 +8832,6 @@
       "used": "2026-12-13"
     },
     {
-      "slug": "tip-m365-copilot-ubb-access-requests",
-      "category": "tools",
-      "theme": "copilot",
-      "verified": true,
-      "eventDate": "2026-11-12",
-      "title": {
-        "cs": "Copilot: správce určí, kdo smí žádat o Cowork",
-        "en": "Copilot: admins decide who can request Cowork access"
-      },
-      "summary": {
-        "cs": "Microsoft v listopadu (stránka z 12. 11.) popsal nastavení Access to usage-based billing experiences: určuje, co uvidí uživatel bez výdajové zásady, když narazí na funkci placenou podle využití, třeba Copilot Cowork. Ve výchozím stavu smí o přístup požádat každý (All users).",
-        "en": "In November (page dated November 12), Microsoft documented the Access to usage-based billing experiences setting: it controls what users without a spending policy see when they hit a usage-billed feature such as Copilot Cowork. By default, anyone can request access (All users)."
-      },
-      "why": {
-        "cs": "Najdeš ho v centru pro správu Microsoft 365 > Copilot > Settings > All Settings; měnit ho smí globální správce. Před spuštěním Coworku urči, kdo žádosti vyřizuje.",
-        "en": "Find it in Microsoft 365 admin center > Copilot > Settings > All Settings; a Global Administrator can change it. Before launching Cowork, decide who handles the requests."
-      },
-      "sources": [
-        {
-          "name": "Microsoft Learn",
-          "url": "https://learn.microsoft.com/en-us/copilot/implement/request-access-usage-based-billing-experiences"
-        }
-      ],
-      "added": "2026-12-12",
-      "used": null
-    },
-    {
       "slug": "tip-copilot-cowork-implementation-guidance",
       "category": "tools",
       "theme": "copilot",
@@ -8996,6 +8938,157 @@
       ],
       "added": "2026-12-13",
       "used": null
+    },
+    {
+      "slug": "tip-m365-copilot-studio-maker-credentials-sharing-control",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-11-03",
+      "title": {
+        "cs": "Copilot Studio: správce zablokuje sdílení agentů s účtem tvůrce",
+        "en": "Copilot Studio: admins can block agents sharing maker credentials"
+      },
+      "summary": {
+        "cs": "Microsoft v listopadu (stránka ze 3. 11.) přidal do Copilot Studia nastavení prostředí Sharing agents with embedded maker credentials. Agent, který při běhu používá přihlášení svého tvůrce, může po sdílení jednat s jeho oprávněními. Režim All sharing allowed tvůrce jen upozorní, Safe sharing enforced nové sdílení i publikování zablokuje.",
+        "en": "In November (page dated November 3), Microsoft added the Sharing agents with embedded maker credentials environment setting to Copilot Studio. An agent that runs with its maker’s sign-in can act with the maker’s access once shared. All sharing allowed only warns makers; Safe sharing enforced blocks new sharing and publishing."
+      },
+      "why": {
+        "cs": "V Power Platform admin center > Manage > Environments > Settings > Features začni na vývojovém prostředí režimem All sharing allowed a po kontrole agentů zapni Safe sharing enforced. Už sdílené agenty to nezruší.",
+        "en": "In Power Platform admin center > Manage > Environments > Settings > Features, start with All sharing allowed in a development environment, then enforce after reviewing agents. Already shared agents stay shared."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/microsoft-copilot-studio/configure-sharing-agents-embedded-maker-credentials"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/microsoft-copilot-studio/whats-new"
+        }
+      ],
+      "added": "2026-12-10",
+      "used": "2026-12-14"
+    },
+    {
+      "slug": "tip-m365-copilot-ubb-access-requests",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-11-12",
+      "title": {
+        "cs": "Copilot: správce určí, kdo smí žádat o Copilot Cowork",
+        "en": "Copilot: admins decide who can request Copilot Cowork"
+      },
+      "summary": {
+        "cs": "Microsoft v listopadu (stránka z 12. 11.) popsal nastavení Access to usage-based billing experiences: určuje, co uvidí uživatel bez výdajové zásady, když narazí na funkci placenou podle využití, třeba Copilot Cowork. Ve výchozím stavu smí o přístup požádat každý (All users).",
+        "en": "In November (page dated November 12), Microsoft documented the Access to usage-based billing experiences setting: it controls what users without a spending policy see when they hit a usage-billed feature such as Copilot Cowork. By default, anyone can request access (All users)."
+      },
+      "why": {
+        "cs": "V Copilot > Settings > All Settings centra pro správu Microsoft 365 (jen globální správce) vyber All users, Specific users and groups, nebo No users. Účtování to samo nezapne; změna trvá až 24 hodin.",
+        "en": "Microsoft 365 admin center > Copilot > Settings > All Settings (Global Administrator only): pick All users, Specific users and groups, or No users. It doesn’t set up billing; changes take up to 24 hours."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/copilot/implement/request-access-usage-based-billing-experiences"
+        }
+      ],
+      "added": "2026-12-12",
+      "used": "2026-12-14"
+    },
+    {
+      "slug": "tip-chatgpt-enterprise-workspace-analytics-workplace-health",
+      "category": "tools",
+      "theme": "chatgpt",
+      "verified": true,
+      "eventDate": "2026-10-23",
+      "title": {
+        "cs": "ChatGPT Enterprise: Workplace health ukáže aktivovaná místa a WAU",
+        "en": "ChatGPT Enterprise: Workplace health shows seat activation and WAU"
+      },
+      "summary": {
+        "cs": "OpenAI 23. října rozšířil analytiku pracovního prostoru v ChatGPT Enterprise a Edu: Admin Console má sekce Usage a Insights a v Usage > Overview přibyl přehled Workplace health. Ukazuje přidělená a aktivovaná místa (aspoň jedna zpráva) a týdně aktivní uživatele (WAU) napříč ChatGPT, Codexem a Work; dotazníky nahradily záložku Impact.",
+        "en": "On October 23, OpenAI expanded workspace analytics in ChatGPT Enterprise and Edu: Admin Console now has Usage and Insights, and Usage > Overview adds Workplace health. It shows enabled and activated seats (at least one message) and weekly active users (WAU) across ChatGPT, Codex and Work; user surveys replaced the Impact tab."
+      },
+      "why": {
+        "cs": "V Admin Console otevři Usage > Overview (vlastník, správce nebo role analytics viewer); rozpad podle týmů dostaneš se skupinami SCIM. Export > Workspace reports dá report po uživatelích, dotazníky exportuješ zvlášť.",
+        "en": "In Admin Console, open Usage > Overview (owners, admins or the analytics viewer role); team breakdowns need SCIM groups. Export > Workspace reports gives a by-user report; survey results export separately."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/10875114-workspace-analytics-for-chatgpt-enterprise-and-edu"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/10128477-chatgpt-enterprise-edu-release-notes"
+        }
+      ],
+      "added": "2026-12-14",
+      "used": "2026-12-14"
+    },
+    {
+      "slug": "tip-claude-desktop-3p-microsoft-365-connector-onenote",
+      "category": "tools",
+      "theme": "claude",
+      "verified": true,
+      "eventDate": "2026-12-10",
+      "title": {
+        "cs": "Claude Desktop přes Bedrock či Foundry: konektor Microsoft 365 umí OneNote",
+        "en": "Claude Desktop on Bedrock or Foundry: Microsoft 365 connector adds OneNote"
+      },
+      "summary": {
+        "cs": "Anthropic 10. prosince v Claude Desktopu 19.9903.0 rozšířil vestavěný konektor Microsoft 365 pro nasazení přes poskytovatele třetích stran, například Amazon Bedrock nebo Microsoft Foundry: nově zvládá OneNote, sdílecí odkazy, kontakty ve vyhledávání lidí a seznamy a HTML stránky SharePointu, kde to rozsah dovolí. Před změnou či zveřejněním se Claude ve výchozím stavu ptá.",
+        "en": "On December 10, Claude Desktop 19.9903.0 expanded the built-in Microsoft 365 connector for third-party deployments, such as Amazon Bedrock or Microsoft Foundry: it now handles OneNote, sharing links, contact details in people search, and SharePoint lists and HTML pages, where scope allows. By default, Claude asks before changing or publishing anything."
+      },
+      "why": {
+        "cs": "Nová oprávnění přidej do rozsahu (scope), až budou mít tuto verzi všechny počítače. Seznamy a stránky SharePointu vypneš v toolPolicy (sharepoint_get_lists: blocked); mcpWriteToolsAlwaysAllowEnabled: false mimo Code zakáže Always allow u zapisujících nástrojů konektorů.",
+        "en": "Add the new permissions to scope only once every computer has this version. Block SharePoint lists and pages with toolPolicy (sharepoint_get_lists: blocked); mcpWriteToolsAlwaysAllowEnabled: false removes Always allow for connector write tools outside Code."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/docs/cowork/changelog"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/also-shipped-december-7-2026"
+        }
+      ],
+      "added": "2026-12-14",
+      "used": "2026-12-14"
+    },
+    {
+      "slug": "tip-claude-code-vscode-terminal-open-tabs",
+      "category": "tools",
+      "theme": "claude",
+      "verified": true,
+      "eventDate": "2026-12-10",
+      "title": {
+        "cs": "Pro vývojáře: Claude Code ve VS Code čte terminál",
+        "en": "For developers: VS Code’s Claude Code reads your terminal"
+      },
+      "summary": {
+        "cs": "Anthropic 10. prosince ve verzi 2.1.345 přidal do rozšíření Claude Code pro VS Code nástroje, kterými Claude v chatu vidí nedávné příkazy z vestavěného terminálu i s výstupem a seznam otevřených karet. Na otázku „proč selhal build?“ tak nemusíš kopírovat chybu. V režimech Auto (výchozí), Plan a Bypass permissions se Claude nemusí ptát.",
+        "en": "On December 10, Anthropic’s Claude Code 2.1.345 added tools to the VS Code extension that let Claude see recent commands from the integrated terminal, with output, and your open tabs. Ask ‘why did my build fail?’ without pasting the error. In Auto (the default), Plan and Bypass permissions modes, Claude may not ask first."
+      },
+      "why": {
+        "cs": "Ptej se v panelu chatu. Pravidlo ask pro „mcp__claude-vscode__getTerminalCommands“ v ~/.claude/settings.json vynutí dotaz, deny pro „mcp__claude-vscode__getOpenEditors“ skryje karty. Pozor: tajné údaje v terminálu rozšíření maskuje, ale může některé přehlédnout.",
+        "en": "Ask in the chat panel. In ~/.claude/settings.json, an ask rule for ‘mcp__claude-vscode__getTerminalCommands’ makes Claude ask first; deny ‘mcp__claude-vscode__getOpenEditors’ to hide tabs. The extension masks likely secrets but may miss some."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://code.claude.com/docs/en/vs-code-guide"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/vs-code-reads-terminal-and-tabs"
+        }
+      ],
+      "added": "2026-12-14",
+      "used": "2026-12-14"
     }
   ]
 }
