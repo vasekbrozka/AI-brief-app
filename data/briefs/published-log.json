@@ -1,21 +1,6 @@
 {
   "published": [
     {
-      "slug": "2026-10-15-anthropic-2026-us-midterms-safeguards",
-      "date": "2026-10-15",
-      "topic": "Anthropic zpřísnil ochranu Claude před volbami v USA"
-    },
-    {
-      "slug": "2026-10-15-anthropic-singapore-office-mou",
-      "date": "2026-10-15",
-      "topic": "Anthropic otevřel kancelář v Singapuru"
-    },
-    {
-      "slug": "2026-10-15-tip-github-hydrafusion-max",
-      "date": "2026-10-15",
-      "topic": "tip: Copilot nabízí HydraFusion Max pro těžší úkoly"
-    },
-    {
       "slug": "2026-10-16-nvidia-nemotron-3-5-super-vl-bolt",
       "date": "2026-10-16",
       "topic": "NVIDIA otevřela nové modely Nemotron pro lokální běh"
@@ -3084,7 +3069,62 @@
       "slug": "2026-12-14-tip-claude-code-vscode-terminal-open-tabs",
       "date": "2026-12-14",
       "topic": "tip: Claude Code 2.1.345 (changelog code.claude.com 10. 12.; changelog claude.com 13. 12. „Ask about your VS Code terminal“; dokumentace vs-code-guide, T1) — rozšíření pro VS Code: Claude vidí nedávné příkazy z terminálu s výstupem a otevřené karty; pravidla ask/deny pro mcp__claude-vscode__getTerminalCommands a getOpenEditors, maskování tajných údajů jen pravděpodobných | po kontrole 5c: nejde bez telemetrie ani přes poskytovatele třetích stran; pravidla Read ani sandbox terminál nefiltrují"
+    },
+    {
+      "slug": "2026-12-15-claude-enterprise-auto-model-router-beta",
+      "date": "2026-12-15",
+      "topic": "Anthropic 14. 12. (changelog claude.com „Model router now available in beta“; článek claude.com/resources/articles/auto-model-router, datePublished 14. 12.; nápověda support.claude.com 18415222, dateModified 14. 12.; T1): Claude Enterprise — směrovač modelů Auto (beta) ve sjednoceném Claude (chat + Cowork), vybírá Haiku/Sonnet/Opus 5.5 a úroveň úsilí podle první zprávy; zapíná správce (Organization settings > Models, celá organizace nebo vlastní role); přebije limity modelů a úsilí u těchto tří modelů; cena podle zvoleného modelu, v testech Anthropicu zhruba nákladově neutrální; požadavky směrovače uchovává 28 dní; nejde se ZDR, HIPAA a CMEK"
+    },
+    {
+      "slug": "2026-12-15-microsoft-copilot-cowork-mistral-large-4-frontier",
+      "date": "2026-12-15",
+      "topic": "Microsoft 14. 12. (Learn copilot/implement/mistral-ai-large „Use the Mistral AI Large model in Microsoft Online Services (Copilot Cowork)“, ms.date 14. 12.; Learn cowork-models a whats-new Coworku, sekce December 2026; T1): Mistral Large 4 v Copilot Coworku pro organizace v programu Frontier, první model s otevřenými váhami, mimo Auto, ve výchozím stavu vypnutý; Mistral jako nezávislý zpracovatel — neplatí Product Terms, DPA ani závazky k umístění dat; zapnutí v Copilot > Settings > View all (AI providers operating as independent processors, Additional AI model choices (Frontier)), nutné účtování Copilot Credits podle využití"
+    },
+    {
+      "slug": "2026-12-15-claude-enterprise-cost-tags-chats-sessions",
+      "date": "2026-12-15",
+      "topic": "Anthropic 11. 12. (changelog claude.com „Tags on chats and sessions are now in beta“; nápověda support.claude.com 18251257 „Track spend by cost code with project tags“, dateModified 11. 12.; T1; nalezeno scoutem C+D+E): Claude Enterprise — štítky nákladů (kód střediska, klienta) kromě projektů i na chaty, relace Claude Code a úlohy Coworku (beta, /tags), pro chaty zapíná vlastník (Organization settings > Organization > Tags, Chats and sessions: Optional), výdaje v Spend > Usage > Spend by tag, využití pokryté místy se nepočítá; nejde u dat mimo USA, HIPAA, CMEK, ZDR"
+    },
+    {
+      "slug": "2026-12-15-microsoft-copilot-legacy-scheduled-prompts-retire-january-25",
+      "date": "2026-12-15",
+      "topic": "Microsoft 14. 12. (Learn copilot/manage/scheduled-prompts, updated_at 14. 12. 18:37 UTC; verze z 8. 12. uváděla 31. 12. 2026; T1): konec starých naplánovaných promptů na Power Platform posunut z 31. 12. 2026 na 25. 1. 2027; znovu založit jako naplánované úlohy (10 aktivních, 50 celkem na uživatele); odpovědi zůstanou v historii; prompty z veřejného náhledu v Power Automate vyprší před 31. 12.; inventura skriptem PowerShell (správce Power Platform); radar od 8. 12. nesl 31. 12. — termín z radaru vyřazen"
+    },
+    {
+      "slug": "2026-12-15-claude-mobile-restriction-covers-mobile-browsers",
+      "date": "2026-12-15",
+      "topic": "Anthropic 9. 12. (changelog claude.com „Mobile restrictions cover browsers, notifications, and calls“; nápověda support.claude.com 18704443, dateModified 10. 12.; T1; nalezeno scoutem C+D+E; followsUp 8. 12.): blokace mobilních aplikací v tarifech Team a Enterprise nově pokrývá i claude.ai v mobilních prohlížečích a push oznámení (i hovory Claude Duet), bez nového nastavení; uživatelé nedostanou upozornění; část prohlížečů nejde rozpoznat; desktop a prohlížeč počítače beze změny"
+    },
+    {
+      "slug": "2026-12-15-microsoft-sharepoint-onedrive-copilot-model-choice-january",
+      "date": "2026-12-15",
+      "topic": "Microsoft 15. 12. (roadmapa M365 582729 „Choose the AI model and reasoning effort in SharePoint and OneDrive“, RSS 15. 12. 00:07 UTC, In development, Worldwide, T1): Copilot v SharePointu a OneDrivu — výběr modelu a úrovně uvažování (Light–Max) pro firmy se zapnutými Copilot Credits; Auto zůstává výchozí a je v licenci Microsoft 365 Copilot, konkrétní model čerpá Copilot Credits za daný chat; správce určuje poskytovatele modelů; GA leden 2027"
+    },
+    {
+      "slug": "2026-12-15-openai-chatgpt-skydive-mac-business-premium",
+      "date": "2026-12-15",
+      "topic": "OpenAI 14. 12. (openai.com/index/meet-skydive, RSS 14. 12. 18:00 GMT; nápověda help.openai.com 20001745; 9to5Mac 14. 12., The Register 15. 12.; nalezeno scoutem A+B): Skydive — ChatGPT v aplikaci pro macOS ovládá počítač podle psaných i hlasových pokynů; Pro mimo EHP, UK a Švýcarsko, Business Premium všude včetně EHP; čerpá limity ChatGPT Work a Codexu; před odesláním zprávy či trvalým smazáním čeká na kontrolu; podle OpenAI neukládá obraz ani zvuk"
+    },
+    {
+      "slug": "2026-12-15-tip-m365-copilot-chat-blocked-custom-policy-link",
+      "date": "2026-12-15",
+      "topic": "tip: Copilot Chat — odkaz na firemní pravidla pro zablokované uživatele (poznámky k vydání Microsoft 365 Copilot, blok 23. 9., „Configure organizational policy link for blocked Microsoft 365 Copilot app“; Learn manage-copilot-chat, T1; z banky z 14. 12., znovu ověřeno 15. 12.): Copilot > Settings > View all > Custom link for blocked Microsoft Copilot app, text „View info from your organization“, jen pro blokování přes Integrated Apps"
+    },
+    {
+      "slug": "2026-12-15-tip-m365-copilot-cowork-planner-plugin",
+      "date": "2026-12-15",
+      "topic": "tip: Copilot Cowork — plugin Planneru (Tech Community „What's new in Copilot Cowork at Ignite 2026“, 17. 11., „Planner and Viva Engage plugins, generally available“; Microsoft Support planner-plugin-overview a turn-on-planner-plugin-cowork; whats-new Coworku, November 2026; T1; stopa scouta A+B): úkoly napříč plány, stavový report, plán z Excelu či zápisu, práce na úkolu; změny až po schválení; licence M365 Copilot, přístup ke Coworku, povolení organizací; Premium plány nepodporuje"
+    },
+    {
+      "slug": "2026-12-15-tip-claude-cowork-edr-sensor-vm",
+      "date": "2026-12-15",
+      "topic": "tip: Claude Cowork — firemní senzor EDR ve virtuálním stroji Coworku (changelog claude.com 2. 11. „Claude Cowork now supports EDR sensors“; nápověda support.claude.com 17828685, dateModified 11. 12.; T1; stopa scouta C+D+E): beta pro Team a Enterprise, Claude Desktop na macOS a Windows (.msix 4.4212.0+), nasazení přes MDM / registr (GPO, Intune), jen lokální VM, ne cloudové relace; senzor vidí prompty, soubory a odpovědi, data jdou dodavateli EDR"
+    },
+    {
+      "slug": "2026-12-15-tip-claude-code-eval-builder-code-review",
+      "date": "2026-12-15",
+      "topic": "tip: Claude Code 2.1.347 (changelog code.claude.com 14. 12.; dokumentace code.claude.com/docs/en/eval-builder, T1; stopa scouta C+D+E) — /eval-builder (veřejná beta, placené tarify): najde v historii Gitu pull requesty se později opravenou chybou, ukáže, co by /code-review zachytil, pomůže s pravidly v REVIEW.md; bez API klíčů, se zapnutou telemetrií, plný klon, ne s HIPAA, čerpá limity"
     }
   ],
-  "updated": "2026-12-14T04:15:30Z"
+  "updated": "2026-12-15T03:32:46Z"
 }

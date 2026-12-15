@@ -1,0 +1,478 @@
+{
+  "date": "2026-12-15",
+  "sample": false,
+  "headline": {
+    "cs": "Claude Enterprise: směrovač Auto sám vybere model (beta)",
+    "en": "Claude Enterprise: Auto router picks the model (beta)"
+  },
+  "items": [
+    {
+      "id": "2026-12-15-claude-enterprise-auto-model-router-beta",
+      "kind": "news",
+      "category": "tools",
+      "highlight": true,
+      "verified": true,
+      "eventDate": "2026-12-14",
+      "title": {
+        "cs": "Claude Enterprise: směrovač Auto sám vybere model (beta)",
+        "en": "Claude Enterprise: Auto router picks the model (beta)"
+      },
+      "summary": {
+        "cs": "Anthropic 14. prosince spustil pro Claude Enterprise zkušební provoz směrovače modelů Auto ve sjednoceném Claude (chat a Cowork). Když ho správce zapne, Claude podle první zprávy nového chatu vybere Haiku 5.5, Sonnet 5.5, nebo Opus 5.5 i úroveň úsilí. Platí se běžná cena zvoleného modelu; v testech Anthropicu vyšly náklady celkově zhruba stejně.",
+        "en": "On December 14, Anthropic started trialing Auto, a model router for unified Claude (chat and Cowork), in Claude Enterprise. Once enabled by an admin, it reads each new chat’s first message and picks Haiku, Sonnet or Opus 5.5 and an effort level. Chats cost the chosen model’s standard rate; Anthropic’s tests found spend roughly even."
+      },
+      "why": {
+        "cs": "Zapíná se v Organization settings > Models, i jen pro vlastní roli. Přebije limity modelů a úsilí u těchto tří modelů a požadavky směrovače Anthropic uchovává 28 dní i po smazání chatu.",
+        "en": "Enable it in Organization settings > Models, optionally per custom role. It overrides model and effort limits on those three; Anthropic keeps router requests for 28 days, even if a chat is deleted."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/resources/articles/auto-model-router"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/18415222-model-router-in-unified-claude-private-beta"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-microsoft-copilot-cowork-mistral-large-4-frontier",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-14",
+      "title": {
+        "cs": "Copilot Cowork přidal Mistral Large 4, mimo smlouvy Microsoftu",
+        "en": "Copilot Cowork adds Mistral Large 4, outside Microsoft’s terms"
+      },
+      "summary": {
+        "cs": "Microsoft od 14. prosince nabízí v Copilot Coworku model Mistral Large 4, první s otevřenými váhami. Firmy v programu Frontier ho musí samy zapnout a nastavit účtování Copilot Credits podle využití. Data zpracovává Mistral mimo prostředí Microsoftu, takže neplatí Product Terms, dodatek o zpracování dat (DPA) ani závazky k umístění dat.",
+        "en": "From December 14, Microsoft offers Mistral Large 4 in Copilot Cowork, its first open-weight model. Organizations in the Frontier program must turn it on and set up usage-based billing for Copilot Credits. Mistral processes the data outside Microsoft’s environment, so the Product Terms, the Data Processing Addendum (DPA) and data residency commitments don’t apply."
+      },
+      "why": {
+        "cs": "Kvůli datům mimo Microsoft to nejdřív projdi s compliance. Zapíná se v Copilot > Settings > View all: nejdřív Mistral AI jako nezávislý zpracovatel, pak Mistral AI Large v Additional AI model choices (Frontier).",
+        "en": "With data leaving Microsoft, review it with compliance first. Enable it under Copilot > Settings > View all: first Mistral AI as an independent processor, then Mistral AI Large in Additional AI model choices (Frontier)."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/copilot/implement/mistral-ai-large"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-models"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-claude-enterprise-cost-tags-chats-sessions",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-11",
+      "title": {
+        "cs": "Claude Enterprise: náklady rozúčtuješ i po chatech a relacích",
+        "en": "Claude Enterprise: cost tags now cover chats and sessions"
+      },
+      "summary": {
+        "cs": "Anthropic 11. prosince rozšířil v Claude Enterprise štítky pro rozúčtování nákladů: kromě projektů jde ve zkušebním provozu označit i chat, relaci Claude Code nebo úlohu Coworku kódem nákladového střediska či klienta (/tags). Výdaje podle štítku ukáže Organization settings > Spend > Usage > Spend by tag; využití pokryté předplacenými místy (seats) se nepočítá.",
+        "en": "On December 11, Anthropic extended Claude Enterprise’s cost tags: besides projects, users can now tag a chat, Claude Code session or Cowork task with a cost or client code (/tags), in a trial phase. Spend by tag appears under Organization settings > Spend > Usage > Spend by tag; usage covered by seats isn’t counted."
+      },
+      "why": {
+        "cs": "Pro rozúčtování po odděleních či klientech: na chatech štítky zapne vlastník (Organization settings > Organization > Tags, Chats and sessions: Optional). Pozor, nejde u dat uložených mimo USA, se ZDR ani s vlastními šifrovacími klíči.",
+        "en": "For chargeback by department or client: an Owner enables chat tags in Organization settings > Organization > Tags (Chats and sessions: Optional). Not available with data stored outside the US, ZDR or customer-managed keys."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/tags-on-chats-and-sessions-beta"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/18251257-track-spend-by-cost-code-with-project-tags"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-microsoft-copilot-legacy-scheduled-prompts-retire-january-25",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-14",
+      "title": {
+        "cs": "Copilot: staré naplánované prompty poběží do 25. ledna",
+        "en": "Copilot: legacy scheduled prompts now run until January 25"
+      },
+      "summary": {
+        "cs": "Microsoft 14. prosince posunul konec starých naplánovaných promptů na platformě Power Platform z 31. prosince na 25. ledna 2027; potom přestanou běžet. Kdo chce plán zachovat, musí ho znovu založit jako naplánovanou úlohu (nejvýš 10 aktivních a 50 celkem na uživatele). Prompty z veřejného náhledu ale v Power Automate vyprší už před 31. prosincem.",
+        "en": "On December 14, Microsoft moved the retirement of legacy Power Platform scheduled prompts from December 31 to January 25, 2027. To keep a schedule, users must recreate it as a scheduled task (up to 10 active and 50 total per user). Prompts from the public preview still expire in Power Automate before December 31."
+      },
+      "why": {
+        "cs": "Pro komunikaci s uživateli: na znovuzaložení plánů je čas do 25. ledna a odpovědi z dřívějších běhů zůstanou v historii chatu. Seznam starých promptů získá správce Power Platform skriptem v PowerShellu.",
+        "en": "For user communications: people have until January 25 to recreate schedules, and earlier responses stay in chat history. A Power Platform admin can inventory legacy prompts with a PowerShell script."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/copilot/manage/scheduled-prompts"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-claude-mobile-restriction-covers-mobile-browsers",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-09",
+      "title": {
+        "cs": "Claude: blokace mobilu nově zahrne i prohlížeč telefonu",
+        "en": "Claude’s mobile block now also covers mobile browsers"
+      },
+      "summary": {
+        "cs": "Anthropic 9. prosince rozšířil nastavení mobilního přístupu v tarifech Team a Enterprise: obě volby blokace nově platí i pro claude.ai v prohlížeči telefonu či tabletu a pro push oznámení. Nové nastavení není; kdo už mobilní aplikace blokoval, je pokrytý bez zásahu. Claude Desktop ani prohlížeče v počítači se to netýká.",
+        "en": "On December 9, Anthropic extended the mobile access setting on Team and Enterprise plans: both block options now also cover claude.ai in phone and tablet browsers and push notifications. There’s no new setting; organizations that already block mobile apps are covered automatically. Claude Desktop and computer browsers aren’t affected."
+      },
+      "why": {
+        "cs": "Uživatelé předem upozornění nedostanou, tak jim to oznam, než blokaci zapneš (Organization settings > Capabilities > Claude mobile apps). Některé mobilní prohlížeče nejde rozpoznat a zablokovat a oznámení se mohou dál zobrazovat.",
+        "en": "Users get no advance notice, so tell them before you turn on a block (Organization settings > Capabilities > Claude mobile apps). Some mobile browsers can’t be detected or blocked, and notifications may still appear."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/mobile-restrictions-cover-browsers"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/18704443-restrict-access-to-claude-mobile-apps"
+        }
+      ],
+      "followsUp": {
+        "date": "2026-12-08",
+        "id": "2026-12-08-claude-admin-mobile-app-access-auto-connect",
+        "title": {
+          "cs": "Claude: správci omezí mobilní aplikace a zapnou automatické připojení",
+          "en": "Claude: admins can block mobile apps and auto-connect tools"
+        }
+      }
+    },
+    {
+      "id": "2026-12-15-microsoft-sharepoint-onedrive-copilot-model-choice-january",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-15",
+      "title": {
+        "cs": "SharePoint a OneDrive: Copilot nabídne od ledna výběr modelu",
+        "en": "SharePoint and OneDrive: Copilot model choice planned for January"
+      },
+      "summary": {
+        "cs": "Microsoft 15. prosince přidal do roadmapy (ID 582729) funkci pro Copilot v SharePointu a OneDrivu: uživatelé ve firmách se zapnutými Copilot Credits si zvolí model i úroveň uvažování od Light po Max. Výchozí Auto je součástí licence Microsoft 365 Copilot, konkrétní model čerpá Copilot Credits. Obecná dostupnost je plánovaná na leden 2027.",
+        "en": "On December 15, Microsoft’s roadmap (ID 582729) added model choice for Copilot in SharePoint and OneDrive: where Copilot Credits are enabled, users can pick a model and reasoning effort from Light to Max. Auto stays the default, included with Microsoft 365 Copilot; a specific model uses Copilot Credits. General availability is planned for January 2027."
+      },
+      "why": {
+        "cs": "Na školení vysvětli, že Auto je v licenci, kdežto konkrétní model čerpá kredity za daný chat. Správce určí, kteří poskytovatelé modelů budou ve firmě dostupní.",
+        "en": "In workshops, explain that Auto is included while a specific model draws credits for that chat. Admins decide which model providers will be available."
+      },
+      "sources": [
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582729"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-openai-chatgpt-skydive-mac-business-premium",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-14",
+      "title": {
+        "cs": "ChatGPT Skydive ovládá Mac; v Business Premium i v Česku",
+        "en": "ChatGPT Skydive operates your Mac, also for EEA Business Premium"
+      },
+      "summary": {
+        "cs": "OpenAI 14. prosince spustil Skydive: ChatGPT v aplikaci pro macOS vidí obrazovku a na napsaný či vyslovený pokyn kliká, píše a přepíná aplikace. Ve firmách ho dostávají uživatelé s přiděleným místem Premium v ChatGPT Business, a to i v Česku; tarifu Pro v Česku zatím chybí. Čerpá z limitů ChatGPT Work a Codexu.",
+        "en": "On December 14, OpenAI launched Skydive: ChatGPT’s macOS app sees the screen and clicks, types and switches apps on typed or spoken commands. It’s rolling out to assigned ChatGPT Business Premium seats everywhere, including the EEA; Pro users in the EEA don’t get it yet. It draws on ChatGPT Work and Codex limits."
+      },
+      "why": {
+        "cs": "Pro firemní pravidla: před odesláním zprávy či trvalým smazáním souborů Skydive čeká na kontrolu. Obraz ani zvuk podle OpenAI neukládá; přepis a záznam akcí může uložit, když bezpečnostní kontrola něco zachytí.",
+        "en": "For company policies: Skydive pauses for review before sending messages or permanently deleting files. OpenAI keeps no screen video or audio, but may keep a transcript and action record if safety checks flag something."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive/"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac"
+        },
+        {
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-tip-m365-copilot-chat-blocked-custom-policy-link",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-09-23",
+      "title": {
+        "cs": "Copilot Chat: zablokovaní uživatelé uvidí odkaz na firemní pravidla",
+        "en": "Copilot Chat: show blocked users a company policy link"
+      },
+      "summary": {
+        "cs": "Podle poznámek k vydání Microsoft 365 Copilot z 23. září může správce, který zablokoval Copilot Chat přes Integrated Apps, zobrazit uživatelům odkaz na firemní pravidla nebo interní návod. Na stránce o vypnutém Copilot Chatu pak uvidí text View info from your organization.",
+        "en": "Per the Microsoft 365 Copilot release notes of September 23, admins who block Copilot Chat through Integrated Apps can show users a link to company policy or internal guidance. The turned-off page then shows View info from your organization."
+      },
+      "why": {
+        "cs": "V centru pro správu Microsoft 365 > Copilot > Settings > View all vyber Custom link for blocked Microsoft Copilot app a zadej adresu návodu. Platí jen pro blokování přes Integrated Apps.",
+        "en": "In Microsoft 365 admin center > Copilot > Settings > View all, select Custom link for blocked Microsoft Copilot app and enter your guidance URL. It only applies to blocking through Integrated Apps."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/copilot/manage/manage-copilot-chat"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-tip-m365-copilot-cowork-planner-plugin",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-11-17",
+      "title": {
+        "cs": "Copilot Cowork pracuje s plány a úkoly z Planneru",
+        "en": "Copilot Cowork works with your Planner plans and tasks"
+      },
+      "summary": {
+        "cs": "Microsoft 17. listopadu na Ignite uvolnil pro Copilot Cowork plugin Planneru (obecně dostupný). Copilot Cowork pak ukáže úkoly přiřazené napříč plány, sestaví stavový report, z excelové tabulky či zápisu ze schůzky založí plán a podle poznámek k úkolu připraví dokument. Bez tvého schválení v Planneru nic nezmění.",
+        "en": "Microsoft made the Planner plugin for Copilot Cowork generally available at Ignite on November 17. It can then show tasks assigned to you across plans, build a status report, turn an Excel sheet or meeting notes into a plan and draft deliverables from task notes. Nothing changes in Planner without your approval."
+      },
+      "why": {
+        "cs": "Potřebuješ licenci Microsoft 365 Copilot, přístup ke Copilot Coworku a plugin povolený správcem. V aplikaci Microsoft Copilot otevři Plugins, vyber Planner Plugin a připoj ho; plány Premium zatím nepodporuje.",
+        "en": "You need a Microsoft 365 Copilot license, Copilot Cowork access and an admin-allowed plugin. In the Microsoft Copilot app, open Plugins, select Planner Plugin and connect it; Premium plans aren’t supported yet."
+      },
+      "sources": [
+        {
+          "name": "Microsoft",
+          "url": "https://support.microsoft.com/en-us/planner/planner-plugin-overview"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://support.microsoft.com/en-us/planner/turn-on-planner-plugin-cowork"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/whats-new-in-copilot-cowork-at-ignite-2026/4572242"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-tip-claude-cowork-edr-sensor-vm",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-11-02",
+      "title": {
+        "cs": "Claude Cowork pustí firemní EDR do svého virtuálního stroje",
+        "en": "Claude Cowork: run your EDR sensor inside its VM"
+      },
+      "summary": {
+        "cs": "Anthropic 2. listopadu v tarifech Team a Enterprise zkušebně umožnil spustit firemní senzor EDR (detekce a reakce na koncových zařízeních) uvnitř virtuálního stroje, ve kterém Claude Cowork na počítači uživatele spouští příkazy a kód. Platí pro Claude Desktop na macOS a Windows; cloudové relace Coworku nepokrývá.",
+        "en": "Since November 2, Anthropic has let Team and Enterprise plans trial running their endpoint detection and response (EDR) sensor inside the virtual machine where Claude Cowork runs commands and code on a user’s computer. It works in Claude Desktop on macOS and Windows; Cowork sessions in the cloud aren’t covered."
+      },
+      "why": {
+        "cs": "Nasazuje se přes MDM na macOS, nebo politikou v registru (GPO, Intune) na Windows, kde chce Claude Desktop .msix 4.4212.0+. Senzor vidí i prompty, soubory a odpovědi; data jdou dodavateli EDR.",
+        "en": "Deploy it via MDM on macOS or registry policy (GPO, Intune) on Windows, which needs the Claude Desktop .msix build 4.4212.0+. The sensor sees prompts, files and responses; data goes to your EDR vendor."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/17828685-run-your-endpoint-detection-and-response-edr-sensor-in-claude-cowork-on-claude-desktop"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/cowork-edr-sensors-beta"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-tip-claude-code-eval-builder-code-review",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-14",
+      "title": {
+        "cs": "Pro vývojáře: /eval-builder prověří /code-review na starých chybách",
+        "en": "For developers: /eval-builder tests /code-review on past bugs"
+      },
+      "summary": {
+        "cs": "Anthropic 14. prosince přidal do Claude Code příkaz /eval-builder (veřejná beta, placené tarify Claude): najde v historii Gitu pull requesty, které zanesly později opravenou chybu, a ukáže, které z nich by /code-review zachytil. Pak pomůže doplnit pravidla do REVIEW.md a test zopakovat.",
+        "en": "On December 14, Anthropic added /eval-builder to Claude Code (public beta, paid Claude plans): it finds pull requests in your Git history that introduced bugs you later fixed and shows which ones /code-review would have caught. It then helps you add REVIEW.md rules and rerun the test."
+      },
+      "why": {
+        "cs": "V kořeni repozitáře spusť v terminálu /eval-builder. Potřebuješ předplatné Claude (API klíč nestačí), zapnutou telemetrii a plný klon repozitáře; s HIPAA nejde a test i běh čerpají limity.",
+        "en": "Run /eval-builder in the terminal at your repository root. You need a Claude subscription (not an API key), telemetry on and a full clone; it’s unavailable with HIPAA, and runs count toward usage."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://code.claude.com/docs/en/eval-builder"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://code.claude.com/docs/en/changelog"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "date": "2026-12-15",
+      "title": {
+        "cs": "Eurostat: 15. prosince vyjdou data o IT ve firmách za 2026",
+        "en": "Eurostat: 2026 data on enterprise ICT use out December 15"
+      },
+      "note": {
+        "cs": "Šetření zahrnuje i používání AI. Za Česko ČSÚ 5. 11. uvedl, že AI používá 35 % firem s 10+ zaměstnanci (dvojnásobek proti 2025); Eurostat vydá data za EU.",
+        "en": "The survey covers AI too. Czechia’s statistics office reported on November 5 that 35% of firms with 10+ staff use AI (double 2025’s share); Eurostat publishes EU data."
+      },
+      "sources": [
+        {
+          "name": "European Commission",
+          "url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar"
+        },
+        {
+          "name": "Český statistický úřad",
+          "url": "https://csu.gov.cz/produkty/ai-pouzivaji-v-cesku-tri-ctvrtiny-velkych-firem"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-15",
+      "title": {
+        "cs": "EU: Komise může 15. prosince představit Quality Jobs Act",
+        "en": "EU: Commission may present Quality Jobs Act on December 15"
+      },
+      "note": {
+        "cs": "Termín je jen orientační (plán Komise) a může se posunout. Návrh má aktualizovat ochranu zaměstnanců; konzultace se týkaly i algoritmického řízení (software přiděluje či hodnotí úkoly) a AI v práci.",
+        "en": "The date is only indicative (Commission planning) and may slip. The proposal is to update worker protections; consultations covered algorithmic management (software assigning or rating tasks) and AI at work."
+      },
+      "sources": [
+        {
+          "name": "European Commission",
+          "url": "https://ec.europa.eu/transparency/documents-register/api/files/preview/090166e536f26473"
+        },
+        {
+          "name": "European Commission",
+          "url": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/rights-work/quality-jobs-companies-and-workers-europe_en"
+        }
+      ],
+      "tentative": true
+    },
+    {
+      "date": "2026-12-16",
+      "title": {
+        "cs": "Microsoft 365: aplikace Calendar, People a Files (companions) skončí 16. prosince",
+        "en": "Microsoft 365 companion apps (Calendar, People, Files) retire December 16"
+      },
+      "note": {
+        "cs": "Správci je musí odebrat ze všech zařízení a zastavit instalace přes Intune (správa firemních zařízení); data nezmizí. Místo nich Outlook, Teams, vyhledávání ve Windows, OneDrive a Copilot.",
+        "en": "Admins must remove them from all devices and stop Intune installs; no data is lost. Use Outlook, Teams, Windows search, OneDrive and Copilot instead."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365-apps/companions/companion-app-retirement"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-17",
+      "title": {
+        "cs": "Claude projects: od 17. prosince se u způsobilých Team organizací začnou zapínat",
+        "en": "Claude projects: start turning on for eligible Team orgs December 17"
+      },
+      "note": {
+        "cs": "Nová verze projektů (veřejná beta): kdo ji nechce, ať vlastník před 17. 12. zvolí Keep disabled v Organization settings > Projects. Enterprise ji má vypnutou, dokud ji vlastník nezapne.",
+        "en": "New version of projects (public beta). To opt out, an Owner picks Keep disabled in Organization settings > Projects before December 17; Enterprise stays off until an Owner enables it."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/18672918-turn-on-the-new-version-of-projects-for-your-team-or-enterprise-organization"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/claude-projects-beta-team-enterprise"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-31",
+      "title": {
+        "cs": "Copilot Business: akční ceny přes partnery CSP platí do 31. prosince",
+        "en": "Copilot Business: CSP promotional pricing ends December 31"
+      },
+      "note": {
+        "cs": "Způsobilí zákazníci v CSP (nákup přes partnera) mají Copilot Business o 15 % levněji (1–300 licencí, roční předplatné i platba), v balíčku s Business Basic o 25 %.",
+        "en": "Through December 31, eligible CSP customers get standalone Copilot Business at 15% off (1–300 seats, annual term and billing) and 25% off Business Basic + Copilot Business."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/partner-center/announcements/2026-october"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-31",
+      "title": {
+        "cs": "Power Apps Vibe: po 31. prosinci aplikace neotevřeš",
+        "en": "Power Apps Vibe: apps become inaccessible after December 31"
+      },
+      "note": {
+        "cs": "Editace skončila 30. 11.; do 31. 12. jde aplikaci převést tlačítkem Migrate app do Copilot Studia, nebo stáhnout zdrojový kód a znovu ji postavit v Copilot Studiu či Copilot Coworku.",
+        "en": "Editing ended November 30; by December 31, move apps to Copilot Studio via Migrate app, or download the source code and rebuild in Copilot Studio or Copilot Cowork."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-apps/vibe/migrate-apps"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-15",
+      "title": {
+        "cs": "Purview: od 15. ledna staré zásady Teams přestanou platit pro interakce Copilota",
+        "en": "Purview: legacy Teams policies stop covering Copilot interactions January 15"
+      },
+      "note": {
+        "cs": "Zásady uchovávání „Teams chats and Copilot interactions“ pokryjí jen Teams; na konverzace s Copilotem (i starší) se přestanou vztahovat. Správce má včas založit zásadu s umístěním Microsoft Copilot Experiences.",
+        "en": "‘Teams chats and Copilot interactions’ retention policies become Teams-only and stop retaining or deleting Copilot interactions, even earlier ones. Admins should create a Microsoft Copilot Experiences policy early."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/purview/create-retention-policies"
+        }
+      ],
+      "tentative": false
+    }
+  ]
+}

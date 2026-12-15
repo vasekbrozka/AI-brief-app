@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "terms": [
     {
       "id": "quantization",
@@ -3006,6 +3006,45 @@
       "short": {
         "cs": "Nastavení v centru pro správu Microsoft 365, které určuje, kdo smí používat funkce Copilota placené podle spotřeby, třeba Copilot Cowork nebo Code, a kolik kreditů smí měsíčně utratit.",
         "en": "A Microsoft 365 admin center setting that decides who can use Copilot’s pay-as-you-go features, such as Copilot Cowork or Code, and how many credits they may spend each month."
+      }
+    },
+    {
+      "id": "model-router",
+      "term": {
+        "cs": "Směrovač modelů (model router)",
+        "en": "Model router"
+      },
+      "aliases": [
+        "směrovač modelů",
+        "směrovače modelů",
+        "směrovačem modelů",
+        "směrovači modelů",
+        "model router",
+        "model routers"
+      ],
+      "short": {
+        "cs": "Funkce, která místo uživatele vybere pro každý dotaz nebo chat vhodný AI model, případně i úroveň úsilí: jednoduché úkoly svěří menšímu a levnějšímu modelu, složité tomu nejschopnějšímu.",
+        "en": "A feature that picks the AI model, and sometimes the effort level, for each chat or request: simple tasks go to a smaller, cheaper model, complex ones to the most capable."
+      }
+    },
+    {
+      "id": "independent-processor",
+      "term": {
+        "cs": "Nezávislý zpracovatel (independent processor)",
+        "en": "Independent processor"
+      },
+      "aliases": [
+        "nezávislý zpracovatel",
+        "nezávislého zpracovatele",
+        "nezávislým zpracovatelem",
+        "nezávislí zpracovatelé",
+        "nezávislé zpracovatele",
+        "independent processor",
+        "independent processors"
+      ],
+      "short": {
+        "cs": "Poskytovatel AI modelu, který data z Microsoft 365 zpracovává mimo prostředí Microsoftu a podle vlastních podmínek, takže pro ně neplatí smlouvy Microsoftu. Takto Copilot nabízí třeba modely Mistralu a xAI; správce je musí povolit.",
+        "en": "An AI model provider that processes Microsoft 365 data outside Microsoft’s environment under its own terms, so Microsoft’s agreements don’t cover it. Copilot offers models from Mistral and xAI this way; admins must enable them."
       }
     }
   ]
