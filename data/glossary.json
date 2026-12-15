@@ -676,8 +676,8 @@
         "Coworkem"
       ],
       "short": {
-        "cs": "Režim Claude pro delší samostatnou práci: když úkol vyžaduje spuštění kódu nebo práci se soubory, Claude ho dokončí v cloudu a vrátí hotový dokument, analýzu či prezentaci.",
-        "en": "A Claude mode for longer, hands-off work: when a task needs running code or working with files, Claude finishes it in the cloud and returns a finished document, analysis, or deck."
+        "cs": "Režim Claude pro delší samostatnou práci: když úkol vyžaduje spuštění kódu nebo práci se soubory, Claude ho dokončí v izolovaném virtuálním stroji na tvém počítači nebo v cloudu a vrátí hotový dokument, analýzu či prezentaci.",
+        "en": "A Claude mode for longer, hands-off work: tasks that need code or files run in an isolated virtual machine on your computer or in the cloud, and Claude returns a finished document, analysis, or deck."
       }
     },
     {
@@ -1795,7 +1795,9 @@
         "effort levels",
         "úroveň uvažování",
         "úrovně uvažování",
-        "úrovní uvažování"
+        "úrovní uvažování",
+        "reasoning effort",
+        "reasoning effort level"
       ],
       "short": {
         "cs": "Nastavení, kolik času a „přemýšlení“ model věnuje odpovědi. Nižší úroveň je rychlejší a levnější, vyšší důkladnější, ale pomalejší a dražší.",
@@ -2347,8 +2349,8 @@
     {
       "id": "claude-models",
       "term": {
-        "cs": "Modely Claude: Fable, Opus",
-        "en": "Claude models: Fable, Opus"
+        "cs": "Modely Claude (Haiku, Sonnet, Opus, Fable)",
+        "en": "Claude models (Haiku, Sonnet, Opus, Fable)"
       },
       "aliases": [
         "Fable",
@@ -2357,11 +2359,12 @@
         "Opusem",
         "Sonnet",
         "Sonnetu",
-        "Sonnetem"
+        "Sonnetem",
+        "Haiku"
       ],
       "short": {
-        "cs": "Fable, Opus a Sonnet jsou názvy řad jazykových modelů Claude od Anthropicu; číslo za názvem označuje verzi, například Fable 5.2, Opus 5.5 nebo Sonnet 5.5.",
-        "en": "Fable, Opus, and Sonnet are names of Anthropic’s Claude language-model lines; the number after the name is the version, for example Fable 5.2, Opus 5.5, or Sonnet 5.5."
+        "cs": "Haiku, Sonnet, Opus a Fable jsou názvy řad jazykových modelů Claude od Anthropicu; číslo za názvem označuje verzi, například Haiku 5.5, Sonnet 5.5, Opus 5.5 nebo Fable 5.2.",
+        "en": "Haiku, Sonnet, Opus, and Fable are names of Anthropic’s Claude language-model lines; the number after the name is the version, for example Haiku 5.5, Sonnet 5.5, Opus 5.5, or Fable 5.2."
       }
     },
     {

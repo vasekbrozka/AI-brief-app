@@ -3073,37 +3073,37 @@
     {
       "slug": "2026-12-15-claude-enterprise-auto-model-router-beta",
       "date": "2026-12-15",
-      "topic": "Anthropic 14. 12. (changelog claude.com „Model router now available in beta“; článek claude.com/resources/articles/auto-model-router, datePublished 14. 12.; nápověda support.claude.com 18415222, dateModified 14. 12.; T1): Claude Enterprise — směrovač modelů Auto (beta) ve sjednoceném Claude (chat + Cowork), vybírá Haiku/Sonnet/Opus 5.5 a úroveň úsilí podle první zprávy; zapíná správce (Organization settings > Models, celá organizace nebo vlastní role); přebije limity modelů a úsilí u těchto tří modelů; cena podle zvoleného modelu, v testech Anthropicu zhruba nákladově neutrální; požadavky směrovače uchovává 28 dní; nejde se ZDR, HIPAA a CMEK"
+      "topic": "Anthropic 14. 12. (changelog claude.com „Model router now available in beta“; článek claude.com/resources/articles/auto-model-router, datePublished 14. 12.; nápověda support.claude.com 18415222, dateModified 14. 12.; T1): Claude Enterprise — směrovač modelů Auto (beta) ve sjednoceném Claude (chat + Cowork), vybírá Haiku/Sonnet/Opus 5.5 a úroveň úsilí podle první zprávy; zapíná správce (Organization settings > Models, celá organizace nebo vlastní role); přebije limity modelů a úsilí u těchto tří modelů; cena podle zvoleného modelu, v testech Anthropicu zhruba nákladově neutrální; požadavky směrovače uchovává 28 dní; nejde se ZDR, HIPAA a CMEK | po kontrole 5c: firmy s menším výchozím modelem platily o něco víc; uchování 28 dní i po smazání chatu či při kratší retenci; zapnutí pro firmu či vybranou roli"
     },
     {
       "slug": "2026-12-15-microsoft-copilot-cowork-mistral-large-4-frontier",
       "date": "2026-12-15",
-      "topic": "Microsoft 14. 12. (Learn copilot/implement/mistral-ai-large „Use the Mistral AI Large model in Microsoft Online Services (Copilot Cowork)“, ms.date 14. 12.; Learn cowork-models a whats-new Coworku, sekce December 2026; T1): Mistral Large 4 v Copilot Coworku pro organizace v programu Frontier, první model s otevřenými váhami, mimo Auto, ve výchozím stavu vypnutý; Mistral jako nezávislý zpracovatel — neplatí Product Terms, DPA ani závazky k umístění dat; zapnutí v Copilot > Settings > View all (AI providers operating as independent processors, Additional AI model choices (Frontier)), nutné účtování Copilot Credits podle využití"
+      "topic": "Microsoft 14. 12. (Learn copilot/implement/mistral-ai-large „Use the Mistral AI Large model in Microsoft Online Services (Copilot Cowork)“, ms.date 14. 12.; Learn cowork-models a whats-new Coworku, sekce December 2026; T1): Mistral Large 4 v Copilot Coworku pro organizace v programu Frontier, první model s otevřenými váhami, mimo Auto, ve výchozím stavu vypnutý; Mistral jako nezávislý zpracovatel — neplatí Product Terms, DPA ani závazky k umístění dat; zapnutí v Copilot > Settings > View all (AI providers operating as independent processors, Additional AI model choices (Frontier)), nutné účtování Copilot Credits podle využití | po kontrole 5c: Frontier v titulku, Auto ho nevybere, neplatí ani Customer Copyright Commitment; cesta v centru pro správu Microsoft 365, role AI či globální správce, v nastavení Mistral AI Large"
     },
     {
       "slug": "2026-12-15-claude-enterprise-cost-tags-chats-sessions",
       "date": "2026-12-15",
-      "topic": "Anthropic 11. 12. (changelog claude.com „Tags on chats and sessions are now in beta“; nápověda support.claude.com 18251257 „Track spend by cost code with project tags“, dateModified 11. 12.; T1; nalezeno scoutem C+D+E): Claude Enterprise — štítky nákladů (kód střediska, klienta) kromě projektů i na chaty, relace Claude Code a úlohy Coworku (beta, /tags), pro chaty zapíná vlastník (Organization settings > Organization > Tags, Chats and sessions: Optional), výdaje v Spend > Usage > Spend by tag, využití pokryté místy se nepočítá; nejde u dat mimo USA, HIPAA, CMEK, ZDR"
+      "topic": "Anthropic 11. 12. (changelog claude.com „Tags on chats and sessions are now in beta“; nápověda support.claude.com 18251257 „Track spend by cost code with project tags“, dateModified 11. 12.; T1; nalezeno scoutem C+D+E): Claude Enterprise — štítky nákladů (kód střediska, klienta) kromě projektů i na chaty, relace Claude Code a úlohy Coworku (beta, /tags), pro chaty zapíná vlastník (Organization settings > Organization > Tags, Chats and sessions: Optional), výdaje v Spend > Usage > Spend by tag, využití pokryté místy se nepočítá; nejde u dat mimo USA, HIPAA, CMEK, ZDR | po kontrole 5c: titulek bez slibu přesného rozúčtování a s betou; štítek volí uživatel, Claude ho nekontroluje; hodnoty vidí všichni; místa se nepočítají; výjimky mimo jiné"
     },
     {
       "slug": "2026-12-15-microsoft-copilot-legacy-scheduled-prompts-retire-january-25",
       "date": "2026-12-15",
-      "topic": "Microsoft 14. 12. (Learn copilot/manage/scheduled-prompts, updated_at 14. 12. 18:37 UTC; verze z 8. 12. uváděla 31. 12. 2026; T1): konec starých naplánovaných promptů na Power Platform posunut z 31. 12. 2026 na 25. 1. 2027; znovu založit jako naplánované úlohy (10 aktivních, 50 celkem na uživatele); odpovědi zůstanou v historii; prompty z veřejného náhledu v Power Automate vyprší před 31. 12.; inventura skriptem PowerShell (správce Power Platform); radar od 8. 12. nesl 31. 12. — termín z radaru vyřazen"
+      "topic": "Microsoft 14. 12. (Learn copilot/manage/scheduled-prompts, updated_at 14. 12. 18:37 UTC; verze z 8. 12. uváděla 31. 12. 2026; T1): konec starých naplánovaných promptů na Power Platform posunut z 31. 12. 2026 na 25. 1. 2027; znovu založit jako naplánované úlohy (10 aktivních, 50 celkem na uživatele); odpovědi zůstanou v historii; prompty z veřejného náhledu v Power Automate vyprší před 31. 12.; inventura skriptem PowerShell (správce Power Platform); radar od 8. 12. nesl 31. 12. — termín z radaru vyřazen | po kontrole 5c: atribuce ke stránce Learn (dřív uváděla 31. 12.); nové úlohy na kartě Work IQ a mimo zásadu connected experiences"
     },
     {
       "slug": "2026-12-15-claude-mobile-restriction-covers-mobile-browsers",
       "date": "2026-12-15",
-      "topic": "Anthropic 9. 12. (changelog claude.com „Mobile restrictions cover browsers, notifications, and calls“; nápověda support.claude.com 18704443, dateModified 10. 12.; T1; nalezeno scoutem C+D+E; followsUp 8. 12.): blokace mobilních aplikací v tarifech Team a Enterprise nově pokrývá i claude.ai v mobilních prohlížečích a push oznámení (i hovory Claude Duet), bez nového nastavení; uživatelé nedostanou upozornění; část prohlížečů nejde rozpoznat; desktop a prohlížeč počítače beze změny"
+      "topic": "Anthropic 9. 12. (changelog claude.com „Mobile restrictions cover browsers, notifications, and calls“; nápověda support.claude.com 18704443, dateModified 10. 12.; T1; nalezeno scoutem C+D+E; followsUp 8. 12.): blokace mobilních aplikací v tarifech Team a Enterprise nově pokrývá i claude.ai v mobilních prohlížečích a push oznámení (i hovory Claude Duet), bez nového nastavení; uživatelé nedostanou upozornění; část prohlížečů nejde rozpoznat; desktop a prohlížeč počítače beze změny | po kontrole 5c: obě volby jmenovitě; kdo už blokuje, má zablokovaný i prohlížeč bez upozornění uživatelů; Claude for Intune s Block unmanaged apps; některá oznámení dál"
     },
     {
       "slug": "2026-12-15-microsoft-sharepoint-onedrive-copilot-model-choice-january",
       "date": "2026-12-15",
-      "topic": "Microsoft 15. 12. (roadmapa M365 582729 „Choose the AI model and reasoning effort in SharePoint and OneDrive“, RSS 15. 12. 00:07 UTC, In development, Worldwide, T1): Copilot v SharePointu a OneDrivu — výběr modelu a úrovně uvažování (Light–Max) pro firmy se zapnutými Copilot Credits; Auto zůstává výchozí a je v licenci Microsoft 365 Copilot, konkrétní model čerpá Copilot Credits za daný chat; správce určuje poskytovatele modelů; GA leden 2027"
+      "topic": "Microsoft 15. 12. (roadmapa M365 582729 „Choose the AI model and reasoning effort in SharePoint and OneDrive“, RSS 15. 12. 00:07 UTC, In development, Worldwide, T1): Copilot v SharePointu a OneDrivu — výběr modelu a úrovně uvažování (Light–Max) pro firmy se zapnutými Copilot Credits; Auto zůstává výchozí a je v licenci Microsoft 365 Copilot, konkrétní model čerpá Copilot Credits za daný chat; správce určuje poskytovatele modelů; GA leden 2027 | po kontrole 5c: titulek „má nabídnout“ podle roadmapy; Auto = model vybere Copilot sám"
     },
     {
       "slug": "2026-12-15-openai-chatgpt-skydive-mac-business-premium",
       "date": "2026-12-15",
-      "topic": "OpenAI 14. 12. (openai.com/index/meet-skydive, RSS 14. 12. 18:00 GMT; nápověda help.openai.com 20001745; 9to5Mac 14. 12., The Register 15. 12.; nalezeno scoutem A+B): Skydive — ChatGPT v aplikaci pro macOS ovládá počítač podle psaných i hlasových pokynů; Pro mimo EHP, UK a Švýcarsko, Business Premium všude včetně EHP; čerpá limity ChatGPT Work a Codexu; před odesláním zprávy či trvalým smazáním čeká na kontrolu; podle OpenAI neukládá obraz ani zvuk"
+      "topic": "OpenAI 14. 12. (openai.com/index/meet-skydive, RSS 14. 12. 18:00 GMT; nápověda help.openai.com 20001745; 9to5Mac 14. 12., The Register 15. 12.; nalezeno scoutem A+B): Skydive — ChatGPT v aplikaci pro macOS ovládá počítač podle psaných i hlasových pokynů; Pro mimo EHP, UK a Švýcarsko, Business Premium všude včetně EHP; čerpá limity ChatGPT Work a Codexu; před odesláním zprávy či trvalým smazáním čeká na kontrolu; podle OpenAI neukládá obraz ani zvuk | po kontrole 5c: místo Premium v ChatGPT Business (ne Microsoft 365 Business Premium); pauza na pár sekund a rada sledovat; uložit může i textový souhrn obrazovky"
     },
     {
       "slug": "2026-12-15-tip-m365-copilot-chat-blocked-custom-policy-link",
@@ -3113,18 +3113,13 @@
     {
       "slug": "2026-12-15-tip-m365-copilot-cowork-planner-plugin",
       "date": "2026-12-15",
-      "topic": "tip: Copilot Cowork — plugin Planneru (Tech Community „What's new in Copilot Cowork at Ignite 2026“, 17. 11., „Planner and Viva Engage plugins, generally available“; Microsoft Support planner-plugin-overview a turn-on-planner-plugin-cowork; whats-new Coworku, November 2026; T1; stopa scouta A+B): úkoly napříč plány, stavový report, plán z Excelu či zápisu, práce na úkolu; změny až po schválení; licence M365 Copilot, přístup ke Coworku, povolení organizací; Premium plány nepodporuje"
+      "topic": "tip: Copilot Cowork — plugin Planneru (Tech Community „What's new in Copilot Cowork at Ignite 2026“, 17. 11., „Planner and Viva Engage plugins, generally available“; Microsoft Support planner-plugin-overview a turn-on-planner-plugin-cowork; whats-new Coworku, November 2026; T1; stopa scouta A+B): úkoly napříč plány, stavový report, plán z Excelu či zápisu, práce na úkolu; změny až po schválení; licence M365 Copilot, přístup ke Coworku, povolení organizací; Premium plány nepodporuje | po kontrole 5c: vypuštěno „plány Premium“ (v citovaných zdrojích není); cesta Plugins > karta Cowork > Install > Connect; schválení jako tvrzení Microsoftu"
     },
     {
       "slug": "2026-12-15-tip-claude-cowork-edr-sensor-vm",
       "date": "2026-12-15",
-      "topic": "tip: Claude Cowork — firemní senzor EDR ve virtuálním stroji Coworku (changelog claude.com 2. 11. „Claude Cowork now supports EDR sensors“; nápověda support.claude.com 17828685, dateModified 11. 12.; T1; stopa scouta C+D+E): beta pro Team a Enterprise, Claude Desktop na macOS a Windows (.msix 4.4212.0+), nasazení přes MDM / registr (GPO, Intune), jen lokální VM, ne cloudové relace; senzor vidí prompty, soubory a odpovědi, data jdou dodavateli EDR"
-    },
-    {
-      "slug": "2026-12-15-tip-claude-code-eval-builder-code-review",
-      "date": "2026-12-15",
-      "topic": "tip: Claude Code 2.1.347 (changelog code.claude.com 14. 12.; dokumentace code.claude.com/docs/en/eval-builder, T1; stopa scouta C+D+E) — /eval-builder (veřejná beta, placené tarify): najde v historii Gitu pull requesty se později opravenou chybou, ukáže, co by /code-review zachytil, pomůže s pravidly v REVIEW.md; bez API klíčů, se zapnutou telemetrií, plný klon, ne s HIPAA, čerpá limity"
+      "topic": "tip: Claude Cowork — firemní senzor EDR ve virtuálním stroji Coworku (changelog claude.com 2. 11. „Claude Cowork now supports EDR sensors“; nápověda support.claude.com 17828685, dateModified 11. 12.; T1; stopa scouta C+D+E): beta pro Team a Enterprise, Claude Desktop na macOS a Windows (.msix 4.4212.0+), nasazení přes MDM / registr (GPO, Intune), jen lokální VM, ne cloudové relace; senzor vidí prompty, soubory a odpovědi, data jdou dodavateli EDR | po kontrole 5c: jen schválení dodavatelé (Microsoft Defender mezi nimi není), senzor hlásí a neblokuje, 4.4212.0+ na macOS i Windows"
     }
   ],
-  "updated": "2026-12-15T03:32:46Z"
+  "updated": "2026-12-15T03:49:45Z"
 }

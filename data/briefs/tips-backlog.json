@@ -9102,12 +9102,12 @@
         "en": "Copilot Cowork works with your Planner plans and tasks"
       },
       "summary": {
-        "cs": "Microsoft 17. listopadu na Ignite uvolnil pro Copilot Cowork plugin Planneru (obecně dostupný). Copilot Cowork pak ukáže úkoly přiřazené napříč plány, sestaví stavový report, z excelové tabulky či zápisu ze schůzky založí plán a podle poznámek k úkolu připraví dokument. Bez tvého schválení v Planneru nic nezmění.",
-        "en": "Microsoft made the Planner plugin for Copilot Cowork generally available at Ignite on November 17. It can then show tasks assigned to you across plans, build a status report, turn an Excel sheet or meeting notes into a plan and draft deliverables from task notes. Nothing changes in Planner without your approval."
+        "cs": "Microsoft 17. listopadu na Ignite uvolnil pro Copilot Cowork plugin Planneru (obecně dostupný). Copilot Cowork pak ukáže úkoly přiřazené napříč plány, sestaví stavový report, z excelové tabulky či zápisu ze schůzky založí plán a podle poznámek k úkolu připraví dokument. Podle Microsoftu bez tvého schválení v Planneru nic nezmění.",
+        "en": "Microsoft made the Planner plugin for Copilot Cowork generally available at Ignite on November 17. It can then show tasks assigned to you across plans, build a status report, turn an Excel sheet or meeting notes into a plan and draft deliverables from task notes. Microsoft says nothing changes in Planner without your approval."
       },
       "why": {
-        "cs": "Potřebuješ licenci Microsoft 365 Copilot, přístup ke Copilot Coworku a plugin povolený správcem. V aplikaci Microsoft Copilot otevři Plugins, vyber Planner Plugin a připoj ho; plány Premium zatím nepodporuje.",
-        "en": "You need a Microsoft 365 Copilot license, Copilot Cowork access and an admin-allowed plugin. In the Microsoft Copilot app, open Plugins, select Planner Plugin and connect it; Premium plans aren’t supported yet."
+        "cs": "Potřebuješ licenci Microsoft 365 Copilot, přístup ke Copilot Coworku a plugin povolený správcem. V aplikaci Microsoft Copilot otevři Plugins, kartu pro Copilot Cowork, u Planner Plugin zvol Install a pak Connect.",
+        "en": "You need a Microsoft 365 Copilot license, Copilot Cowork access and an admin-allowed plugin. In the Microsoft Copilot app, open Plugins, the Copilot Cowork tab, then Planner Plugin: Install and Connect."
       },
       "sources": [
         {
@@ -9133,16 +9133,16 @@
       "verified": true,
       "eventDate": "2026-11-02",
       "title": {
-        "cs": "Claude Cowork pustí firemní EDR do svého virtuálního stroje",
-        "en": "Claude Cowork: run your EDR sensor inside its VM"
+        "cs": "Claude Cowork pustí EDR do svého virtuálního stroje (beta)",
+        "en": "Claude Cowork: run your EDR sensor inside its VM (beta)"
       },
       "summary": {
-        "cs": "Anthropic 2. listopadu v tarifech Team a Enterprise zkušebně umožnil spustit firemní senzor EDR (detekce a reakce na koncových zařízeních) uvnitř virtuálního stroje, ve kterém Claude Cowork na počítači uživatele spouští příkazy a kód. Platí pro Claude Desktop na macOS a Windows; cloudové relace Coworku nepokrývá.",
-        "en": "Since November 2, Anthropic has let Team and Enterprise plans trial running their endpoint detection and response (EDR) sensor inside the virtual machine where Claude Cowork runs commands and code on a user’s computer. It works in Claude Desktop on macOS and Windows; Cowork sessions in the cloud aren’t covered."
+        "cs": "Anthropic 2. listopadu v tarifech Team a Enterprise zkušebně umožnil spustit senzor EDR (detekce a reakce na koncových zařízeních) od schváleného dodavatele, třeba CrowdStrike či SentinelOne, uvnitř virtuálního stroje, kde Claude Cowork na počítači spouští příkazy a kód. Senzor aktivitu hlásí, neblokuje; cloudové relace Coworku nepokrývá. Microsoft Defender mezi schválenými není.",
+        "en": "Since November 2, Team and Enterprise plans can trial an approved vendor’s endpoint detection and response (EDR) sensor, such as CrowdStrike or SentinelOne, inside the virtual machine where Claude Cowork runs commands and code locally. The sensor reports activity but doesn’t block it; cloud Cowork sessions aren’t covered. Microsoft Defender isn’t on the list."
       },
       "why": {
-        "cs": "Nasazuje se přes MDM na macOS, nebo politikou v registru (GPO, Intune) na Windows, kde chce Claude Desktop .msix 4.4212.0+. Senzor vidí i prompty, soubory a odpovědi; data jdou dodavateli EDR.",
-        "en": "Deploy it via MDM on macOS or registry policy (GPO, Intune) on Windows, which needs the Claude Desktop .msix build 4.4212.0+. The sensor sees prompts, files and responses; data goes to your EDR vendor."
+        "cs": "Senzor vidí prompty, soubory i odpovědi a data posílá dodavateli EDR. Nasazuje se přes MDM (macOS) nebo politiku v registru (GPO, Intune) a chce Claude Desktop 4.4212.0+, na Windows build .msix.",
+        "en": "The sensor sees prompts, files and responses and sends data to your EDR vendor. Deploy via MDM (macOS) or registry policy (GPO, Intune); it needs Claude Desktop 4.4212.0+, the .msix build on Windows."
       },
       "sources": [
         {
@@ -9152,37 +9152,6 @@
         {
           "name": "Anthropic",
           "url": "https://claude.com/changelog/cowork-edr-sensors-beta"
-        }
-      ],
-      "added": "2026-12-15",
-      "used": "2026-12-15"
-    },
-    {
-      "slug": "tip-claude-code-eval-builder-code-review",
-      "category": "tools",
-      "theme": "claude",
-      "verified": true,
-      "eventDate": "2026-12-14",
-      "title": {
-        "cs": "Pro vývojáře: /eval-builder prověří /code-review na starých chybách",
-        "en": "For developers: /eval-builder tests /code-review on past bugs"
-      },
-      "summary": {
-        "cs": "Anthropic 14. prosince přidal do Claude Code příkaz /eval-builder (veřejná beta, placené tarify Claude): najde v historii Gitu pull requesty, které zanesly později opravenou chybu, a ukáže, které z nich by /code-review zachytil. Pak pomůže doplnit pravidla do REVIEW.md a test zopakovat.",
-        "en": "On December 14, Anthropic added /eval-builder to Claude Code (public beta, paid Claude plans): it finds pull requests in your Git history that introduced bugs you later fixed and shows which ones /code-review would have caught. It then helps you add REVIEW.md rules and rerun the test."
-      },
-      "why": {
-        "cs": "V kořeni repozitáře spusť v terminálu /eval-builder. Potřebuješ předplatné Claude (API klíč nestačí), zapnutou telemetrii a plný klon repozitáře; s HIPAA nejde a test i běh čerpají limity.",
-        "en": "Run /eval-builder in the terminal at your repository root. You need a Claude subscription (not an API key), telemetry on and a full clone; it’s unavailable with HIPAA, and runs count toward usage."
-      },
-      "sources": [
-        {
-          "name": "Anthropic",
-          "url": "https://code.claude.com/docs/en/eval-builder"
-        },
-        {
-          "name": "Anthropic",
-          "url": "https://code.claude.com/docs/en/changelog"
         }
       ],
       "added": "2026-12-15",
