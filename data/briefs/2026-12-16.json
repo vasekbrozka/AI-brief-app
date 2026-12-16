@@ -1,0 +1,389 @@
+{
+  "date": "2026-12-16",
+  "sample": false,
+  "headline": {
+    "cs": "Eurostat: AI používá 32,5 % firem v EU",
+    "en": "Eurostat: 32.5% of EU firms use AI"
+  },
+  "items": [
+    {
+      "id": "2026-12-16-eurostat-2026-ai-use-eu-enterprises-czechia",
+      "kind": "news",
+      "category": "research",
+      "highlight": true,
+      "verified": true,
+      "eventDate": "2026-12-15",
+      "title": {
+        "cs": "Eurostat: AI používá 32,5 % firem v EU",
+        "en": "Eurostat: 32.5% of EU firms use AI"
+      },
+      "summary": {
+        "cs": "Eurostat, statistický úřad EU, 15. prosince zveřejnil, že AI v roce 2026 používalo 32,5 % podniků v EU s deseti a více zaměstnanci, o 12,6 procentního bodu víc než loni. Mezi velkými firmami 70,8 %, mezi malými 28,8 %. Česko mělo třetí nejvyšší nárůst (17,8 bodu); Český statistický úřad uvádí za Česko 35 % firem.",
+        "en": "On December 15, Eurostat, the EU statistics office, reported that 32.5% of EU enterprises with ten or more employees used AI in 2026, up 12.6 percentage points on 2025. Among large firms it was 70.8%, among small ones 28.8%. Czechia posted the third-largest rise (17.8 points); the Czech Statistical Office reports 35% of Czech firms."
+      },
+      "why": {
+        "cs": "Do podkladů pro vedení: v EU vede analýza textu (20,7 % firem), v Česku tvorba textů, kódu či hlasu (31 %); za placené cloudové nástroje s generativní AI platí 17 % českých firem.",
+        "en": "For leadership decks: across the EU, text analysis leads (20.7% of firms); in Czechia, generating text, code or voice (31%). 17% of Czech firms pay for cloud generative AI tools."
+      },
+      "sources": [
+        {
+          "name": "European Commission",
+          "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php/Use_of_artificial_intelligence_in_enterprises"
+        },
+        {
+          "name": "Český statistický úřad",
+          "url": "https://csu.gov.cz/produkty/ai-pouzivaji-v-cesku-tri-ctvrtiny-velkych-firem"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-microsoft-copilot-sharepoint-enterprise-plugins",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-15",
+      "title": {
+        "cs": "Copilot v SharePointu nově umí pluginy z firemního registru",
+        "en": "Copilot in SharePoint now runs plugins from company registry"
+      },
+      "summary": {
+        "cs": "Microsoft 15. prosince v poznámkách k vydání oznámil, že Copilot v SharePointu nově používá pluginy z firemního registru. Plugin může spojovat skills, servery MCP a konektory a po jedné instalaci funguje i v Microsoft 365 Copilotu a Copilot Coworku. Roadmapa funkci vede jako obecně dostupnou od prosince.",
+        "en": "On December 15, Microsoft’s release notes said Copilot in SharePoint now uses plugins from the company plugin registry. A plugin can bundle skills, MCP servers and connectors, and once installed it also works in Microsoft 365 Copilot and Copilot Cowork. The roadmap lists it as generally available from December."
+      },
+      "why": {
+        "cs": "Uživatel plugin zapne v Copilotu na webu SharePointu přes tři tečky > Plugins. Správce pluginy spravuje v admin centru Microsoft 365 v registru nástrojů (Tools), takže firemní plugin stačí schválit jednou.",
+        "en": "Users enable it in SharePoint’s Copilot on the web: ‘…’ menu > Plugins. Admins manage plugins in the Tools registry of the Microsoft 365 admin center, so approving a company plugin once is enough."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?id=567669"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/plugins/overview"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-claude-salesforce-generally-available-team-enterprise",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-15",
+      "title": {
+        "cs": "Claude: Salesforce je obecně dostupný pro Team a Enterprise",
+        "en": "Claude: Salesforce plugin generally available on Team, Enterprise"
+      },
+      "summary": {
+        "cs": "Anthropic 15. prosince uvolnil Salesforce v Claude jako obecně dostupný pro tarify Team a Enterprise. Plugin spojuje konektor Salesforce se skills od Salesforce pro obchod a nově i pro marketing, Revenue Cloud a B2B Commerce: příprava na hovor, přehled obchodních příležitostí, kampaně či nabídky. Funguje v chatu i v Claude Coworku.",
+        "en": "On December 15, Anthropic made Salesforce in Claude generally available on Team and Enterprise plans. The plugin bundles the Salesforce connector with Salesforce-built skills for sales and now marketing, Revenue Cloud and B2B Commerce: call prep, pipeline reviews, campaigns or quotes. It works in chat and Claude Cowork."
+      },
+      "why": {
+        "cs": "Správce připojí Salesforce pro firmu, pak si každý přidá plugin v sekci Plugins a přihlásí se vlastním účtem. Claude vidí jen to, co dovolí práva v Salesforce; trvalé povolení (Always allow) dej nástrojům, kterým věříš.",
+        "en": "An admin connects Salesforce org-wide, then each user adds the plugin under Plugins and signs in with their own account. Claude sees only what Salesforce permissions allow; grant Always allow only to tools you trust."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/salesforce-in-claude-is-generally-available"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/16952186-use-salesforce-in-claude"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-openai-enterprise-ai-gap-top-firms-widening",
+      "kind": "news",
+      "category": "research",
+      "verified": true,
+      "eventDate": "2026-12-15",
+      "title": {
+        "cs": "Podle OpenAI se propast mezi firmami v AI prohlubuje",
+        "en": "OpenAI: the AI gap between companies is widening"
+      },
+      "summary": {
+        "cs": "OpenAI 15. prosince zveřejnila data zákazníků ChatGPT Enterprise: firmy kolem mediánu za poslední rok využití AI víc než zdvojnásobily, ale horních 10 % firem vytvořilo v listopadu na aktivního uživatele 8,1krát víc výstupu než typická firma (v květnu 4,9krát). Agentní produkty (ChatGPT Work, Codex, Dots) tvořily 76 % výstupních tokenů.",
+        "en": "On December 15, OpenAI published ChatGPT Enterprise data: median firms more than doubled AI use in a year, yet in November the top 10% produced 8.1 times a typical firm’s output per active user (4.9 times in May). Agentic products (ChatGPT Work, Codex, Dots) made up 76% of output tokens."
+      },
+      "why": {
+        "cs": "Pro adopci: pluginy pravidelně používá 23 % lidí v nejaktivnějších firmách (4× víc než v typických), skills 42 %. OpenAI radí dát lidem čas zkoušet a sdílet příklady; jde o její vlastní měření.",
+        "en": "For adoption: at the most active firms, 23% of staff regularly use plugins (4× typical firms) and 42% use skills. OpenAI advises giving people time to experiment and sharing examples; these are OpenAI’s own figures."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/enterprise-ai-in-2027"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-eu-commission-quality-jobs-act-algorithmic-management",
+      "kind": "news",
+      "category": "policy",
+      "verified": true,
+      "eventDate": "2026-12-15",
+      "title": {
+        "cs": "EU: algoritmy nemají rozhodovat o propuštění, navrhuje Komise",
+        "en": "EU proposal: algorithms must not decide on dismissals"
+      },
+      "summary": {
+        "cs": "Evropská komise 15. prosince navrhla směrnici Quality Jobs Act. Algoritmy by nesměly rozhodovat o propuštění ani závažných kázeňských opatřeních a nástroje algoritmického řízení práce by nesměly předvídat chování jednotlivých zaměstnanců ani odvozovat citlivé údaje. Návrh zavádí i právo na odpojení mimo pracovní dobu; projedná ho Evropský parlament a Rada.",
+        "en": "On December 15, the European Commission proposed the Quality Jobs Act directive. Algorithms could not decide on dismissals or significant disciplinary measures, and algorithmic management tools could not predict individual workers’ behaviour or infer sensitive data. It also sets a right to disconnect outside working hours; the European Parliament and Council will debate it."
+      },
+      "why": {
+        "cs": "Pro HR a nasazení AI: zaměstnanec by mohl chtít vysvětlení zásadního rozhodnutí přijatého s pomocí algoritmu a přezkum člověkem, zástupci zaměstnanců po opakovaných stížnostech přezkum systému. Po schválení by státy měly dva roky na převzetí.",
+        "en": "In HR and AI rollouts, workers could request an explanation and human review of major algorithm-assisted decisions; worker representatives, a system review after repeated complaints. Once adopted, states get two years."
+      },
+      "sources": [
+        {
+          "name": "European Commission",
+          "url": "https://employment-social-affairs.ec.europa.eu/news/commission-proposes-quality-jobs-act-strengthen-workers-rights-and-give-businesses-clearer-rules-2026-12-15_en"
+        },
+        {
+          "name": "European Commission",
+          "url": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/rights-work/quality-jobs-companies-and-workers-europe_en"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-google-atlas-2-work-ai-use-common-tasks",
+      "kind": "news",
+      "category": "research",
+      "verified": true,
+      "eventDate": "2026-12-15",
+      "title": {
+        "cs": "Google: AI se v práci soustředí na pár úkolů",
+        "en": "Google: AI at work centers on a few tasks"
+      },
+      "summary": {
+        "cs": "Google 15. prosince zveřejnil zprávu ATLAS 2.0 z 60 milionů interakcí v aplikaci Gemini, režimu AI ve Vyhledávání Google a Gemini API ze 151 zemí. Na 12 % z více než 2 000 pracovních činností připadají skoro tři čtvrtiny pracovního využití AI, třeba psaní dokumentů, tvorba vizuálů a analýza dat.",
+        "en": "On December 15, Google published its ATLAS 2.0 report on 60 million interactions in the Gemini app, AI Mode in Search and the Gemini API across 151 countries. Just 12% of over 2,000 work activities account for nearly three-quarters of work-related AI use, such as writing documents, creating visuals and analysing data."
+      },
+      "why": {
+        "cs": "Pro školení: začni úkoly, které se objevují ve čtyřech z pěti profesí (psaní, vizuály, data). Pozor, nejde o data z Copilota ani Claude a devět z deseti konverzací se práce netýká.",
+        "en": "When planning workshops: start with tasks that appear in four of five occupations (writing, visuals, data). Note the data come from Google’s products, not Copilot or Claude, and nine in ten conversations aren’t about work."
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-tip-teams-recording-transcription-audio-announcement",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-16",
+      "title": {
+        "cs": "Teams: při spuštění nahrávání či přepisu může zaznít upozornění",
+        "en": "Teams can audibly announce recording and transcription"
+      },
+      "summary": {
+        "cs": "Podle roadmapy Microsoft od 16. prosince zavádí v Teams zásadu, která při spuštění nahrávání nebo přepisu přehraje účastníkům schůzek a hovorů hlasové upozornění. Výchozí stav je vypnuto; zda ho uživatel uslyší, závisí na jeho vlastní zásadě, nejen na zásadě organizátora.",
+        "en": "According to its roadmap, Microsoft is rolling out from December 16 a Teams policy that plays a spoken announcement to meeting and call participants when recording or transcription starts. It is off by default; whether a user hears it depends on their own assigned policy, not just the organizer’s."
+      },
+      "why": {
+        "cs": "V PowerShellu: Set-CsTeamsMeetingPolicy -Identity Global -RecordingAndTranscriptionAudioNotification Enabled pro schůzky, totéž se Set-CsTeamsCallingPolicy pro hovory 1:1. Global platí pro uživatele bez vlastní zásady; telefonní (PSTN) účastníci mají upozornění zapnuté ve výchozím stavu.",
+        "en": "In PowerShell: Set-CsTeamsMeetingPolicy -Identity Global -RecordingAndTranscriptionAudioNotification Enabled for meetings, and the same with Set-CsTeamsCallingPolicy for 1:1 calls. Global covers users without a custom policy; PSTN (phone) participants get announcements by default."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/microsoftteams/manage-meeting-recording-options#audio-announcements-for-recording-and-transcription"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?id=559609"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-tip-m365-frontier-teams-outlook-sharepoint-previews",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-11-06",
+      "title": {
+        "cs": "Program Frontier nově zahrnuje náhledy Teams, Outlooku a SharePointu",
+        "en": "Frontier now covers previews of Teams, Outlook and SharePoint"
+      },
+      "summary": {
+        "cs": "Program Frontier, přednostní přístup k funkcím Microsoft 365 před obecnou dostupností, od listopadu podle roadmapy zahrnuje i veřejné náhledy Teams, nového Outlooku pro Windows, OneDrivu a SharePointu. Kdo už je zapsaný, nemusí se registrovat znovu, a k zápisu už není potřeba licence Copilota; poznámky k vydání to připomněly 15. prosince.",
+        "en": "The Frontier program, early access to Microsoft 365 features before general availability, has since November covered public previews of Teams, new Outlook for Windows, OneDrive and SharePoint too, per the roadmap. Enrolled users needn’t re-enroll, and enrolling no longer requires a Copilot license; December 15 release notes repeated it."
+      },
+      "why": {
+        "cs": "Zapíná se v Microsoft 365 admin center v Release preferences (Org settings) nebo v Copilot > Settings > Copilot Frontier. Pro pilot náhledů zvol Specific users and groups; funkce Copilota uvidí jen lidé s licencí.",
+        "en": "Enable it in the Microsoft 365 admin center under Release preferences (Org settings) or Copilot > Settings > Copilot Frontier. For a preview pilot, pick Specific users and groups; only Copilot-licensed users see Copilot features."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/microsoft-365/admin/manage/get-started-frontier?view=o365-worldwide"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?id=578225"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-tip-claude-code-desktop-voice-calls",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-15",
+      "title": {
+        "cs": "Pro vývojáře: Claude Code v desktopu zvládne hlasový hovor",
+        "en": "For developers: voice calls with Claude Code in Desktop"
+      },
+      "summary": {
+        "cs": "Anthropic 15. prosince spustil ve veřejné betě hlasové hovory s Claude Code na webu a v aplikaci Claude Desktop pro tarify Pro, Max, Ultra a Team. Claude odpovídá nahlas a požadavky předává rozpracované relaci; schvalování oprávnění a plánů ale zůstává na obrazovce.",
+        "en": "On December 15, Anthropic launched voice calls with Claude Code on the web and in Claude Desktop, in public beta on Pro, Max, Ultra and Team plans. Claude answers out loud and passes requests to the running session; approving permissions and plans stays on screen."
+      },
+      "why": {
+        "cs": "V záložce Code klikni v poli pro zadání na Talk to Claude (je-li vidět), hovor ukončíš End call. Stejné tlačítko spustí hovor i v cloudové relaci na claude.ai/code.",
+        "en": "In the Code tab, click Talk to Claude in the prompt box (if you see it); End call hangs up. The same button starts a call in a cloud session at claude.ai/code."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://code.claude.com/docs/en/desktop#talk-to-claude-in-a-voice-call"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/voice-conversations-in-claude-code"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-tip-google-workspace-ai-discovery-hub",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-15",
+      "title": {
+        "cs": "Google Workspace: centrum AI ukáže, které nástroje máš zapnuté",
+        "en": "Google Workspace: AI discovery hub lists your AI tools"
+      },
+      "summary": {
+        "cs": "Google od 15. prosince zavádí ve Workspace centrum AI discovery hub: uživatel na jedné stránce vidí aplikace AI, funkce AI ve Workspace i dostupné modely a aplikace odtud spustí. Hlavní správce v Google Admin console navíc uvidí, co je zapnuté v celé organizaci.",
+        "en": "From December 15, Google is rolling out the AI discovery hub in Workspace: one page where users see the AI apps, Workspace AI features and models available to them, and launch the apps. Super admins also get an organization-wide view of active AI tools in the Google Admin console."
+      },
+      "why": {
+        "cs": "Když klient srovnává s Copilotem: stačí se přihlásit firemním účtem, nic se nezapíná. Admin pohled má jen přímý zákazník s ověřenou doménou; firmy kupující přes prodejce dostanou jen uživatelský pohled pro čtení.",
+        "en": "When clients compare it with Copilot: sign in with a work account; nothing to enable. Only direct customers with a verified domain get the admin view; customers buying through resellers get a read-only user view."
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "http://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "date": "2026-12-16",
+      "title": {
+        "cs": "Microsoft 365: aplikace Calendar, People a Files (companions) skončí 16. prosince",
+        "en": "Microsoft 365 companion apps (Calendar, People, Files) retire December 16"
+      },
+      "note": {
+        "cs": "Správci je musí odebrat ze všech zařízení a zastavit instalace přes Intune (správa firemních zařízení); data nezmizí. Místo nich Outlook, Teams, vyhledávání ve Windows, OneDrive a Copilot.",
+        "en": "Admins must remove them from all devices and stop Intune installs; no data is lost. Use Outlook, Teams, Windows search, OneDrive and Copilot instead."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365-apps/companions/companion-app-retirement"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-17",
+      "title": {
+        "cs": "Claude projects: od 17. prosince se u způsobilých Team organizací začnou zapínat",
+        "en": "Claude projects: start turning on for eligible Team orgs December 17"
+      },
+      "note": {
+        "cs": "Nová verze projektů (veřejná beta): kdo ji nechce, ať vlastník před 17. 12. zvolí Keep disabled v Organization settings > Projects. Enterprise ji má vypnutou, dokud ji vlastník nezapne.",
+        "en": "New version of projects (public beta). To opt out, an Owner picks Keep disabled in Organization settings > Projects before December 17; Enterprise stays off until an Owner enables it."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/18672918-turn-on-the-new-version-of-projects-for-your-team-or-enterprise-organization"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/claude-projects-beta-team-enterprise"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-31",
+      "title": {
+        "cs": "Copilot Business: akční ceny přes partnery CSP platí do 31. prosince",
+        "en": "Copilot Business: CSP promotional pricing ends December 31"
+      },
+      "note": {
+        "cs": "Způsobilí zákazníci v CSP mají Copilot Business o 15 % levněji (1–300 licencí, roční předplatné i platba), v balíčku s Business Basic o 25 %; Promo ID potvrdí partner.",
+        "en": "Eligible CSP customers get standalone Copilot Business at 15% off (1–300 seats, annual term and billing) and 25% off Business Basic + Copilot Business. Partners confirm the Promo ID."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/partner-center/announcements/2026-october"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-31",
+      "title": {
+        "cs": "Power Apps Vibe: po 31. prosinci aplikace neotevřeš",
+        "en": "Power Apps Vibe: apps become inaccessible after December 31"
+      },
+      "note": {
+        "cs": "Editace skončila 30. 11.; do 31. 12. aplikaci převede do Copilot Studia tlačítko Migrate app (jen pro toho, kdo ji smí upravovat), jinak stáhni kód. Provoz čerpá Copilot Credits.",
+        "en": "Editing ended November 30; until December 31, Migrate app moves an app to Copilot Studio (only for people who can edit it), or download the code. Usage draws Copilot Credits."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-apps/vibe/migrate-apps"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-15",
+      "title": {
+        "cs": "Purview: od 15. ledna staré zásady Teams přestanou platit pro interakce Copilota",
+        "en": "Purview: legacy Teams policies stop covering Copilot interactions January 15"
+      },
+      "note": {
+        "cs": "Zásady „Teams chats and Copilot interactions“ pokryjí jen Teams, konverzace s Copilotem (i starší) už ne. Zásadu pro Microsoft Copilot Experiences založ včas: uplatnění trvá až 7 dní.",
+        "en": "‘Teams chats and Copilot interactions’ policies become Teams-only and stop covering Copilot interactions, even earlier ones. Create a Microsoft Copilot Experiences policy early; applying it takes up to a week."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/purview/create-retention-policies"
+        }
+      ],
+      "tentative": false
+    }
+  ]
+}

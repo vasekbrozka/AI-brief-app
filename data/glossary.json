@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "terms": [
     {
       "id": "quantization",
@@ -3048,6 +3048,41 @@
       "short": {
         "cs": "Poskytovatel AI modelu, který data z Microsoft 365 zpracovává mimo prostředí Microsoftu a podle vlastních podmínek, takže pro ně neplatí smlouvy Microsoftu. Takto Copilot nabízí třeba modely Mistralu a xAI; správce je musí povolit.",
         "en": "An AI model provider that processes Microsoft 365 data outside Microsoft’s environment under its own terms, so Microsoft’s agreements don’t cover it. Copilot offers models from Mistral and xAI this way; admins must enable them."
+      }
+    },
+    {
+      "id": "algorithmic-management",
+      "term": {
+        "cs": "Algoritmické řízení práce",
+        "en": "Algorithmic management"
+      },
+      "aliases": [
+        "algoritmické řízení",
+        "algoritmického řízení",
+        "algoritmickým řízením",
+        "algoritmickém řízení",
+        "algorithmic management"
+      ],
+      "short": {
+        "cs": "Když software s pomocí sledovaných dat organizuje, sleduje a hodnotí práci zaměstnanců, třeba přiděluje směny či úkoly nebo měří výkon.",
+        "en": "When software uses tracked data to organise, monitor and evaluate employees’ work, for example by assigning shifts or tasks or measuring performance."
+      }
+    },
+    {
+      "id": "right-to-disconnect",
+      "term": {
+        "cs": "Právo na odpojení",
+        "en": "Right to disconnect"
+      },
+      "aliases": [
+        "právo na odpojení",
+        "práva na odpojení",
+        "právem na odpojení",
+        "right to disconnect"
+      ],
+      "short": {
+        "cs": "Právo zaměstnance mimo pracovní dobu nereagovat na pracovní hovory, zprávy a e-maily ani nevykonávat pracovní činnosti.",
+        "en": "An employee’s right not to engage in work calls, messages, emails or other work activities outside working hours."
       }
     }
   ]

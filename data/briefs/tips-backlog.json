@@ -9214,6 +9214,157 @@
       ],
       "added": "2026-12-15",
       "used": null
+    },
+    {
+      "slug": "tip-teams-recording-transcription-audio-announcement",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-12-16",
+      "title": {
+        "cs": "Teams: při spuštění nahrávání či přepisu může zaznít upozornění",
+        "en": "Teams can audibly announce recording and transcription"
+      },
+      "summary": {
+        "cs": "Podle roadmapy Microsoft od 16. prosince zavádí v Teams zásadu, která při spuštění nahrávání nebo přepisu přehraje účastníkům schůzek a hovorů hlasové upozornění. Výchozí stav je vypnuto; zda ho uživatel uslyší, závisí na jeho vlastní zásadě, nejen na zásadě organizátora.",
+        "en": "According to its roadmap, Microsoft is rolling out from December 16 a Teams policy that plays a spoken announcement to meeting and call participants when recording or transcription starts. It is off by default; whether a user hears it depends on their own assigned policy, not just the organizer’s."
+      },
+      "why": {
+        "cs": "V PowerShellu: Set-CsTeamsMeetingPolicy -Identity Global -RecordingAndTranscriptionAudioNotification Enabled pro schůzky, totéž se Set-CsTeamsCallingPolicy pro hovory 1:1. Global platí pro uživatele bez vlastní zásady; telefonní (PSTN) účastníci mají upozornění zapnuté ve výchozím stavu.",
+        "en": "In PowerShell: Set-CsTeamsMeetingPolicy -Identity Global -RecordingAndTranscriptionAudioNotification Enabled for meetings, and the same with Set-CsTeamsCallingPolicy for 1:1 calls. Global covers users without a custom policy; PSTN (phone) participants get announcements by default."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/microsoftteams/manage-meeting-recording-options#audio-announcements-for-recording-and-transcription"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?id=559609"
+        }
+      ],
+      "added": "2026-12-16",
+      "used": "2026-12-16"
+    },
+    {
+      "slug": "tip-m365-frontier-teams-outlook-sharepoint-previews",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-11-06",
+      "title": {
+        "cs": "Program Frontier nově zahrnuje náhledy Teams, Outlooku a SharePointu",
+        "en": "Frontier now covers previews of Teams, Outlook and SharePoint"
+      },
+      "summary": {
+        "cs": "Program Frontier, přednostní přístup k funkcím Microsoft 365 před obecnou dostupností, od listopadu podle roadmapy zahrnuje i veřejné náhledy Teams, nového Outlooku pro Windows, OneDrivu a SharePointu. Kdo už je zapsaný, nemusí se registrovat znovu, a k zápisu už není potřeba licence Copilota; poznámky k vydání to připomněly 15. prosince.",
+        "en": "The Frontier program, early access to Microsoft 365 features before general availability, has since November covered public previews of Teams, new Outlook for Windows, OneDrive and SharePoint too, per the roadmap. Enrolled users needn’t re-enroll, and enrolling no longer requires a Copilot license; December 15 release notes repeated it."
+      },
+      "why": {
+        "cs": "Zapíná se v Microsoft 365 admin center v Release preferences (Org settings) nebo v Copilot > Settings > Copilot Frontier. Pro pilot náhledů zvol Specific users and groups; funkce Copilota uvidí jen lidé s licencí.",
+        "en": "Enable it in the Microsoft 365 admin center under Release preferences (Org settings) or Copilot > Settings > Copilot Frontier. For a preview pilot, pick Specific users and groups; only Copilot-licensed users see Copilot features."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/microsoft-365/admin/manage/get-started-frontier?view=o365-worldwide"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?id=578225"
+        }
+      ],
+      "added": "2026-12-16",
+      "used": "2026-12-16"
+    },
+    {
+      "slug": "tip-claude-code-desktop-voice-calls",
+      "category": "tools",
+      "theme": "claude",
+      "verified": true,
+      "eventDate": "2026-12-15",
+      "title": {
+        "cs": "Pro vývojáře: Claude Code v desktopu zvládne hlasový hovor",
+        "en": "For developers: voice calls with Claude Code in Desktop"
+      },
+      "summary": {
+        "cs": "Anthropic 15. prosince spustil ve veřejné betě hlasové hovory s Claude Code na webu a v aplikaci Claude Desktop pro tarify Pro, Max, Ultra a Team. Claude odpovídá nahlas a požadavky předává rozpracované relaci; schvalování oprávnění a plánů ale zůstává na obrazovce.",
+        "en": "On December 15, Anthropic launched voice calls with Claude Code on the web and in Claude Desktop, in public beta on Pro, Max, Ultra and Team plans. Claude answers out loud and passes requests to the running session; approving permissions and plans stays on screen."
+      },
+      "why": {
+        "cs": "V záložce Code klikni v poli pro zadání na Talk to Claude (je-li vidět), hovor ukončíš End call. Stejné tlačítko spustí hovor i v cloudové relaci na claude.ai/code.",
+        "en": "In the Code tab, click Talk to Claude in the prompt box (if you see it); End call hangs up. The same button starts a call in a cloud session at claude.ai/code."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://code.claude.com/docs/en/desktop#talk-to-claude-in-a-voice-call"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/voice-conversations-in-claude-code"
+        }
+      ],
+      "added": "2026-12-16",
+      "used": "2026-12-16"
+    },
+    {
+      "slug": "tip-google-workspace-ai-discovery-hub",
+      "category": "tools",
+      "theme": "gemini",
+      "verified": true,
+      "eventDate": "2026-12-15",
+      "title": {
+        "cs": "Google Workspace: centrum AI ukáže, které nástroje máš zapnuté",
+        "en": "Google Workspace: AI discovery hub lists your AI tools"
+      },
+      "summary": {
+        "cs": "Google od 15. prosince zavádí ve Workspace centrum AI discovery hub: uživatel na jedné stránce vidí aplikace AI, funkce AI ve Workspace i dostupné modely a aplikace odtud spustí. Hlavní správce v Google Admin console navíc uvidí, co je zapnuté v celé organizaci.",
+        "en": "From December 15, Google is rolling out the AI discovery hub in Workspace: one page where users see the AI apps, Workspace AI features and models available to them, and launch the apps. Super admins also get an organization-wide view of active AI tools in the Google Admin console."
+      },
+      "why": {
+        "cs": "Když klient srovnává s Copilotem: stačí se přihlásit firemním účtem, nic se nezapíná. Admin pohled má jen přímý zákazník s ověřenou doménou; firmy kupující přes prodejce dostanou jen uživatelský pohled pro čtení.",
+        "en": "When clients compare it with Copilot: sign in with a work account; nothing to enable. Only direct customers with a verified domain get the admin view; customers buying through resellers get a read-only user view."
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "http://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html"
+        }
+      ],
+      "added": "2026-12-16",
+      "used": "2026-12-16"
+    },
+    {
+      "slug": "tip-teams-mobile-facilitator-speaker-attribution",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-12-16",
+      "title": {
+        "cs": "Teams v mobilu: Facilitator při zápisu rozliší mluvčí",
+        "en": "Teams mobile: Facilitator notes now tell speakers apart"
+      },
+      "summary": {
+        "cs": "Podle roadmapy Microsoft od 16. prosince zavádí v mobilních Teams zápis osobních rozhovorů s Facilitatorem s rozlišením mluvčích: zápis spustíš z telefonu a Facilitator přepíše diskusi a připraví poznámky, shrnutí a úkoly.",
+        "en": "According to the roadmap, from December 16 Microsoft is rolling out speaker attribution for in-person notes taken with Facilitator in Teams mobile: start from your phone and Facilitator transcribes the discussion and prepares notes, summaries and follow-ups."
+      },
+      "why": {
+        "cs": "Facilitator je součástí licence Microsoft 365 Copilot. Přesné kroky v mobilu dokumentace zatím nepopisuje; zápis z mobilu je obecně dostupný, rozlišení mluvčích se teprve zavádí.",
+        "en": "Facilitator comes with a Microsoft 365 Copilot license. Docs don’t yet describe the exact mobile steps; mobile capture is generally available, speaker attribution is still rolling out."
+      },
+      "sources": [
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579864"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/microsoftteams/facilitator-teams"
+        }
+      ],
+      "added": "2026-12-16",
+      "used": null
     }
   ]
 }

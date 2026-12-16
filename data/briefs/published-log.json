@@ -1,41 +1,6 @@
 {
   "published": [
     {
-      "slug": "2026-10-16-nvidia-nemotron-3-5-super-vl-bolt",
-      "date": "2026-10-16",
-      "topic": "NVIDIA otevřela nové modely Nemotron pro lokální běh"
-    },
-    {
-      "slug": "2026-10-16-anthropic-independent-evaluators-metr",
-      "date": "2026-10-16",
-      "topic": "Anthropic dal nezávislým hodnotitelům přístup jako zaměstnancům"
-    },
-    {
-      "slug": "2026-10-16-stepfun-step-5-preview-open-weights",
-      "date": "2026-10-16",
-      "topic": "StepFun otevřel váhy modelu Step 5 Preview"
-    },
-    {
-      "slug": "2026-10-16-github-agentic-autofix-ga",
-      "date": "2026-10-16",
-      "topic": "GitHub spustil automatické opravy bezpečnostních chyb"
-    },
-    {
-      "slug": "2026-10-16-github-ai-scan-pull-requests-ga",
-      "date": "2026-10-16",
-      "topic": "GitHub zpřístupnil AI Scan pro pull requesty"
-    },
-    {
-      "slug": "2026-10-16-tip-copilot-slack-teams-multi-repo",
-      "date": "2026-10-16",
-      "topic": "tip: Copilot ve Slacku a Teams zvládne víc repozitářů"
-    },
-    {
-      "slug": "2026-10-16-tip-cursor-origin-app-marketplace",
-      "date": "2026-10-16",
-      "topic": "tip: Cursor otevřel Origin pro víc než 20 aplikací"
-    },
-    {
       "slug": "2026-10-17-meta-muse-wonder-frontier-model",
       "date": "2026-10-17",
       "topic": "Meta vydala svůj první špičkový model Muse Wonder"
@@ -3119,7 +3084,57 @@
       "slug": "2026-12-15-tip-claude-cowork-edr-sensor-vm",
       "date": "2026-12-15",
       "topic": "tip: Claude Cowork — firemní senzor EDR ve virtuálním stroji Coworku (changelog claude.com 2. 11. „Claude Cowork now supports EDR sensors“; nápověda support.claude.com 17828685, dateModified 11. 12.; T1; stopa scouta C+D+E): beta pro Team a Enterprise, Claude Desktop na macOS a Windows (.msix 4.4212.0+), nasazení přes MDM / registr (GPO, Intune), jen lokální VM, ne cloudové relace; senzor vidí prompty, soubory a odpovědi, data jdou dodavateli EDR | po kontrole 5c: jen schválení dodavatelé (Microsoft Defender mezi nimi není), senzor hlásí a neblokuje, 4.4212.0+ na macOS i Windows"
+    },
+    {
+      "slug": "2026-12-16-eurostat-2026-ai-use-eu-enterprises-czechia",
+      "date": "2026-12-16",
+      "topic": "Eurostat 15. 12. (Statistics Explained „Use of artificial intelligence in enterprises“, datePublished 15. 12. 15:28 UTC, T1; ČSÚ 5. 11., T1; radar 15. 12. nesl termín vydání): AI v roce 2026 používalo 32,5 % podniků v EU s 10+ zaměstnanci (+12,6 p. b.), velké 70,8 %, malé 28,8 %; Česko třetí nejvyšší nárůst (+17,8 p. b.), ČSÚ 35 %; v EU vede analýza textu (20,7 %), v Česku tvorba textů, kódu a hlasu (31 %), 17 % českých firem platí cloudové nástroje s generativní AI"
+    },
+    {
+      "slug": "2026-12-16-microsoft-copilot-sharepoint-enterprise-plugins",
+      "date": "2026-12-16",
+      "topic": "Microsoft 15. 12. (release notes Microsoft 365 Copilot, blok December 15, 2026 „Extend Copilot in SharePoint with Plugin“; roadmapa 567669 Launched od 11. 12., GA December; Learn plugins/overview; T1): Copilot v SharePointu (web) používá pluginy z firemního registru (skills, servery MCP, konektory); jednou nainstalovaný plugin funguje i v Microsoft 365 Copilotu a Copilot Coworku; uživatel: tři tečky > Plugins, správce: registr nástrojů (Tools) v admin centru"
+    },
+    {
+      "slug": "2026-12-16-claude-salesforce-generally-available-team-enterprise",
+      "date": "2026-12-16",
+      "topic": "Anthropic 15. 12. (changelog claude.com „Salesforce in Claude is now generally available“; nápověda support.claude.com 16952186, dateModified 15. 12.; T1): Salesforce v Claude obecně dostupný pro Team a Enterprise, nové skills pro marketing, Revenue Cloud a B2B Commerce; chat i Claude Cowork; správce připojí Salesforce pro firmu, uživatel přidá plugin a přihlásí se vlastním účtem; práva podle Salesforce, Always allow jen pro důvěryhodné nástroje"
+    },
+    {
+      "slug": "2026-12-16-openai-enterprise-ai-gap-top-firms-widening",
+      "date": "2026-12-16",
+      "topic": "OpenAI 15. 12. (openai.com/index/enterprise-ai-in-2027 „AI use is accelerating. So is the gap between companies.“, curl 200, T1): data zákazníků ChatGPT Enterprise — firmy kolem mediánu za rok víc než zdvojnásobily využití AI, horních 10 % firem v listopadu 8,1× víc výstupních tokenů na aktivního uživatele (v květnu 4,9×); agentní produkty 76 % výstupních tokenů; pluginy 23 % a skills 42 % zaměstnanců nejaktivnějších firem; vlastní měření OpenAI"
+    },
+    {
+      "slug": "2026-12-16-eu-commission-quality-jobs-act-algorithmic-management",
+      "date": "2026-12-16",
+      "topic": "Evropská komise 15. 12. (DG EMPL „Commission proposes Quality Jobs Act…“ a stránka Quality jobs for companies and workers in Europe, T1; radar 15. 12. nesl orientační termín): návrh směrnice — algoritmy nesmějí rozhodovat o propuštění ani závažných kázeňských opatřeních, zákaz předvídat chování zaměstnanců a odvozovat citlivé údaje, vysvětlení a přezkum člověkem, přezkum systému na žádost zástupců zaměstnanců, právo na odpojení; projedná EP a Rada, pak dva roky na převzetí"
+    },
+    {
+      "slug": "2026-12-16-google-atlas-2-work-ai-use-common-tasks",
+      "date": "2026-12-16",
+      "topic": "Google 15. 12. (blog.google „3 things we learned from 60 million AI interactions“, zpráva ATLAS 2.0, T1): 60 mil. interakcí (aplikace Gemini, AI Mode ve Vyhledávání, Gemini API), 151 zemí; 12 % z 2 000+ pracovních činností tvoří skoro tři čtvrtiny pracovního využití AI (psaní dokumentů, vizuály, analýza dat; ve 4 z 5 profesí); 9 z 10 konverzací mimo práci"
+    },
+    {
+      "slug": "2026-12-16-tip-teams-recording-transcription-audio-announcement",
+      "date": "2026-12-16",
+      "topic": "tip: Microsoft Teams — hlasové upozornění při spuštění nahrávání či přepisu (Learn manage-meeting-recording-options › Audio announcements; roadmapa 559609 Rolling out od 16. 12., GA December; T1): výchozí vypnuto, Set-CsTeamsMeetingPolicy / Set-CsTeamsCallingPolicy -RecordingAndTranscriptionAudioNotification Enabled, platí zásada posluchače; PSTN účastníci mají upozornění zapnuté ve výchozím stavu"
+    },
+    {
+      "slug": "2026-12-16-tip-m365-frontier-teams-outlook-sharepoint-previews",
+      "date": "2026-12-16",
+      "topic": "tip: Microsoft 365 — program Frontier zahrnuje veřejné náhledy Teams, nového Outlooku pro Windows, OneDrivu a SharePointu (roadmapa 578225 Launched, GA November, atom:updated 6. 11.; Learn get-started-frontier; release notes 15. 12. zopakovaly; T1): zápis bez licence Copilota (funkce Copilota jen s licencí), zapsaní se znovu neregistrují; Release preferences (Org settings) nebo Copilot > Settings > Copilot Frontier"
+    },
+    {
+      "slug": "2026-12-16-tip-claude-code-desktop-voice-calls",
+      "date": "2026-12-16",
+      "topic": "tip: Claude Code — hlasové hovory (changelog claude.com 15. 12. „Voice conversations in Claude Code“; dokumentace code.claude.com/docs/en/desktop › Talk to Claude in a voice call; T1): veřejná beta pro Pro, Max, Ultra a Team, web i Claude Desktop (záložka Code), tlačítko Talk to Claude / End call; oprávnění a plány se schvalují na obrazovce"
+    },
+    {
+      "slug": "2026-12-16-tip-google-workspace-ai-discovery-hub",
+      "date": "2026-12-16",
+      "topic": "tip: Google Workspace — AI discovery hub (Workspace Updates 15. 12., zavádění od 15. 12., T1): jedna stránka s aplikacemi AI, funkcemi AI ve Workspace a modely dostupnými uživateli; přehled pro hlavní správce v Google Admin console; bez nastavování; admin pohled jen přímí zákazníci s ověřenou doménou, přes prodejce jen uživatelský pohled pro čtení"
     }
   ],
-  "updated": "2026-12-15T03:49:45Z"
+  "updated": "2026-12-16T03:28:13Z"
 }
