@@ -9226,12 +9226,12 @@
         "en": "Teams can audibly announce recording and transcription"
       },
       "summary": {
-        "cs": "Podle roadmapy Microsoft od 16. prosince zavádí v Teams zásadu, která při spuštění nahrávání nebo přepisu přehraje účastníkům schůzek a hovorů hlasové upozornění. Výchozí stav je vypnuto; zda ho uživatel uslyší, závisí na jeho vlastní zásadě, nejen na zásadě organizátora.",
-        "en": "According to its roadmap, Microsoft is rolling out from December 16 a Teams policy that plays a spoken announcement to meeting and call participants when recording or transcription starts. It is off by default; whether a user hears it depends on their own assigned policy, not just the organizer’s."
+        "cs": "Roadmapa Microsoftu 16. prosince přepnula do stavu zavádění zásadu Teams, která při spuštění nahrávání nebo přepisu přehraje hlasové upozornění; obecná dostupnost je plánovaná na prosinec. Ve výchozím stavu je vypnutá a upozornění uslyší jen ten, komu ji správce zapne v jeho vlastní zásadě.",
+        "en": "On December 16, Microsoft’s roadmap moved to Rolling out a Teams policy that plays a spoken announcement when recording or transcription starts; general availability is planned for December. It is off by default, and only users whose own assigned policy enables it hear the announcement."
       },
       "why": {
-        "cs": "V PowerShellu: Set-CsTeamsMeetingPolicy -Identity Global -RecordingAndTranscriptionAudioNotification Enabled pro schůzky, totéž se Set-CsTeamsCallingPolicy pro hovory 1:1. Global platí pro uživatele bez vlastní zásady; telefonní (PSTN) účastníci mají upozornění zapnuté ve výchozím stavu.",
-        "en": "In PowerShell: Set-CsTeamsMeetingPolicy -Identity Global -RecordingAndTranscriptionAudioNotification Enabled for meetings, and the same with Set-CsTeamsCallingPolicy for 1:1 calls. Global covers users without a custom policy; PSTN (phone) participants get announcements by default."
+        "cs": "Pro správce: Set-CsTeamsMeetingPolicy -Identity Global -RecordingAndTranscriptionAudioNotification Enabled pro schůzky i skupinové hovory, totéž se Set-CsTeamsCallingPolicy pro hovory 1:1. Global platí pro lidi bez vlastní zásady; u telefonních (PSTN) účastníků zní upozornění ve výchozím stavu.",
+        "en": "For admins: Set-CsTeamsMeetingPolicy -Identity Global -RecordingAndTranscriptionAudioNotification Enabled for meetings and group calls, and the same with Set-CsTeamsCallingPolicy for 1:1 calls. Global covers people without a custom policy; PSTN (phone) participants hear announcements by default."
       },
       "sources": [
         {
@@ -9253,16 +9253,16 @@
       "verified": true,
       "eventDate": "2026-11-06",
       "title": {
-        "cs": "Program Frontier nově zahrnuje náhledy Teams, Outlooku a SharePointu",
-        "en": "Frontier now covers previews of Teams, Outlook and SharePoint"
+        "cs": "Program Frontier už zahrnuje náhledy Teams, Outlooku a SharePointu",
+        "en": "Frontier also covers previews of Teams, Outlook and SharePoint"
       },
       "summary": {
-        "cs": "Program Frontier, přednostní přístup k funkcím Microsoft 365 před obecnou dostupností, od listopadu podle roadmapy zahrnuje i veřejné náhledy Teams, nového Outlooku pro Windows, OneDrivu a SharePointu. Kdo už je zapsaný, nemusí se registrovat znovu, a k zápisu už není potřeba licence Copilota; poznámky k vydání to připomněly 15. prosince.",
-        "en": "The Frontier program, early access to Microsoft 365 features before general availability, has since November covered public previews of Teams, new Outlook for Windows, OneDrive and SharePoint too, per the roadmap. Enrolled users needn’t re-enroll, and enrolling no longer requires a Copilot license; December 15 release notes repeated it."
+        "cs": "Program Frontier, přednostní přístup k funkcím Microsoft 365 před obecnou dostupností, od listopadu podle roadmapy zahrnuje i veřejné náhledy Teams, nového Outlooku pro Windows, OneDrivu a SharePointu. Kdo už je zapsaný, nemusí se registrovat znovu, a uživatelé k zápisu licenci Copilota nepotřebují; poznámky k vydání to připomněly 15. prosince.",
+        "en": "The Frontier program, early access to Microsoft 365 features before general availability, has since November covered public previews of Teams, new Outlook for Windows, OneDrive and SharePoint too, per the roadmap. Enrolled users needn’t re-enroll, and users need no Copilot license to enroll; December 15 release notes repeated it."
       },
       "why": {
-        "cs": "Zapíná se v Microsoft 365 admin center v Release preferences (Org settings) nebo v Copilot > Settings > Copilot Frontier. Pro pilot náhledů zvol Specific users and groups; funkce Copilota uvidí jen lidé s licencí.",
-        "en": "Enable it in the Microsoft 365 admin center under Release preferences (Org settings) or Copilot > Settings > Copilot Frontier. For a preview pilot, pick Specific users and groups; only Copilot-licensed users see Copilot features."
+        "cs": "Zapni ho v admin centru v Release preferences, je-li v tenantu, jinak v Copilot > Settings > Copilot Frontier. Pro regulované klienty: náhledy nesplňují ISO 27001 a nemusí mít SLA; funkce Copilota jen s licencí.",
+        "en": "Turn it on in the admin center under Release preferences if available, else Copilot > Settings > Copilot Frontier. Regulated clients: previews don’t meet ISO 27001 and may lack SLAs; Copilot features need a license."
       },
       "sources": [
         {
@@ -9309,33 +9309,6 @@
       "used": "2026-12-16"
     },
     {
-      "slug": "tip-google-workspace-ai-discovery-hub",
-      "category": "tools",
-      "theme": "gemini",
-      "verified": true,
-      "eventDate": "2026-12-15",
-      "title": {
-        "cs": "Google Workspace: centrum AI ukáže, které nástroje máš zapnuté",
-        "en": "Google Workspace: AI discovery hub lists your AI tools"
-      },
-      "summary": {
-        "cs": "Google od 15. prosince zavádí ve Workspace centrum AI discovery hub: uživatel na jedné stránce vidí aplikace AI, funkce AI ve Workspace i dostupné modely a aplikace odtud spustí. Hlavní správce v Google Admin console navíc uvidí, co je zapnuté v celé organizaci.",
-        "en": "From December 15, Google is rolling out the AI discovery hub in Workspace: one page where users see the AI apps, Workspace AI features and models available to them, and launch the apps. Super admins also get an organization-wide view of active AI tools in the Google Admin console."
-      },
-      "why": {
-        "cs": "Když klient srovnává s Copilotem: stačí se přihlásit firemním účtem, nic se nezapíná. Admin pohled má jen přímý zákazník s ověřenou doménou; firmy kupující přes prodejce dostanou jen uživatelský pohled pro čtení.",
-        "en": "When clients compare it with Copilot: sign in with a work account; nothing to enable. Only direct customers with a verified domain get the admin view; customers buying through resellers get a read-only user view."
-      },
-      "sources": [
-        {
-          "name": "Google",
-          "url": "http://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html"
-        }
-      ],
-      "added": "2026-12-16",
-      "used": "2026-12-16"
-    },
-    {
       "slug": "tip-teams-mobile-facilitator-speaker-attribution",
       "category": "tools",
       "theme": "copilot",
@@ -9361,6 +9334,33 @@
         {
           "name": "Microsoft Learn",
           "url": "https://learn.microsoft.com/microsoftteams/facilitator-teams"
+        }
+      ],
+      "added": "2026-12-16",
+      "used": null
+    },
+    {
+      "slug": "tip-google-workspace-ai-discovery-hub",
+      "category": "tools",
+      "theme": "gemini",
+      "verified": true,
+      "eventDate": "2026-12-15",
+      "title": {
+        "cs": "Google Workspace: centrum AI ukáže, které nástroje máš zapnuté",
+        "en": "Google Workspace: AI discovery hub lists your AI tools"
+      },
+      "summary": {
+        "cs": "Google od 15. prosince zavádí ve Workspace centrum AI discovery hub: uživatel na jedné stránce vidí aplikace AI, funkce AI ve Workspace i dostupné modely a aplikace odtud spustí. Hlavní správce v Google Admin console navíc uvidí, co je zapnuté v celé organizaci.",
+        "en": "From December 15, Google is rolling out the AI discovery hub in Workspace: one page where users see the AI apps, Workspace AI features and models available to them, and launch the apps. Super admins also get an organization-wide view of active AI tools in the Google Admin console."
+      },
+      "why": {
+        "cs": "U edic Business a Enterprise stačí přihlášení firemním účtem, nic se nezapíná. Admin pohled má jen přímý zákazník s ověřenou doménou; firmy kupující přes prodejce dostanou jen uživatelský pohled pro čtení.",
+        "en": "On Business and Enterprise editions, signing in with a work account is enough; nothing to enable. Only direct customers with a verified domain get the admin view; resellers’ customers get a read-only user view."
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "http://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html"
         }
       ],
       "added": "2026-12-16",
