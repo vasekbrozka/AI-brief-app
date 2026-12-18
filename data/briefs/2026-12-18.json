@@ -18,12 +18,12 @@
         "en": "Smart Reports (beta) shows how your company uses Claude"
       },
       "summary": {
-        "cs": "Anthropic 17. prosince spustil pro Claude Enterprise zkušební verzi Smart Reports MCP: správce se v běžném chatu zeptá, jak firma Clauda používá, a odpovědi porovná s daty z konektorů, třeba z CRM. Claude k tomu označí každý chat, úlohu Coworku i relaci Claude Code podle druhu práce a výsledku.",
-        "en": "On December 17, Anthropic launched Smart Reports MCP in beta for Claude Enterprise: admins ask in a regular chat how their organization uses Claude and compare the answers with data from connectors such as a CRM. Claude labels every chat, Cowork task and Claude Code session by type of work and outcome."
+        "cs": "Anthropic 17. prosince spustil pro Claude Enterprise zkušební verzi Smart Reports MCP, ve výchozím stavu vypnutou: správce se v běžném chatu zeptá, jak firma Clauda používá, a odpovědi porovná s daty z konektorů, třeba z CRM. Claude označí chaty, úlohy Coworku i relace Claude Code podle druhu práce a toho, zda člověk dostal, co potřeboval.",
+        "en": "On December 17, Anthropic launched Smart Reports MCP in beta for Claude Enterprise, off by default: admins ask in a chat how the organization uses Claude and compare answers with connector data such as a CRM. Claude labels chats, Cowork tasks and Claude Code sessions by work type and whether people got what they needed."
       },
       "why": {
-        "cs": "Zapíná vlastník v Organization settings > Organization > Capabilities > Analytics a pak každý uživatel u sebe. Podle Anthropicu není určený k hodnocení jednotlivců; skupiny lze vyloučit. Nejde s HIPAA, CMEK ani hybridním nasazením.",
-        "en": "An Owner enables it under Organization settings > Organization > Capabilities > Analytics, then each user in their settings. Not for evaluating individuals, says Anthropic; groups can be excluded. No HIPAA, CMEK or hybrid deployments."
+        "cs": "Zapíná vlastník v Organization settings > Capabilities > Analytics; ptát se smějí jen vlastníci, správci a role s přístupem Analytics. Vyloučené skupiny a citlivá témata se neoznačují; nejde s HIPAA ani K-12/FERPA.",
+        "en": "An Owner enables it under Organization settings > Capabilities > Analytics; only owners, admins and roles with Analytics access can ask. Excluded groups and restricted topics aren’t labeled; not available with HIPAA or K-12/FERPA."
       },
       "sources": [
         {
@@ -43,18 +43,22 @@
       "verified": true,
       "eventDate": "2026-12-17",
       "title": {
-        "cs": "Claude Sheets a Motion jsou obecně dostupné, Enterprise od 6. ledna",
-        "en": "Claude Sheets and Motion go GA; on for Enterprise January 6"
+        "cs": "Claude Sheets a Motion obecně dostupné, většina Enterprise od 6. ledna",
+        "en": "Claude Sheets and Motion GA; most Enterprise orgs on January 6"
       },
       "summary": {
-        "cs": "Anthropic 17. prosince uvolnil Claude Sheets (tabulky s listy a vzorci, i v tarifu Free) a Claude Motion (animace grafů a textu pro Team a Enterprise); v Claude Data skončila beta ověřených dotazů a živého sdílení. V tarifu Team jsou zapnuté hned, většině organizací Enterprise se zapnou 6. ledna.",
-        "en": "On December 17, Anthropic made Claude Sheets (spreadsheets with tabs and formulas, including on Free) and Claude Motion (animated charts and text for Team and Enterprise) generally available; Claude Data’s certified queries and live sharing left beta. They are on now for Team and switch on January 6 for most Enterprise organizations."
+        "cs": "Anthropic 17. prosince uvolnil Claude Sheets (tabulky s listy a vzorci pro všechny tarify včetně Free, zavádějí se postupně) a Claude Motion (animace grafů, textu a obrázků pro Team a Enterprise). Většině způsobilých organizací Enterprise se obě funkce zapnou 6. ledna, pokud vlastník nezvolí jinak; v tarifu Team jsou Sheets zapnuté hned.",
+        "en": "On December 17, Anthropic made Claude Sheets (spreadsheets with tabs and formulas for all plans including Free, rolling out gradually) and Claude Motion (animated charts, text and images for Team and Enterprise) generally available. Both switch on January 6 for most eligible Enterprise organizations unless an owner chooses otherwise; Sheets are on now for Team."
       },
       "why": {
-        "cs": "Kdo to v Enterprise nechce, nastaví vlastník od 18. prosince u Sheets Keep disabled v Organization settings > Artifacts; tam se vypíná i Claude Data. Živé sdílení dat zůstane v Enterprise vypnuté.",
-        "en": "Enterprise owners who want to wait can pick Keep disabled for Sheets in Organization settings > Artifacts from December 18; Claude Data is switched off there too. Live data sharing stays off in Enterprise."
+        "cs": "Vlastník Enterprise může od 18. prosince u Sheets zvolit Keep disabled v Organization settings > Artifacts. U organizací s vlastními šifrovacími klíči (CMEK) nebo plošnou nulovou retencí dat zůstanou Sheets vypnuté.",
+        "en": "From December 18, Enterprise owners can pick Keep disabled for Sheets in Organization settings > Artifacts. Organizations with customer-managed keys (CMEK) or organization-wide zero data retention keep Sheets off."
       },
       "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/claude-sheets-is-generally-available"
+        },
         {
           "name": "Anthropic",
           "url": "https://support.claude.com/en/articles/18324300-get-started-with-claude-sheets"
@@ -62,10 +66,6 @@
         {
           "name": "Anthropic",
           "url": "https://claude.com/changelog/claude-motion-is-now-generally-available"
-        },
-        {
-          "name": "Anthropic",
-          "url": "https://claude.com/changelog/claude-data-certified-queries-live-sharing-ga"
         }
       ]
     },
@@ -76,16 +76,16 @@
       "verified": true,
       "eventDate": "2026-12-16",
       "title": {
-        "cs": "Claude Enterprise: bezpečnostní centrum nově hlídá i Claude v Microsoft 365",
-        "en": "Claude Enterprise security center now covers Claude for Microsoft 365"
+        "cs": "Claude Enterprise: bezpečnostní centrum ukáže i nastavení Claude v Microsoft 365",
+        "en": "Claude Enterprise security center now shows Claude for Microsoft 365 settings"
       },
       "summary": {
         "cs": "Anthropic 16. prosince rozšířil bezpečnostní centrum Claude Enterprise o nastavení Claude v Excelu, Wordu, PowerPointu a Outlooku. Stránka v Organization settings porovná nastavení organizace s konfigurací, kterou Anthropic doporučuje, ukáže, co prošlo, a vytvoří zprávu v PDF pro auditory.",
         "en": "On December 16, Anthropic extended the Claude Enterprise security center to the controls for Claude in Excel, Word, PowerPoint and Outlook. The Organization settings page compares your settings with Anthropic’s recommended configuration, shows what passed and produces a PDF report for auditors."
       },
       "why": {
-        "cs": "Pro firmy s Claude v Office: kontrolu doplňků máš vedle ostatních nastavení Claude. Stránku otevřou vlastníci nebo role s přístupem Security posture; podle Anthropicu jde o doporučení, ne o certifikaci.",
-        "en": "For firms running Claude in Office: the add-in controls sit beside your other Claude settings. Owners or roles with Security posture access can open it; Anthropic calls it guidance, not a certification."
+        "cs": "V Organization settings > Security posture uvidíš, kdo má Claude v Office, zda smí pracovat napříč aplikacemi, spouštět kód a jak zachází se štítky citlivosti Purview. Stránka nic nemění; podle Anthropicu jde o doporučení.",
+        "en": "Organization settings > Security posture shows who has Claude in Office, whether it can work across apps or run code, and how it handles Purview sensitivity labels. The page changes nothing; Anthropic calls it guidance."
       },
       "sources": [
         {
@@ -121,13 +121,17 @@
         "en": "On December 17, Microsoft added a roadmap feature letting Microsoft 365 Copilot use Edge browsing data, including page content, for example to find an article read last week. It is in development, with general availability planned for February 2027, and will be off by default."
       },
       "why": {
-        "cs": "Správce musí nejdřív povolit novou zásadu Edge, pak si funkci zapne uživatel s licencí Copilota a účtem Entra ID. Data zůstanou v tenantu a netrénují modely; InPrivate se nesdílí a vypnutí sdílená data smaže.",
-        "en": "Admins must allow a new Edge policy; then users with Copilot license and Entra ID account can turn it on. Data stays in the tenant without training models; InPrivate is excluded; switching off deletes it."
+        "cs": "Správce musí nejdřív povolit novou zásadu Edge, pak si funkci zapne uživatel se způsobilou licencí Microsoft 365 Copilot přihlášený pracovním účtem (Entra ID). Data zůstanou v tenantu; InPrivate ani hosté se nesdílí.",
+        "en": "Admins first allow a new Edge policy; users with an eligible Microsoft 365 Copilot license and a work account (Entra ID) then turn it on. Data stays in the tenant; InPrivate and guests are excluded."
       },
       "sources": [
         {
           "name": "Microsoft",
           "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583238"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/releasecommunications/api/v2/m365/rss"
         }
       ]
     },
@@ -142,12 +146,12 @@
         "en": "Claude Enterprise: MCP tunnels to internal servers are generally available"
       },
       "summary": {
-        "cs": "Anthropic 16. prosince uvolnil pro Claude Enterprise MCP tunely: Claude se připojí k serverům MCP uvnitř firemní sítě, aniž by firma otevírala příchozí porty ve firewallu. Tunel tvoří několik kontejnerů od Anthropicu, které navazují jen odchozí spojení, a server se pak přidá jako vlastní konektor.",
-        "en": "On December 16, Anthropic made MCP tunnels generally available on Claude Enterprise: Claude connects to MCP servers inside the corporate network without opening inbound firewall ports. A few Anthropic containers make outbound connections only, and the server is then added as a custom connector."
+        "cs": "Anthropic 16. prosince uvolnil pro Claude Enterprise MCP tunely: Claude se dostane k interním firemním systémům přes servery MCP, aniž by je firma musela otevřít do internetu. Ve firemní síti běží několik kontejnerů z obrazů Anthropicu, které navazují jen odchozí spojení, a server se přidá jako vlastní konektor.",
+        "en": "On December 16, Anthropic made MCP tunnels generally available on Claude Enterprise: Claude reaches internal systems through MCP servers without the company exposing them to the internet. A few containers from Anthropic’s images run in your network, making outbound connections only, and the server is added as a custom connector."
       },
       "why": {
-        "cs": "Hodí se pro interní systémy, které nechcete vystavit do internetu. Zapnout je musí Anthropic: požádejte svůj obchodní tým s ID organizace; některá nastavení souladu tunely vylučují.",
-        "en": "Useful for internal systems you don’t want on the internet. Anthropic must enable them: ask your account team, quoting your organization ID; some compliance configurations rule tunnels out."
+        "cs": "Zapnout je musí Anthropic na žádost s ID organizace; pro organizace s HIPAA nejsou. Tunel sám volající neověřuje, proto na každém serveru MCP vyžadujte přihlášení (OAuth).",
+        "en": "Anthropic must enable them on request with your organization ID; not for HIPAA-ready organizations. The tunnel doesn’t authenticate callers, so require sign-in (OAuth) on every MCP server."
       },
       "sources": [
         {
@@ -171,42 +175,17 @@
         "en": "Claude: sign in to plugins with your Claude account (beta)"
       },
       "summary": {
-        "cs": "Anthropic 16. prosince spustil zkušebně přihlašování účtem Claude: do podporovaných pluginů se lze zaregistrovat či přihlásit bez dalšího hesla. Funguje v tarifech Free, Pro, Max, Ultra a Team, zatím u 22 služeb, například Airtable, Evernote, Zapier či Zoho; vývojáři ho přidají přes Claude Console.",
-        "en": "On December 16, Anthropic began testing sign-in with Claude: you can sign up for or log in to supported plugins without another password. It works on Free, Pro, Max, Ultra and Team plans, so far with 22 services such as Airtable, Evernote, Zapier and Zoho; developers add it via the Claude Console."
+        "cs": "Anthropic 16. prosince spustil zkušebně přihlašování účtem Claude: do podporovaných pluginů se lze zaregistrovat či přihlásit bez dalšího hesla. Funguje v tarifech Free, Pro, Max, Ultra a Team, zatím u 22 služeb, například Airtable, Evernote, Zapier či Zoho; HubSpot a Plaud mají přibýt.",
+        "en": "On December 16, Anthropic began testing sign-in with Claude: you can sign up for or log in to supported plugins without another password. It works on Free, Pro, Max, Ultra and Team plans, so far with 22 services such as Airtable, Evernote, Zapier and Zoho; HubSpot and Plaud are coming."
       },
       "why": {
-        "cs": "Slouží jen k založení účtu a přihlášení. Správci Team by měli vědět, že lidé tak snadno založí účty ve službách třetích stran, a mít jasno, které pluginy firma schvaluje.",
-        "en": "It covers account creation and login only. Team admins should know people can now easily open third-party accounts this way, and be clear which plugins the company approves."
+        "cs": "Slouží jen k založení účtu a přihlášení, Enterprise ve výčtu tarifů není. Správci Team by měli mít jasno, které pluginy firma schvaluje.",
+        "en": "It covers account creation and login only; Enterprise isn’t among the listed plans. Team admins should be clear which plugins the company approves."
       },
       "sources": [
         {
           "name": "Anthropic",
           "url": "https://claude.com/changelog/sign-in-with-claude-is-now-available"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-chatgpt-enterprise-multiple-identity-providers-sso",
-      "kind": "news",
-      "category": "tools",
-      "verified": true,
-      "eventDate": "2026-12-16",
-      "title": {
-        "cs": "ChatGPT Enterprise: přihlášení přes víc poskytovatelů identit",
-        "en": "ChatGPT Enterprise: sign-in with multiple identity providers"
-      },
-      "summary": {
-        "cs": "OpenAI 16. prosince umožnila globálním správcům nastavit v Admin Console pro jednotné přihlášení (SSO) víc poskytovatelů identit. Platí pro organizace s aspoň jedním aktivním prostorem ChatGPT Enterprise, Healthcare nebo Edu; správce určí, které poskytovatele mohou členové použít v jednotlivých prostorech.",
-        "en": "On December 16, OpenAI let global admins configure multiple identity providers for single sign-on (SSO) in Admin Console. It applies to tenants with at least one active ChatGPT Enterprise, Healthcare or Edu workspace; admins choose which providers members can use in each workspace."
-      },
-      "why": {
-        "cs": "Hodí se při fúzích nebo přechodu na jiného poskytovatele: nový lze testovat, zatímco starý běží. Výchozí volbu nastavíš zvlášť pro ChatGPT a API Platform; členové si při přihlášení vyberou.",
-        "en": "Useful in mergers or when switching providers: test the new one while the old one keeps running. Set separate defaults for ChatGPT and the API Platform; members choose when signing in."
-      },
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://help.openai.com/en/articles/10128477-chatgpt-enterprise-edu-release-notes"
         }
       ]
     },
@@ -225,8 +204,8 @@
         "en": "On December 16, Anthropic added counterparty markup handling to the Claude for Word add-in: in tracked changes mode, each of Claude’s edits comes back as a tracked change, listed in one place where you accept or reject each one. On Pro, Max, Team and Enterprise plans."
       },
       "why": {
-        "cs": "V doplňku Claude pro Word zapni sledování změn a požádej Clauda, ať projde připomínky protistrany. Hodí se právníkům a nákupu; každou změnu schvaluješ sám.",
-        "en": "In the Claude for Word add-in, turn on tracked changes and ask Claude to work through the counterparty’s markup. Handy for legal and procurement; you approve every change yourself."
+        "cs": "V doplňku Claude pro Word (od Anthropicu, ne Copilot) zapni sledování změn a požádej Clauda, ať projde připomínky protistrany. Hodí se právníkům a nákupu; každou změnu schvaluješ sám.",
+        "en": "In the Claude for Word add-in (Anthropic’s, not Copilot), turn on tracked changes and ask Claude to work through the counterparty’s markup. Handy for legal and procurement; you approve every change."
       },
       "sources": [
         {
@@ -246,8 +225,8 @@
         "en": "Claude for PowerPoint builds several slides at once"
       },
       "summary": {
-        "cs": "Anthropic 16. prosince zrychlil Claude pro PowerPoint: tvoří několik snímků současně, takže celou prezentaci vrátí dřív. Drží vzhled a zvyklosti prezentace nebo šablony, do které přidává, a k datům vybere vhodný graf. Doplněk je obecně dostupný v tarifech Pro, Max, Team a Enterprise.",
-        "en": "On December 16, Anthropic sped up Claude for PowerPoint: it builds several slides at once, so a full deck comes back sooner. It follows the look of the deck or template you add to and picks a chart that fits your data. The add-in is generally available on Pro, Max, Team and Enterprise plans."
+        "cs": "Claude pro PowerPoint podle Anthropicu od 16. prosince tvoří několik snímků současně, takže celou prezentaci vrátí dřív. Drží vzhled a zvyklosti prezentace nebo šablony, do které přidává, a k datům vybere vhodný graf. Doplněk je obecně dostupný v tarifech Pro, Max, Team a Enterprise.",
+        "en": "From December 16, Claude for PowerPoint builds several slides at once, Anthropic says, so a full deck comes back sooner. It follows the look of the deck or template you add to and picks a chart that fits your data. The add-in is generally available on Pro, Max, Team and Enterprise plans."
       },
       "why": {
         "cs": "Funguje na webu, ve Windows a na Macu v podporovaných verzích PowerPointu a čerpá limity tvého účtu Claude. Na školení ukaž postup od firemní šablony.",
@@ -257,31 +236,6 @@
         {
           "name": "Anthropic",
           "url": "https://claude.com/changelog/claude-for-powerpoint-parallel-slides"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-tip-workspace-studio-per-step-approvals",
-      "kind": "tip",
-      "category": "tools",
-      "verified": true,
-      "eventDate": "2026-12-14",
-      "title": {
-        "cs": "Workspace Studio: krok toku počká na tvé schválení",
-        "en": "Workspace Studio: flow steps can wait for your approval"
-      },
-      "summary": {
-        "cs": "Google 14. prosince přidal do Workspace Studia volbu My approval required: tok se před vybraným krokem zastaví a počká na tvé schválení. Spouštět toky jde nově i vlastními štítky Gmailu a krok Send a webhook přijme vlastní hlavičky HTTP.",
-        "en": "On December 14, Google added a My approval required option to Workspace Studio: a flow pauses before the chosen step until you approve. Flows can now also start from custom Gmail labels, and the Send a webhook step accepts custom HTTP headers."
-      },
-      "why": {
-        "cs": "V konfiguraci kroku zapni My approval required (výchozí vypnuto); krok dostane štítek Approval required. Pro tarify Business a Enterprise, nová nastavení pro správce nepřibyla.",
-        "en": "Turn on My approval required in the step’s configuration (off by default); the step gets an Approval required badge. Business and Enterprise plans; no new admin controls."
-      },
-      "sources": [
-        {
-          "name": "Google",
-          "url": "https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html"
         }
       ]
     }
@@ -312,8 +266,8 @@
         "en": "Power Apps Vibe: apps become inaccessible after December 31"
       },
       "note": {
-        "cs": "Editace skončila 30. 11.; do 31. 12. aplikaci převede do Copilot Studia tlačítko Migrate app (zavádí se postupně, jen pro editory), jinak stáhni kód. Provoz se platí z Copilot Credits.",
-        "en": "Editing ended November 30; until December 31, Migrate app (rolling out gradually; editors only) moves an app to Copilot Studio, or download the code. Usage is billed in Copilot Credits."
+        "cs": "Editace skončila 30. 11.; do 31. 12. aplikaci převede do Copilot Studia tlačítko Migrate app (zavádí se postupně, jen pro editory), jinak stáhni kód. Převedená aplikace čerpá Copilot Credits.",
+        "en": "Editing ended November 30; until December 31, Migrate app (rolling out gradually; editors only) moves an app to Copilot Studio, or download the code. Migrated apps draw Copilot Credits."
       },
       "sources": [
         {

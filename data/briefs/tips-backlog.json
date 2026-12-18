@@ -9132,6 +9132,33 @@
       "used": "2026-12-15"
     },
     {
+      "slug": "tip-workspace-studio-per-step-approvals",
+      "category": "tools",
+      "theme": "gemini",
+      "verified": true,
+      "eventDate": "2026-12-14",
+      "title": {
+        "cs": "Workspace Studio: krok toku počká na tvé schválení",
+        "en": "Workspace Studio: flow steps can wait for your approval"
+      },
+      "summary": {
+        "cs": "Google 14. prosince přidal do Workspace Studia volbu My approval required: tok se před vybraným krokem zastaví a počká na tvé schválení. Spouštět toky jde nově i vlastními štítky Gmailu a krok Send a webhook přijme vlastní hlavičky HTTP.",
+        "en": "On December 14, Google added a My approval required option to Workspace Studio: a flow pauses before the chosen step until you approve. Flows can now also start from custom Gmail labels, and the Send a webhook step accepts custom HTTP headers."
+      },
+      "why": {
+        "cs": "V konfiguraci kroku zapni My approval required (výchozí vypnuto); krok dostane štítek Approval required. Pro tarify Business a Enterprise, nová nastavení pro správce nepřibyla.",
+        "en": "Turn on My approval required in the step’s configuration (off by default); the step gets an Approval required badge. Business and Enterprise plans; no new admin controls."
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html"
+        }
+      ],
+      "added": "2026-12-15",
+      "used": null
+    },
+    {
       "slug": "tip-claude-enterprise-plugins-api",
       "category": "tools",
       "theme": "claude",
@@ -9328,8 +9355,8 @@
         "en": "On December 16, Anthropic added counterparty markup handling to the Claude for Word add-in: in tracked changes mode, each of Claude’s edits comes back as a tracked change, listed in one place where you accept or reject each one. On Pro, Max, Team and Enterprise plans."
       },
       "why": {
-        "cs": "V doplňku Claude pro Word zapni sledování změn a požádej Clauda, ať projde připomínky protistrany. Hodí se právníkům a nákupu; každou změnu schvaluješ sám.",
-        "en": "In the Claude for Word add-in, turn on tracked changes and ask Claude to work through the counterparty’s markup. Handy for legal and procurement; you approve every change yourself."
+        "cs": "V doplňku Claude pro Word (od Anthropicu, ne Copilot) zapni sledování změn a požádej Clauda, ať projde připomínky protistrany. Hodí se právníkům a nákupu; každou změnu schvaluješ sám.",
+        "en": "In the Claude for Word add-in (Anthropic’s, not Copilot), turn on tracked changes and ask Claude to work through the counterparty’s markup. Handy for legal and procurement; you approve every change."
       },
       "sources": [
         {
@@ -9351,8 +9378,8 @@
         "en": "Claude for PowerPoint builds several slides at once"
       },
       "summary": {
-        "cs": "Anthropic 16. prosince zrychlil Claude pro PowerPoint: tvoří několik snímků současně, takže celou prezentaci vrátí dřív. Drží vzhled a zvyklosti prezentace nebo šablony, do které přidává, a k datům vybere vhodný graf. Doplněk je obecně dostupný v tarifech Pro, Max, Team a Enterprise.",
-        "en": "On December 16, Anthropic sped up Claude for PowerPoint: it builds several slides at once, so a full deck comes back sooner. It follows the look of the deck or template you add to and picks a chart that fits your data. The add-in is generally available on Pro, Max, Team and Enterprise plans."
+        "cs": "Claude pro PowerPoint podle Anthropicu od 16. prosince tvoří několik snímků současně, takže celou prezentaci vrátí dřív. Drží vzhled a zvyklosti prezentace nebo šablony, do které přidává, a k datům vybere vhodný graf. Doplněk je obecně dostupný v tarifech Pro, Max, Team a Enterprise.",
+        "en": "From December 16, Claude for PowerPoint builds several slides at once, Anthropic says, so a full deck comes back sooner. It follows the look of the deck or template you add to and picks a chart that fits your data. The add-in is generally available on Pro, Max, Team and Enterprise plans."
       },
       "why": {
         "cs": "Funguje na webu, ve Windows a na Macu v podporovaných verzích PowerPointu a čerpá limity tvého účtu Claude. Na školení ukaž postup od firemní šablony.",
@@ -9365,33 +9392,6 @@
         }
       ],
       "added": "2026-12-18",
-      "used": "2026-12-18"
-    },
-    {
-      "slug": "tip-workspace-studio-per-step-approvals",
-      "category": "tools",
-      "theme": "gemini",
-      "verified": true,
-      "eventDate": "2026-12-14",
-      "title": {
-        "cs": "Workspace Studio: krok toku počká na tvé schválení",
-        "en": "Workspace Studio: flow steps can wait for your approval"
-      },
-      "summary": {
-        "cs": "Google 14. prosince přidal do Workspace Studia volbu My approval required: tok se před vybraným krokem zastaví a počká na tvé schválení. Spouštět toky jde nově i vlastními štítky Gmailu a krok Send a webhook přijme vlastní hlavičky HTTP.",
-        "en": "On December 14, Google added a My approval required option to Workspace Studio: a flow pauses before the chosen step until you approve. Flows can now also start from custom Gmail labels, and the Send a webhook step accepts custom HTTP headers."
-      },
-      "why": {
-        "cs": "V konfiguraci kroku zapni My approval required (výchozí vypnuto); krok dostane štítek Approval required. Pro tarify Business a Enterprise, nová nastavení pro správce nepřibyla.",
-        "en": "Turn on My approval required in the step’s configuration (off by default); the step gets an Approval required badge. Business and Enterprise plans; no new admin controls."
-      },
-      "sources": [
-        {
-          "name": "Google",
-          "url": "https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html"
-        }
-      ],
-      "added": "2026-12-15",
       "used": "2026-12-18"
     }
   ]

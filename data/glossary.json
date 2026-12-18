@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-16",
   "terms": [
     {
       "id": "quantization",
@@ -3087,25 +3087,6 @@
       "short": {
         "cs": "Právo zaměstnance mimo pracovní dobu nereagovat na pracovní hovory, zprávy a e-maily ani nevykonávat pracovní činnosti.",
         "en": "An employee’s right not to engage in work calls, messages, emails or other work activities outside working hours."
-      }
-    },
-    {
-      "id": "identity-provider",
-      "term": {
-        "cs": "Poskytovatel identit (IdP)",
-        "en": "Identity provider (IdP)"
-      },
-      "aliases": [
-        "poskytovatel identit",
-        "poskytovatele identit",
-        "poskytovatelů identit",
-        "poskytovatelem identit",
-        "identity provider",
-        "identity providers"
-      ],
-      "short": {
-        "cs": "Služba, která ověří, kdo se přihlašuje, a pak ho pustí do dalších firemních aplikací, třeba Microsoft Entra ID nebo Okta. Stojí na ní jednotné přihlášení (SSO).",
-        "en": "A service that verifies who is signing in and then lets them into other company apps, such as Microsoft Entra ID or Okta. Single sign-on (SSO) relies on it."
       }
     }
   ]
