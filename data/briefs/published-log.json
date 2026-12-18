@@ -1,31 +1,6 @@
 {
   "published": [
     {
-      "slug": "2026-10-17-meta-muse-wonder-frontier-model",
-      "date": "2026-10-17",
-      "topic": "Meta vydala svůj první špičkový model Muse Wonder"
-    },
-    {
-      "slug": "2026-10-17-microsoft-azure-maia-multi-gigawatt",
-      "date": "2026-10-17",
-      "topic": "Microsoft rozšíří vlastní AI čipy Maia do roku 2027"
-    },
-    {
-      "slug": "2026-10-17-tip-gmail-live-workspace",
-      "date": "2026-10-17",
-      "topic": "tip: Gmail Live čte a říká odpovědi z e-mailu nahlas"
-    },
-    {
-      "slug": "2026-10-17-tip-gmail-ai-inbox-workspace",
-      "date": "2026-10-17",
-      "topic": "tip: Gmail AI Inbox teď i pro firemní Workspace"
-    },
-    {
-      "slug": "2026-10-18-cursor-cloud-agent-canvases-environments",
-      "date": "2026-10-18",
-      "topic": "Cursor přidal canvasy pro cloudové agenty"
-    },
-    {
       "slug": "2026-10-19-anthropic-public-benefit-fund",
       "date": "2026-10-19",
       "topic": "Anthropic vyčlenil podíl ve firmě pro veřejný prospěch"
@@ -3129,7 +3104,57 @@
       "slug": "2026-12-16-tip-claude-code-desktop-voice-calls",
       "date": "2026-12-16",
       "topic": "tip: Claude Code — hlasové hovory (changelog claude.com 15. 12. „Voice conversations in Claude Code“; dokumentace code.claude.com/docs/en/desktop › Talk to Claude in a voice call; T1): veřejná beta pro Pro, Max, Ultra a Team, web i Claude Desktop (záložka Code), tlačítko Talk to Claude / End call; oprávnění a plány se schvalují na obrazovce"
+    },
+    {
+      "slug": "2026-12-18-claude-enterprise-smart-reports-mcp-beta",
+      "date": "2026-12-18",
+      "topic": "Anthropic 17. 12. (changelog claude.com „Smart Reports MCP is now available in beta“, nápověda 19100238; T1): Claude Enterprise — správce se v chatu ptá na využití Clauda ve firmě (štítky chatů, úloh Coworku a relací Claude Code), srovnání s daty z konektorů; beta, vypnuto, ne HIPAA, CMEK, K-12/FERPA, hybrid; ne k hodnocení jednotlivců, vyloučené skupiny"
+    },
+    {
+      "slug": "2026-12-18-claude-sheets-motion-data-generally-available-update",
+      "date": "2026-12-18",
+      "topic": "Anthropic 17. 12. (changelog claude.com Sheets, Motion, Data; nápověda Sheets 18324300; T1; beta vyšla 11. 11.): Claude Sheets GA na všech tarifech vč. Free, Claude Motion GA Team a Enterprise, Claude Data — ověřené dotazy a živé sdílení GA; Team zapnuto, většina Enterprise 6. 1. 2027, Keep disabled od 18. 12. v Organization settings > Artifacts, živé sdílení v Enterprise vypnuté"
+    },
+    {
+      "slug": "2026-12-18-claude-security-center-claude-for-microsoft-365",
+      "date": "2026-12-18",
+      "topic": "Anthropic 16. 12. (changelog claude.com „Security center now covers Claude for Microsoft 365“, nápověda 18246629; T1; followsUp 10. 12.): bezpečnostní centrum Claude Enterprise zahrnuje nastavení Claude v Excelu, Wordu, PowerPointu a Outlooku; srovnání s doporučenou konfigurací, PDF pro auditory, není certifikace"
+    },
+    {
+      "slug": "2026-12-18-microsoft-edge-browsing-data-copilot-personalization",
+      "date": "2026-12-18",
+      "topic": "Microsoft 17. 12. (roadmapa M365 583238, In development, GA February CY2027; T1): Microsoft 365 Copilot má využívat data z prohlížení v Edgi včetně obsahu stránek; vypnuto, nová zásada Edge od správce, licence Copilota a účet Entra ID, data v tenantu, bez trénování, InPrivate ne, vypnutí maže sdílená data"
+    },
+    {
+      "slug": "2026-12-18-claude-enterprise-mcp-tunnels-generally-available",
+      "date": "2026-12-18",
+      "topic": "Anthropic 16. 12. (changelog claude.com „MCP tunnels are now generally available on Claude Enterprise“, dokumentace platform.claude.com mcp-tunnels; T1): připojení k serverům MCP ve firemní síti bez příchozích portů, kontejnery s odchozím spojením, vlastní konektor; zapíná Anthropic na žádost (ID organizace), některé režimy souladu vylučují"
+    },
+    {
+      "slug": "2026-12-18-claude-sign-in-with-claude-plugins-beta",
+      "date": "2026-12-18",
+      "topic": "Anthropic 16. 12. (changelog claude.com „Sign in to plugins with your Claude account“; T1): přihlášení účtem Claude do 22 pluginů (Airtable … Zapier, Zoho), beta Free, Pro, Max, Ultra a Team, jen založení účtu a přihlášení; vývojáři přes Claude Console"
+    },
+    {
+      "slug": "2026-12-18-chatgpt-enterprise-multiple-identity-providers-sso",
+      "date": "2026-12-18",
+      "topic": "OpenAI 16. 12. (poznámky k vydání ChatGPT Enterprise a Edu help.openai.com 10128477; T1): víc poskytovatelů identit pro SSO v Admin Console (Enterprise, Healthcare, Edu), výchozí zvlášť pro ChatGPT a API Platform, souběh starého a nového poskytovatele při migraci"
+    },
+    {
+      "slug": "2026-12-18-tip-claude-for-word-tracked-changes-redlines",
+      "date": "2026-12-18",
+      "topic": "tip: Claude pro Word — revize protistrany jako sledované změny na jednom místě (changelog claude.com 16. 12., T1): Pro, Max, Team, Enterprise"
+    },
+    {
+      "slug": "2026-12-18-tip-claude-for-powerpoint-parallel-slides",
+      "date": "2026-12-18",
+      "topic": "tip: Claude pro PowerPoint — víc snímků najednou, drží šablonu, volí graf (changelog claude.com 16. 12., T1): GA Pro, Max, Team, Enterprise; web, Windows, Mac; limity účtu Claude"
+    },
+    {
+      "slug": "2026-12-18-tip-workspace-studio-per-step-approvals",
+      "date": "2026-12-18",
+      "topic": "tip: Workspace Studio — My approval required u kroku toku, spouštění vlastními štítky Gmailu, hlavičky ve Send a webhook (Workspace Updates 14. 12., T1; z banky, znovu ověřeno 18. 12.)"
     }
   ],
-  "updated": "2026-12-16T03:46:27Z"
+  "updated": "2026-12-18T03:11:09Z"
 }
