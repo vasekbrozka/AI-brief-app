@@ -1,26 +1,6 @@
 {
   "published": [
     {
-      "slug": "2026-10-19-anthropic-public-benefit-fund",
-      "date": "2026-10-19",
-      "topic": "Anthropic vyčlenil podíl ve firmě pro veřejný prospěch"
-    },
-    {
-      "slug": "2026-10-19-states-sue-openai-chatgpt-harms",
-      "date": "2026-10-19",
-      "topic": "Osm amerických států žaluje OpenAI za ChatGPT"
-    },
-    {
-      "slug": "2026-10-19-anthropic-employment-study-junior-hiring",
-      "date": "2026-10-19",
-      "topic": "Anthropic: nábor se měnil souběžně s AI agenty"
-    },
-    {
-      "slug": "2026-10-19-schwab-jpmorgan-block-ai-agents",
-      "date": "2026-10-19",
-      "topic": "Schwab a JPMorgan blokují neschválené AI agenty u peněz"
-    },
-    {
       "slug": "2026-10-20-github-copilot-six-models-retired",
       "date": "2026-10-20",
       "topic": "Druhá vlna: GitHub vyřadil z Copilota šest modelů"
@@ -3144,7 +3124,67 @@
       "slug": "2026-12-18-tip-claude-for-powerpoint-parallel-slides",
       "date": "2026-12-18",
       "topic": "tip: Claude pro PowerPoint — víc snímků najednou, drží šablonu, volí graf (changelog claude.com 16. 12., T1): GA Pro, Max, Team, Enterprise; web, Windows, Mac; limity účtu Claude | po kontrole 5c: „podle Anthropicu“"
+    },
+    {
+      "slug": "2026-12-19-microsoft-copilot-chat-ubb-models-model-selector-launched",
+      "date": "2026-12-19",
+      "topic": "Microsoft 18. 12. (roadmapa M365 571400 Launched, GA December CY2026, preview 11/2026; Learn UBB overview a USL/UBB; T1): Copilot Chat — modely s UBB ve výběru modelů, správce přiděluje Copilot Credits, uživatelé žádají o další; Learn: novější agentní modely (Astra, Fable), Cost management"
+    },
+    {
+      "slug": "2026-12-19-microsoft-teams-policy-who-can-record-transcribe",
+      "date": "2026-12-19",
+      "topic": "Microsoft 18. 12. (roadmapa M365 579860 Rolling out, GA December CY2026; Learn Set-CsTeamsMeetingPolicy; T1): zásada schůzek Teams určí, kdo spustí nahrávání a přepis (organizátoři a spoluorganizátoři / i prezentující), zda to organizátor smí změnit; WhoCanRecordAndTranscribeDefaultOption, AllowOverride"
+    },
+    {
+      "slug": "2026-12-19-claude-finds-verification-codes-team-enterprise-january-19",
+      "date": "2026-12-19",
+      "topic": "Anthropic 18. 12. (changelog claude.com „Have Claude find verification codes on Team plans“; T1): Claude najde dvoufázový kód v připojené aplikaci a vyplní po souhlasu; GA Team (Pro, Max, Ultra už), výchozí zapnuto, vypnutí v Organization settings; Enterprise zapnuto 19. 1. 2027"
+    },
+    {
+      "slug": "2026-12-19-openai-chatgpt-managed-authorization-plugins-beta",
+      "date": "2026-12-19",
+      "topic": "OpenAI 17. 12. (poznámky k vydání ChatGPT Enterprise a Edu 10128477 i Business 11391654; T1): Managed Authorization pro pluginy (beta) — automatické přihlášení a výchozí instalace u 21 pluginů, Workspace settings > Plugins, vypnuto, Enterprise po rolích, OpenAI identita nebo Okta Cross App Access, Entra Agent ID brzy"
+    },
+    {
+      "slug": "2026-12-19-openai-chatgpt-skydive-windows-plus-trial",
+      "date": "2026-12-19",
+      "topic": "OpenAI 18. 12. (openai.com/index/meet-skydive Update on December 18; The Verge 18. 12.; followsUp 15. 12.): Skydive i v aplikaci ChatGPT pro Windows; podle The Verge do 2. 1. hodinu týdně zdarma pro Plus a Business Standard"
+    },
+    {
+      "slug": "2026-12-19-google-gemini-helium-workspace",
+      "date": "2026-12-19",
+      "topic": "Google 18. 12. (Workspace Updates „Introducing Gemini Helium in Google Workspace“, blog.google; T1): Gemini Helium v aplikaci Gemini a ve vybraných funkcích Dokumentů, Tabulek, Prezentací a Apps Scriptu; stávající nastavení Gemini, automaticky, extended rollout přes 15 dní; o 40 % méně výstupních tokenů než Hydrogen"
+    },
+    {
+      "slug": "2026-12-19-anthropic-morgan-stanley-claude-agents-finance",
+      "date": "2026-12-19",
+      "topic": "Anthropic 18. 12. (claude.com/resources/articles/morgan-stanley-works-with-claude; T1): Morgan Stanley — agent na Claude Sonnet 4.6 pro kontrolory (rozdíly v záznamech), za necelých 5 měsíců, 18 000 rozdílů v 1. měsíci, přechod na Opus 5.5; Morgan Stanley Fund Services agenty na odsouhlasení, NAV, reporting"
+    },
+    {
+      "slug": "2026-12-19-czechia-bid-chair-eu-ai-board",
+      "date": "2026-12-19",
+      "topic": "Lupa 18. 12. (T2, verified false; T1 nenalezeno): Česko (zmocněnec Lukáš Kačena) se uchází o předsednictví Evropského výboru pro AI (AI Board), volený předseda na 2 roky místo předsednické země Rady EU, priority, podpora střední a východní Evropy, jednání v lednu, první schůze v březnu"
+    },
+    {
+      "slug": "2026-12-19-microsoft-power-apps-premium-auto-claim-copilot-managed-runtime",
+      "date": "2026-12-19",
+      "topic": "Microsoft 18. 12. (roadmapa M365 583236, In development, GA February CY2027; T1): auto-claim Power Apps Premium přidělí licenci i při spuštění aplikace na Copilot Managed Runtime (bez licence a bez výdajové zásady); lidé pod výdajovou zásadou dál čerpají Copilot Credits; jen spouštění"
+    },
+    {
+      "slug": "2026-12-19-tip-m365-copilot-connectors-usage-report",
+      "date": "2026-12-19",
+      "topic": "tip: Copilot — přehled využití konektorů Copilota v centru pro správu (Reports > Usage > Microsoft Copilot > Connectors; roadmapa 519571 Launched GA 11/2026, Learn stále public preview; T1): trend 7/30 dní, podle konektoru a uživatele, obnova do hodiny, Cowork se nepočítá"
+    },
+    {
+      "slug": "2026-12-19-tip-claude-secure-form-pins-api-keys",
+      "date": "2026-12-19",
+      "topic": "tip: Claude — bezpečný formulář pro PIN a klíče API při úlohách v prohlížeči (changelog claude.com 18. 12., T1): Cowork, Claude in Chrome, cloudový prohlížeč (ne Team/Enterprise); Pro, Max, Ultra, způsobilé Team a Enterprise"
+    },
+    {
+      "slug": "2026-12-19-tip-google-chat-agents-section",
+      "date": "2026-12-19",
+      "topic": "tip: Google Chat — sekce Agents (Workspace Updates 18. 12., T1): agent Gemini, team minis, vlastní a externí agenti; připnutí, řazení, filtr; bez nastavení pro správce; aktualizace aplikace Chat nebo Gmail"
     }
   ],
-  "updated": "2026-12-18T03:15:33Z"
+  "updated": "2026-12-19T03:15:22Z"
 }

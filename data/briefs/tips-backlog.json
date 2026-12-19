@@ -9393,6 +9393,118 @@
       ],
       "added": "2026-12-18",
       "used": "2026-12-18"
+    },
+    {
+      "slug": "tip-m365-copilot-connectors-usage-report",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-12-18",
+      "title": {
+        "cs": "Copilot: nový přehled ukáže, jak se využívají konektory",
+        "en": "Copilot: a new report shows how connectors are used"
+      },
+      "summary": {
+        "cs": "V centru pro správu Microsoft 365 najdeš v Reports > Usage > Microsoft Copilot > Connectors přehled, kolik odpovědí Copilot Chatu, vyhledávání a agentů čerpalo z konektorů Copilota. Ukáže trend za 7 nebo 30 dní, rozpad podle konektoru i uživatele a data obnovuje do hodiny.",
+        "en": "In the Microsoft 365 admin center, Reports > Usage > Microsoft Copilot > Connectors shows how many Copilot Chat, Search and agent responses drew on Copilot connectors. It shows 7- or 30-day trends, breakdowns by connector and user, and refreshes within an hour."
+      },
+      "why": {
+        "cs": "Hodí se k vyhodnocení, zda se konektory vyplácejí. Roadmapa přehled vede jako spuštěný, Learn ho ještě označuje za veřejný náhled; využití v Coworku zatím nezapočítává.",
+        "en": "Useful for judging whether connectors pay off. The roadmap lists the report as launched, while Learn still calls it public preview; Cowork usage isn’t counted yet."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/microsoft-365/admin/activity-reports/microsoft-365-copilot-connectors-usage?view=o365-worldwide"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?id=519571"
+        }
+      ],
+      "added": "2026-12-19",
+      "used": "2026-12-19"
+    },
+    {
+      "slug": "tip-claude-secure-form-pins-api-keys",
+      "category": "tools",
+      "theme": "claude",
+      "verified": true,
+      "eventDate": "2026-12-18",
+      "title": {
+        "cs": "Claude: PIN a klíče API zadáš do bezpečného formuláře",
+        "en": "Claude: a secure form for PINs and API keys"
+      },
+      "summary": {
+        "cs": "Anthropic 18. prosince přidal do úloh v prohlížeči bezpečný formulář: PIN nebo klíč API do něj napíšeš místo do chatu a prohlížeč ho na stránce vyplní sám. Funguje ve vestavěném prohlížeči Claude Cowork, v Claude in Chrome a v cloudovém prohlížeči; zavádí se pro Pro, Max, Ultra a způsobilé tarify Team a Enterprise.",
+        "en": "On December 18, Anthropic added a secure form to browser tasks: you type a PIN or API key there instead of the chat, and the browser fills it in on the page. It works in Claude Cowork’s browser, Claude in Chrome and the cloud browser; rolling out on Pro, Max, Ultra, Team and Enterprise."
+      },
+      "why": {
+        "cs": "Do školení patří pravidlo: tajné údaje nevkládej do chatu, když se formulář nabízí. Team a Enterprise nemají cloudový prohlížeč, formulář tam funguje v Coworku a v Chromu.",
+        "en": "Add a workshop rule: don’t paste secrets into the chat when the form is offered. Team and Enterprise lack the cloud browser, so the form works in Cowork and Chrome there."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/secure-form-pins-and-api-keys"
+        }
+      ],
+      "added": "2026-12-19",
+      "used": "2026-12-19"
+    },
+    {
+      "slug": "tip-google-chat-agents-section",
+      "category": "tools",
+      "theme": "gemini",
+      "verified": true,
+      "eventDate": "2026-12-18",
+      "title": {
+        "cs": "Google Chat seskupí všechny AI agenty do sekce Agents",
+        "en": "Google Chat gathers AI agents in one section"
+      },
+      "summary": {
+        "cs": "Google 18. prosince přidal do Google Chatu na počítači, Androidu i iOS sekci Agents: na jednom místě najdeš rozhovory s agentem Gemini, týmovými minis i s vlastními a externími agenty. Oblíbené agenty připneš a sekci můžeš řadit, filtrovat a měnit jí velikost jako ostatní sekce.",
+        "en": "On December 18, Google added an Agents section to Google Chat on desktop, Android and iOS: conversations with the Gemini agent, team minis and custom or third-party agents sit in one place. Pin favorite agents and sort, filter or resize the section like any other."
+      },
+      "why": {
+        "cs": "Sekce se objeví sama, jakmile máš aspoň jednoho agenta; v mobilu aktualizuj Chat nebo Gmail. Správce ji nevypne, dostupné agenty dál určuje nastavení Gemini a instalace agentů.",
+        "en": "The section appears once you have at least one agent; on mobile, update Chat or Gmail. Admins can’t turn it off; Gemini and agent installation settings still decide which agents appear."
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "http://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html"
+        }
+      ],
+      "added": "2026-12-19",
+      "used": "2026-12-19"
+    },
+    {
+      "slug": "tip-edge-copilot-separate-conversations-per-tab",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-12-18",
+      "title": {
+        "cs": "Edge: každá karta má vlastní konverzaci s Copilotem",
+        "en": "Edge: each tab keeps its own Copilot conversation"
+      },
+      "summary": {
+        "cs": "Microsoft chystá pro Copilot v Edgi samostatné konverzace v jednotlivých kartách: po přepnutí karty se ukáže její konverzace a karty otevřené z ní ji zdědí. Podle roadmapy (ve vývoji) má obecná dostupnost přijít v lednu 2027; schopnosti práce s obsahem stránky se nemění.",
+        "en": "Microsoft plans separate Copilot conversations per tab in Edge: switching tabs shows that tab’s conversation, and tabs opened from it inherit it. Per the roadmap (in development), general availability is due January 2027; page-context capabilities don’t change."
+      },
+      "why": {
+        "cs": "Do banky do zavádění: zkontroluj stav roadmapy 583361 (Rolling out) a teprve pak vydej jako tip.",
+        "en": "Bank until rollout: check roadmap 583361 for Rolling out before publishing as a tip."
+      },
+      "sources": [
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583361"
+        }
+      ],
+      "added": "2026-12-19",
+      "used": null
     }
   ]
 }

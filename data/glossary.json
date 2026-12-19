@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-19",
   "terms": [
     {
       "id": "quantization",
@@ -3087,6 +3087,39 @@
       "short": {
         "cs": "Právo zaměstnance mimo pracovní dobu nereagovat na pracovní hovory, zprávy a e-maily ani nevykonávat pracovní činnosti.",
         "en": "An employee’s right not to engage in work calls, messages, emails or other work activities outside working hours."
+      }
+    },
+    {
+      "id": "usage-based-billing",
+      "term": {
+        "cs": "Platba podle spotřeby (UBB)",
+        "en": "Usage-based billing (UBB)"
+      },
+      "aliases": [
+        "placené podle spotřeby",
+        "placených podle spotřeby",
+        "usage-based billing",
+        "UBB"
+      ],
+      "short": {
+        "cs": "Způsob placení, kdy firma neplatí paušál za licenci, ale za skutečné využití, u Microsoftu v kreditech Copilot Credits. Týká se náročnějších funkcí a modelů nad rámec licence Copilota.",
+        "en": "A billing model where the company pays for actual use rather than a flat license fee, at Microsoft in Copilot Credits. It covers demanding features and models beyond the Copilot license."
+      }
+    },
+    {
+      "id": "ai-board",
+      "term": {
+        "cs": "Evropský výbor pro AI (AI Board)",
+        "en": "European AI Board"
+      },
+      "aliases": [
+        "AI Board",
+        "Evropského výboru pro umělou inteligenci",
+        "European Artificial Intelligence Board"
+      ],
+      "short": {
+        "cs": "Orgán zástupců všech států EU, který koordinuje zavádění AI Aktu, sdílí zkušenosti úřadů a připravuje doporučení. Sám zákony nepřijímá a není regulátor.",
+        "en": "A body of representatives from every EU state that coordinates AI Act implementation, shares regulators’ experience and drafts guidance. It neither passes laws nor acts as a regulator."
       }
     }
   ]
