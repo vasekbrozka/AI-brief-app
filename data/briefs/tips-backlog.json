@@ -9401,16 +9401,16 @@
       "verified": true,
       "eventDate": "2026-12-18",
       "title": {
-        "cs": "Copilot: nový přehled ukáže, jak se využívají konektory",
-        "en": "Copilot: a new report shows how connectors are used"
+        "cs": "Copilot: přehled využití konektorů v centru pro správu",
+        "en": "Copilot: a connector usage report in the admin center"
       },
       "summary": {
         "cs": "V centru pro správu Microsoft 365 najdeš v Reports > Usage > Microsoft Copilot > Connectors přehled, kolik odpovědí Copilot Chatu, vyhledávání a agentů čerpalo z konektorů Copilota. Ukáže trend za 7 nebo 30 dní, rozpad podle konektoru i uživatele a data obnovuje do hodiny.",
         "en": "In the Microsoft 365 admin center, Reports > Usage > Microsoft Copilot > Connectors shows how many Copilot Chat, Search and agent responses drew on Copilot connectors. It shows 7- or 30-day trends, breakdowns by connector and user, and refreshes within an hour."
       },
       "why": {
-        "cs": "Hodí se k vyhodnocení, zda se konektory vyplácejí. Roadmapa přehled vede jako spuštěný, Learn ho ještě označuje za veřejný náhled; využití v Coworku zatím nezapočítává.",
-        "en": "Useful for judging whether connectors pay off. The roadmap lists the report as launched, while Learn still calls it public preview; Cowork usage isn’t counted yet."
+        "cs": "Počítá jen uživatele s licencí Copilota a jména jsou ve výchozím stavu skrytá. Roadmapa přehled vede jako spuštěný, Learn jako veřejný náhled; Copilot Cowork zatím nezapočítává.",
+        "en": "It counts only Copilot-licensed users, and names are hidden by default. The roadmap lists it as launched, Learn as public preview; Copilot Cowork usage isn’t counted yet."
       },
       "sources": [
         {
@@ -9437,43 +9437,16 @@
       },
       "summary": {
         "cs": "Anthropic 18. prosince přidal do úloh v prohlížeči bezpečný formulář: PIN nebo klíč API do něj napíšeš místo do chatu a prohlížeč ho na stránce vyplní sám. Funguje ve vestavěném prohlížeči Claude Cowork, v Claude in Chrome a v cloudovém prohlížeči; zavádí se pro Pro, Max, Ultra a způsobilé tarify Team a Enterprise.",
-        "en": "On December 18, Anthropic added a secure form to browser tasks: you type a PIN or API key there instead of the chat, and the browser fills it in on the page. It works in Claude Cowork’s browser, Claude in Chrome and the cloud browser; rolling out on Pro, Max, Ultra, Team and Enterprise."
+        "en": "On December 18, Anthropic added a secure form to browser tasks: type a PIN or API key there instead of the chat, and the browser fills it in on the page. It works in Claude Cowork’s browser, Claude in Chrome and the cloud browser; rolling out on Pro, Max, Ultra and eligible Team and Enterprise."
       },
       "why": {
-        "cs": "Do školení patří pravidlo: tajné údaje nevkládej do chatu, když se formulář nabízí. Team a Enterprise nemají cloudový prohlížeč, formulář tam funguje v Coworku a v Chromu.",
-        "en": "Add a workshop rule: don’t paste secrets into the chat when the form is offered. Team and Enterprise lack the cloud browser, so the form works in Cowork and Chrome there."
+        "cs": "Do školení: tajné údaje nevkládej do chatu, když se formulář nabízí; pokud se nenabízí, zavádění ještě běží. Team a Enterprise nemají cloudový prohlížeč, formulář funguje v Coworku a Chromu.",
+        "en": "For workshops: don’t paste secrets into the chat when the form is offered; if it isn’t, the rollout is still underway. Team and Enterprise lack the cloud browser; it works in Cowork and Chrome."
       },
       "sources": [
         {
           "name": "Anthropic",
           "url": "https://claude.com/changelog/secure-form-pins-and-api-keys"
-        }
-      ],
-      "added": "2026-12-19",
-      "used": "2026-12-19"
-    },
-    {
-      "slug": "tip-google-chat-agents-section",
-      "category": "tools",
-      "theme": "gemini",
-      "verified": true,
-      "eventDate": "2026-12-18",
-      "title": {
-        "cs": "Google Chat seskupí všechny AI agenty do sekce Agents",
-        "en": "Google Chat gathers AI agents in one section"
-      },
-      "summary": {
-        "cs": "Google 18. prosince přidal do Google Chatu na počítači, Androidu i iOS sekci Agents: na jednom místě najdeš rozhovory s agentem Gemini, týmovými minis i s vlastními a externími agenty. Oblíbené agenty připneš a sekci můžeš řadit, filtrovat a měnit jí velikost jako ostatní sekce.",
-        "en": "On December 18, Google added an Agents section to Google Chat on desktop, Android and iOS: conversations with the Gemini agent, team minis and custom or third-party agents sit in one place. Pin favorite agents and sort, filter or resize the section like any other."
-      },
-      "why": {
-        "cs": "Sekce se objeví sama, jakmile máš aspoň jednoho agenta; v mobilu aktualizuj Chat nebo Gmail. Správce ji nevypne, dostupné agenty dál určuje nastavení Gemini a instalace agentů.",
-        "en": "The section appears once you have at least one agent; on mobile, update Chat or Gmail. Admins can’t turn it off; Gemini and agent installation settings still decide which agents appear."
-      },
-      "sources": [
-        {
-          "name": "Google",
-          "url": "http://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html"
         }
       ],
       "added": "2026-12-19",
@@ -9501,6 +9474,33 @@
         {
           "name": "Microsoft",
           "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583361"
+        }
+      ],
+      "added": "2026-12-19",
+      "used": null
+    },
+    {
+      "slug": "tip-google-chat-agents-section",
+      "category": "tools",
+      "theme": "gemini",
+      "verified": true,
+      "eventDate": "2026-12-18",
+      "title": {
+        "cs": "Google Chat seskupí všechny AI agenty do sekce Agents",
+        "en": "Google Chat gathers AI agents in one section"
+      },
+      "summary": {
+        "cs": "Google 18. prosince přidal do Google Chatu na počítači, Androidu i iOS sekci Agents: na jednom místě najdeš rozhovory s agentem Gemini, týmovými minis i s vlastními a externími agenty. Oblíbené agenty připneš a sekci můžeš řadit, filtrovat a měnit jí velikost jako ostatní sekce.",
+        "en": "On December 18, Google added an Agents section to Google Chat on desktop, Android and iOS: conversations with the Gemini agent, team minis and custom or third-party agents sit in one place. Pin favorite agents and sort, filter or resize the section like any other."
+      },
+      "why": {
+        "cs": "Sekce se objeví sama, jakmile máš aspoň jednoho agenta; v mobilu aktualizuj Chat nebo Gmail. Správce ji nevypne, dostupné agenty dál určuje nastavení Gemini a instalace agentů.",
+        "en": "The section appears once you have at least one agent; on mobile, update Chat or Gmail. Admins can’t turn it off; Gemini and agent installation settings still decide which agents appear."
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "http://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html"
         }
       ],
       "added": "2026-12-19",

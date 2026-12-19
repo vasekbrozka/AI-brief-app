@@ -18,12 +18,12 @@
         "en": "Copilot Chat: credit-billed models join the model selector"
       },
       "summary": {
-        "cs": "Microsoft 18. prosince v roadmapě označil za spuštěnou funkci, se kterou uživatelé v Copilot Chatu vyberou i modely placené podle spotřeby (UBB); obecná dostupnost je plánovaná na prosinec. Správce jim musí přidělit Copilot Credits, a když je vyčerpají, požádají ho o další. Podle Learn jde o novější agentní modely, třeba Astra a Fable.",
-        "en": "On December 18, Microsoft marked as launched on its roadmap a feature letting Copilot Chat users pick models billed by usage (UBB) in the model selector; general availability is set for December. Admins allocate Copilot Credits; users who run out can request more. Per Learn, these include newer agentic models like Astra and Fable."
+        "cs": "Microsoft 18. prosince v roadmapě označil za spuštěnou funkci, se kterou uživatelé s licencí Microsoft 365 Copilot vyberou v Copilot Chatu i modely placené podle spotřeby (UBB); obecná dostupnost: prosinec 2026. Správce jim přidělí Copilot Credits a mají mít možnost požádat o další. Podle Microsoft Learn jde o nejnovější agentní modely, třeba Astra a Fable.",
+        "en": "On December 18, Microsoft marked as launched a roadmap feature letting Microsoft 365 Copilot license holders pick usage-billed (UBB) models in Copilot Chat’s model selector; general availability: December 2026. Admins allocate Copilot Credits, and users should be able to request more. Per Microsoft Learn, these are the newest agentic models, such as Astra and Fable."
       },
       "why": {
-        "cs": "Licence Copilota kryje běžné modely, ty nejnáročnější se účtují zvlášť. Před zavedením nastav v centru pro správu (Copilot > Cost management) výdajovou zásadu a urči, kdo kredity dostane a kdo schvaluje žádosti.",
-        "en": "The Copilot license covers everyday models; the most demanding cost extra. Before rollout, set a spending policy in the admin center (Copilot > Cost management) and decide who gets credits and who approves requests."
+        "cs": "Licence kryje běžné modely, nejnovější agentní se účtují zvlášť. V centru pro správu (Copilot > Cost management) nastav výdajovou zásadu a zkontroluj stávající: Auto-apply new services je zapnuté, nové služby tak převezmou samy.",
+        "en": "The license covers everyday models; the newest agentic ones cost extra. Set a spending policy under Copilot > Cost management and review existing ones: Auto-apply new services is on, so they cover new services."
       },
       "sources": [
         {
@@ -47,16 +47,16 @@
       "verified": true,
       "eventDate": "2026-12-18",
       "title": {
-        "cs": "Teams: správce v zásadě určí, kdo smí nahrávat schůzky",
+        "cs": "Teams: správce zásadou určí, kdo smí nahrávat schůzky",
         "en": "Teams: admins set who can record meetings by policy"
       },
       "summary": {
-        "cs": "Microsoft od 18. prosince vede v roadmapě jako zaváděnou zásadu schůzek Teams, kterou správce určí, kdo smí spustit nahrávání a přepis: jen organizátoři a spoluorganizátoři, nebo i prezentující. Rozhodne také, zda to organizátor u konkrétní schůzky smí změnit, nebo zda nastavení zásada vynutí. Obecná dostupnost je plánovaná na prosinec.",
-        "en": "Since December 18, Microsoft’s roadmap lists as rolling out a Teams meeting policy letting admins set who can start recording and transcription: only organizers and co-organizers, or presenters too. They also decide whether organizers may change it for a given meeting or the policy enforces it. General availability is set for December."
+        "cs": "Microsoft od 18. prosince vede v roadmapě jako zaváděnou novou zásadu schůzek Teams: správce v ní nastaví, kdo smí spustit nahrávání a přepis, zda jen organizátoři a spoluorganizátoři, nebo i prezentující. Rozhodne také, zda to organizátor u schůzky smí změnit, nebo zda nastavení zásada vynutí. Obecná dostupnost: prosinec 2026.",
+        "en": "Since December 18, Microsoft’s roadmap lists a new Teams meeting policy as rolling out: admins set who can start recording and transcription, only organizers and co-organizers or presenters too. They also decide whether organizers may change it for a meeting or the policy enforces it. General availability: December 2026."
       },
       "why": {
-        "cs": "Dosud šlo volbu vynutit jen šablonou schůzky nebo popiskem citlivosti s Teams Premium. V PowerShellu jde o parametry WhoCanRecordAndTranscribeDefaultOption a WhoCanRecordAndTranscribeAllowOverride.",
-        "en": "Until now the choice could only be enforced with a meeting template or sensitivity label under Teams Premium. In PowerShell, use the WhoCanRecordAndTranscribeDefaultOption and WhoCanRecordAndTranscribeAllowOverride parameters."
+        "cs": "Dokud správce nezasáhne, smějí nahrávat i prezentující a organizátor to může změnit. Vynucení v PowerShellu: WhoCanRecordAndTranscribeDefaultOption OrganizersAndCoOrganizersOnly a WhoCanRecordAndTranscribeAllowOverride Disabled.",
+        "en": "Until admins act, presenters can record and organizers can change it. To enforce in PowerShell: WhoCanRecordAndTranscribeDefaultOption OrganizersAndCoOrganizersOnly and WhoCanRecordAndTranscribeAllowOverride Disabled."
       },
       "sources": [
         {
@@ -76,15 +76,15 @@
       "verified": true,
       "eventDate": "2026-12-18",
       "title": {
-        "cs": "Claude sám najde ověřovací kód, Enterprise od 19. ledna",
-        "en": "Claude finds verification codes; Enterprise from January 19"
+        "cs": "Claude vyplní ověřovací kód po souhlasu, Enterprise 19. ledna",
+        "en": "Claude fills verification codes with your OK"
       },
       "summary": {
         "cs": "Anthropic 18. prosince uvolnil v tarifu Team funkci, se kterou Claude při úloze v prohlížeči najde dvoufázový ověřovací kód v připojené aplikaci, třeba v e-mailu, a po tvém souhlasu ho vyplní. Funguje v prohlížeči Claude Cowork a v Claude in Chrome; v Claude Enterprise se sama zapne 19. ledna 2027.",
         "en": "On December 18, Anthropic made it generally available on Team plans: in browser tasks, Claude finds a two-step verification code in a connected app such as email and fills it once you approve. It works in Claude Cowork’s browser and Claude in Chrome; on Claude Enterprise it switches on by default January 19, 2027."
       },
       "why": {
-        "cs": "Funkce je ve výchozím stavu zapnutá, správce ji vypne v Organization settings. Claude nalezené kódy vidí, kód lze opsat i ručně. U Enterprise rozhodněte do 19. ledna, zda ji necháte běžet.",
+        "cs": "Funkce je ve výchozím stavu zapnutá, správce ji vypne v Organization settings. Claude nalezené kódy vidí, kód lze opsat i ručně. U Enterprise rozhodni do 19. ledna, zda ji necháš běžet.",
         "en": "On by default; admins turn it off in Organization settings. Claude sees the codes it finds, and you can type one yourself. Enterprise admins: decide by January 19 whether to keep it."
       },
       "sources": [
@@ -105,12 +105,12 @@
         "en": "ChatGPT: admins pre-authorize work plugins (beta)"
       },
       "summary": {
-        "cs": "OpenAI 17. prosince spustila pro ChatGPT Enterprise a Business zkušební verzi Managed Authorization: správce u každého z 21 podporovaných pluginů jednou nastaví automatické přihlášení a plugin může rovnou nainstalovat. Lidé pak už v prvním chatu shrnou vlákno ze Slacku nebo najdou podklad v Notionu a mají svá dosavadní oprávnění.",
-        "en": "On December 17, OpenAI launched a Managed Authorization beta for ChatGPT Enterprise and Business: admins set up automatic sign-in once for each of 21 supported plugins and can install the plugin by default. People can then summarize a Slack thread or find a Notion brief from their first chat, keeping their existing permissions."
+        "cs": "OpenAI 17. prosince spustila pro ChatGPT Enterprise a Business zkušební verzi Managed Authorization: správce může u každého z 21 podporovaných pluginů zvlášť zapnout automatické přihlášení i výchozí instalaci. Když zapne obojí a lidé mají ve službě pracovní účet, shrnou už v prvním chatu vlákno ze Slacku; vidí jen to, k čemu mají přístup.",
+        "en": "On December 17, OpenAI launched a Managed Authorization beta for ChatGPT Enterprise and Business: admins can turn on automatic sign-in and default installation separately for each of 21 supported plugins. With both on and a work account in the service, people summarize a Slack thread from their first chat, seeing only what they can access."
       },
       "why": {
-        "cs": "Zapíná se ve Workspace settings > Plugins, ve výchozím stavu je vypnuté; v Enterprise jde začít jen s některými rolemi. Identitu dodá OpenAI nebo Okta, podpora Microsoft Entra Agent ID má přijít.",
-        "en": "Set it up in Workspace settings > Plugins; it is off by default, and Enterprise can start with specific roles. Identity comes from OpenAI or Okta; Microsoft Entra Agent ID support is coming."
+        "cs": "Zapíná se ve Workspace settings > Plugins, ve výchozím stavu je vypnuté; v Enterprise lze začít vybranými rolemi, nebo ho zapnout všem. Identitu dodá OpenAI nebo Okta, podpora Microsoft Entra má přijít.",
+        "en": "Set it up in Workspace settings > Plugins; off by default, and Enterprise can start with chosen roles or enable everyone. Identity comes from OpenAI or Okta; Microsoft Entra support is coming."
       },
       "sources": [
         {
@@ -130,16 +130,16 @@
       "verified": true,
       "eventDate": "2026-12-18",
       "title": {
-        "cs": "ChatGPT Skydive míří na Windows a dočasně do Plus",
-        "en": "ChatGPT Skydive comes to Windows, briefly to Plus"
+        "cs": "Skydive je na Windows, Plus ho podle The Verge zkusí",
+        "en": "Skydive on Windows; brief Plus trial, per The Verge"
       },
       "summary": {
-        "cs": "OpenAI 18. prosince uvolnila Skydive, který podle pokynů ovládá počítač, také v aplikaci ChatGPT pro Windows. Podle The Verge ho do 2. ledna mohou hodinu týdně zdarma zkusit i předplatitelé Plus a uživatelé ChatGPT Business Standard; dosud byl jen pro tarif Pro a místa Business Premium.",
-        "en": "On December 18, OpenAI brought Skydive, which controls your computer on command, to the ChatGPT app for Windows. According to The Verge, Plus subscribers and ChatGPT Business Standard users can try it free for one hour a week until January 2; it was previously limited to Pro and Business Premium seats."
+        "cs": "OpenAI 18. prosince uvolnila Skydive, který podle pokynů ovládá počítač, také v aplikaci ChatGPT pro Windows. Podle The Verge ho do 2. ledna mohou hodinu týdně zdarma zkusit i předplatitelé Plus a uživatelé Business Standard; zda to platí i v EU, zdroje neuvádějí. Dosud ho měli Pro mimo EHP a Business Premium.",
+        "en": "On December 18, OpenAI brought Skydive, which controls your computer on command, to the ChatGPT app for Windows. Per The Verge, Plus and Business Standard users can try it free one hour a week until January 2; sources don’t say if this applies in the EU. Previously: Pro outside the EEA and Business Premium."
       },
       "why": {
-        "cs": "Skydive vidí obrazovku a jedná za uživatele, potřebuje povolení k záznamu obrazovky a zvuku. Pokud ho ve firmě nechcete, řekněte to lidem dřív, než si ho během zkušební doby zapnou sami.",
-        "en": "Skydive sees the screen and acts for the user, needing permission to record screen and audio. If your company doesn’t want it, tell people before they switch it on during the trial."
+        "cs": "Skydive vidí obrazovku a jedná za uživatele, potřebuje povolení k záznamu obrazovky a zvuku. Pokud ho firma nechce, dej to lidem vědět dřív, než si ho zapnou sami.",
+        "en": "Skydive sees the screen and acts for the user, needing permission to record screen and audio. If your company doesn’t want it, tell people before they switch it on themselves."
       },
       "sources": [
         {
@@ -167,16 +167,16 @@
       "verified": true,
       "eventDate": "2026-12-18",
       "title": {
-        "cs": "Google nasazuje do Workspace rychlejší model Gemini Helium",
-        "en": "Google rolls out faster Gemini Helium model to Workspace"
+        "cs": "Google nasazuje do Workspace nový model Gemini Helium",
+        "en": "Google rolls out new Gemini Helium model to Workspace"
       },
       "summary": {
-        "cs": "Google 18. prosince začal ve Workspace nasazovat model Gemini Helium, rychlejší a levnější než Gemini Hydrogen. Dostane ho aplikace Gemini a vybrané funkce v Dokumentech, Tabulkách, Prezentacích a Apps Scriptu; podle Googlu se výkonem vyrovná Hydrogenu a spotřebuje přitom o 40 % méně výstupních tokenů.",
-        "en": "On December 18, Google began rolling out the Gemini Helium model to Workspace, faster and cheaper than Gemini Hydrogen. It reaches the Gemini app and select features in Docs, Sheets, Slides and Apps Script; Google says it matches Hydrogen’s performance while using 40% fewer output tokens."
+        "cs": "Google 18. prosince začal ve Workspace nasazovat Gemini Helium, podle něj rychlejší a levnější než Gemini Hydrogen. Dostane ho aplikace Gemini a vybrané funkce v Dokumentech, Tabulkách, Prezentacích a Apps Scriptu. Při výchozím nastavení přemýšlení má podle Googlu stejné skóre v indexu inteligence jako Hydrogen s víc než 40 % méně výstupních tokenů.",
+        "en": "On December 18, Google began rolling out Gemini Helium to Workspace, which it says is faster and cheaper than Gemini Hydrogen. It reaches the Gemini app and select features in Docs, Sheets, Slides and Apps Script. At its default thinking setting, Google says, it matches Hydrogen’s top intelligence score with over 40% fewer output tokens."
       },
       "why": {
-        "cs": "Lidé ho dostanou automaticky, řídí ho stávající nastavení Gemini v konzoli správce. Zavádění může trvat přes 15 dní, firemní návody a srovnání s Copilotem pak stojí za přezkoušení.",
-        "en": "Users get it automatically under existing Gemini settings in the Admin console. The rollout may take over 15 days; then re-test company guides and comparisons with Copilot."
+        "cs": "Lidé ho dostanou automaticky, řídí ho stávající nastavení Gemini v konzoli správce. Do Dokumentů, Tabulek, Prezentací a Apps Scriptu může přicházet přes 15 dní; pak znovu vyzkoušej firemní návody a srovnání s Copilotem.",
+        "en": "Users get it automatically under existing Gemini settings in the Admin console. Reaching Docs, Sheets, Slides and Apps Script may take over 15 days; then re-test company guides and comparisons with Copilot."
       },
       "sources": [
         {
@@ -200,42 +200,17 @@
         "en": "Morgan Stanley runs a Claude agent in finance"
       },
       "summary": {
-        "cs": "Anthropic 18. prosince popsal, jak Morgan Stanley za necelých pět měsíců vyvinul agenta na Claude Sonnet 4.6, který kontrolorům dohledává, proč si záznamy v systémech neodpovídají. V prvním měsíci prošel 18 000 rozdílů a navrhuje kroky ke schválení; dceřiná Morgan Stanley Fund Services nasazuje agenty i na denní odsouhlasení a reporting.",
-        "en": "On December 18, Anthropic described how Morgan Stanley built, in under five months, an agent on Claude Sonnet 4.6 that helps controllers trace why records across systems don’t match. In its first month it processed 18,000 differences and suggests actions for review; Morgan Stanley Fund Services is deploying agents for daily reconciliations and reporting."
+        "cs": "Anthropic 18. prosince popsal, jak Morgan Stanley s Anthropicem za necelých pět měsíců vyvinul agenta na Claude Sonnet 4.6, který kontrolorům dohledává, proč si záznamy v systémech neodpovídají. V prvním měsíci prošel 18 000 rozdílů a navrhuje kroky ke schválení; divize Morgan Stanley Fund Services nasazuje agenty i na denní odsouhlasení a reporting.",
+        "en": "On December 18, Anthropic described how Morgan Stanley, working with Anthropic, built in under five months an agent on Claude Sonnet 4.6 that helps controllers trace why records across systems don’t match. In its first month it processed 18,000 differences and suggests actions for review; Morgan Stanley Fund Services uses agents for reconciliations and reporting."
       },
       "why": {
-        "cs": "Případovka pro klienty z financí: agent připraví rozbor, rozhoduje a odpovídá člověk. Banka chce agenta převést na Opus 5.5 a další stavět na sdíleném testování a monitoringu.",
-        "en": "A case study for finance clients: the agent prepares the analysis, people decide and stay accountable. The bank plans to move it to Opus 5.5 and build more agents on shared testing and monitoring."
+        "cs": "Případová studie pro klienty z financí, čísla uvádí Anthropic: agent připraví rozbor, rozhoduje a odpovídá člověk. Banka chce agenta převést na Opus 5.5 a další stavět na sdíleném testování a monitoringu.",
+        "en": "A case study for finance clients, figures per Anthropic: the agent prepares the analysis; people decide and stay accountable. The bank plans to switch to Opus 5.5 and reuse shared testing and monitoring."
       },
       "sources": [
         {
           "name": "Anthropic",
           "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-czechia-bid-chair-eu-ai-board",
-      "kind": "news",
-      "category": "policy",
-      "verified": false,
-      "eventDate": "2026-12-18",
-      "title": {
-        "cs": "Podle Lupy chce Česko vést evropský výbor pro AI",
-        "en": "Lupa: Czechia wants to chair the EU AI Board"
-      },
-      "summary": {
-        "cs": "Podle Lupy z 18. prosince se Česko bude ucházet o předsednictví Evropského výboru pro umělou inteligenci (AI Board), který koordinuje zavádění AI Aktu mezi státy EU. Výbor dosud vedla země předsedající Radě EU, nově ho má řídit volený předseda s dvouletým mandátem; první jednání podle nového systému je plánované na začátek března.",
-        "en": "According to Lupa on December 18, Czechia will run to chair the European AI Board, which coordinates AI Act implementation across EU states. The country holding the EU Council presidency used to lead it; now an elected chair with a two-year term will. The first meeting under the new system is planned for early March."
-      },
-      "why": {
-        "cs": "Vládní zmocněnec Lukáš Kačena slibuje praktickou spolupráci při zavádění AI Aktu a sdílení řešení; výbor ale zákony nepřijímá ani nereguluje. Oficiální oznámení vlády jsme nenašli.",
-        "en": "Government AI commissioner Lukáš Kačena promises hands-on cooperation on AI Act rollout and shared solutions; the board neither passes laws nor regulates. We found no official government announcement."
-      },
-      "sources": [
-        {
-          "name": "Lupa",
-          "url": "https://www.lupa.cz/aktuality/cesko-by-rado-vedlo-evropsky-vybor-pro-ai-vladni-zmocnenec-musi-presvedcit-dalsi-zeme/?utm_source=rss&utm_medium=text&utm_campaign=rss"
         }
       ]
     },
@@ -250,11 +225,11 @@
         "en": "Power Apps Premium auto-claim extends to Copilot Managed Runtime"
       },
       "summary": {
-        "cs": "Microsoft 18. prosince ohlásil v roadmapě na únor 2027 rozšíření zásady auto-claim pro Power Apps Premium: licenci přidělí i uživateli, který spustí aplikaci na Copilot Managed Runtime, licenci nemá a nevztahuje se na něj výdajová zásada. Kdo pod výdajovou zásadu spadá, licenci nedostane a jeho spuštění dál čerpají Copilot Credits.",
+        "cs": "Microsoft 18. prosince ohlásil v roadmapě na únor 2027 rozšíření zásady auto-claim pro Power Apps Premium: licenci přidělí i uživateli, který spustí aplikaci na Copilot Managed Runtime, licenci nemá a nevztahuje se na něj výdajová zásada pro Copilot Managed Runtime. Kdo pod ni spadá, licenci nedostane a jeho spuštění dál čerpají Copilot Credits.",
         "en": "On December 18, Microsoft’s roadmap announced that the Power Apps Premium auto-claim policy will extend in February 2027: it will license users who launch an app on Copilot Managed Runtime without a license or spending policy. Users under a spending policy get no license; their launches keep consuming Copilot Credits."
       },
       "why": {
-        "cs": "Týká se jen firem se zapnutým auto-claim a jen spouštění, ne tvorby aplikací. Změna proběhne sama, ohlídejte volné licence; při vydání přibude volba přidělovat je i lidem s výdajovou zásadou.",
+        "cs": "Týká se jen firem se zapnutým auto-claim a jen spouštění, ne tvorby aplikací. Změna proběhne sama, ohlídej volné licence; při vydání přibude volba přidělovat je i lidem s výdajovou zásadou.",
         "en": "It applies only to tenants with auto-claim on and only to app launches, not building. It happens automatically, so watch spare licenses; at release, a setting will also cover users under spending policies."
       },
       "sources": [
@@ -271,16 +246,16 @@
       "verified": true,
       "eventDate": "2026-12-18",
       "title": {
-        "cs": "Copilot: nový přehled ukáže, jak se využívají konektory",
-        "en": "Copilot: a new report shows how connectors are used"
+        "cs": "Copilot: přehled využití konektorů v centru pro správu",
+        "en": "Copilot: a connector usage report in the admin center"
       },
       "summary": {
         "cs": "V centru pro správu Microsoft 365 najdeš v Reports > Usage > Microsoft Copilot > Connectors přehled, kolik odpovědí Copilot Chatu, vyhledávání a agentů čerpalo z konektorů Copilota. Ukáže trend za 7 nebo 30 dní, rozpad podle konektoru i uživatele a data obnovuje do hodiny.",
         "en": "In the Microsoft 365 admin center, Reports > Usage > Microsoft Copilot > Connectors shows how many Copilot Chat, Search and agent responses drew on Copilot connectors. It shows 7- or 30-day trends, breakdowns by connector and user, and refreshes within an hour."
       },
       "why": {
-        "cs": "Hodí se k vyhodnocení, zda se konektory vyplácejí. Roadmapa přehled vede jako spuštěný, Learn ho ještě označuje za veřejný náhled; využití v Coworku zatím nezapočítává.",
-        "en": "Useful for judging whether connectors pay off. The roadmap lists the report as launched, while Learn still calls it public preview; Cowork usage isn’t counted yet."
+        "cs": "Počítá jen uživatele s licencí Copilota a jména jsou ve výchozím stavu skrytá. Roadmapa přehled vede jako spuštěný, Learn jako veřejný náhled; Copilot Cowork zatím nezapočítává.",
+        "en": "It counts only Copilot-licensed users, and names are hidden by default. The roadmap lists it as launched, Learn as public preview; Copilot Cowork usage isn’t counted yet."
       },
       "sources": [
         {
@@ -305,41 +280,16 @@
       },
       "summary": {
         "cs": "Anthropic 18. prosince přidal do úloh v prohlížeči bezpečný formulář: PIN nebo klíč API do něj napíšeš místo do chatu a prohlížeč ho na stránce vyplní sám. Funguje ve vestavěném prohlížeči Claude Cowork, v Claude in Chrome a v cloudovém prohlížeči; zavádí se pro Pro, Max, Ultra a způsobilé tarify Team a Enterprise.",
-        "en": "On December 18, Anthropic added a secure form to browser tasks: you type a PIN or API key there instead of the chat, and the browser fills it in on the page. It works in Claude Cowork’s browser, Claude in Chrome and the cloud browser; rolling out on Pro, Max, Ultra, Team and Enterprise."
+        "en": "On December 18, Anthropic added a secure form to browser tasks: type a PIN or API key there instead of the chat, and the browser fills it in on the page. It works in Claude Cowork’s browser, Claude in Chrome and the cloud browser; rolling out on Pro, Max, Ultra and eligible Team and Enterprise."
       },
       "why": {
-        "cs": "Do školení patří pravidlo: tajné údaje nevkládej do chatu, když se formulář nabízí. Team a Enterprise nemají cloudový prohlížeč, formulář tam funguje v Coworku a v Chromu.",
-        "en": "Add a workshop rule: don’t paste secrets into the chat when the form is offered. Team and Enterprise lack the cloud browser, so the form works in Cowork and Chrome there."
+        "cs": "Do školení: tajné údaje nevkládej do chatu, když se formulář nabízí; pokud se nenabízí, zavádění ještě běží. Team a Enterprise nemají cloudový prohlížeč, formulář funguje v Coworku a Chromu.",
+        "en": "For workshops: don’t paste secrets into the chat when the form is offered; if it isn’t, the rollout is still underway. Team and Enterprise lack the cloud browser; it works in Cowork and Chrome."
       },
       "sources": [
         {
           "name": "Anthropic",
           "url": "https://claude.com/changelog/secure-form-pins-and-api-keys"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-tip-google-chat-agents-section",
-      "kind": "tip",
-      "category": "tools",
-      "verified": true,
-      "eventDate": "2026-12-18",
-      "title": {
-        "cs": "Google Chat seskupí všechny AI agenty do sekce Agents",
-        "en": "Google Chat gathers AI agents in one section"
-      },
-      "summary": {
-        "cs": "Google 18. prosince přidal do Google Chatu na počítači, Androidu i iOS sekci Agents: na jednom místě najdeš rozhovory s agentem Gemini, týmovými minis i s vlastními a externími agenty. Oblíbené agenty připneš a sekci můžeš řadit, filtrovat a měnit jí velikost jako ostatní sekce.",
-        "en": "On December 18, Google added an Agents section to Google Chat on desktop, Android and iOS: conversations with the Gemini agent, team minis and custom or third-party agents sit in one place. Pin favorite agents and sort, filter or resize the section like any other."
-      },
-      "why": {
-        "cs": "Sekce se objeví sama, jakmile máš aspoň jednoho agenta; v mobilu aktualizuj Chat nebo Gmail. Správce ji nevypne, dostupné agenty dál určuje nastavení Gemini a instalace agentů.",
-        "en": "The section appears once you have at least one agent; on mobile, update Chat or Gmail. Admins can’t turn it off; Gemini and agent installation settings still decide which agents appear."
-      },
-      "sources": [
-        {
-          "name": "Google",
-          "url": "http://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html"
         }
       ]
     }
@@ -352,7 +302,7 @@
         "en": "Copilot Business: CSP promotional pricing ends December 31"
       },
       "note": {
-        "cs": "Způsobilí zákazníci přes partnery (CSP) mají Copilot Business o 15 % levněji (1–300 licencí, roční předplatné i platba), v balíčku s Business Basic o 25 %; Promo ID potvrdí partner.",
+        "cs": "Způsobilí zákazníci přes partnery (CSP) mají Copilot Business o 15 % levněji (1–300 licencí, roční předplatné s roční platbou), s Business Basic o 25 %; Promo ID potvrdí partner.",
         "en": "Eligible customers buying through CSP partners get Copilot Business at 15% off (1–300 seats, annual term and billing) and 25% off Business Basic + Copilot Business. Partners confirm Promo ID."
       },
       "sources": [
