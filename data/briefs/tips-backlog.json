@@ -28,64 +28,6 @@
       }
     },
     {
-      "slug": "tip-gemini-notebook-voice-conversations",
-      "category": "tools",
-      "theme": "gemini",
-      "verified": true,
-      "eventDate": "2026-09-15",
-      "title": {
-        "cs": "Gemini Notebook teď s tebou umí mluvit o tvých zdrojích",
-        "en": "Gemini Notebook can now talk with you about your sources"
-      },
-      "summary": {
-        "cs": "Gemini Notebook od 15. září umí vést hlasový rozhovor přímo nad tvými nahranými zdroji, a to téměř ve 100 jazycích — zeptáš se, přerušíš, doptáš se dál. Appka na mobilu (Android i iOS) navíc přidala i nahrávání přednášek a poznámek, co se rovnou uloží vedle zdrojů k citaci.",
-        "en": "Gemini Notebook has offered real-time voice conversations about your uploaded sources since September 15, in nearly 100 languages — ask, interrupt, follow up. The mobile app (Android and iOS) also gained a built-in recorder for lectures and notes, saved right alongside your sources for citation."
-      },
-      "why": {
-        "cs": "Otevři appku Gemini Notebook na mobilu, vyber zdroje a ťukni na ikonu hlasového rozhovoru — funguje uživatelům od 18 let, zatím jen v appce, ne na webu.",
-        "en": "Open the Gemini Notebook mobile app, pick your sources, and tap the voice-chat icon — it's limited to users 18 and older, and only in the app, not on the web yet."
-      },
-      "sources": [
-        {
-          "name": "Google",
-          "url": "https://workspaceupdates.googleblog.com/2026/09/new-back-to-school-features-and-learning-tools-available-in-Gemini-Notebook.html"
-        },
-        {
-          "name": "Android Authority",
-          "url": "https://www.androidauthority.com/gemini-notebook-new-features-september-2026-3711726/"
-        }
-      ],
-      "added": "2026-09-20",
-      "used": "2026-09-20"
-    },
-    {
-      "slug": "tip-github-copilot-auto-model-tiers",
-      "category": "tools",
-      "theme": "copilot",
-      "verified": true,
-      "eventDate": "2026-09-14",
-      "title": {
-        "cs": "GitHub Copilot si teď sám vybere model podle potřeby",
-        "en": "GitHub Copilot now picks its own model to fit the task"
-      },
-      "summary": {
-        "cs": "GitHub Copilot od 14. září nabízí v automatickém výběru modelu tři úrovně — efektivitu, vyváženost a inteligenci — podle toho, jestli chceš upřednostnit cenu, kvalitu nebo rychlost odpovědi. Copilot tak pro každý dotaz zvlášť vybere nejvhodnější model; platí se podle modelu, který si auto vybral, bez ohledu na zvolenou úroveň.",
-        "en": "Since September 14, GitHub Copilot's automatic model selection offers three tiers — efficiency, balance, and intelligence — letting you weigh cost, quality, or response speed. Copilot evaluates each prompt individually to pick the best-suited model; you're billed for whichever model auto selects, regardless of the tier."
-      },
-      "why": {
-        "cs": "V nastavení Copilotu zapni automatický výběr modelu a zvol úroveň podle toho, jestli řešíš rutinní úkol, nebo něco náročnějšího — ušetříš tokeny i čas ručním přepínáním modelů.",
-        "en": "Turn on automatic model selection in Copilot's settings and pick a tier based on whether you're doing routine work or something harder — it saves you tokens and time switching models by hand."
-      },
-      "sources": [
-        {
-          "name": "GitHub",
-          "url": "https://github.blog/changelog/2026-09-14-configure-cost-and-quality-in-copilot-auto-model-selection/"
-        }
-      ],
-      "added": "2026-09-20",
-      "used": "2026-09-20"
-    },
-    {
       "slug": "tip-claude-code-auto-mode-server-classifier",
       "category": "tools",
       "theme": "claude",
@@ -9504,6 +9446,95 @@
         }
       ],
       "added": "2026-12-19",
+      "used": null
+    },
+    {
+      "slug": "tip-claude-voice-dictation-czech-language",
+      "category": "tools",
+      "theme": "claude",
+      "verified": true,
+      "eventDate": "2026-12-17",
+      "title": {
+        "cs": "Claude: hlasový režim i diktování nastavíš na češtinu",
+        "en": "Claude: set voice mode and dictation to Czech"
+      },
+      "summary": {
+        "cs": "Anthropic 17. prosince rozšířil jazyky hlasového režimu a diktování; jiné jazyky než angličtina jsou v betě ve všech tarifech včetně Team a Enterprise. Čeština je v seznamu podporovaných jazyků obou funkcí. Hlasový režim běží na webu, v desktopu i v mobilu, diktování v mobilní aplikaci.",
+        "en": "On December 17, Anthropic added languages to voice mode and dictation; languages other than English are in beta on all plans, including Team and Enterprise. Czech is on the supported list for both. Voice mode runs on web, desktop and mobile; dictation in the mobile app."
+      },
+      "why": {
+        "cs": "Web a desktop: Settings > Capabilities > Voice > Spoken language. Mobil: Settings > Voice and dictation > Language. Dokud jazyk nezvolíš, hlas může začít v jazyce zařízení.",
+        "en": "Web and desktop: Settings > Capabilities > Voice > Spoken language. Mobile: Settings > Voice and dictation > Language. Until you pick one, voice may start in your device language."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/more-voice-and-dictation-languages"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/11101966-use-voice-mode"
+        }
+      ],
+      "added": "2026-12-20",
+      "used": "2026-12-20"
+    },
+    {
+      "slug": "tip-m365-copilot-search-results-to-workspaces",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-12-15",
+      "title": {
+        "cs": "Výsledek hledání v Copilotu přidáš rovnou do Workspaces",
+        "en": "Add Copilot search results straight to Workspaces"
+      },
+      "summary": {
+        "cs": "Microsoft v poznámkách k vydání Microsoft 365 Copilota z 15. prosince uvádí, že výsledek hledání v aplikaci Microsoft 365 Copilot na webu přidáš jako referenci do Copilot Workspaces. Podklady ke společné práci tak sbíráš, aniž bys je kopíroval jinam.",
+        "en": "Microsoft’s Microsoft 365 Copilot release notes of December 15 say you can add a search result in the Microsoft 365 Copilot web app as a reference to Copilot Workspaces. You gather material for shared work without copying it elsewhere."
+      },
+      "why": {
+        "cs": "V aplikaci Microsoft 365 Copilot na webu vyhledej, u výsledku otevři nabídku (...) > Add to > Workspaces a vyber pracovní prostor. Hodí se pro podklady, se kterými pracuje celý tým.",
+        "en": "In the Microsoft 365 Copilot web app, search, open the (...) menu on a result, choose Add to > Workspaces and pick a workspace. Handy for material the whole team works from."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes"
+        }
+      ],
+      "added": "2026-12-20",
+      "used": "2026-12-20"
+    },
+    {
+      "slug": "tip-claude-api-mcp-connector-tool-images",
+      "category": "tools",
+      "theme": "claude",
+      "verified": true,
+      "eventDate": "2026-12-18",
+      "title": {
+        "cs": "Pro vývojáře: Claude v API vidí obrázky z nástrojů MCP",
+        "en": "For developers: Claude on the API sees images from MCP tools"
+      },
+      "summary": {
+        "cs": "Anthropic 18. prosince spustil v betě Messages API změnu konektoru MCP: když nástroj na vzdáleném serveru MCP vrátí obrázek, Claude dostane skutečný obrázek místo řádku textu o tom, že nástroj obrázek vrátil.",
+        "en": "On December 18, Anthropic put an MCP connector change in beta on the Messages API: when a tool on a remote MCP server returns an image, Claude now gets the actual image instead of a line of text saying an image was returned."
+      },
+      "why": {
+        "cs": "Pro vývojáře, kteří připojují vzdálené servery MCP přímo z Messages API: pošli jako jedinou beta hlavičku MCP mcp-client-2026-11-21.",
+        "en": "For developers connecting remote MCP servers directly from the Messages API: send mcp-client-2026-11-21 as your only MCP beta header."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/mcp-tool-images-on-the-messages-api"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-connector"
+        }
+      ],
+      "added": "2026-12-20",
       "used": null
     }
   ]

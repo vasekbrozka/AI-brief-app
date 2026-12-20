@@ -1,71 +1,6 @@
 {
   "published": [
     {
-      "slug": "2026-10-20-github-copilot-six-models-retired",
-      "date": "2026-10-20",
-      "topic": "Druhá vlna: GitHub vyřadil z Copilota šest modelů"
-    },
-    {
-      "slug": "2026-10-20-dhs-bans-deepseek-federal-agencies",
-      "date": "2026-10-20",
-      "topic": "DHS zveřejnilo příkaz z 24. 7.: civilní úřady USA musí odstranit DeepSeek"
-    },
-    {
-      "slug": "2026-10-20-opencode-console-api-keys-breach",
-      "date": "2026-10-20",
-      "topic": "Hackeři ukradli z konzole OpenCode API klíče části uživatelů"
-    },
-    {
-      "slug": "2026-10-20-character-ai-bankruptcy-disney-staff",
-      "date": "2026-10-20",
-      "topic": "Character.AI v insolvenci, většinu lidí najal Disney"
-    },
-    {
-      "slug": "2026-10-20-meta-muse-spark-open-weights",
-      "date": "2026-10-20",
-      "topic": "Meta uvolnila otevřené váhy modelu Muse Spark Open"
-    },
-    {
-      "slug": "2026-10-20-inception-mercury-3-diffusion-llm",
-      "date": "2026-10-20",
-      "topic": "Inception vydal difuzní jazykový model Mercury 3"
-    },
-    {
-      "slug": "2026-10-20-whatsapp-hidden-support-chatbot-instructions",
-      "date": "2026-10-20",
-      "topic": "Nápověda WhatsAppu podle Wiredu odhalila pokyny pro chatbota"
-    },
-    {
-      "slug": "2026-10-20-hacker-ai-agents-100-websites",
-      "date": "2026-10-20",
-      "topic": "Hacker s AI agenty prolomil přes 100 webů (Norforge, Reuters)"
-    },
-    {
-      "slug": "2026-10-20-anthropic-small-models-iot-replication",
-      "date": "2026-10-20",
-      "topic": "Anthropic varuje před možnými AI červy v levných zařízeních"
-    },
-    {
-      "slug": "2026-10-20-tip-claude-docs-slides-design-free",
-      "date": "2026-10-20",
-      "topic": "tip: Docs, Slides a Design v Claude i v plánu zdarma"
-    },
-    {
-      "slug": "2026-10-20-tip-gemini-notebook-cocreate-slides-video",
-      "date": "2026-10-20",
-      "topic": "tip: Gemini Notebook s tebou ladí prezentace a videa"
-    },
-    {
-      "slug": "2026-10-20-tip-perplexity-projects-local-mac-folder",
-      "date": "2026-10-20",
-      "topic": "tip: Perplexity Computer pracuje s místní složkou na Macu"
-    },
-    {
-      "slug": "2026-10-20-tip-brave-leo-encrypted-glm-chats",
-      "date": "2026-10-20",
-      "topic": "tip: Brave Leo šifruje chaty s modelem GLM 5.3 Flash"
-    },
-    {
       "slug": "2026-10-21-meta-muse-share-links-exposed",
       "date": "2026-10-21",
       "topic": "Sdílené AI chaty z Muse od Mety šly hromadně dohledat, Meta sdílení pozastavila"
@@ -3174,7 +3109,52 @@
       "slug": "2026-12-19-tip-claude-secure-form-pins-api-keys",
       "date": "2026-12-19",
       "topic": "tip: Claude — bezpečný formulář pro PIN a klíče API při úlohách v prohlížeči (changelog claude.com 18. 12., T1): Cowork, Claude in Chrome, cloudový prohlížeč (ne Team/Enterprise); Pro, Max, Ultra, způsobilé Team a Enterprise"
+    },
+    {
+      "slug": "2026-12-20-microsoft-copilot-grok-spacexsi-subprocessor-january-21",
+      "date": "2026-12-20",
+      "topic": "Microsoft 15. 12. (Learn copilot/implement/spacexsi-subprocessor, ms.date 15. 12., updated_at 15. 12. 21:32 UTC; Learn EU Data Boundary; T1): Grok od SpaceXSI jako subprocesor mimo Frontier v Copilot Chatu, Coworku, Studiu, Wordu, Excelu a PowerPointu; 21. 1. 2027 zapnutí (All users) pro způsobilé zákazníky bez volby, EU Data Boundary ve výchozím stavu vypnuto; Grok mimo EUDB a in-country; Cowork vyžaduje UBB; AI Administrator nebo Global Admin"
+    },
+    {
+      "slug": "2026-12-20-claude-skills-from-mcp-servers-ga-team-enterprise-january-21",
+      "date": "2026-12-20",
+      "topic": "Anthropic 18. 12. (changelog claude.com „Skills from MCP servers are now generally available“, dokumentace code.claude.com/docs/en/mcp; T1): skills ze serverů MCP GA, Pro/Max/Ultra zapnuto, Team a Enterprise vypnuto, 21. 1. 2027 zapnutí pro způsobilé členy (ne HIPAA, ZDR, CMEK); vypnutí: Keep disabled v Organization settings > Connectors + disableDirectMcpSkills"
+    },
+    {
+      "slug": "2026-12-20-claude-connectors-file-transfers-generally-available",
+      "date": "2026-12-20",
+      "topic": "Anthropic 18. 12. (changelog „Transfer files with connectors“, nápověda 18534325; T1): přenos souborů přes konektory z adresáře GA na webu, desktopu, mobilu a v Claude Code; Team a Enterprise vypnuto, vlastník zapíná odesílání a stahování zvlášť; ne pro HIPAA, ZDR, CMEK, výchozí workspace mimo USA; Microsoft 365 a Google Drive mají vlastní nástroje"
+    },
+    {
+      "slug": "2026-12-20-claude-data-certified-queries-live-sharing-ga",
+      "date": "2026-12-20",
+      "topic": "Anthropic 17. 12. (changelog „Claude Data certified queries and live sharing now generally available“, nápověda 17454700; T1): certifikované dotazy s odznakem a živé sdílení přehledů GA (Team obojí zapnuto, většina Enterprise certifikované dotazy 6. 1. 2027, živé sdílení v Enterprise vypnuto); živé sdílení ukáže výsledky i bez přístupu ke zdroji"
+    },
+    {
+      "slug": "2026-12-20-microsoft-copilot-cowork-image-generation-openai-subprocessor",
+      "date": "2026-12-20",
+      "topic": "Microsoft 18. 12. (Learn Cowork whats-new a cowork-responsible-ai-faq, updated_at 18. 12. 19:11 UTC; Learn openai-subprocessor; T1): Copilot Cowork generuje obrázky ChatGPT Images 2.6; povolený OpenAI subprocesor = služba OpenAI, nepovolený = Azure OpenAI u Microsoftu; Japonsko bez in-country; OpenAI zapnut od 24. 7. 2026, modely OpenAI v EUDB"
+    },
+    {
+      "slug": "2026-12-20-google-gemini-for-business-workspace-opt-in-update",
+      "date": "2026-12-20",
+      "topic": "Google 16. 12. (Workspace Updates „Bringing the Gemini agent and new admin controls to Google Workspace Business plans“; T1; followsUp 10. 12.): Gemini for business pro stávající samoobslužné zákazníky Workspace Business po jednorázovém souhlasu superadministrátora, zavádění do ledna 2027; podmínky GCP, Vault, Data Regions a samoobslužný Takeout na začátku neplatí"
+    },
+    {
+      "slug": "2026-12-20-anthropic-next-opus-blocks-llm-pretraining-research",
+      "date": "2026-12-20",
+      "topic": "Anthropic 18. 12. (anthropic.com/news/expanding-safeguards-ai-research, Sam McCandlish; TechCrunch 19. 12.; T1+T2): od příštího Opusu blokace práce na pretrainingu LLM (data, tokenizéry, architektury, optimalizátory, škálování), viditelné, v aplikacích automatický přechod na starší model, v API opt-in; ML mimo LLM necíleno; tréninkové změny od Fable 5.2"
+    },
+    {
+      "slug": "2026-12-20-tip-claude-voice-dictation-czech-language",
+      "date": "2026-12-20",
+      "topic": "tip: Claude — hlasový režim a diktování v češtině (changelog claude.com 17. 12. „More voice and dictation languages“, nápověda 11101966 a 10065434; T1): beta mimo angličtinu na všech tarifech vč. Team a Enterprise, čeština v seznamu obou funkcí, cesty v nastavení"
+    },
+    {
+      "slug": "2026-12-20-tip-m365-copilot-search-results-to-workspaces",
+      "date": "2026-12-20",
+      "topic": "tip: Copilot — výsledek hledání v aplikaci Microsoft 365 Copilot (web) jako reference do Copilot Workspaces (Learn release notes, blok December 15, 2026; T1): nabídka (...) > Add to > Workspaces"
     }
   ],
-  "updated": "2026-12-19T03:21:25Z"
+  "updated": "2026-12-20T03:18:16Z"
 }
