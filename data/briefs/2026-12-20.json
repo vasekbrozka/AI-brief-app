@@ -2,8 +2,8 @@
   "date": "2026-12-20",
   "sample": false,
   "headline": {
-    "cs": "Grok v Copilotu se mimo EU zapne 21. ledna",
-    "en": "Copilot enables Grok outside the EU on January 21"
+    "cs": "Copilot zapne Grok 21. ledna mimo EU Data Boundary",
+    "en": "Copilot enables Grok outside EU Data Boundary January 21"
   },
   "items": [
     {
@@ -14,16 +14,16 @@
       "verified": true,
       "eventDate": "2026-12-15",
       "title": {
-        "cs": "Grok v Copilotu se mimo EU zapne 21. ledna",
-        "en": "Copilot enables Grok outside the EU on January 21"
+        "cs": "Copilot zapne Grok 21. ledna mimo EU Data Boundary",
+        "en": "Copilot enables Grok outside EU Data Boundary January 21"
       },
       "summary": {
-        "cs": "Microsoft od 15. prosince nabízí modely Grok od SpaceXSI jako subprocesora i mimo program Frontier, v Copilot Chatu, Copilot Coworku, Copilot Studiu, Wordu, Excelu a PowerPointu. Firmám, které do 21. ledna nic nezvolí, se zapnou pro všechny uživatele. Zákazníci v EU Data Boundary zůstanou ve výchozím stavu vypnutí a Grok hranici EU nepokrývá.",
-        "en": "Since December 15, Microsoft offers Grok models from SpaceXSI as a subprocessor beyond the Frontier program, in Copilot Chat, Copilot Cowork, Copilot Studio, Word, Excel and PowerPoint. Organizations making no choice by January 21 get them on for all users. EU Data Boundary customers stay off by default; Grok is outside that boundary."
+        "cs": "Microsoft od 15. prosince nabízí modely Grok od SpaceXSI jako subprocesora i mimo program Frontier, v Copilot Chatu, Copilot Coworku, Copilot Studiu, Wordu, Excelu a PowerPointu. Způsobilým firmám, které do 21. ledna nic nezvolí, se Grok zapne pro všechny uživatele. U zákazníků v EU Data Boundary zůstane ve výchozím stavu vypnutý; běží mimo tuto hranici.",
+        "en": "Since December 15, Microsoft offers Grok models from SpaceXSI as a subprocessor beyond the Frontier program, in Copilot Chat, Copilot Cowork, Copilot Studio, Word, Excel and PowerPoint. Eligible organizations making no choice by January 21 get it on for all users. EU Data Boundary customers stay off by default; Grok runs outside that boundary."
       },
       "why": {
-        "cs": "Tenant založený v Česku patří do EU Data Boundary a sám se nezapne; zapnutý Grok pracuje mimo hranici EU. Tenanty mimo EU rozhodni do 21. ledna v Copilot > Settings.",
-        "en": "A tenant signed up in Czechia is in the EU Data Boundary and won’t switch on itself; once on, Grok runs outside that boundary. Decide for non-EU tenants by January 21 in Copilot > Settings."
+        "cs": "Tenant založený v Česku bez Multi-Geo patří do EU Data Boundary, Grok se mu sám nezapne. Jinde rozhodne AI Administrator do 21. ledna v Copilot > Settings; uživatelé Grok uvidí jen s účtováním UBB.",
+        "en": "A tenant signed up in Czechia without Multi-Geo is in the EU Data Boundary, so Grok stays off. Elsewhere an AI Administrator decides by January 21 in Copilot > Settings; users need UBB for Grok."
       },
       "sources": [
         {
@@ -47,12 +47,12 @@
         "en": "Claude turns on MCP skills for businesses January 21"
       },
       "summary": {
-        "cs": "Anthropic 18. prosince uvolnil skills, které servery MCP dodávají spolu s nástroji, tedy návody, jak úlohu udělat dobře. V tarifech Pro, Max a Ultra fungují hned. V Team a Enterprise jsou vypnuté, 21. ledna se ale způsobilým členům zapnou; výjimkou jsou organizace s HIPAA, nulovou retencí dat nebo vlastními šifrovacími klíči.",
-        "en": "On December 18, Anthropic made generally available the skills MCP servers deliver with their tools: instructions for doing a task well. They work now on Pro, Max and Ultra. On Team and Enterprise they are off but switch on for eligible members January 21, except with HIPAA, zero data retention or customer-managed keys."
+        "cs": "Anthropic 18. prosince obecně zpřístupnil skills (návody, jak úlohu udělat dobře), které servery MCP dodávají spolu s nástroji. V tarifech Pro, Max a Ultra fungují hned. V Team a Enterprise jsou vypnuté, 21. ledna se ale oprávněným členům zapnou; výjimkou jsou organizace s nastavením jako HIPAA, nulová retence dat nebo vlastní šifrovací klíče.",
+        "en": "On December 18, Anthropic made generally available the skills MCP servers deliver with their tools: instructions for doing a task well. They work now on Pro, Max and Ultra. On Team and Enterprise they are off but switch on for eligible members January 21, except with settings like HIPAA, zero retention or customer-managed keys."
       },
       "why": {
-        "cs": "Kdo je nechce, nastaví do 21. ledna Keep disabled u Skills over MCP v Organization settings > Connectors a disableDirectMcpSkills v managed settings. Pokyny skills mohou Clauda svést k nechtěným akcím.",
-        "en": "To keep them off, by January 21 set Keep disabled for Skills over MCP in Organization settings > Connectors and disableDirectMcpSkills in managed settings. Skills can push Claude into unintended actions."
+        "cs": "Pokyny skills mohou Clauda svést k nechtěným akcím. Kdo je nechce, ať do 21. ledna vlastník zvolí Keep disabled u Skills over MCP (Organization settings > Connectors) a v Claude Code nastaví disableDirectMcpSkills na true.",
+        "en": "Skill instructions can push Claude into unwanted actions. To keep them off, by January 21 owners pick Keep disabled for Skills over MCP (Organization settings > Connectors) and set Claude Code’s disableDirectMcpSkills to true."
       },
       "sources": [
         {
@@ -76,12 +76,12 @@
         "en": "Claude moves files to connected apps; businesses opt in"
       },
       "summary": {
-        "cs": "Anthropic 18. prosince uvolnil přenos souborů přes konektory: Claude pošle soubor do připojené aplikace, třeba hotovou prezentaci do cloudového úložiště, nebo z ní soubor uloží do chatu. Funguje na webu, v desktopu, v mobilu i v Claude Code, jen s konektory z adresáře. Před prvním souborem do každé aplikace se zeptá.",
-        "en": "On December 18, Anthropic made file transfers with connectors generally available: Claude sends a file to a connected app, such as a deck to cloud storage, or saves one into the chat. It works on web, desktop, mobile and Claude Code with directory connectors, and asks before the first file to each app."
+        "cs": "Anthropic 18. prosince zpřístupnil přenos souborů přes konektory: Claude pošle soubor do připojené aplikace, třeba prezentaci do cloudového úložiště, nebo z ní soubor uloží do chatu. Funguje na webu, v desktopu, v mobilu i v Claude Code mimo jeho webovou verzi, s konektory z adresáře, které soubory podporují. Před prvním souborem se zeptá.",
+        "en": "On December 18, Anthropic made file transfers with connectors generally available: Claude sends a file to a connected app, or saves one into the chat. It works on web, desktop, mobile and Claude Code (not on the web), with directory connectors that support files, and asks before each app’s first file."
       },
       "why": {
-        "cs": "V Team a Enterprise je vypnutý; vlastník zapne zvlášť odesílání a stahování v Organization settings > Connectors. Nejde u organizací s výchozím workspace mimo USA, nulovou retencí či HIPAA.",
-        "en": "Off on Team and Enterprise; an owner enables uploads and downloads separately in Organization settings > Connectors. Unavailable where the default workspace is outside the US, or with zero retention or HIPAA."
+        "cs": "V Team a Enterprise je vypnutý, odesílání a stahování zapíná zvlášť vlastník v Organization settings > Connectors. Soubory, které Microsoft 365 přenáší vlastními nástroji, nepokrývá. Nejde mimo jiné u firem s výchozím workspace mimo USA.",
+        "en": "Off on Team and Enterprise until an owner enables uploads and downloads in Organization settings > Connectors. Microsoft 365’s own file tools aren’t covered. Excluded cases include a default workspace outside the US."
       },
       "sources": [
         {
@@ -105,12 +105,12 @@
         "en": "Claude Data: certified queries and live sharing reach GA"
       },
       "summary": {
-        "cs": "Anthropic 17. prosince ukončil betu certifikovaných dotazů a živého sdílení v Claude Data pro Team a Enterprise s datovým konektorem, třeba ke skladu dat nebo CRM. Datový tým schválí oficiální dotazy a grafy z nich nesou odznak. Živě sdílený přehled ukáže výsledky i kolegům, kteří ke zdroji dat přístup nemají.",
-        "en": "On December 17, Anthropic took certified queries and live sharing in Claude Data out of beta for Team and Enterprise with a data connector, such as a warehouse or CRM. Data teams certify official queries, and charts built on them carry a badge. Live-shared dashboards show results even to colleagues without source access."
+        "cs": "Claude Data dělá z dotazů na firemní data přehledy a grafy. Anthropic 17. prosince ukončil betu jeho certifikovaných dotazů a živého sdílení pro Team a Enterprise s datovým konektorem. Datový tým schválí oficiální dotazy a grafy z nich nesou odznak. Živě sdílený přehled ukáže výsledky i kolegům bez přístupu ke zdroji.",
+        "en": "Claude Data turns questions about company data into dashboards and charts. On December 17, Anthropic took its certified queries and live sharing out of beta for Team and Enterprise with a data connector. Data teams certify queries, and charts on them carry a badge. Live-shared dashboards show results even to colleagues without source access."
       },
       "why": {
-        "cs": "V Team je obojí zapnuté hned; u většiny Enterprise se certifikované dotazy zapnou 6. ledna, živé sdílení zůstane vypnuté. Než ho povolíš v Organization settings > Artifacts, rozmysli, komu tím zpřístupníš data.",
-        "en": "On Team both are on now; for most Enterprise orgs certified queries switch on January 6 while live sharing stays off. Before allowing it in Organization settings > Artifacts, consider who it exposes data to."
+        "cs": "V Team je obojí zapnuté; u většiny Enterprise se certifikované dotazy zapnou 6. ledna, pokud vlastník nastavení neuložil. Živé sdílení zůstane vypnuté, nezapnula-li ho firma v betě; před povolením zvaž, komu zpřístupní data.",
+        "en": "On Team both are on; most Enterprise orgs get certified queries January 6 unless an owner saved a setting. Live sharing stays off unless enabled in beta; before allowing it, consider who sees the data."
       },
       "sources": [
         {
@@ -134,12 +134,12 @@
         "en": "Copilot Cowork: OpenAI setting decides where images are made"
       },
       "summary": {
-        "cs": "Microsoft 18. prosince upřesnil dokumentaci Copilot Coworku: obrázky generuje model ChatGPT Images 2.6. Když firma povolí OpenAI jako subprocesora, obrázky vytváří služba provozovaná přímo OpenAI; když ho nepovolí, Azure OpenAI u Microsoftu. Výjimku ze zpracování v zemi zákazníka Microsoft výslovně popisuje u Japonska.",
-        "en": "On December 18, Microsoft clarified Copilot Cowork documentation: images come from ChatGPT Images 2.6. If the organization allows OpenAI as a subprocessor, images are made by OpenAI’s own service; if not, by Azure OpenAI at Microsoft. Microsoft spells out an in-country processing exception for Japan."
+        "cs": "Microsoft v dokumentaci Copilot Coworku aktualizované 18. prosince upřesnil, kde vznikají obrázky z modelu ChatGPT Images 2.6. Když firma povolí OpenAI jako subprocesora, obrázky vytváří služba provozovaná přímo OpenAI; když ho nepovolí, Azure OpenAI u Microsoftu. Rozhoduje o tom nastavení subprocesora OpenAI v centru pro správu Microsoft 365.",
+        "en": "In Copilot Cowork documentation updated December 18, Microsoft clarified where ChatGPT Images 2.6 images are made. If the organization allows OpenAI as a subprocessor, OpenAI’s own service makes them; if not, Azure OpenAI at Microsoft. The OpenAI subprocessor setting in the Microsoft 365 admin center decides it."
       },
       "why": {
-        "cs": "OpenAI jako subprocesor je od 24. července zapnutý pro všechny, pokud ho správce nevypnul; modely provozované OpenAI podle Learn patří do EU Data Boundary. Kdo chce obrázky jen u Microsoftu, zvolí No users.",
-        "en": "OpenAI as a subprocessor is on for all since July 24 unless turned off; per Learn, OpenAI-operated models are inside the EU Data Boundary. To keep images at Microsoft, pick No users."
+        "cs": "OpenAI jako subprocesor je od 24. července zapnutý pro způsobilé komerční zákazníky a jeho modely jsou v EU Data Boundary. Volba No users udrží obrázky u Microsoftu, ale vypne všechny modely provozované OpenAI.",
+        "en": "OpenAI as a subprocessor has been on since July 24 for eligible commercial customers, and its models sit inside the EU Data Boundary. No users keeps images at Microsoft but turns off all OpenAI-operated models."
       },
       "sources": [
         {
@@ -157,55 +157,22 @@
       ]
     },
     {
-      "id": "2026-12-20-google-gemini-for-business-workspace-opt-in-update",
-      "kind": "news",
-      "category": "tools",
-      "verified": true,
-      "eventDate": "2026-12-16",
-      "title": {
-        "cs": "Gemini for business: stávající firmy zapnou souhlasem správce",
-        "en": "Gemini for business: existing customers opt in via admin"
-      },
-      "summary": {
-        "cs": "Google 16. prosince začal stávajícím samoobslužným zákazníkům Workspace Business nabízet Gemini for business s agentem Gemini; přístup zapne jednorázový souhlas superadministrátora a zavádění potrvá do ledna. Služba běží podle podmínek Google Cloud Platform a Vault, Data Regions ani samoobslužný Takeout zatím neplatí.",
-        "en": "On December 16, Google began offering Gemini for business with the Gemini agent to existing self-serve Workspace Business customers; a one-time super admin opt-in turns it on, with rollout through January. It runs under Google Cloud Platform terms, and Vault, Data Regions and self-serve Takeout don’t apply at launch."
-      },
-      "why": {
-        "cs": "Firma, která vyžaduje umístění dat v EU, by před souhlasem měla vědět, že Data Regions zatím neplatí. Volba je v admin.google.com > AI and agents > Settings > Gemini for business.",
-        "en": "A company that requires EU data location should know before opting in that Data Regions don’t apply yet. The option is at admin.google.com > AI and agents > Settings > Gemini for business."
-      },
-      "sources": [
-        {
-          "name": "Google",
-          "url": "http://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
-        }
-      ],
-      "followsUp": {
-        "date": "2026-12-10",
-        "id": "2026-12-10-google-gemini-agent-workspace-business-rollout",
-        "title": {
-          "cs": "Google: Gemini agent míří do Workspace Business",
-          "en": "Google brings the Gemini agent to Workspace Business"
-        }
-      }
-    },
-    {
       "id": "2026-12-20-anthropic-next-opus-blocks-llm-pretraining-research",
       "kind": "news",
       "category": "models",
       "verified": true,
       "eventDate": "2026-12-18",
       "title": {
-        "cs": "Příští Opus zablokuje pomoc s výzkumem pretrainingu LLM",
+        "cs": "Příští Opus zablokuje pomoc s výzkumem předtréninku LLM",
         "en": "Anthropic’s next Opus will block LLM pretraining research"
       },
       "summary": {
-        "cs": "Anthropic 18. prosince oznámil, že od příštího modelu Opus zablokuje práci na pretrainingu velkých jazykových modelů: data, tokenizéry, architektury, optimalizátory a škálování. Blokace budou viditelné a v aplikacích se práce sama přepne na starší model Claude. Strojové učení mimo LLM, třeba modely pro finance nebo odhalování podvodů, cílem není.",
+        "cs": "Anthropic 18. prosince oznámil, že od příštího modelu Opus zablokuje práci na předtréninku velkých jazykových modelů: data, tokenizéry, architektury, optimalizátory a škálování. Blokace budou viditelné a v aplikacích se práce sama přepne na starší model Claude. Strojové učení mimo LLM, třeba modely pro finance nebo odhalování podvodů, cílem není.",
         "en": "On December 18, Anthropic said that from its next Opus model it will block work on pretraining large language models: data, tokenizers, architectures, optimizers and scaling. Blocks will be visible, and its apps fall back to an earlier Claude model automatically. Machine learning outside LLMs, such as finance or fraud models, isn’t targeted."
       },
       "why": {
-        "cs": "Týmy, které s Claudem vyvíjejí vlastní jazykové modely, musí počítat s blokacemi i omylem zablokovanou prací; v API se přepnutí na starší model musí zapnout. Běžné kancelářské práce se to netýká.",
-        "en": "Teams building their own language models with Claude should expect blocks, including some by mistake; on the API, fallback to an earlier model is opt-in. Everyday office work isn’t affected."
+        "cs": "Na běžnou kancelářskou práci blokace necílí, Anthropic ale připouští omylem zablokovanou nesouvisející práci. Týmy vyvíjející s Claudem vlastní jazykové modely musí s blokacemi počítat; v API se přechod na starší model zapíná.",
+        "en": "Blocks don’t target everyday office work, but Anthropic admits some unrelated work may be blocked by mistake. Teams building language models should expect blocks; on the API, fallback to an earlier model is opt-in."
       },
       "sources": [
         {
@@ -233,8 +200,8 @@
         "en": "On December 17, Anthropic added languages to voice mode and dictation; languages other than English are in beta on all plans, including Team and Enterprise. Czech is on the supported list for both. Voice mode runs on web, desktop and mobile; dictation in the mobile app."
       },
       "why": {
-        "cs": "Web a desktop: Settings > Capabilities > Voice > Spoken language. Mobil: Settings > Voice and dictation > Language. Dokud jazyk nezvolíš, hlas může začít v jazyce zařízení.",
-        "en": "Web and desktop: Settings > Capabilities > Voice > Spoken language. Mobile: Settings > Voice and dictation > Language. Until you pick one, voice may start in your device language."
+        "cs": "Web a desktop: Settings > Capabilities > Voice > Spoken language, nebo Settings > General > Voice > Language. Mobil: Settings > Voice and dictation > Language. Bez volby může hlas začít v jazyce zařízení.",
+        "en": "Web and desktop: Settings > Capabilities > Voice > Spoken language, or Settings > General > Voice > Language. Mobile: Settings > Voice and dictation > Language. Otherwise voice may start in the device language."
       },
       "sources": [
         {
@@ -244,6 +211,10 @@
         {
           "name": "Anthropic",
           "url": "https://support.claude.com/en/articles/11101966-use-voice-mode"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/10065434-use-dictation-on-claude-mobile"
         }
       ]
     },
@@ -259,11 +230,11 @@
       },
       "summary": {
         "cs": "Microsoft v poznámkách k vydání Microsoft 365 Copilota z 15. prosince uvádí, že výsledek hledání v aplikaci Microsoft 365 Copilot na webu přidáš jako referenci do Copilot Workspaces. Podklady ke společné práci tak sbíráš, aniž bys je kopíroval jinam.",
-        "en": "Microsoft’s Microsoft 365 Copilot release notes of December 15 say you can add a search result in the Microsoft 365 Copilot web app as a reference to Copilot Workspaces. You gather material for shared work without copying it elsewhere."
+        "en": "The Microsoft 365 Copilot release notes of December 15 say you can add a search result in the Microsoft 365 Copilot web app as a reference to Copilot Workspaces. You gather material for shared work without copying it elsewhere."
       },
       "why": {
-        "cs": "V aplikaci Microsoft 365 Copilot na webu vyhledej, u výsledku otevři nabídku (...) > Add to > Workspaces a vyber pracovní prostor. Hodí se pro podklady, se kterými pracuje celý tým.",
-        "en": "In the Microsoft 365 Copilot web app, search, open the (...) menu on a result, choose Add to > Workspaces and pick a workspace. Handy for material the whole team works from."
+        "cs": "V aplikaci Microsoft 365 Copilot na webu vyhledej, u výsledku otevři nabídku (...) > Add to > Workspaces a vyber pracovní prostor. Funkce se zavádí postupně, části uživatelů se zatím nemusí objevit.",
+        "en": "In the Microsoft 365 Copilot web app, search, open the (...) menu on a result, choose Add to > Workspaces and pick a workspace. It rolls out gradually; some users may not see it yet."
       },
       "sources": [
         {
@@ -281,8 +252,8 @@
         "en": "Copilot Business: CSP promotional pricing ends December 31"
       },
       "note": {
-        "cs": "Způsobilí zákazníci přes partnery (CSP) mají Copilot Business o 15 % levněji (1–300 licencí, roční předplatné s roční platbou), s Business Basic o 25 %; Promo ID potvrdí partner.",
-        "en": "Eligible customers buying through CSP partners get Copilot Business at 15% off (1–300 seats, annual term and billing) and 25% off Business Basic + Copilot Business. Partners confirm Promo ID."
+        "cs": "Způsobilí zákazníci přes partnery (CSP) mají Copilot Business o 15 % levněji (1–300 licencí, roční předplatné s roční platbou), balíček Business Basic + Copilot Business o 25 %.",
+        "en": "Eligible customers buying through CSP partners get Copilot Business at 15% off (1–300 seats, annual term and billing) and 25% off the Business Basic + Copilot Business bundle."
       },
       "sources": [
         {
@@ -317,8 +288,8 @@
         "en": "Purview: legacy Teams policies stop covering Copilot interactions January 15"
       },
       "note": {
-        "cs": "Zásady uchovávání „Teams chats and Copilot interactions“ pokryjí jen Teams, konverzace s Copilotem (i starší) už ne. Zásadu pro Microsoft Copilot Experiences založ včas: uplatnění trvá až 7 dní.",
-        "en": "‘Teams chats and Copilot interactions’ retention policies become Teams-only and stop covering Copilot interactions, even earlier ones. Create a Copilot Experiences policy early; applying it takes up to a week."
+        "cs": "Zásady uchovávání „Teams chats and Copilot interactions“ pokryjí jen Teams, konverzace s Copilotem (i starší) už ne. Správce má zásadu pro Copilot Experiences založit včas: uplatnění trvá až 7 dní.",
+        "en": "‘Teams chats and Copilot interactions’ retention policies become Teams-only, no longer covering Copilot interactions, even earlier ones. Admins: create a Copilot Experiences policy early; applying takes up to a week."
       },
       "sources": [
         {
@@ -335,8 +306,8 @@
         "en": "ChatGPT and Codex end Intel Mac support January 15"
       },
       "note": {
-        "cs": "Desktopová aplikace ChatGPT, Codex CLI a rozšíření Codex do IDE přestanou být na Macích s Intelem oficiálně podporované; stávající instalace dál poběží. Na Macu s Apple silicon nainstaluj nativní verzi.",
-        "en": "The ChatGPT desktop app, Codex CLI and Codex IDE extension lose official support on Intel Macs; existing installations keep working. On Apple silicon Macs, install the native version."
+        "cs": "Desktopová aplikace ChatGPT, Codex CLI a rozšíření Codex do IDE ztratí na Macích s Intelem oficiální podporu; stávající instalace se nevypnou. Na Macu s Apple silicon nahraď Intel verzi nativní.",
+        "en": "The ChatGPT desktop app, Codex CLI and Codex IDE extension lose official support on Intel Macs; existing installations won’t be disabled. Apple silicon Macs: swap Intel builds for native."
       },
       "sources": [
         {
@@ -356,44 +327,8 @@
         "en": "Copilot Chat: credit-billed models join the model selector"
       },
       "note": {
-        "cs": "Nejnovější modely v Copilot Chatu se platí kredity nad licenci; správce rozhoduje, kdo je dostane a kdo schvaluje žádosti o další.",
-        "en": "The newest models in Copilot Chat are paid in credits beyond the license; admins decide who gets them and who approves requests."
-      }
-    },
-    {
-      "date": "2026-12-16",
-      "id": "2026-12-16-eurostat-2026-ai-use-eu-enterprises-czechia",
-      "title": {
-        "cs": "Eurostat: AI používá 32,5 % firem v EU",
-        "en": "Eurostat: 32.5% of EU firms use AI"
-      },
-      "note": {
-        "cs": "Tvrdá data o adopci: v EU AI používá třetina firem s deseti a více zaměstnanci, Česko mělo třetí nejvyšší meziroční nárůst.",
-        "en": "Hard adoption data: a third of EU firms with ten or more staff use AI, and Czechia posted the third-largest yearly rise."
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "id": "2026-12-15-claude-enterprise-auto-model-router-beta",
-      "title": {
-        "cs": "Claude Enterprise: směrovač Auto sám vybere model (beta)",
-        "en": "Claude Enterprise: Auto router picks the model (beta)"
-      },
-      "note": {
-        "cs": "Claude Enterprise sám volí mezi Haiku, Sonnetem a Opusem; náklady podle testů Anthropicu zhruba stejné, správce ho musí zapnout.",
-        "en": "Claude Enterprise picks Haiku, Sonnet or Opus itself; Anthropic’s tests show roughly even spend, and admins must switch it on."
-      }
-    },
-    {
-      "date": "2026-12-14",
-      "id": "2026-12-14-microsoft-copilot-code-rolling-out-work-accounts-update",
-      "title": {
-        "cs": "Copilot Code se postupně zavádí pro pracovní účty",
-        "en": "Copilot Code is rolling out gradually to work accounts"
-      },
-      "note": {
-        "cs": "Copilot Code staví aplikace a přehledy z běžné řeči; pro pracovní účty potřebuje licenci Copilota a výdajovou zásadu Copilot Credits.",
-        "en": "Copilot Code builds apps and dashboards from plain language; work accounts need a Copilot license and a Copilot Credits spending policy."
+        "cs": "Nejnovější modely v Copilot Chatu se platí kredity nad licenci; správce je přidělí a uživatelé mají mít možnost požádat o další.",
+        "en": "The newest models in Copilot Chat are paid in credits beyond the license; admins allocate them and users should be able to request more."
       }
     },
     {
@@ -406,6 +341,42 @@
       "note": {
         "cs": "Správce Claude Enterprise se v chatu zeptá, jak firma Clauda používá, a odpovědi porovná s daty z CRM či jiných konektorů.",
         "en": "Claude Enterprise admins can ask in chat how the company uses Claude and compare answers with CRM or other connector data."
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "id": "2026-12-16-eurostat-2026-ai-use-eu-enterprises-czechia",
+      "title": {
+        "cs": "Eurostat: AI používá 32,5 % firem v EU",
+        "en": "Eurostat: 32.5% of EU firms use AI"
+      },
+      "note": {
+        "cs": "Čísla o adopci: v EU AI používá třetina firem s deseti a více zaměstnanci, Česko mělo třetí nejvyšší meziroční nárůst.",
+        "en": "Adoption figures: a third of EU firms with ten or more staff use AI, and Czechia posted the third-largest yearly rise."
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "id": "2026-12-15-claude-enterprise-auto-model-router-beta",
+      "title": {
+        "cs": "Claude Enterprise: směrovač Auto sám vybere model (beta)",
+        "en": "Claude Enterprise: Auto router picks the model (beta)"
+      },
+      "note": {
+        "cs": "Claude Enterprise sám volí mezi Haiku, Sonnetem a Opusem; náklady jsou podle testů Anthropicu zhruba stejné, s menším výchozím modelem o něco vyšší.",
+        "en": "Claude Enterprise picks Haiku, Sonnet or Opus itself; Anthropic’s tests show roughly even spend, slightly higher for firms with a smaller default model."
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "id": "2026-12-14-microsoft-copilot-code-rolling-out-work-accounts-update",
+      "title": {
+        "cs": "Copilot Code se postupně zavádí pro pracovní účty",
+        "en": "Copilot Code is rolling out gradually to work accounts"
+      },
+      "note": {
+        "cs": "Copilot Code podle Microsoftu staví aplikace a přehledy z běžné řeči; pracovní účty potřebují licenci Copilota a výdajovou zásadu Copilot Credits.",
+        "en": "Copilot Code builds apps and dashboards from plain language, Microsoft says; work accounts need a Copilot license and a Copilot Credits spending policy."
       }
     }
   ]

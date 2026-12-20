@@ -9463,8 +9463,8 @@
         "en": "On December 17, Anthropic added languages to voice mode and dictation; languages other than English are in beta on all plans, including Team and Enterprise. Czech is on the supported list for both. Voice mode runs on web, desktop and mobile; dictation in the mobile app."
       },
       "why": {
-        "cs": "Web a desktop: Settings > Capabilities > Voice > Spoken language. Mobil: Settings > Voice and dictation > Language. Dokud jazyk nezvolíš, hlas může začít v jazyce zařízení.",
-        "en": "Web and desktop: Settings > Capabilities > Voice > Spoken language. Mobile: Settings > Voice and dictation > Language. Until you pick one, voice may start in your device language."
+        "cs": "Web a desktop: Settings > Capabilities > Voice > Spoken language, nebo Settings > General > Voice > Language. Mobil: Settings > Voice and dictation > Language. Bez volby může hlas začít v jazyce zařízení.",
+        "en": "Web and desktop: Settings > Capabilities > Voice > Spoken language, or Settings > General > Voice > Language. Mobile: Settings > Voice and dictation > Language. Otherwise voice may start in the device language."
       },
       "sources": [
         {
@@ -9474,6 +9474,10 @@
         {
           "name": "Anthropic",
           "url": "https://support.claude.com/en/articles/11101966-use-voice-mode"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/10065434-use-dictation-on-claude-mobile"
         }
       ],
       "added": "2026-12-20",
@@ -9491,11 +9495,11 @@
       },
       "summary": {
         "cs": "Microsoft v poznámkách k vydání Microsoft 365 Copilota z 15. prosince uvádí, že výsledek hledání v aplikaci Microsoft 365 Copilot na webu přidáš jako referenci do Copilot Workspaces. Podklady ke společné práci tak sbíráš, aniž bys je kopíroval jinam.",
-        "en": "Microsoft’s Microsoft 365 Copilot release notes of December 15 say you can add a search result in the Microsoft 365 Copilot web app as a reference to Copilot Workspaces. You gather material for shared work without copying it elsewhere."
+        "en": "The Microsoft 365 Copilot release notes of December 15 say you can add a search result in the Microsoft 365 Copilot web app as a reference to Copilot Workspaces. You gather material for shared work without copying it elsewhere."
       },
       "why": {
-        "cs": "V aplikaci Microsoft 365 Copilot na webu vyhledej, u výsledku otevři nabídku (...) > Add to > Workspaces a vyber pracovní prostor. Hodí se pro podklady, se kterými pracuje celý tým.",
-        "en": "In the Microsoft 365 Copilot web app, search, open the (...) menu on a result, choose Add to > Workspaces and pick a workspace. Handy for material the whole team works from."
+        "cs": "V aplikaci Microsoft 365 Copilot na webu vyhledej, u výsledku otevři nabídku (...) > Add to > Workspaces a vyber pracovní prostor. Funkce se zavádí postupně, části uživatelů se zatím nemusí objevit.",
+        "en": "In the Microsoft 365 Copilot web app, search, open the (...) menu on a result, choose Add to > Workspaces and pick a workspace. It rolls out gradually; some users may not see it yet."
       },
       "sources": [
         {
