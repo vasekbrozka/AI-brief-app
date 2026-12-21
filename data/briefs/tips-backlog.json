@@ -9498,12 +9498,12 @@
         "en": "Claude Code web: sessions in company environments only"
       },
       "summary": {
-        "cs": "Anthropic 19. prosince umožnil vlastníkům tarifů Team a Enterprise vypnout osobní cloudová prostředí v Claude Code na webu. Nové relace, naplánované úlohy i vlákna projektů pak běží jen ve sdílených prostředích, kde firma určí třeba povolené domény.",
-        "en": "On December 19, Anthropic let Team and Enterprise owners turn off personal cloud environments in Claude Code on the web. New sessions, scheduled tasks and project threads then run only in shared environments where the company sets, for example, allowed domains."
+        "cs": "Anthropic v souhrnu novinek za 14.–18. prosince umožnil vlastníkům (Owner) tarifů Team a Enterprise vypnout osobní cloudová prostředí v Claude Code na webu. Nové relace, naplánované úlohy i vlákna projektů pak nezačnou v osobním prostředí, ale ve sdíleném, kde firma určí třeba povolené domény. Code Review a Cowork mohou běžet dál v prostředích Anthropicu.",
+        "en": "In its December 14–18 roundup, Anthropic let Team and Enterprise Owners turn off personal cloud environments in Claude Code on the web. New sessions, scheduled tasks and project threads then start in shared environments, where the company sets, say, allowed domains. Code Review and Cowork can still run in Anthropic’s environments."
       },
       "why": {
-        "cs": "V Organization settings > Cloud environments založ sdílené prostředí, v Organization settings > Claude Code ho nastav jako výchozí a vypni Allow members to create personal environments. Předtím ať všichni pushnou práci.",
-        "en": "Create a shared environment in Organization settings > Cloud environments, make it the default in Organization settings > Claude Code, then turn off Allow members to create personal environments. Have everyone push their work first."
+        "cs": "Vlastník založí sdílené prostředí v Cloud environments, v nastavení Claude Code ho zvolí jako výchozí a vypne Allow members to create personal environments. Předtím ať všichni uloží práci do repozitáře.",
+        "en": "The Owner creates a shared environment in Cloud environments, makes it the default in Claude Code settings and turns off Allow members to create personal environments. Have everyone push their work first."
       },
       "sources": [
         {
@@ -9543,7 +9543,7 @@
         }
       ],
       "added": "2026-12-13",
-      "used": "2026-12-21"
+      "used": null
     }
   ]
 }

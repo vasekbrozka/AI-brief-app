@@ -2,8 +2,8 @@
   "date": "2026-12-21",
   "sample": false,
   "headline": {
-    "cs": "Copilot Business od partnerů: placení podle spotřeby zapne nákup",
-    "en": "Copilot Business via partners: purchase turns on usage billing"
+    "cs": "Copilot Business přes CSP: nákup zapne placení podle spotřeby",
+    "en": "Copilot Business via CSP: purchases turn on usage billing"
   },
   "items": [
     {
@@ -14,21 +14,25 @@
       "verified": true,
       "eventDate": "2026-12-18",
       "title": {
-        "cs": "Copilot Business od partnerů: placení podle spotřeby zapne nákup",
-        "en": "Copilot Business via partners: purchase turns on usage billing"
+        "cs": "Copilot Business přes CSP: nákup zapne placení podle spotřeby",
+        "en": "Copilot Business via CSP: purchases turn on usage billing"
       },
       "summary": {
-        "cs": "Microsoft 18. prosince zveřejnil dokumentaci pro partnery CSP: nově koupené licence Microsoft 365 Copilot Business samy zapnou placení podle spotřeby s výdajovou zásadou 4 000 kreditů na uživatele a měsíc. Týká se Copilot Coworku, Work IQ API a GitHub Copilot Harness. Zavádění má začít mezi lednem a březnem 2027.",
-        "en": "On December 18, Microsoft published documentation for CSP partners: newly bought Microsoft 365 Copilot Business licenses turn on usage-based billing with a 4,000-credit per-user monthly spending policy. It covers Copilot Cowork, Work IQ APIs and GitHub Copilot Harness. Rollout is due to start between January and March 2027."
+        "cs": "Microsoft 18. prosince v dokumentaci pro partnery CSP rozvedl změnu oznámenou 3. listopadu, zatím nevydanou: nový nákup Microsoft 365 Copilot Business zapne placení podle spotřeby pro celý tenant, i pro dříve koupené licence, s limitem nejméně 4 000 Copilot Credits na uživatele a měsíc. Platit má pro nákupy od čtvrtletí leden–březen 2027.",
+        "en": "On December 18, Microsoft’s CSP partner documentation detailed a change announced November 3 and not yet released: a new Microsoft 365 Copilot Business purchase turns on usage-based billing for the whole tenant, including earlier licenses, with at least 4,000 Copilot Credits per user monthly. It applies to purchases from January–March 2027."
       },
       "why": {
-        "cs": "Nezapne se u firem, které už výdajovou zásadu mají, nakupují přes víc partnerů nebo jen dokupují licence. Samotné zapnutí nic neúčtuje; limity a vypnutí řídí správce v Cost Management.",
-        "en": "It skips firms that already have a spending policy, buy through several partners or only add licenses. Turning it on bills nothing; admins set limits or switch it off in Cost Management."
+        "cs": "Copilot Cowork a další placené funkce tak půjdou bez zvláštního nastavení placení. Netýká se Copilotu pro Enterprise ani mimo jiné firem s vlastní výdajovou zásadou; vypnutím v Cost Management funkce zmizí.",
+        "en": "Copilot Cowork and other paid features then work without separate billing setup. It excludes Copilot for Enterprise and, among others, firms with a spending policy; switching off in Cost Management removes them."
       },
       "sources": [
         {
           "name": "Microsoft Learn",
           "url": "https://learn.microsoft.com/partner-center/pricing/usage-based-billing-copilot"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/partner-center/announcements/2026-november"
         },
         {
           "name": "Microsoft Learn",
@@ -43,16 +47,16 @@
       "verified": true,
       "eventDate": "2026-12-17",
       "title": {
-        "cs": "Claude Whiteboards obecně dostupné, v Enterprise od 6. ledna",
-        "en": "Claude Whiteboards reaches GA; Enterprise on January 6"
+        "cs": "Claude Whiteboards vychází z bety, většina Enterprise od 6. ledna",
+        "en": "Claude Whiteboards leaves beta; most Enterprise orgs January 6"
       },
       "summary": {
-        "cs": "Anthropic 17. prosince ukončil betu Claude Whiteboards, sdílené tabule, na které tým s Claudem brainstormuje: Claude rozvrhne plán, seskupí poznámky podle témat nebo z tabule udělá dokument či prezentaci. Tabule funguje na webu, v desktopu i v mobilu ve všech tarifech; ve Free ji nejde sdílet. V Team je zapnutá hned.",
-        "en": "On December 17, Anthropic took Claude Whiteboards out of beta: a shared board where a team brainstorms with Claude, which maps a plan, groups notes by theme or turns it into a doc or deck. It works on web, desktop and mobile on all plans; Free boards can’t be shared. Team has it now."
+        "cs": "Anthropic 17. prosince ukončil betu Claude Whiteboards, sdílené tabule, na které tým s Claudem brainstormuje: Claude rozvrhne plán, seskupí poznámky nebo z tabule udělá dokument či prezentaci. Postupně se zavádí na webu, v desktopu i v mobilu ve všech tarifech; ve Free ji nejde sdílet. V tarifu Team je ve výchozím stavu zapnutá.",
+        "en": "On December 17, Anthropic took Claude Whiteboards out of beta: a shared board where a team brainstorms with Claude, which maps a plan, groups notes or turns it into a doc or deck. It’s rolling out on web, desktop and mobile on all plans; Free boards can’t be shared; Team has it on by default."
       },
       "why": {
-        "cs": "U většiny Enterprise se zapne 6. ledna, pokud vlastník nic neuložil; vypnutou ji udrží volba Keep disabled v Organization settings > Artifacts. Organizace s CMEK nebo nulovou retencí ji ve výchozím stavu nemají.",
-        "en": "Most Enterprise orgs get it January 6 unless an owner saved a setting; Keep disabled in Organization settings > Artifacts keeps it off. Organizations with CMEK or zero retention stay off by default."
+        "cs": "Většině firem s Enterprise se tabule 6. ledna objeví sama, pokud vlastník organizace neuložil jiné nastavení; vypnutou ji udrží Keep disabled v Organization settings > Artifacts. S CMEK nebo nulovou retencí zůstává vypnutá.",
+        "en": "Most Enterprise orgs get boards January 6 unless an owner saved another setting; Keep disabled in Organization settings > Artifacts keeps them off. With CMEK or zero retention they stay off."
       },
       "sources": [
         {
@@ -80,16 +84,16 @@
       "verified": true,
       "eventDate": "2026-12-18",
       "title": {
-        "cs": "Claude Code: bez aktualizace auto mode 16. února skončí",
-        "en": "Claude Code: auto mode stops February 16 without updates"
+        "cs": "Claude Code: auto mode od 16. února chce kontrolu serveru",
+        "en": "Claude Code auto mode needs server checks from February 16"
       },
       "summary": {
-        "cs": "Anthropic 18. prosince oznámil, že od 16. února 2027 bude auto mode v Claude Code, v němž akce agenta posuzuje bezpečnostní kontrola, vyžadovat kontroly na serveru; vestavěná kontrola v aplikaci skončí. Kdo neaktualizuje, o auto mode přijde a skripty, úlohy CI a runnery mohou selhat, někdy bez jasné chyby.",
-        "en": "On December 18, Anthropic said that from February 16, 2027, auto mode in Claude Code, where a safety check reviews the agent’s actions, will require server-side checks; the built-in client check ends. Without updates, teams lose auto mode, and scripts, CI jobs and runners may fail, sometimes without a clear error."
+        "cs": "Anthropic 18. prosince oznámil, že od 16. února 2027 bude auto mode v Claude Code, v němž bezpečnostní kontrola posuzuje akce agenta, vyžadovat kontroly na serveru; vestavěná kontrola v aplikaci skončí. Kdo neaktualizuje, může o auto mode přijít a skripty, úlohy CI a runnery mohou selhat, někdy bez jasné chyby.",
+        "en": "On December 18, Anthropic said that from February 16, 2027, auto mode in Claude Code, where a safety check reviews the agent’s actions, will require server-side checks; the built-in client check ends. Without updates, teams may lose auto mode, and scripts, CI jobs and runners may fail, sometimes without a clear error."
       },
       "why": {
-        "cs": "Potřeba je Claude Code 2.1.345 a Claude Desktop 19.9903.1 nebo novější; firemní brána LLM musí požadavky propouštět beze změn. Na vlastních runnerech odstraň CLAUDE_CODE_AUTO_MODE_SERVER=0.",
-        "en": "You need Claude Code 2.1.345 and Claude Desktop 19.9903.1 or later; a company LLM gateway must pass requests through unchanged. On self-hosted runners, remove CLAUDE_CODE_AUTO_MODE_SERVER=0."
+        "cs": "Potřeba je Claude Code 2.1.345 a Claude Desktop 19.9903.1 nebo novější; firemní brána LLM musí požadavky i odpovědi propouštět beze změn k modelu Claude. Na vlastních runnerech odstraň CLAUDE_CODE_AUTO_MODE_SERVER=0.",
+        "en": "You need Claude Code 2.1.345 and Claude Desktop 19.9903.1 or later; a company LLM gateway must pass requests and responses unchanged to a Claude model. On self-hosted runners, remove CLAUDE_CODE_AUTO_MODE_SERVER=0."
       },
       "sources": [
         {
@@ -109,16 +113,16 @@
       "verified": true,
       "eventDate": "2026-12-18",
       "title": {
-        "cs": "OpenAI: lidé často nevědí, co za ně rozhodl agent",
-        "en": "OpenAI: people often don’t know what their agent decided"
+        "cs": "OpenAI: vlastní výzkumníci často nevěděli, co rozhodl agent Codex",
+        "en": "OpenAI’s own researchers often missed what Codex decided"
       },
       "summary": {
-        "cs": "OpenAI 18. prosince zveřejnilo studii o vlastních výzkumnících, kteří pracují s agentem Codex. U rozhodnutí, která považovali za nejdůležitější, správně určili, co agent udělal, jen v 51 % případů; náhodný tip by dal 33 %. Codex ve závěrečné odpovědi zmínil jen necelou polovinu svých rozhodnutí.",
-        "en": "On December 18, OpenAI published a study of its own researchers working with the Codex agent. For the decisions they rated most important, they correctly identified what the agent did only 51% of the time; a random guess scores 33%. Codex mentioned just under half its decisions in its final answer."
+        "cs": "OpenAI 18. prosince zveřejnilo studii 94 vlastních výzkumníků, kteří pracují s agentem Codex. U rozhodnutí, která považovali za nejdůležitější, správně určili, co agent udělal, jen u 51 % otázek, na které odpověděli; náhodný tip ze tří možností by dal 33 %. Codex v závěrečné odpovědi zmínil jen necelou polovinu svých rozhodnutí.",
+        "en": "On December 18, OpenAI published a study of 94 of its researchers working with the Codex agent. For decisions they rated most important, they identified what the agent did in only 51% of the questions they answered; a random guess among three scores 33%. Codex mentioned just under half its decisions in its final answer."
       },
       "why": {
-        "cs": "Platí i pro firmy, které agentům svěřují práci: agent může tiše změnit zadání. Chtějte po něm výčet rozhodnutí a důležité výstupy nechte zkontrolovat, než se z nich začne vycházet.",
-        "en": "It applies to firms handing work to agents too: an agent can quietly change the task. Ask it to list its decisions, and have key outputs checked before anyone relies on them."
+        "cs": "Studie se týká výzkumu v OpenAI, ukazuje ale, že ani zmínka v odpovědi agenta, ani pocit přehledu nezaručí, že víte, co agent udělal. Klíčové výstupy proto nechte zkontrolovat, než z nich vyjdete.",
+        "en": "The study covers OpenAI research, but neither a mention in the agent’s answer nor feeling in control ensured people knew what it did. Have key outputs checked before relying on them."
       },
       "sources": [
         {
@@ -142,12 +146,12 @@
         "en": "Claude Code web: sessions in company environments only"
       },
       "summary": {
-        "cs": "Anthropic 19. prosince umožnil vlastníkům tarifů Team a Enterprise vypnout osobní cloudová prostředí v Claude Code na webu. Nové relace, naplánované úlohy i vlákna projektů pak běží jen ve sdílených prostředích, kde firma určí třeba povolené domény.",
-        "en": "On December 19, Anthropic let Team and Enterprise owners turn off personal cloud environments in Claude Code on the web. New sessions, scheduled tasks and project threads then run only in shared environments where the company sets, for example, allowed domains."
+        "cs": "Anthropic v souhrnu novinek za 14.–18. prosince umožnil vlastníkům (Owner) tarifů Team a Enterprise vypnout osobní cloudová prostředí v Claude Code na webu. Nové relace, naplánované úlohy i vlákna projektů pak nezačnou v osobním prostředí, ale ve sdíleném, kde firma určí třeba povolené domény. Code Review a Cowork mohou běžet dál v prostředích Anthropicu.",
+        "en": "In its December 14–18 roundup, Anthropic let Team and Enterprise Owners turn off personal cloud environments in Claude Code on the web. New sessions, scheduled tasks and project threads then start in shared environments, where the company sets, say, allowed domains. Code Review and Cowork can still run in Anthropic’s environments."
       },
       "why": {
-        "cs": "V Organization settings > Cloud environments založ sdílené prostředí, v Organization settings > Claude Code ho nastav jako výchozí a vypni Allow members to create personal environments. Předtím ať všichni pushnou práci.",
-        "en": "Create a shared environment in Organization settings > Cloud environments, make it the default in Organization settings > Claude Code, then turn off Allow members to create personal environments. Have everyone push their work first."
+        "cs": "Vlastník založí sdílené prostředí v Cloud environments, v nastavení Claude Code ho zvolí jako výchozí a vypne Allow members to create personal environments. Předtím ať všichni uloží práci do repozitáře.",
+        "en": "The Owner creates a shared environment in Cloud environments, makes it the default in Claude Code settings and turns off Allow members to create personal environments. Have everyone push their work first."
       },
       "sources": [
         {
@@ -157,31 +161,6 @@
         {
           "name": "Anthropic",
           "url": "https://code.claude.com/docs/en/cloud-environments.md"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-tip-claude-code-lock-effort-level",
-      "kind": "tip",
-      "category": "tools",
-      "verified": true,
-      "eventDate": "2026-12-08",
-      "title": {
-        "cs": "Pro vývojáře: Claude Code zamkne úroveň úsilí celé firmě",
-        "en": "For developers: lock Claude Code’s effort level org-wide"
-      },
-      "summary": {
-        "cs": "Anthropic 8. prosince umožnil správcům zamknout v Claude Code jednu úroveň úsilí pro celou organizaci přes spravovaná nastavení (managed settings). Zámek funguje od Claude Code 2.1.340.",
-        "en": "On December 8, Anthropic let admins lock one effort level for their whole organization in Claude Code through managed settings. The lock works in Claude Code 2.1.340 and later."
-      },
-      "why": {
-        "cs": "Do spravovaných nastavení přidej lockedEffortLevel s úrovní, kterou mají všichni používat, a zkontroluj, že lidé mají Claude Code 2.1.340 nebo novější.",
-        "en": "Add lockedEffortLevel with the level everyone should use to your managed settings, and check people run Claude Code 2.1.340 or later."
-      },
-      "sources": [
-        {
-          "name": "Anthropic",
-          "url": "https://claude.com/changelog/lock-effort-level"
         }
       ]
     }

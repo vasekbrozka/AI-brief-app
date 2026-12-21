@@ -3103,33 +3103,28 @@
     {
       "slug": "2026-12-21-microsoft-copilot-business-csp-usage-based-billing-default-update",
       "date": "2026-12-21",
-      "topic": "Microsoft 18. 12. (Learn partner-center/pricing/usage-based-billing-copilot, ms.date 18. 12., updated_at 18. 12. 17:04 UTC; FAQ UBB pro Copilot Business, updated_at 15. 12.; T1; první oznámení Partner Center 3. 11., v appce nevyšlo → update): nové licence Copilot Business přes CSP zapnou UBB s výdajovou zásadou 4 000 kreditů na uživatele a měsíc (Cowork, Work IQ API, GitHub Copilot Harness), rollout FY27 Q3 (leden–březen 2027); ne Enterprise, ne při existující zásadě, víc partnerech CSP, web direct, enterprise SKU ani při dokupu licencí; zapnutí samo neúčtuje; funkce zatím nevydaná"
+      "topic": "Microsoft 18. 12. (Learn partner-center/pricing/usage-based-billing-copilot, ms.date 18. 12., updated_at 18. 12. 17:04 UTC; FAQ UBB pro Copilot Business, updated_at 15. 12.; T1; první oznámení Partner Center 3. 11., v appce nevyšlo → update): nové licence Copilot Business přes CSP zapnou UBB s výdajovou zásadou 4 000 kreditů na uživatele a měsíc (Cowork, Work IQ API, GitHub Copilot Harness), rollout FY27 Q3 (leden–březen 2027); ne Enterprise, ne při existující zásadě, víc partnerech CSP, web direct, enterprise SKU ani při dokupu licencí; zapnutí samo neúčtuje; funkce zatím nevydaná | po kontrole 5c: celý tenant i dřívější licence, termín z oznámení 3. 11. (přidán zdroj), nejméně 4 000, výjimka dokupu vypuštěna (zdroj si odporuje), vypnutí vezme placené funkce, nevydáno"
     },
     {
       "slug": "2026-12-21-claude-whiteboards-generally-available-enterprise-january-6",
       "date": "2026-12-21",
-      "topic": "Anthropic 17. 12. (changelog claude.com „Claude Whiteboards is now generally available“, nápověda 18324319; T1; followsUp 18. 12.): Whiteboards GA na všech tarifech (Free bez sdílení), web, desktop, mobil; Team zapnuto, většina Enterprise 6. 1. 2027, Keep disabled v Organization settings > Artifacts; CMEK a ZDR ve výchozím stavu vypnuto"
+      "topic": "Anthropic 17. 12. (changelog claude.com „Claude Whiteboards is now generally available“, nápověda 18324319; T1; followsUp 18. 12.): Whiteboards GA na všech tarifech (Free bez sdílení), web, desktop, mobil; Team zapnuto, většina Enterprise 6. 1. 2027, Keep disabled v Organization settings > Artifacts; CMEK a ZDR ve výchozím stavu vypnuto | po kontrole 5c: zavádí se postupně, většina Enterprise, bez GA v titulku"
     },
     {
       "slug": "2026-12-21-claude-code-auto-mode-server-side-checks-february-16",
       "date": "2026-12-21",
-      "topic": "Anthropic 18. 12. (changelog claude.com „Auto mode changes on February 16, 2027“, docs gateway-auto-mode; T1): od 16. 2. 2027 auto mode jen se serverovými kontrolami, vestavěná končí 18:00 UTC; Claude Code 2.1.345+, Claude Desktop 19.9903.1+, brána LLM beze změn požadavků, Agent SDK TS 0.3.345+ / Python 0.2.192+, GitHub Actions @v1 nebo v1.0.298+, z runnerů odstranit CLAUDE_CODE_AUTO_MODE_SERVER=0"
+      "topic": "Anthropic 18. 12. (changelog claude.com „Auto mode changes on February 16, 2027“, docs gateway-auto-mode; T1): od 16. 2. 2027 auto mode jen se serverovými kontrolami, vestavěná končí 18:00 UTC; Claude Code 2.1.345+, Claude Desktop 19.9903.1+, brána LLM beze změn požadavků, Agent SDK TS 0.3.345+ / Python 0.2.192+, GitHub Actions @v1 nebo v1.0.298+, z runnerů odstranit CLAUDE_CODE_AUTO_MODE_SERVER=0 | po kontrole 5c: může přijít (may lose), požadavky i odpovědi beze změn, titulek bez skončí"
     },
     {
       "slug": "2026-12-21-openai-study-researchers-miss-codex-agent-decisions",
       "date": "2026-12-21",
-      "topic": "OpenAI 18. 12. (openai.com/index/human-oversight-of-ai-research „Staying in the loop“, T1; The Next Web 20. 12., T2): u nejdůležitějších rozhodnutí výzkumníci správně určili, co Codex udělal, v 51 % (náhoda 33 %); Codex zmínil necelou polovinu rozhodnutí, u nejdůležitějších 60 %; rozhodnutí o designu výzkumu 16× duben–listopad při 8× provozu"
+      "topic": "OpenAI 18. 12. (openai.com/index/human-oversight-of-ai-research „Staying in the loop“, T1; The Next Web 20. 12., T2): u nejdůležitějších rozhodnutí výzkumníci správně určili, co Codex udělal, v 51 % (náhoda 33 %); Codex zmínil necelou polovinu rozhodnutí, u nejdůležitějších 60 %; rozhodnutí o designu výzkumu 16× duben–listopad při 8× provozu | po kontrole 5c: vlastní výzkumníci (94), 51 % zodpovězených otázek, why podle studie (zmínka ani sebehodnocení nepomohly)"
     },
     {
       "slug": "2026-12-21-tip-claude-code-web-turn-off-personal-environments",
       "date": "2026-12-21",
-      "topic": "tip: Claude Code na webu — vlastník Team/Enterprise vypne osobní cloudová prostředí (changelog claude.com 19. 12. „Also shipped this week: December 14–18“, docs code.claude.com cloud-environments; T1): sdílené prostředí, výchozí v Organization settings > Claude Code, přepínač Allow members to create personal environments"
-    },
-    {
-      "slug": "2026-12-21-tip-claude-code-lock-effort-level",
-      "date": "2026-12-21",
-      "topic": "tip: Pro vývojáře — Claude Code lockedEffortLevel v managed settings (changelog claude.com 8. 12., T1; z banky z 13. 12., znovu ověřeno 21. 12.)"
+      "topic": "tip: Claude Code na webu — vlastník Team/Enterprise vypne osobní cloudová prostředí (changelog claude.com 19. 12. „Also shipped this week: December 14–18“, docs code.claude.com cloud-environments; T1): sdílené prostředí, výchozí v Organization settings > Claude Code, přepínač Allow members to create personal environments | po kontrole 5c: souhrn za 14.–18. 12., jen Owner, výjimky Code Review a Cowork, důvod uložit práci"
     }
   ],
-  "updated": "2026-12-21T03:18:11Z"
+  "updated": "2026-12-21T03:23:20Z"
 }
