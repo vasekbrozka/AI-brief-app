@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-21",
+  "sample": false,
+  "headline": {
+    "cs": "Copilot Business od partnerů: placení podle spotřeby zapne nákup",
+    "en": "Copilot Business via partners: purchase turns on usage billing"
+  },
+  "items": [
+    {
+      "id": "2026-12-21-microsoft-copilot-business-csp-usage-based-billing-default-update",
+      "kind": "news",
+      "category": "business",
+      "highlight": true,
+      "verified": true,
+      "eventDate": "2026-12-18",
+      "title": {
+        "cs": "Copilot Business od partnerů: placení podle spotřeby zapne nákup",
+        "en": "Copilot Business via partners: purchase turns on usage billing"
+      },
+      "summary": {
+        "cs": "Microsoft 18. prosince zveřejnil dokumentaci pro partnery CSP: nově koupené licence Microsoft 365 Copilot Business samy zapnou placení podle spotřeby s výdajovou zásadou 4 000 kreditů na uživatele a měsíc. Týká se Copilot Coworku, Work IQ API a GitHub Copilot Harness. Zavádění má začít mezi lednem a březnem 2027.",
+        "en": "On December 18, Microsoft published documentation for CSP partners: newly bought Microsoft 365 Copilot Business licenses turn on usage-based billing with a 4,000-credit per-user monthly spending policy. It covers Copilot Cowork, Work IQ APIs and GitHub Copilot Harness. Rollout is due to start between January and March 2027."
+      },
+      "why": {
+        "cs": "Nezapne se u firem, které už výdajovou zásadu mají, nakupují přes víc partnerů nebo jen dokupují licence. Samotné zapnutí nic neúčtuje; limity a vypnutí řídí správce v Cost Management.",
+        "en": "It skips firms that already have a spending policy, buy through several partners or only add licenses. Turning it on bills nothing; admins set limits or switch it off in Cost Management."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/partner-center/pricing/usage-based-billing-copilot"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/microsoft-365/commerce/usage-based-billing-faq-microsoft-365-copilot-business?view=o365-worldwide"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-claude-whiteboards-generally-available-enterprise-january-6",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-17",
+      "title": {
+        "cs": "Claude Whiteboards obecně dostupné, v Enterprise od 6. ledna",
+        "en": "Claude Whiteboards reaches GA; Enterprise on January 6"
+      },
+      "summary": {
+        "cs": "Anthropic 17. prosince ukončil betu Claude Whiteboards, sdílené tabule, na které tým s Claudem brainstormuje: Claude rozvrhne plán, seskupí poznámky podle témat nebo z tabule udělá dokument či prezentaci. Tabule funguje na webu, v desktopu i v mobilu ve všech tarifech; ve Free ji nejde sdílet. V Team je zapnutá hned.",
+        "en": "On December 17, Anthropic took Claude Whiteboards out of beta: a shared board where a team brainstorms with Claude, which maps a plan, groups notes by theme or turns it into a doc or deck. It works on web, desktop and mobile on all plans; Free boards can’t be shared. Team has it now."
+      },
+      "why": {
+        "cs": "U většiny Enterprise se zapne 6. ledna, pokud vlastník nic neuložil; vypnutou ji udrží volba Keep disabled v Organization settings > Artifacts. Organizace s CMEK nebo nulovou retencí ji ve výchozím stavu nemají.",
+        "en": "Most Enterprise orgs get it January 6 unless an owner saved a setting; Keep disabled in Organization settings > Artifacts keeps it off. Organizations with CMEK or zero retention stay off by default."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/claude-whiteboards-is-now-generally-available"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/18324319-get-started-with-claude-whiteboards"
+        }
+      ],
+      "followsUp": {
+        "date": "2026-12-18",
+        "id": "2026-12-18-claude-sheets-motion-data-generally-available-update",
+        "title": {
+          "cs": "Claude Sheets a Motion obecně dostupné, většina Enterprise od 6. ledna",
+          "en": "Claude Sheets and Motion GA; most Enterprise orgs on January 6"
+        }
+      }
+    },
+    {
+      "id": "2026-12-21-claude-code-auto-mode-server-side-checks-february-16",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-18",
+      "title": {
+        "cs": "Claude Code: bez aktualizace auto mode 16. února skončí",
+        "en": "Claude Code: auto mode stops February 16 without updates"
+      },
+      "summary": {
+        "cs": "Anthropic 18. prosince oznámil, že od 16. února 2027 bude auto mode v Claude Code, v němž akce agenta posuzuje bezpečnostní kontrola, vyžadovat kontroly na serveru; vestavěná kontrola v aplikaci skončí. Kdo neaktualizuje, o auto mode přijde a skripty, úlohy CI a runnery mohou selhat, někdy bez jasné chyby.",
+        "en": "On December 18, Anthropic said that from February 16, 2027, auto mode in Claude Code, where a safety check reviews the agent’s actions, will require server-side checks; the built-in client check ends. Without updates, teams lose auto mode, and scripts, CI jobs and runners may fail, sometimes without a clear error."
+      },
+      "why": {
+        "cs": "Potřeba je Claude Code 2.1.345 a Claude Desktop 19.9903.1 nebo novější; firemní brána LLM musí požadavky propouštět beze změn. Na vlastních runnerech odstraň CLAUDE_CODE_AUTO_MODE_SERVER=0.",
+        "en": "You need Claude Code 2.1.345 and Claude Desktop 19.9903.1 or later; a company LLM gateway must pass requests through unchanged. On self-hosted runners, remove CLAUDE_CODE_AUTO_MODE_SERVER=0."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/auto-mode-changes-february-16"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/docs/third-party/claude-desktop/gateway-auto-mode"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-openai-study-researchers-miss-codex-agent-decisions",
+      "kind": "news",
+      "category": "research",
+      "verified": true,
+      "eventDate": "2026-12-18",
+      "title": {
+        "cs": "OpenAI: lidé často nevědí, co za ně rozhodl agent",
+        "en": "OpenAI: people often don’t know what their agent decided"
+      },
+      "summary": {
+        "cs": "OpenAI 18. prosince zveřejnilo studii o vlastních výzkumnících, kteří pracují s agentem Codex. U rozhodnutí, která považovali za nejdůležitější, správně určili, co agent udělal, jen v 51 % případů; náhodný tip by dal 33 %. Codex ve závěrečné odpovědi zmínil jen necelou polovinu svých rozhodnutí.",
+        "en": "On December 18, OpenAI published a study of its own researchers working with the Codex agent. For the decisions they rated most important, they correctly identified what the agent did only 51% of the time; a random guess scores 33%. Codex mentioned just under half its decisions in its final answer."
+      },
+      "why": {
+        "cs": "Platí i pro firmy, které agentům svěřují práci: agent může tiše změnit zadání. Chtějte po něm výčet rozhodnutí a důležité výstupy nechte zkontrolovat, než se z nich začne vycházet.",
+        "en": "It applies to firms handing work to agents too: an agent can quietly change the task. Ask it to list its decisions, and have key outputs checked before anyone relies on them."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/human-oversight-of-ai-research"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/openai-codex-research-decisions-human-oversight-study"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-tip-claude-code-web-turn-off-personal-environments",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-19",
+      "title": {
+        "cs": "Claude Code na webu: relace jen ve firemních prostředích",
+        "en": "Claude Code web: sessions in company environments only"
+      },
+      "summary": {
+        "cs": "Anthropic 19. prosince umožnil vlastníkům tarifů Team a Enterprise vypnout osobní cloudová prostředí v Claude Code na webu. Nové relace, naplánované úlohy i vlákna projektů pak běží jen ve sdílených prostředích, kde firma určí třeba povolené domény.",
+        "en": "On December 19, Anthropic let Team and Enterprise owners turn off personal cloud environments in Claude Code on the web. New sessions, scheduled tasks and project threads then run only in shared environments where the company sets, for example, allowed domains."
+      },
+      "why": {
+        "cs": "V Organization settings > Cloud environments založ sdílené prostředí, v Organization settings > Claude Code ho nastav jako výchozí a vypni Allow members to create personal environments. Předtím ať všichni pushnou práci.",
+        "en": "Create a shared environment in Organization settings > Cloud environments, make it the default in Organization settings > Claude Code, then turn off Allow members to create personal environments. Have everyone push their work first."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/also-shipped-december-14-2026"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://code.claude.com/docs/en/cloud-environments.md"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-tip-claude-code-lock-effort-level",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-08",
+      "title": {
+        "cs": "Pro vývojáře: Claude Code zamkne úroveň úsilí celé firmě",
+        "en": "For developers: lock Claude Code’s effort level org-wide"
+      },
+      "summary": {
+        "cs": "Anthropic 8. prosince umožnil správcům zamknout v Claude Code jednu úroveň úsilí pro celou organizaci přes spravovaná nastavení (managed settings). Zámek funguje od Claude Code 2.1.340.",
+        "en": "On December 8, Anthropic let admins lock one effort level for their whole organization in Claude Code through managed settings. The lock works in Claude Code 2.1.340 and later."
+      },
+      "why": {
+        "cs": "Do spravovaných nastavení přidej lockedEffortLevel s úrovní, kterou mají všichni používat, a zkontroluj, že lidé mají Claude Code 2.1.340 nebo novější.",
+        "en": "Add lockedEffortLevel with the level everyone should use to your managed settings, and check people run Claude Code 2.1.340 or later."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/lock-effort-level"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "date": "2026-12-31",
+      "title": {
+        "cs": "Copilot Business: akční ceny přes partnery CSP platí do 31. prosince",
+        "en": "Copilot Business: CSP promotional pricing ends December 31"
+      },
+      "note": {
+        "cs": "Způsobilí zákazníci přes partnery (CSP) mají Copilot Business o 15 % levněji (1–300 licencí, roční předplatné s roční platbou), balíček Business Basic + Copilot Business o 25 %.",
+        "en": "Eligible customers buying through CSP partners get Copilot Business at 15% off (1–300 seats, annual term and billing) and 25% off the Business Basic + Copilot Business bundle."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/partner-center/announcements/2026-october"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-31",
+      "title": {
+        "cs": "Power Apps Vibe: po 31. prosinci aplikace neotevřeš",
+        "en": "Power Apps Vibe: apps become inaccessible after December 31"
+      },
+      "note": {
+        "cs": "Editace skončila 30. 11.; do 31. 12. aplikaci převede do Copilot Studia tlačítko Migrate app (zavádí se postupně, jen pro editory), jinak stáhni kód. Převedená aplikace čerpá Copilot Credits.",
+        "en": "Editing ended November 30; until December 31, Migrate app (rolling out gradually; editors only) moves an app to Copilot Studio, or download the code. Migrated apps draw Copilot Credits."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-apps/vibe/migrate-apps"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-15",
+      "title": {
+        "cs": "Purview: od 15. ledna staré zásady Teams přestanou platit pro interakce Copilota",
+        "en": "Purview: legacy Teams policies stop covering Copilot interactions January 15"
+      },
+      "note": {
+        "cs": "Zásady uchovávání „Teams chats and Copilot interactions“ pokryjí jen Teams, konverzace s Copilotem (i starší) už ne. Správce má zásadu pro Copilot Experiences založit včas: uplatnění trvá až 7 dní.",
+        "en": "‘Teams chats and Copilot interactions’ retention policies become Teams-only, no longer covering Copilot interactions, even earlier ones. Admins: create a Copilot Experiences policy early; applying takes up to a week."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/purview/create-retention-policies"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-15",
+      "title": {
+        "cs": "ChatGPT a Codex končí 15. ledna podporu Maců s Intelem",
+        "en": "ChatGPT and Codex end Intel Mac support January 15"
+      },
+      "note": {
+        "cs": "Desktopová aplikace ChatGPT, Codex CLI a rozšíření Codex do IDE ztratí na Macích s Intelem oficiální podporu; stávající instalace se nevypnou. Na Macu s Apple silicon nahraď Intel verzi nativní.",
+        "en": "The ChatGPT desktop app, Codex CLI and Codex IDE extension lose official support on Intel Macs; existing installations won’t be disabled. Apple silicon Macs: swap Intel builds for native."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "tentative": false
+    }
+  ]
+}

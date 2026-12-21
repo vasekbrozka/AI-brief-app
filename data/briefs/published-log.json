@@ -1,56 +1,6 @@
 {
   "published": [
     {
-      "slug": "2026-10-21-meta-muse-share-links-exposed",
-      "date": "2026-10-21",
-      "topic": "Sdílené AI chaty z Muse od Mety šly hromadně dohledat, Meta sdílení pozastavila"
-    },
-    {
-      "slug": "2026-10-21-mistral-voxtral-3-voice-agents",
-      "date": "2026-10-21",
-      "topic": "Mistral vydal Voxtral 3 (přepis řeči i česky, syntéza řeči, nástroje pro hlasové asistenty)"
-    },
-    {
-      "slug": "2026-10-21-perplexity-computer-fully-local-mac",
-      "date": "2026-10-21",
-      "topic": "Perplexity Computer umí běžet celý lokálně na Macu (navazuje na zářijový Hybrid Compute)"
-    },
-    {
-      "slug": "2026-10-21-spotify-ai-slop-recommendations",
-      "date": "2026-10-21",
-      "topic": "Spotify letos vyřadil z doporučení přes 50 mil. AI a spamových skladeb, štítky AI Persona"
-    },
-    {
-      "slug": "2026-10-21-meta-business-terms-train-removed",
-      "date": "2026-10-21",
-      "topic": "Meta po kritice škrtla z firemních podmínek slovo „trénovat“, platí od 30. 10."
-    },
-    {
-      "slug": "2026-10-21-anthropic-draft-ai-safety-bill",
-      "date": "2026-10-21",
-      "topic": "Anthropic nabízí Kongresu návrh zákona o zastavení nebezpečných AI modelů (podle Politica)"
-    },
-    {
-      "slug": "2026-10-21-tip-chatgpt-locked-chats",
-      "date": "2026-10-21",
-      "topic": "tip: ChatGPT zamyká citlivé chaty PINem"
-    },
-    {
-      "slug": "2026-10-21-tip-gemini-sheets-ios",
-      "date": "2026-10-21",
-      "topic": "tip: Gemini v Google Sheets na iOS"
-    },
-    {
-      "slug": "2026-10-21-tip-lfm25-local-agent-model",
-      "date": "2026-10-21",
-      "topic": "tip: LFM2.5, otevřený model pro lokální AI agenty"
-    },
-    {
-      "slug": "2026-10-21-tip-claude-code-review-ga",
-      "date": "2026-10-21",
-      "topic": "tip: Code Review v Claude Code je dostupný naplno"
-    },
-    {
       "slug": "2026-10-22-php2shell-ai-found-critical-flaws",
       "date": "2026-10-22",
       "topic": "Výzkumníci s AI (Calif, Wiz) odhalili dvě kritické chyby v PHP (PHP2Shell), opraveno 21. 10., útoky od 17. 10."
@@ -3149,7 +3099,37 @@
       "slug": "2026-12-20-tip-m365-copilot-search-results-to-workspaces",
       "date": "2026-12-20",
       "topic": "tip: Copilot — výsledek hledání v aplikaci Microsoft 365 Copilot (web) jako reference do Copilot Workspaces (Learn release notes, blok December 15, 2026; T1): nabídka (...) > Add to > Workspaces | po kontrole 5c: zavádí se postupně (safe deployment)"
+    },
+    {
+      "slug": "2026-12-21-microsoft-copilot-business-csp-usage-based-billing-default-update",
+      "date": "2026-12-21",
+      "topic": "Microsoft 18. 12. (Learn partner-center/pricing/usage-based-billing-copilot, ms.date 18. 12., updated_at 18. 12. 17:04 UTC; FAQ UBB pro Copilot Business, updated_at 15. 12.; T1; první oznámení Partner Center 3. 11., v appce nevyšlo → update): nové licence Copilot Business přes CSP zapnou UBB s výdajovou zásadou 4 000 kreditů na uživatele a měsíc (Cowork, Work IQ API, GitHub Copilot Harness), rollout FY27 Q3 (leden–březen 2027); ne Enterprise, ne při existující zásadě, víc partnerech CSP, web direct, enterprise SKU ani při dokupu licencí; zapnutí samo neúčtuje; funkce zatím nevydaná"
+    },
+    {
+      "slug": "2026-12-21-claude-whiteboards-generally-available-enterprise-january-6",
+      "date": "2026-12-21",
+      "topic": "Anthropic 17. 12. (changelog claude.com „Claude Whiteboards is now generally available“, nápověda 18324319; T1; followsUp 18. 12.): Whiteboards GA na všech tarifech (Free bez sdílení), web, desktop, mobil; Team zapnuto, většina Enterprise 6. 1. 2027, Keep disabled v Organization settings > Artifacts; CMEK a ZDR ve výchozím stavu vypnuto"
+    },
+    {
+      "slug": "2026-12-21-claude-code-auto-mode-server-side-checks-february-16",
+      "date": "2026-12-21",
+      "topic": "Anthropic 18. 12. (changelog claude.com „Auto mode changes on February 16, 2027“, docs gateway-auto-mode; T1): od 16. 2. 2027 auto mode jen se serverovými kontrolami, vestavěná končí 18:00 UTC; Claude Code 2.1.345+, Claude Desktop 19.9903.1+, brána LLM beze změn požadavků, Agent SDK TS 0.3.345+ / Python 0.2.192+, GitHub Actions @v1 nebo v1.0.298+, z runnerů odstranit CLAUDE_CODE_AUTO_MODE_SERVER=0"
+    },
+    {
+      "slug": "2026-12-21-openai-study-researchers-miss-codex-agent-decisions",
+      "date": "2026-12-21",
+      "topic": "OpenAI 18. 12. (openai.com/index/human-oversight-of-ai-research „Staying in the loop“, T1; The Next Web 20. 12., T2): u nejdůležitějších rozhodnutí výzkumníci správně určili, co Codex udělal, v 51 % (náhoda 33 %); Codex zmínil necelou polovinu rozhodnutí, u nejdůležitějších 60 %; rozhodnutí o designu výzkumu 16× duben–listopad při 8× provozu"
+    },
+    {
+      "slug": "2026-12-21-tip-claude-code-web-turn-off-personal-environments",
+      "date": "2026-12-21",
+      "topic": "tip: Claude Code na webu — vlastník Team/Enterprise vypne osobní cloudová prostředí (changelog claude.com 19. 12. „Also shipped this week: December 14–18“, docs code.claude.com cloud-environments; T1): sdílené prostředí, výchozí v Organization settings > Claude Code, přepínač Allow members to create personal environments"
+    },
+    {
+      "slug": "2026-12-21-tip-claude-code-lock-effort-level",
+      "date": "2026-12-21",
+      "topic": "tip: Pro vývojáře — Claude Code lockedEffortLevel v managed settings (changelog claude.com 8. 12., T1; z banky z 13. 12., znovu ověřeno 21. 12.)"
     }
   ],
-  "updated": "2026-12-20T03:27:03Z"
+  "updated": "2026-12-21T03:18:11Z"
 }

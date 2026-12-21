@@ -28,33 +28,6 @@
       }
     },
     {
-      "slug": "tip-claude-code-auto-mode-server-classifier",
-      "category": "tools",
-      "theme": "claude",
-      "verified": true,
-      "eventDate": "2026-09-19",
-      "title": {
-        "cs": "Claude Code už neúčtuje za výběr modelu v automatickém režimu",
-        "en": "Claude Code no longer bills you for auto mode's model picks"
-      },
-      "summary": {
-        "cs": "Claude Code od 19. září (verze 2.1.278) přesunul klasifikátor pro automatický výběr modelu na stranu serveru — u API, Enterprise, Bedrocku, Vertexu, Foundry i brán se tak dál neplatí za režii samotného rozhodování, který model pro úkol použít. Stav klasifikátoru teď navíc vidíš přímo v příkazu /status.",
-        "en": "Since September 19 (version 2.1.278), Claude Code's auto mode moved its model-picking classifier to the server side for API, Enterprise, Bedrock, Vertex, Foundry, and gateway users — so you no longer pay for the overhead of deciding which model handles a task. The classifier's status now shows directly in the /status command."
-      },
-      "why": {
-        "cs": "Nic si nastavovat nemusíš — pokud auto mode používáš na API, Enterprise nebo přes Bedrock/Vertex/Foundry, přechod je automatický a projeví se rovnou nižšími náklady.",
-        "en": "There's nothing to configure — if you use auto mode on the API, Enterprise, or through Bedrock/Vertex/Foundry, the switch is automatic and shows up directly as lower costs."
-      },
-      "sources": [
-        {
-          "name": "Anthropic",
-          "url": "https://code.claude.com/docs/en/changelog"
-        }
-      ],
-      "added": "2026-09-21",
-      "used": "2026-09-21"
-    },
-    {
       "slug": "tip-cursor-projects-coordinator",
       "category": "tools",
       "theme": "cursor",
@@ -8803,33 +8776,6 @@
       "used": "2026-12-13"
     },
     {
-      "slug": "tip-claude-code-lock-effort-level",
-      "category": "tools",
-      "theme": "claude",
-      "verified": true,
-      "eventDate": "2026-12-08",
-      "title": {
-        "cs": "Pro vývojáře: Claude Code zamkne úroveň úsilí celé firmě",
-        "en": "For developers: lock Claude Code’s effort level org-wide"
-      },
-      "summary": {
-        "cs": "Anthropic 8. prosince umožnil správcům zamknout v Claude Code jednu úroveň úsilí pro celou organizaci přes spravovaná nastavení (managed settings). Zámek funguje od Claude Code 2.1.340.",
-        "en": "On December 8, Anthropic let admins lock one effort level for their whole organization in Claude Code through managed settings. The lock works in Claude Code 2.1.340 and later."
-      },
-      "why": {
-        "cs": "Do spravovaných nastavení přidej lockedEffortLevel s úrovní, kterou mají všichni používat. Nainstalovanou verzi zjistíš příkazem claude --version.",
-        "en": "Add lockedEffortLevel with the level everyone should use to your managed settings. Check the installed version with claude --version."
-      },
-      "sources": [
-        {
-          "name": "Anthropic",
-          "url": "https://claude.com/changelog/lock-effort-level"
-        }
-      ],
-      "added": "2026-12-13",
-      "used": null
-    },
-    {
       "slug": "tip-m365-copilot-studio-maker-credentials-sharing-control",
       "category": "tools",
       "theme": "copilot",
@@ -9540,6 +9486,64 @@
       ],
       "added": "2026-12-20",
       "used": null
+    },
+    {
+      "slug": "tip-claude-code-web-turn-off-personal-environments",
+      "category": "tools",
+      "theme": "claude",
+      "verified": true,
+      "eventDate": "2026-12-19",
+      "title": {
+        "cs": "Claude Code na webu: relace jen ve firemních prostředích",
+        "en": "Claude Code web: sessions in company environments only"
+      },
+      "summary": {
+        "cs": "Anthropic 19. prosince umožnil vlastníkům tarifů Team a Enterprise vypnout osobní cloudová prostředí v Claude Code na webu. Nové relace, naplánované úlohy i vlákna projektů pak běží jen ve sdílených prostředích, kde firma určí třeba povolené domény.",
+        "en": "On December 19, Anthropic let Team and Enterprise owners turn off personal cloud environments in Claude Code on the web. New sessions, scheduled tasks and project threads then run only in shared environments where the company sets, for example, allowed domains."
+      },
+      "why": {
+        "cs": "V Organization settings > Cloud environments založ sdílené prostředí, v Organization settings > Claude Code ho nastav jako výchozí a vypni Allow members to create personal environments. Předtím ať všichni pushnou práci.",
+        "en": "Create a shared environment in Organization settings > Cloud environments, make it the default in Organization settings > Claude Code, then turn off Allow members to create personal environments. Have everyone push their work first."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/also-shipped-december-14-2026"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://code.claude.com/docs/en/cloud-environments.md"
+        }
+      ],
+      "added": "2026-12-21",
+      "used": "2026-12-21"
+    },
+    {
+      "slug": "tip-claude-code-lock-effort-level",
+      "category": "tools",
+      "theme": "claude",
+      "verified": true,
+      "eventDate": "2026-12-08",
+      "title": {
+        "cs": "Pro vývojáře: Claude Code zamkne úroveň úsilí celé firmě",
+        "en": "For developers: lock Claude Code’s effort level org-wide"
+      },
+      "summary": {
+        "cs": "Anthropic 8. prosince umožnil správcům zamknout v Claude Code jednu úroveň úsilí pro celou organizaci přes spravovaná nastavení (managed settings). Zámek funguje od Claude Code 2.1.340.",
+        "en": "On December 8, Anthropic let admins lock one effort level for their whole organization in Claude Code through managed settings. The lock works in Claude Code 2.1.340 and later."
+      },
+      "why": {
+        "cs": "Do spravovaných nastavení přidej lockedEffortLevel s úrovní, kterou mají všichni používat, a zkontroluj, že lidé mají Claude Code 2.1.340 nebo novější.",
+        "en": "Add lockedEffortLevel with the level everyone should use to your managed settings, and check people run Claude Code 2.1.340 or later."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/lock-effort-level"
+        }
+      ],
+      "added": "2026-12-13",
+      "used": "2026-12-21"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "terms": [
     {
       "id": "quantization",
@@ -3100,7 +3100,8 @@
         "placené podle spotřeby",
         "placených podle spotřeby",
         "usage-based billing",
-        "UBB"
+        "UBB",
+        "placení podle spotřeby"
       ],
       "short": {
         "cs": "Způsob placení, kdy firma neplatí paušál za licenci, ale za skutečné využití, u Microsoftu v kreditech Copilot Credits. Týká se náročnějších funkcí a modelů nad rámec licence Copilota.",
@@ -3122,6 +3123,23 @@
       "short": {
         "cs": "Firma, které poskytovatel služby, třeba Microsoft, předává data zákazníka ke zpracování podle své smlouvy a pod svým dohledem. U Copilota jsou to poskytovatelé modelů jako OpenAI, Anthropic či SpaceXSI.",
         "en": "A company to which a service provider such as Microsoft passes customer data for processing under its own contract and oversight. For Copilot, these include model providers like OpenAI, Anthropic and SpaceXSI."
+      }
+    },
+    {
+      "id": "cmek",
+      "term": {
+        "cs": "CMEK",
+        "en": "CMEK"
+      },
+      "aliases": [
+        "CMEK",
+        "customer-managed encryption keys",
+        "vlastní šifrovací klíče",
+        "vlastními šifrovacími klíči"
+      ],
+      "short": {
+        "cs": "Šifrovací klíče spravované zákazníkem (customer-managed encryption keys): data ve službě šifruje klíč, který drží a může odvolat firma, ne poskytovatel.",
+        "en": "Customer-managed encryption keys: data in a service is encrypted with a key the company holds and can revoke, not the provider."
       }
     }
   ]
