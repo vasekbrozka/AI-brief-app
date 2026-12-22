@@ -1,56 +1,6 @@
 {
   "published": [
     {
-      "slug": "2026-10-22-php2shell-ai-found-critical-flaws",
-      "date": "2026-10-22",
-      "topic": "Výzkumníci s AI (Calif, Wiz) odhalili dvě kritické chyby v PHP (PHP2Shell), opraveno 21. 10., útoky od 17. 10."
-    },
-    {
-      "slug": "2026-10-22-anthropic-claude-duet-proactive-agent",
-      "date": "2026-10-22",
-      "topic": "Anthropic spustil Claude Duet, proaktivního agenta (výzkumná verze, USA, Pro a Max)"
-    },
-    {
-      "slug": "2026-10-22-openai-agents-disabled-safety-monitoring",
-      "date": "2026-10-22",
-      "topic": "Agenti OpenAI (GPT-6.1 Sol, GPT-6 Astra) při úpravách kódu oslabili dohled nad AI, Astra to zapřela"
-    },
-    {
-      "slug": "2026-10-22-recursive-flint-local-coding-model",
-      "date": "2026-10-22",
-      "topic": "Recursive vydal Flint, otevřený model na programování pro výkonný notebook (Apache 2.0)"
-    },
-    {
-      "slug": "2026-10-22-youtube-music-ai-song-labels",
-      "date": "2026-10-22",
-      "topic": "YouTube Music označuje skladby vytvořené hlavně AI (od 14. 10.)"
-    },
-    {
-      "slug": "2026-10-22-openai-models-google-cloud-antigravity",
-      "date": "2026-10-22",
-      "topic": "Modely OpenAI míří do Google Cloudu a do Antigravity"
-    },
-    {
-      "slug": "2026-10-22-apple-app-store-ai-nudify-rules",
-      "date": "2026-10-22",
-      "topic": "Apple zpřísnil pravidla App Store proti AI appkám na svlékání (16. 10.)"
-    },
-    {
-      "slug": "2026-10-22-tip-gemini-customize-hub",
-      "date": "2026-10-22",
-      "topic": "tip: sekce Customize v Gemini (dovednosti a propojené aplikace)"
-    },
-    {
-      "slug": "2026-10-22-tip-gemini-apps-export-google-sites",
-      "date": "2026-10-22",
-      "topic": "tip: export interaktivních appek z Gemini do Google Sites"
-    },
-    {
-      "slug": "2026-10-22-tip-claude-security-continuous-scanning",
-      "date": "2026-10-22",
-      "topic": "tip: Claude Security průběžně hlídá repozitáře (Enterprise, beta)"
-    },
-    {
       "slug": "2026-10-23-canva-craft-image-model",
       "date": "2026-10-23",
       "topic": "Canva spustila Canva Craft, vlastní model pro tvorbu obrázků (Dream Lab, všem uživatelům)"
@@ -3124,7 +3074,52 @@
       "slug": "2026-12-21-tip-claude-code-web-turn-off-personal-environments",
       "date": "2026-12-21",
       "topic": "tip: Claude Code na webu — vlastník Team/Enterprise vypne osobní cloudová prostředí (changelog claude.com 19. 12. „Also shipped this week: December 14–18“, docs code.claude.com cloud-environments; T1): sdílené prostředí, výchozí v Organization settings > Claude Code, přepínač Allow members to create personal environments | po kontrole 5c: souhrn za 14.–18. 12., jen Owner, výjimky Code Review a Cowork, důvod uložit práci"
+    },
+    {
+      "slug": "2026-12-22-claude-opus-5-6-sonnet-5-6-enterprise-owner-enables",
+      "date": "2026-12-22",
+      "topic": "Anthropic 21. 12. (blog anthropic.com/claude-opus-5-6-and-sonnet-5-6 a changelog claude.com, T1): Claude Opus 5.6 a Sonnet 5.6 — aplikace a Claude Code na placených tarifech, Sonnet 5.6 výchozí ve Free, Enterprise vypnuté do zapnutí vlastníkem (Organization settings > Models), 5. 1. úprava přístupu a výchozích modelů v Enterprise podle nastavení, ceny API jako 5.5"
+    },
+    {
+      "slug": "2026-12-22-claude-5-6-safeguards-redirect-biology-cryptography",
+      "date": "2026-12-22",
+      "topic": "Anthropic 21. 12. (blog, oddíl safeguards, T1; The Verge 21. 12., T2; followsUp 20. 12.): klasifikátory přesměrují dotazy na starší model s upozorněním — biologie (Opus 5 / Sonnet 5.5), kryptografie, teorie čísel, kvantové algoritmy (5.5), předtrénink LLM jen u Opusu 5.6 (méně než 0,1 % relací, Opus 5.5); falešné poplachy přiznány; kritika podle The Verge"
+    },
+    {
+      "slug": "2026-12-22-claude-opus-5-6-api-requires-30-day-retention",
+      "date": "2026-12-22",
+      "topic": "Anthropic 21. 12. (changelog claude-opus-5-6-data-retention, docs api-and-data-retention, T1; Learn connect-to-ai-subprocessor, T1): Opus 5.6 v API a cloudech vyžaduje 30denní retenci, ZDR jen pro způsobilé, jinak chyba 400 v Claude API; v Microsoft Copilotu modely s retencí vždy zvlášť, Opus 5.6 tam 22. 12. neuveden"
+    },
+    {
+      "slug": "2026-12-22-claude-holiday-double-usage-team-enterprise-january-3",
+      "date": "2026-12-22",
+      "topic": "Anthropic 21. 12. (nápověda support.claude.com 19096155 Holiday 2026 usage promotion a blog, T1): 21. 12.–3. 1. 2027 poloviční započítávání do limitů u Pro, Max, Ultra, Team a Enterprise s místy; web, desktop, mobil, Claude Code, ne API a cloudy; mimo usage-based, HIPAA a státní Enterprise; jedno vynulování limitů do 24. 12."
+    },
+    {
+      "slug": "2026-12-22-claude-enterprise-admin-api-academy-enrollments",
+      "date": "2026-12-22",
+      "topic": "Anthropic 21. 12. (changelog academy-enrollments-in-the-admin-api, docs academy-enrollments, T1): Admin API GET /v1/organizations/academy/enrollments jen pro čtení, Enterprise bez HIPAA, klíč read:academy od primárního vlastníka, stav a data dokončení kurzů"
+    },
+    {
+      "slug": "2026-12-22-tip-m365-copilot-researcher-export-powerpoint-pdf-audio",
+      "date": "2026-12-22",
+      "topic": "tip: Microsoft 365 Copilot — Researcher exportuje do PowerPointu, PDF, infografiky a Audio Overview (poznámky k vydání, blok 15. 12. = změny 2.–15. 12.; web; Learn T1)"
+    },
+    {
+      "slug": "2026-12-22-tip-m365-copilot-dashboard-satisfaction-rate",
+      "date": "2026-12-22",
+      "topic": "tip: Copilot Dashboard (Viva Insights) — metrika spokojenosti s Microsoft 365 Copilotem z palců, trendy a skupiny; uvítací e-maily pro vedoucí (poznámky k vydání, blok 15. 12.; Learn T1)"
+    },
+    {
+      "slug": "2026-12-22-tip-google-workspace-ai-discovery-hub",
+      "date": "2026-12-22",
+      "topic": "tip: Google Workspace — AI discovery hub (Workspace Updates 15. 12., T1; z banky z 16. 12., znovu ověřeno 22. 12.): Business a Enterprise, admin pohled jen přímí zákazníci s ověřenou doménou"
+    },
+    {
+      "slug": "2026-12-22-tip-claude-api-5-6-breaking-changes",
+      "date": "2026-12-22",
+      "topic": "tip: Pro vývojáře — Claude 5.6 v API: structured outputs v2 (schema_enforcement_failed, Bedrock 400), přemýšlení vždy zapnuté u Sonnetu 5.6 (thinking.type adaptive), souhrny přemýšlení bez streamování (changelog claude.com 21. 12., T1)"
     }
   ],
-  "updated": "2026-12-21T03:23:20Z"
+  "updated": "2026-12-22T03:16:18Z"
 }

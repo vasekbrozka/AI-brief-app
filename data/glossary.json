@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "terms": [
     {
       "id": "quantization",
@@ -3140,6 +3140,53 @@
       "short": {
         "cs": "Šifrovací klíče spravované zákazníkem (customer-managed encryption keys): data ve službě šifruje klíč, který drží a může odvolat firma, ne poskytovatel.",
         "en": "Customer-managed encryption keys: data in a service is encrypted with a key the company holds and can revoke, not the provider."
+      }
+    },
+    {
+      "id": "safety-classifier",
+      "term": {
+        "cs": "Bezpečnostní klasifikátor",
+        "en": "Safety classifier"
+      },
+      "aliases": [
+        "klasifikátory",
+        "klasifikátor",
+        "klasifikátorů",
+        "classifiers",
+        "classifier"
+      ],
+      "short": {
+        "cs": "Automatická kontrola, která u každého dotazu odhadne, zda spadá do rizikové oblasti, a podle toho ho zablokuje nebo předá jinému modelu.",
+        "en": "An automated check that estimates whether a request falls into a risky area and then blocks it or hands it to another model."
+      }
+    },
+    {
+      "id": "hipaa",
+      "term": {
+        "cs": "HIPAA",
+        "en": "HIPAA"
+      },
+      "aliases": [
+        "HIPAA"
+      ],
+      "short": {
+        "cs": "Americký zákon o ochraně zdravotních údajů. Organizace v režimu HIPAA mají přísnější nastavení a některé funkce u nich nejsou dostupné.",
+        "en": "A US law protecting health data. Organizations in HIPAA mode get stricter settings, and some features aren’t available to them."
+      }
+    },
+    {
+      "id": "structured-outputs",
+      "term": {
+        "cs": "Strukturované výstupy",
+        "en": "Structured outputs"
+      },
+      "aliases": [
+        "structured outputs",
+        "strukturované výstupy"
+      ],
+      "short": {
+        "cs": "Funkce API, při níž model vrací odpověď v předem daném tvaru dat (schéma JSON), aby ji aplikace mohla rovnou zpracovat.",
+        "en": "An API feature where the model returns its answer in a predefined data shape (a JSON schema) so an app can process it directly."
       }
     }
   ]

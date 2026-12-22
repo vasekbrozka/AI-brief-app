@@ -1,0 +1,346 @@
+{
+  "date": "2026-12-22",
+  "sample": false,
+  "headline": {
+    "cs": "Opus 5.6 a Sonnet 5.6: v Enterprise zapíná vlastník",
+    "en": "Opus 5.6 and Sonnet 5.6: Enterprise owners enable them"
+  },
+  "items": [
+    {
+      "id": "2026-12-22-claude-opus-5-6-sonnet-5-6-enterprise-owner-enables",
+      "kind": "news",
+      "category": "models",
+      "highlight": true,
+      "verified": true,
+      "eventDate": "2026-12-21",
+      "title": {
+        "cs": "Opus 5.6 a Sonnet 5.6: v Enterprise zapíná vlastník",
+        "en": "Opus 5.6 and Sonnet 5.6: Enterprise owners enable them"
+      },
+      "summary": {
+        "cs": "Anthropic 21. prosince vydal modely Claude Opus 5.6 a Sonnet 5.6, které podle firmy zlepšují programování a odbornou práci; Opus 5.6 lépe čte grafy, diagramy a 3D návrhy. Oba jsou v aplikacích Claude a v Claude Code na placených tarifech, Sonnet 5.6 je výchozí ve Free. Ceny za tokeny v API se nemění.",
+        "en": "On December 21, Anthropic released Claude Opus 5.6 and Sonnet 5.6, which it says improve coding and professional work; Opus 5.6 reads charts, diagrams and 3D designs better. Both are in the Claude apps and Claude Code on paid plans, and Sonnet 5.6 is the Free default. API token prices are unchanged."
+      },
+      "why": {
+        "cs": "V Enterprise jsou zatím vypnuté; vlastník je zapne v Organization settings > Models. Pátého ledna se přístup a výchozí modely v Enterprise upraví podle současného nastavení, pokud se vlastník předem neodhlásí.",
+        "en": "On Enterprise they start off; an owner turns them on in Organization settings > Models. On January 5, Enterprise access and defaults update based on current settings unless an owner opts out first."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-claude-5-6-safeguards-redirect-biology-cryptography",
+      "kind": "news",
+      "category": "models",
+      "verified": true,
+      "eventDate": "2026-12-21",
+      "title": {
+        "cs": "Claude 5.6 předá biologii a kryptografii staršímu modelu",
+        "en": "Claude 5.6 hands biology and cryptography to older models"
+      },
+      "summary": {
+        "cs": "Opus 5.6 a Sonnet 5.6, vydané 21. prosince, mají klasifikátory, které dotazy z rizikových oblastí přesměrují na starší model a uživateli to oznámí. Jde o biologii, většinu výzkumu kryptografie, teorie čísel a kvantových algoritmů a u Opusu 5.6 i výzkum předtréninku jazykových modelů. Anthropic přiznává, že zatím zachytí i neškodné dotazy.",
+        "en": "Opus 5.6 and Sonnet 5.6, released December 21, have classifiers that redirect requests in high-risk areas to an older model and tell the user. They cover biology, most research on cryptography, number theory and quantum algorithms, and for Opus 5.6 also LLM pretraining research. Anthropic admits they will catch some harmless requests for now."
+      },
+      "why": {
+        "cs": "Řekni uživatelům, že upozornění na starší model není chyba. Vědci v biologii mohou přes firmu žádat o ověřený přístup. Podle The Verge kritikům vadí, že blok výzkumu AI neplatí uvnitř Anthropicu.",
+        "en": "Tell users the older-model notice isn’t an error. Biology researchers can seek verified access through their organization. Per The Verge, critics object that the AI research block doesn’t apply inside Anthropic."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+        }
+      ],
+      "followsUp": {
+        "date": "2026-12-20",
+        "id": "2026-12-20-anthropic-next-opus-blocks-llm-pretraining-research",
+        "title": {
+          "cs": "Příští Opus zablokuje pomoc s výzkumem předtréninku LLM",
+          "en": "Anthropic’s next Opus will block LLM pretraining research"
+        }
+      }
+    },
+    {
+      "id": "2026-12-22-claude-opus-5-6-api-requires-30-day-retention",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-21",
+      "title": {
+        "cs": "Opus 5.6 v API vyžaduje uchovávání dat 30 dní",
+        "en": "Opus 5.6 on the API requires 30-day data retention"
+      },
+      "summary": {
+        "cs": "Anthropic 21. prosince oznámil, že Opus 5.6 vyžaduje uchovávání dat po 30 dní, ať ho firma volá přímo, nebo přes cloud, výjimkou jsou jen způsobilé organizace s nulovou retencí (ZDR). Kdo ZDR má, ale nárok nesplní, dostane v Claude API chybu, dokud uchovávání nezapne. Komerční data Anthropic bez svolení netrénuje.",
+        "en": "On December 21, Anthropic said Opus 5.6 requires 30-day data retention, whether a company calls it directly or through a cloud, except for eligible zero data retention (ZDR) organizations. Those with ZDR who don’t qualify get an error on the Claude API until they turn retention on. Anthropic doesn’t train on commercial data without permission."
+      },
+      "why": {
+        "cs": "Týká se vlastních aplikací a agentů nad API. V Microsoft 365 Copilotu musí správce modely Anthropicu s uchováváním dat vždy zapnout zvlášť; Opus 5.6 stránka Microsoftu 22. prosince ještě neuvádí.",
+        "en": "It affects your own apps and agents built on the API. In Microsoft 365 Copilot, admins must always enable Anthropic models with data retention separately; Microsoft’s page didn’t list Opus 5.6 on December 22."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/copilot/implement/connect-to-ai-subprocessor"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-claude-holiday-double-usage-team-enterprise-january-3",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-21",
+      "title": {
+        "cs": "Claude do 3. ledna: dvojnásobné využití i pro firmy",
+        "en": "Claude through January 3: double usage, businesses too"
+      },
+      "summary": {
+        "cs": "Anthropic od 21. prosince do 3. ledna 2027 započítává využití tarifů Pro, Max, Ultra, Team a Enterprise s licencemi na místa do pětihodinových a týdenních limitů jen poloviční vahou. Platí na webu, v desktopu, v mobilu i v Claude Code, ne v API ani přes AWS, Google Cloud či Microsoft Foundry. Zapne se samo.",
+        "en": "From December 21 to January 3, 2027, Anthropic counts usage on Pro, Max, Ultra, Team and seat-based Enterprise plans at half weight toward five-hour and weekly limits. It applies on web, desktop, mobile and Claude Code, not the API or via AWS, Google Cloud or Microsoft Foundry. It applies automatically."
+      },
+      "why": {
+        "cs": "Netýká se mimo jiné Enterprise placeného podle spotřeby, s HIPAA a pro státní úřady. Většina tarifů z doby před 21. prosincem dostala i jedno vynulování limitů, které platí do 24. prosince.",
+        "en": "It excludes, among others, usage-based Enterprise, HIPAA-enabled organizations and government agencies. Most plans active before December 21 also got one limit reset, valid through December 24."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/19096155"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-claude-enterprise-admin-api-academy-enrollments",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-21",
+      "title": {
+        "cs": "Claude Enterprise: dokončené kurzy Academy přečte Admin API",
+        "en": "Claude Enterprise: Admin API reads Academy course completions"
+      },
+      "summary": {
+        "cs": "Anthropic 21. prosince přidal do Admin API pro tarif Enterprise rozhraní jen pro čtení, které vrací zápisy členů do kurzů Claude Academy, jejich stav a data dokončení. Firemní systémy tak dostanou skoro stejné údaje, jaké lidé s přístupem k analytice vidí na stránce Org reports v Academy.",
+        "en": "On December 21, Anthropic added a read-only Admin API endpoint for Enterprise that returns members’ Claude Academy course enrollments, their status and completion dates. Company systems get nearly the same records that people with analytics access see on Academy’s Org reports page."
+      },
+      "why": {
+        "cs": "Hodí se pro přehled školení v LMS nebo podle týmů. Klíč s oprávněním read:academy vytvoří primární vlastník; nevyprší a čte e-maily členů, ulož ho proto bezpečně. Organizace s HIPAA ho nemají.",
+        "en": "Useful for tracking training in an LMS or by team. The primary owner creates a read:academy key; it never expires and reads member emails, so store it securely. Not for HIPAA organizations."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/academy-enrollments-in-the-admin-api"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://platform.claude.com/docs/en/manage-claude/academy-enrollments"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-tip-m365-copilot-researcher-export-powerpoint-pdf-audio",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-15",
+      "title": {
+        "cs": "Researcher v Copilotu exportuje do PowerPointu, PDF i audia",
+        "en": "Copilot Researcher exports reports to PowerPoint, PDF and audio"
+      },
+      "summary": {
+        "cs": "Microsoft v poznámkách k vydání z 15. prosince uvádí, že agent Researcher v Microsoft 365 Copilot nově exportuje hotové zprávy do PowerPointu, PDF, infografiky a audio přehledu (Audio Overview). Export do Wordu a Pages zůstává s upraveným rozhraním. Funkce je na webu.",
+        "en": "Microsoft’s December 15 release notes say the Researcher agent in Microsoft 365 Copilot now exports finished reports to PowerPoint, PDF, an infographic or an Audio Overview. Word and Pages exports remain, with an updated interface. The feature is on the web."
+      },
+      "why": {
+        "cs": "Na webu otevři Researcher, nech vytvořit zprávu a v nabídce exportu zvol formát. Na školení ukaž, jak z jedné rešerše vznikne prezentace pro vedení i poslech na cesty.",
+        "en": "On the web, open Researcher, generate a report, then pick a format under export. In training, show how one piece of research becomes a deck for leadership and audio for the commute."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-tip-m365-copilot-dashboard-satisfaction-rate",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-15",
+      "title": {
+        "cs": "Copilot Dashboard ukáže, jak jsou lidé s Copilotem spokojeni",
+        "en": "Copilot Dashboard shows how satisfied people are with Copilot"
+      },
+      "summary": {
+        "cs": "Microsoft podle poznámek k vydání z 15. prosince přidal do Copilot Dashboardu ve Viva Insights metriku spokojenosti s Microsoft 365 Copilotem: souhrn palců nahoru a dolů po interakcích s Copilotem, vývoj v čase a rozpad podle skupin. Vidíš jen agregovaná data, ne jednotlivé odpovědi.",
+        "en": "According to its December 15 release notes, Microsoft added a satisfaction metric for Microsoft 365 Copilot to the Copilot Dashboard in Viva Insights: thumbs-up and thumbs-down ratings after Copilot interactions, trends over time and breakdowns by group. Data is aggregated, not individual responses."
+      },
+      "why": {
+        "cs": "V Copilot Dashboardu najdi metriku spokojenosti a porovnej období a skupiny; školení zaměř tam, kde převažují palce dolů. Vedoucí nově dostávají uvítací e-maily s odkazem na dashboard.",
+        "en": "In the Copilot Dashboard, open the satisfaction metric and compare periods and groups; focus training where thumbs-down dominate. Leaders now also get onboarding emails linking to the dashboard."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-tip-google-workspace-ai-discovery-hub",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-15",
+      "title": {
+        "cs": "Google Workspace: centrum AI ukáže, které nástroje máš zapnuté",
+        "en": "Google Workspace: AI discovery hub lists your AI tools"
+      },
+      "summary": {
+        "cs": "Google od 15. prosince zavádí ve Workspace centrum AI discovery hub: uživatel na jedné stránce vidí aplikace AI, funkce AI ve Workspace i dostupné modely a aplikace odtud spustí. Hlavní správce v Google Admin console navíc uvidí, co je zapnuté v celé organizaci.",
+        "en": "From December 15, Google is rolling out the AI discovery hub in Workspace: one page where users see the AI apps, Workspace AI features and models available to them, and launch the apps. Super admins also get an organization-wide view of active AI tools in the Google Admin console."
+      },
+      "why": {
+        "cs": "U edic Business a Enterprise stačí přihlášení firemním účtem, nic se nezapíná. Pohled pro správce má jen přímý zákazník s ověřenou doménou; firmy kupující přes prodejce dostanou jen uživatelský pohled.",
+        "en": "On Business and Enterprise editions, signing in with a work account is enough; nothing to enable. Only direct customers with a verified domain get the admin view; resellers’ customers get a read-only user view."
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "http://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-tip-claude-api-5-6-breaking-changes",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-21",
+      "title": {
+        "cs": "Pro vývojáře: před Claude 5.6 uprav volání API",
+        "en": "For developers: update API calls before Claude 5.6"
+      },
+      "summary": {
+        "cs": "Anthropic 21. prosince upozornil na nekompatibilní změny v Opus 5.6 a Sonnet 5.6: structured outputs už nezaručují shodu se schématem, souhrny přemýšlení nepřicházejí průběžně a u Sonnetu 5.6 nejde přemýšlení vypnout.",
+        "en": "On December 21, Anthropic flagged breaking changes in Opus 5.6 and Sonnet 5.6: structured outputs no longer guarantee a schema match, thinking summaries don’t stream, and thinking can’t be turned off on Sonnet 5.6."
+      },
+      "why": {
+        "cs": "Odpověď mimo schéma skončí důvodem schema_enforcement_failed, na Amazon Bedrock zatím chybou 400, aplikace musí zvládnout obojí. U Sonnetu 5.6 nastav thinking.type na adaptive.",
+        "en": "A response that can’t match ends with stop reason schema_enforcement_failed, or a 400 error on Amazon Bedrock for now, so apps must handle both. On Sonnet 5.6, set thinking.type to adaptive."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/structured-outputs-v2"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "date": "2026-12-31",
+      "title": {
+        "cs": "Copilot Business: akční ceny přes partnery CSP platí do 31. prosince",
+        "en": "Copilot Business: CSP promotional pricing ends December 31"
+      },
+      "note": {
+        "cs": "Způsobilí zákazníci přes partnery (CSP) mají Copilot Business o 15 % levněji (1–300 licencí, roční předplatné s roční platbou), balíček Business Basic + Copilot Business o 25 %.",
+        "en": "Eligible customers buying through CSP partners get Copilot Business at 15% off (1–300 seats, annual term and billing) and 25% off the Business Basic + Copilot Business bundle."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/partner-center/announcements/2026-october"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-31",
+      "title": {
+        "cs": "Power Apps Vibe: po 31. prosinci aplikace neotevřeš",
+        "en": "Power Apps Vibe: apps become inaccessible after December 31"
+      },
+      "note": {
+        "cs": "Editace skončila 30. 11.; do 31. 12. aplikaci převede do Copilot Studia tlačítko Migrate app (zavádí se postupně, jen pro editory), jinak stáhni kód. Převedená aplikace čerpá Copilot Credits.",
+        "en": "Editing ended November 30; until December 31, Migrate app (rolling out gradually; editors only) moves an app to Copilot Studio, or download the code. Migrated apps draw Copilot Credits."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-apps/vibe/migrate-apps"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-15",
+      "title": {
+        "cs": "Purview: od 15. ledna staré zásady Teams přestanou platit pro interakce Copilota",
+        "en": "Purview: legacy Teams policies stop covering Copilot interactions January 15"
+      },
+      "note": {
+        "cs": "Zásady uchovávání „Teams chats and Copilot interactions“ pokryjí jen Teams, konverzace s Copilotem (i starší) už ne. Správce má zásadu pro Copilot Experiences založit včas: uplatnění trvá až 7 dní.",
+        "en": "‘Teams chats and Copilot interactions’ retention policies become Teams-only, no longer covering Copilot interactions, even earlier ones. Admins: create a Copilot Experiences policy early; applying takes up to a week."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/purview/create-retention-policies"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-15",
+      "title": {
+        "cs": "ChatGPT a Codex končí 15. ledna podporu Maců s Intelem",
+        "en": "ChatGPT and Codex end Intel Mac support January 15"
+      },
+      "note": {
+        "cs": "Desktopová aplikace ChatGPT, Codex CLI a rozšíření Codex do IDE ztratí na Macích s Intelem oficiální podporu; stávající instalace se nevypnou. Na Macu s Apple silicon nahraď Intel verzi nativní.",
+        "en": "The ChatGPT desktop app, Codex CLI and Codex IDE extension lose official support on Intel Macs; existing installations won’t be disabled. Apple silicon Macs: swap Intel builds for native."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "tentative": false
+    }
+  ]
+}
