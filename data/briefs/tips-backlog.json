@@ -9394,8 +9394,8 @@
         "en": "Microsoft’s December 15 release notes say the Researcher agent in Microsoft 365 Copilot now exports finished reports to PowerPoint, PDF, an infographic or an Audio Overview. Word and Pages exports remain, with an updated interface. The feature is on the web."
       },
       "why": {
-        "cs": "Na webu otevři Researcher, nech vytvořit zprávu a v nabídce exportu zvol formát. Na školení ukaž, jak z jedné rešerše vznikne prezentace pro vedení i poslech na cesty.",
-        "en": "On the web, open Researcher, generate a report, then pick a format under export. In training, show how one piece of research becomes a deck for leadership and audio for the commute."
+        "cs": "Na webu otevři Researcher, nech vytvořit zprávu a v nabídce exportu zvol formát; z jedné rešerše tak vznikne prezentace pro vedení i audio verze. Funkce se v tenantu zavádějí postupně, nemusí být hned u všech.",
+        "en": "On the web, open Researcher, generate a report and pick an export format; one report becomes a leadership deck and an audio version. Features roll out gradually, so some may lack it."
       },
       "sources": [
         {
@@ -9413,8 +9413,8 @@
       "verified": true,
       "eventDate": "2026-12-15",
       "title": {
-        "cs": "Copilot Dashboard ukáže, jak jsou lidé s Copilotem spokojeni",
-        "en": "Copilot Dashboard shows how satisfied people are with Copilot"
+        "cs": "Copilot Dashboard měří spokojenost podle palců u odpovědí",
+        "en": "Copilot Dashboard measures satisfaction from thumbs up and down"
       },
       "summary": {
         "cs": "Microsoft podle poznámek k vydání z 15. prosince přidal do Copilot Dashboardu ve Viva Insights metriku spokojenosti s Microsoft 365 Copilotem: souhrn palců nahoru a dolů po interakcích s Copilotem, vývoj v čase a rozpad podle skupin. Vidíš jen agregovaná data, ne jednotlivé odpovědi.",
@@ -9434,33 +9434,6 @@
       "used": "2026-12-22"
     },
     {
-      "slug": "tip-google-workspace-ai-discovery-hub",
-      "category": "tools",
-      "theme": "gemini",
-      "verified": true,
-      "eventDate": "2026-12-15",
-      "title": {
-        "cs": "Google Workspace: centrum AI ukáže, které nástroje máš zapnuté",
-        "en": "Google Workspace: AI discovery hub lists your AI tools"
-      },
-      "summary": {
-        "cs": "Google od 15. prosince zavádí ve Workspace centrum AI discovery hub: uživatel na jedné stránce vidí aplikace AI, funkce AI ve Workspace i dostupné modely a aplikace odtud spustí. Hlavní správce v Google Admin console navíc uvidí, co je zapnuté v celé organizaci.",
-        "en": "From December 15, Google is rolling out the AI discovery hub in Workspace: one page where users see the AI apps, Workspace AI features and models available to them, and launch the apps. Super admins also get an organization-wide view of active AI tools in the Google Admin console."
-      },
-      "why": {
-        "cs": "U edic Business a Enterprise stačí přihlášení firemním účtem, nic se nezapíná. Pohled pro správce má jen přímý zákazník s ověřenou doménou; firmy kupující přes prodejce dostanou jen uživatelský pohled.",
-        "en": "On Business and Enterprise editions, signing in with a work account is enough; nothing to enable. Only direct customers with a verified domain get the admin view; resellers’ customers get a read-only user view."
-      },
-      "sources": [
-        {
-          "name": "Google",
-          "url": "http://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html"
-        }
-      ],
-      "added": "2026-12-16",
-      "used": "2026-12-22"
-    },
-    {
       "slug": "tip-claude-api-5-6-breaking-changes",
       "category": "tools",
       "theme": "claude",
@@ -9471,12 +9444,12 @@
         "en": "For developers: update API calls before Claude 5.6"
       },
       "summary": {
-        "cs": "Anthropic 21. prosince upozornil na nekompatibilní změny v Opus 5.6 a Sonnet 5.6: structured outputs už nezaručují shodu se schématem, souhrny přemýšlení nepřicházejí průběžně a u Sonnetu 5.6 nejde přemýšlení vypnout.",
-        "en": "On December 21, Anthropic flagged breaking changes in Opus 5.6 and Sonnet 5.6: structured outputs no longer guarantee a schema match, thinking summaries don’t stream, and thinking can’t be turned off on Sonnet 5.6."
+        "cs": "Anthropic 21. prosince upozornil na nekompatibilní změny v Opus 5.6 a Sonnet 5.6: structured outputs už nezaručují shodu se schématem, souhrny přemýšlení nepřicházejí průběžně a přemýšlení podle blogu nejde vypnout u žádného z nich.",
+        "en": "On December 21, Anthropic flagged breaking changes in Opus 5.6 and Sonnet 5.6: structured outputs no longer guarantee a schema match, thinking summaries don’t stream, and per its blog thinking can’t be turned off on either."
       },
       "why": {
-        "cs": "Odpověď mimo schéma skončí důvodem schema_enforcement_failed, na Amazon Bedrock zatím chybou 400, aplikace musí zvládnout obojí. U Sonnetu 5.6 nastav thinking.type na adaptive.",
-        "en": "A response that can’t match ends with stop reason schema_enforcement_failed, or a 400 error on Amazon Bedrock for now, so apps must handle both. On Sonnet 5.6, set thinking.type to adaptive."
+        "cs": "Kdo u Sonnetu 5.6 posílá thinking.type between_tools, dostane chybu 400; přepni na adaptive. Odpověď mimo schéma skončí důvodem schema_enforcement_failed, na Amazon Bedrock zatím chybou 400.",
+        "en": "If you send thinking.type between_tools to Sonnet 5.6, you get a 400 error; switch to adaptive. A response that can’t match the schema ends with schema_enforcement_failed, or a 400 error on Amazon Bedrock for now."
       },
       "sources": [
         {
@@ -9486,6 +9459,10 @@
         {
           "name": "Anthropic",
           "url": "https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
         }
       ],
       "added": "2026-12-22",
@@ -9516,6 +9493,33 @@
         }
       ],
       "added": "2026-12-22",
+      "used": null
+    },
+    {
+      "slug": "tip-google-workspace-ai-discovery-hub",
+      "category": "tools",
+      "theme": "gemini",
+      "verified": true,
+      "eventDate": "2026-12-15",
+      "title": {
+        "cs": "Google Workspace: centrum AI ukáže, které nástroje máš zapnuté",
+        "en": "Google Workspace: AI discovery hub lists your AI tools"
+      },
+      "summary": {
+        "cs": "Google od 15. prosince zavádí ve Workspace centrum AI discovery hub: uživatel na jedné stránce vidí aplikace AI, funkce AI ve Workspace i dostupné modely a aplikace odtud spustí. Hlavní správce v Google Admin console navíc uvidí, co je zapnuté v celé organizaci.",
+        "en": "From December 15, Google is rolling out the AI discovery hub in Workspace: one page where users see the AI apps, Workspace AI features and models available to them, and launch the apps. Super admins also get an organization-wide view of active AI tools in the Google Admin console."
+      },
+      "why": {
+        "cs": "U edic Business a Enterprise stačí přihlášení firemním účtem, nic se nezapíná. Pohled pro správce má jen přímý zákazník s ověřenou doménou; firmy kupující přes prodejce dostanou jen uživatelský pohled.",
+        "en": "On Business and Enterprise editions, signing in with a work account is enough; nothing to enable. Only direct customers with a verified domain get the admin view; resellers’ customers get a read-only user view."
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "http://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html"
+        }
+      ],
+      "added": "2026-12-16",
       "used": null
     }
   ]
