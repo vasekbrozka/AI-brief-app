@@ -1,114 +1,6 @@
 {
   "tips": [
     {
-      "slug": "tip-gemini-live-voice-gmail-docs-keep",
-      "category": "tools",
-      "theme": "gemini",
-      "verified": true,
-      "eventDate": "2026-09-03",
-      "title": {
-        "cs": "Gmail, Docs a Keep teď umí mluvený AI asistent Live",
-        "en": "Gmail, Docs, and Keep get a spoken AI assistant, Live"
-      },
-      "summary": {
-        "cs": "Google 3. září spustil Gmail Live, Docs Live a Keep Live — místo psaní do vyhledávání se s Gemini asistentem bavíš nahlas, vidíš živý přepis a necháš ho třeba připravit první verzi textu. Gmail Live a Keep Live jsou pro předplatitele Google AI Plus, Pro a Ultra, Docs Live jen pro Pro a Ultra.",
-        "en": "Google launched Gmail Live, Docs Live, and Keep Live on September 3 — instead of typing into a search box, you talk to a Gemini-powered assistant out loud and see a live transcript. Gmail Live and Keep Live are for Google AI Plus, Pro, and Ultra subscribers; Docs Live is Pro and Ultra only."
-      },
-      "why": {
-        "cs": "Zkus to přímo v appce — stačí ťuknout na ikonu mikrofonu v Gmailu, Docs nebo Keep a nahlas popsat, co chceš najít nebo napsat.",
-        "en": "Try it right in the app — just tap the microphone icon in Gmail, Docs, or Keep and describe out loud what you want to find or write."
-      },
-      "sources": [
-        {
-          "name": "Google",
-          "url": "https://blog.google/products-and-platforms/products/workspace/voice-features-gmail-docs-keep/"
-        }
-      ],
-      "added": "2026-09-23",
-      "used": "2026-09-23"
-    },
-    {
-      "slug": "tip-chatgpt-credit-score-tracking",
-      "category": "tools",
-      "theme": "chatgpt",
-      "verified": true,
-      "eventDate": "2026-09-21",
-      "title": {
-        "cs": "ChatGPT umí sledovat tvé kreditní skóre v USA",
-        "en": "ChatGPT can track your US credit score"
-      },
-      "summary": {
-        "cs": "OpenAI 21. září spustilo sledování kreditního skóre v ChatGPT — po propojení účtu Experian a skóre VantageScore 3.0 dostaneš přehled, co skóre ovlivňuje a jak souvisí s tvými financemi. Skóre a zpráva se aktualizují měsíčně. Funkce je zatím jen pro Plus a Pro uživatele v USA, v sekci Finance.",
-        "en": "OpenAI launched credit score tracking in ChatGPT on September 21 — after connecting your Experian account and VantageScore 3.0 score, you get insights into what is affecting your score. Your score and report update monthly. The feature is limited to Plus and Pro users in the US, under Finances."
-      },
-      "why": {
-        "cs": "Najdeš to v ChatGPT pod Finance, propojení přes Experian je bezpečné a nijak neovlivní tvé skóre — jde o měkký dotaz, který se do historie nezapočítává.",
-        "en": "You will find it in ChatGPT under Finances; connecting through Experian is secure and does not affect your score — it is a soft inquiry that is not counted against your credit history."
-      },
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://help.openai.com/en/articles/20001222-finances-in-chatgpt"
-        }
-      ],
-      "added": "2026-09-23",
-      "used": "2026-09-23"
-    },
-    {
-      "slug": "tip-perplexity-pdf-creation-labs-research",
-      "category": "tools",
-      "theme": "perplexity",
-      "verified": true,
-      "eventDate": "2026-09-12",
-      "title": {
-        "cs": "Perplexity teď na požádání vytvoří rovnou PDF",
-        "en": "Perplexity can now generate a PDF on request"
-      },
-      "summary": {
-        "cs": "Perplexity 12. září přidalo do režimů Labs a Research možnost rovnou požádat o PDF — stačí to napsat do promptu a dostaneš hotový soubor místo jen textové odpovědi. Hotovou zprávu jde taky exportovat do PDF nebo dokumentu, nebo z ní udělat Perplexity Page a sdílet ji dál s kolegy či přáteli.",
-        "en": "Perplexity added the ability to request a PDF directly in Labs and Research modes on September 12 — just ask for one in your prompt and get a finished file instead of a text answer. A finished report can also become a Perplexity Page to share with colleagues or friends."
-      },
-      "why": {
-        "cs": "Až příště budeš v Perplexity dělat rešerši v Labs nebo Research, napiš rovnou do zadání, že chceš výstup jako PDF — ušetříš si kopírování a formátování.",
-        "en": "Next time you research something in Perplexity Labs or Research, just ask for a PDF output in your prompt — it saves you the copying and formatting."
-      },
-      "sources": [
-        {
-          "name": "Perplexity",
-          "url": "https://www.perplexity.ai/changelog/what-we-shipped-september-12th"
-        }
-      ],
-      "added": "2026-09-23",
-      "used": "2026-09-23"
-    },
-    {
-      "slug": "tip-copilot-sentry-crash-fixes",
-      "category": "tools",
-      "theme": "copilot",
-      "verified": true,
-      "eventDate": "2026-09-18",
-      "title": {
-        "cs": "Copilot app teď opravuje pády appky rovnou ze Sentry",
-        "en": "The Copilot app now fixes crashes straight from Sentry"
-      },
-      "summary": {
-        "cs": "GitHub v týdenním vydání z 18. září přidal do appky Copilot propojení se Sentry — z hlášení o pádu appky, chybové zprávy i kontextu necháš Copilota prozkoumat příčinu, ověřit opravu a rovnou připravit pull request. Dřív jsi musel mezi Sentry a kódem přepínat ručně.",
-        "en": "In its weekly release for September 18, GitHub added a Sentry integration to the Copilot app — from a crash report, error message, and context, you can have Copilot investigate the cause, validate a fix, and prepare a pull request directly. Previously you had to switch between Sentry and your code by hand."
-      },
-      "why": {
-        "cs": "Funguje v appce GitHub Copilot, ne přímo v editoru — propoj si účet Sentry a příští pád appky můžeš rovnou poslat Copilotovi k opravě.",
-        "en": "It works in the GitHub Copilot app, not directly in the editor — connect your Sentry account and send your next crash report straight to Copilot for a fix."
-      },
-      "sources": [
-        {
-          "name": "GitHub",
-          "url": "https://github.blog/changelog/2026-09-18-github-copilot-weekly-releases-september-14/"
-        }
-      ],
-      "added": "2026-09-23",
-      "used": "2026-09-23"
-    },
-    {
       "slug": "tip-copilot-jetbrains-rewind-message",
       "category": "tools",
       "theme": "copilot",
@@ -8881,33 +8773,6 @@
       "used": "2026-12-15"
     },
     {
-      "slug": "tip-workspace-studio-per-step-approvals",
-      "category": "tools",
-      "theme": "gemini",
-      "verified": true,
-      "eventDate": "2026-12-14",
-      "title": {
-        "cs": "Workspace Studio: krok toku počká na tvé schválení",
-        "en": "Workspace Studio: flow steps can wait for your approval"
-      },
-      "summary": {
-        "cs": "Google 14. prosince přidal do Workspace Studia volbu My approval required: tok se před vybraným krokem zastaví a počká na tvé schválení. Spouštět toky jde nově i vlastními štítky Gmailu a krok Send a webhook přijme vlastní hlavičky HTTP.",
-        "en": "On December 14, Google added a My approval required option to Workspace Studio: a flow pauses before the chosen step until you approve. Flows can now also start from custom Gmail labels, and the Send a webhook step accepts custom HTTP headers."
-      },
-      "why": {
-        "cs": "V konfiguraci kroku zapni My approval required (výchozí vypnuto); krok dostane štítek Approval required. Pro tarify Business a Enterprise, nová nastavení pro správce nepřibyla.",
-        "en": "Turn on My approval required in the step’s configuration (off by default); the step gets an Approval required badge. Business and Enterprise plans; no new admin controls."
-      },
-      "sources": [
-        {
-          "name": "Google",
-          "url": "https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html"
-        }
-      ],
-      "added": "2026-12-15",
-      "used": null
-    },
-    {
       "slug": "tip-claude-enterprise-plugins-api",
       "category": "tools",
       "theme": "claude",
@@ -9030,37 +8895,6 @@
       ],
       "added": "2026-12-16",
       "used": "2026-12-16"
-    },
-    {
-      "slug": "tip-teams-mobile-facilitator-speaker-attribution",
-      "category": "tools",
-      "theme": "copilot",
-      "verified": true,
-      "eventDate": "2026-12-16",
-      "title": {
-        "cs": "Teams v mobilu: Facilitator při zápisu rozliší mluvčí",
-        "en": "Teams mobile: Facilitator notes now tell speakers apart"
-      },
-      "summary": {
-        "cs": "Podle roadmapy Microsoft od 16. prosince zavádí v mobilních Teams zápis osobních rozhovorů s Facilitatorem s rozlišením mluvčích: zápis spustíš z telefonu a Facilitator přepíše diskusi a připraví poznámky, shrnutí a úkoly.",
-        "en": "According to the roadmap, from December 16 Microsoft is rolling out speaker attribution for in-person notes taken with Facilitator in Teams mobile: start from your phone and Facilitator transcribes the discussion and prepares notes, summaries and follow-ups."
-      },
-      "why": {
-        "cs": "Facilitator je součástí licence Microsoft 365 Copilot. Přesné kroky v mobilu dokumentace zatím nepopisuje; zápis z mobilu je obecně dostupný, rozlišení mluvčích se teprve zavádí.",
-        "en": "Facilitator comes with a Microsoft 365 Copilot license. Docs don’t yet describe the exact mobile steps; mobile capture is generally available, speaker attribution is still rolling out."
-      },
-      "sources": [
-        {
-          "name": "Microsoft",
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579864"
-        },
-        {
-          "name": "Microsoft Learn",
-          "url": "https://learn.microsoft.com/microsoftteams/facilitator-teams"
-        }
-      ],
-      "added": "2026-12-16",
-      "used": null
     },
     {
       "slug": "tip-claude-for-word-tracked-changes-redlines",
@@ -9469,33 +9303,6 @@
       "used": "2026-12-22"
     },
     {
-      "slug": "tip-m365-copilot-outlook-mobile-voice-catch-up",
-      "category": "tools",
-      "theme": "copilot",
-      "verified": true,
-      "eventDate": "2026-12-15",
-      "title": {
-        "cs": "Outlook v mobilu: Copilot hlasem projde nepřečtenou poštu",
-        "en": "Outlook mobile: Copilot voice catches you up on unread mail"
-      },
-      "summary": {
-        "cs": "Microsoft v poznámkách k vydání z 15. prosince uvádí hlasový režim Copilota v mobilním Outlooku pro Android a iOS: Copilot shrne nepřečtené e-maily a na pokyn hlasem zprávy označí, připne, archivuje, smaže, označí jako přečtené nebo navrhne odpověď.",
-        "en": "Microsoft’s December 15 release notes add a Copilot voice experience to Outlook mobile on Android and iOS: Copilot summarizes unread email and, by voice, flags, pins, archives, deletes, marks as read or drafts replies."
-      },
-      "why": {
-        "cs": "V mobilním Outlooku otevři Copilot a zvol Voice catch-up. Rozhovor můžeš kdykoli přerušit nebo usměrnit.",
-        "en": "In Outlook mobile, open Copilot and select Voice catch-up. You can interrupt or redirect it at any time."
-      },
-      "sources": [
-        {
-          "name": "Microsoft Learn",
-          "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes"
-        }
-      ],
-      "added": "2026-12-22",
-      "used": null
-    },
-    {
       "slug": "tip-google-workspace-ai-discovery-hub",
       "category": "tools",
       "theme": "gemini",
@@ -9520,6 +9327,145 @@
         }
       ],
       "added": "2026-12-16",
+      "used": null
+    },
+    {
+      "slug": "tip-m365-copilot-outlook-mobile-voice-catch-up",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-12-15",
+      "title": {
+        "cs": "Outlook v mobilu: Copilot hlasem projde nepřečtenou poštu",
+        "en": "Outlook mobile: Copilot voice catches up on unread mail"
+      },
+      "summary": {
+        "cs": "Microsoft v poznámkách k vydání z 15. prosince uvádí hlasový režim Copilota v mobilním Outlooku pro Android a iOS: Copilot shrne nepřečtené e-maily a na pokyn hlasem zprávy označí, připne, archivuje, smaže, označí jako přečtené nebo navrhne odpověď.",
+        "en": "Microsoft’s December 15 release notes add a Copilot voice experience to Outlook mobile on Android and iOS: Copilot summarizes unread email and, by voice, flags, pins, archives, deletes, marks as read or drafts replies."
+      },
+      "why": {
+        "cs": "V mobilním Outlooku otevři Copilot a zvol Voice catch-up. Rozhovor můžeš kdykoli přerušit nebo usměrnit.",
+        "en": "In Outlook mobile, open Copilot and select Voice catch-up. You can interrupt or redirect it at any time."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes"
+        }
+      ],
+      "added": "2026-12-22",
+      "used": "2026-12-23"
+    },
+    {
+      "slug": "tip-teams-mobile-facilitator-speaker-attribution",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-12-16",
+      "title": {
+        "cs": "Teams v mobilu: Facilitator při zápisu rozliší mluvčí",
+        "en": "Teams mobile: Facilitator notes now tell speakers apart"
+      },
+      "summary": {
+        "cs": "Podle roadmapy Microsoft od 16. prosince zavádí v mobilních Teams zápis osobních rozhovorů s Facilitatorem s rozlišením mluvčích: zápis spustíš z telefonu a Facilitator přepíše diskusi a připraví poznámky, shrnutí a úkoly.",
+        "en": "According to the roadmap, from December 16 Microsoft is rolling out speaker attribution for in-person notes taken with Facilitator in Teams mobile: start from your phone and Facilitator transcribes the discussion and prepares notes, summaries and follow-ups."
+      },
+      "why": {
+        "cs": "Facilitator je součástí licence Microsoft 365 Copilot. Přesné kroky v mobilu dokumentace zatím nepopisuje; zápis z mobilu je obecně dostupný, rozlišení mluvčích se teprve zavádí.",
+        "en": "Facilitator comes with a Microsoft 365 Copilot license. Docs don’t yet describe the exact mobile steps; mobile capture is generally available, speaker attribution is still rolling out."
+      },
+      "sources": [
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579864"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/microsoftteams/facilitator-teams"
+        }
+      ],
+      "added": "2026-12-16",
+      "used": "2026-12-23"
+    },
+    {
+      "slug": "tip-workspace-studio-per-step-approvals",
+      "category": "tools",
+      "theme": "gemini",
+      "verified": true,
+      "eventDate": "2026-12-14",
+      "title": {
+        "cs": "Workspace Studio: krok toku počká na tvé schválení",
+        "en": "Workspace Studio: flow steps can wait for your approval"
+      },
+      "summary": {
+        "cs": "Google 14. prosince přidal do Workspace Studia volbu My approval required: tok se před vybraným krokem zastaví a počká na tvé schválení. Spouštět toky jde nově i vlastními štítky Gmailu a krok Send a webhook přijme vlastní hlavičky HTTP.",
+        "en": "On December 14, Google added a My approval required option to Workspace Studio: a flow pauses before the chosen step until you approve. Flows can now also start from custom Gmail labels, and the Send a webhook step accepts custom HTTP headers."
+      },
+      "why": {
+        "cs": "V konfiguraci kroku zapni My approval required (výchozí vypnuto); krok dostane štítek Approval required. Pro tarify Business a Enterprise, nová nastavení pro správce nepřibyla.",
+        "en": "Turn on My approval required in the step’s configuration (off by default); the step gets an Approval required badge. Business and Enterprise plans; no new admin controls."
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html"
+        }
+      ],
+      "added": "2026-12-15",
+      "used": "2026-12-23"
+    },
+    {
+      "slug": "tip-claude-opus-5-6-prompting-testing-follow-up",
+      "category": "tools",
+      "theme": "claude",
+      "verified": true,
+      "eventDate": "2026-12-21",
+      "title": {
+        "cs": "Opus 5.6: řekni předem, kolik má testovat",
+        "en": "Opus 5.6: say how much testing you want"
+      },
+      "summary": {
+        "cs": "Anthropic v návodu z 21. prosince radí, jak pracovat s Opus 5.6: zadej celý úkol i způsob, jak si výsledek ověří, přilož náčrt nebo snímek obrazovky místo popisu a počítej s druhým kolem připomínek. Opus 5.6 ve výchozím stavu víc kontroluje, takže úkoly trvají déle.",
+        "en": "In a December 21 guide, Anthropic explains how to work with Opus 5.6: give it the whole job and a way to check the result, attach the sketch or screenshot instead of describing it, and plan a second round of feedback. By default Opus 5.6 checks more, so tasks take longer."
+      },
+      "why": {
+        "cs": "Napiš, kolik testování chceš, nebo třeba „počítej asi s 60 minutami“. U více podkladů přidej „řekni mi, co si v podkladech odporuje“. Začni na výchozí střední úrovni úsilí.",
+        "en": "Say how much testing you want, or try „aim for about 60 minutes“. With several sources, add „tell me what doesn’t match up“. Start at the default medium effort."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/"
+        }
+      ],
+      "added": "2026-12-23",
+      "used": "2026-12-23"
+    },
+    {
+      "slug": "tip-claude-duet-choose-model-effort",
+      "category": "tools",
+      "theme": "claude",
+      "verified": true,
+      "eventDate": "2026-12-21",
+      "title": {
+        "cs": "Claude Duet: model a úroveň úsilí si vybereš v nastavení",
+        "en": "Claude Duet: pick the model and effort level in Settings"
+      },
+      "summary": {
+        "cs": "Anthropic 21. prosince přidal do Claude Duet volbu modelu a úrovně úsilí v nastavení; volba platí pro chat i úkoly, které spustíš. Funkce je v tarifech Pro, Max a Ultra a v tarifu Team, pokud to nastavení organizace dovolí.",
+        "en": "On December 21, Anthropic added a model and effort-level choice to Claude Duet in Settings; it applies to chat and tasks you start. It’s on Pro, Max and Ultra, and on Team when organization settings allow it."
+      },
+      "why": {
+        "cs": "Na Team se nabídka modelů řídí tarifem a nastavením organizace. Pro rychlé dotazy zvol nižší úsilí, pro delší úkoly vyšší.",
+        "en": "On Team, the models offered depend on the plan and organization settings. Use lower effort for quick asks and higher for longer tasks."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans"
+        }
+      ],
+      "added": "2026-12-23",
       "used": null
     }
   ]

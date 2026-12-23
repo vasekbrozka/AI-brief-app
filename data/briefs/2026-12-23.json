@@ -1,0 +1,355 @@
+{
+  "date": "2026-12-23",
+  "sample": false,
+  "headline": {
+    "cs": "SharePoint: AI pracovní postupy podle popisu, za kredity Copilotu",
+    "en": "SharePoint: AI workflows from descriptions, paid with Copilot Credits"
+  },
+  "items": [
+    {
+      "id": "2026-12-23-sharepoint-ai-workflows-copilot-credits-january",
+      "kind": "news",
+      "category": "tools",
+      "highlight": true,
+      "verified": true,
+      "eventDate": "2026-12-23",
+      "title": {
+        "cs": "SharePoint: AI pracovní postupy podle popisu, za kredity Copilotu",
+        "en": "SharePoint: AI workflows from descriptions, paid with Copilot Credits"
+      },
+      "summary": {
+        "cs": "Microsoft 23. prosince přidal do roadmapy Microsoft 365 pracovní postupy s AI v SharePointu, obecně dostupné od ledna 2027. Uživatel je popíše běžnou řečí a spojí kroky AI s dosavadními akcemi. Postup se spustí událostí nebo podle plánu, třeba zkontroluje nově nahraný dokument proti požadavkům a upozorní odpovědné lidi.",
+        "en": "On December 23, Microsoft added AI-powered workflows in SharePoint to the Microsoft 365 roadmap, generally available from January 2027. Users describe them in plain language and combine AI steps with existing actions. A workflow runs on a trigger or schedule, for example reviewing a newly uploaded document against requirements and notifying the right people."
+      },
+      "why": {
+        "cs": "Kroky AI spotřebovávají kredity Copilotu. Podle Learn zůstávají jednoduchá pravidla a schvalování v licenci, složité vícekrokové postupy vyžadují platbu podle spotřeby a zásadu útraty v centru pro správu.",
+        "en": "AI steps consume Copilot Credits. Per Learn, simple rules and approvals stay in the license, while complex multistep workflows need usage-based billing and a spending policy in the admin center."
+      },
+      "sources": [
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583886"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/sharepoint/copilot-in-sharepoint-get-started"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-chatgpt-business-enterprise-dot-meeting-notes-mac",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-22",
+      "title": {
+        "cs": "ChatGPT Business a Enterprise: dot zapisuje schůzky na Macu",
+        "en": "ChatGPT Business and Enterprise: dots take notes on Mac"
+      },
+      "summary": {
+        "cs": "OpenAI 22. prosince začal v aplikaci ChatGPT pro macOS zavádět pro tarify Business a Enterprise funkci, s níž dot se souhlasem všech účastníků poslouchá schůzku přes zvuk počítače a přepisuje ji. Ke schůzce se nepřipojí jako účastník. Během ní mu lze psát dotazy, po skončení předá poznámky a úkoly do ChatGPT Space.",
+        "en": "On December 22, OpenAI began rolling out a ChatGPT macOS feature for Business and Enterprise: with everyone’s permission, a dot listens to a meeting through the computer’s audio and transcribes it, without joining as a participant. You can message it meanwhile; afterwards it saves notes and action items to ChatGPT Space."
+      },
+      "why": {
+        "cs": "V Enterprise ji musí nejdřív zapnout správce pracovního prostoru. Protože se dot ke schůzce nepřipojí jako účastník, zahrň ho do firemních pravidel pro nahrávání a přepis schůzek.",
+        "en": "On Enterprise, a workspace admin must enable it first. Because the dot doesn’t join as a participant, cover it in your company rules for recording and transcribing meetings."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/10128477-chatgpt-enterprise-edu-release-notes"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-chatgpt-office-add-in-shared-history-memory",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-22",
+      "title": {
+        "cs": "ChatGPT ve Wordu, Excelu a PowerPointu sdílí historii chatů",
+        "en": "ChatGPT in Word, Excel and PowerPoint shares chat history"
+      },
+      "summary": {
+        "cs": "OpenAI postupně zavádí novou verzi doplňku ChatGPT pro Word, Excel a PowerPoint, kterou 22. prosince popsal 9to5Mac: nové chaty se ukládají do historie ChatGPT, takže konverzaci z telefonu dokončíš v Excelu a naopak. Ve Wordu nová verze podporuje paměť, pluginy a šablony; chaty v Excelu paměť nevidí.",
+        "en": "OpenAI is gradually rolling out a new ChatGPT add-in for Word, Excel and PowerPoint, reported by 9to5Mac on December 22: new chats are saved to ChatGPT history, so a phone conversation continues in Excel and vice versa. In Word it supports memory, plugins and templates; Excel chats can’t access memory."
+      },
+      "why": {
+        "cs": "Vlastník prostoru Business či Enterprise najde upgrade v Admin Console > Permissions a správce Microsoft 365 musí doplněk povolit. Ve firmách s Copilotem tak mohou v týchž aplikacích běžet dva asistenti.",
+        "en": "Business or Enterprise workspace owners find the upgrade under Admin Console > Permissions, and Microsoft 365 admins must allow the add-in. Companies with Copilot may end up with two assistants in the same apps."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/20001526-chatgpt-for-word"
+        },
+        {
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-claude-enterprise-cost-reports-during-month",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-22",
+      "title": {
+        "cs": "Claude Enterprise: reporty nákladů ukazují útratu už během měsíce",
+        "en": "Claude Enterprise cost reports now show spend mid-month"
+      },
+      "summary": {
+        "cs": "Anthropic 22. prosince upravil reporty nákladů a využití Claude Enterprise v rozhraních Usage and Cost Analytics API a Enterprise Analytics API: část nákladů nově ukazují už během měsíce, ne až po jeho skončení. U dat od 1. listopadu mohou mít pole model, product a context_window hodnotu null.",
+        "en": "On December 22, Anthropic changed Claude Enterprise cost and usage reports in the Usage and Cost Analytics API and Enterprise Analytics API: some costs now appear during the month instead of after it closes. For data from November 1, the model, product and context_window fields can be null."
+      },
+      "why": {
+        "cs": "Nejde o nové poplatky, ale součty za listopad a prosinec mohou být vyšší než v dřív uložených reportech. Oba měsíce stáhni znovu, uložené řádky nahraď a uprav napojení na hodnoty null.",
+        "en": "These aren’t new charges, but November and December totals can be higher than in reports saved earlier. Request both months again, replace saved rows and update integrations to accept nulls."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-claude-code-experimental-advisor-off-january-5",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-21",
+      "title": {
+        "cs": "Claude Code 5. ledna vypne experimentálního poradce",
+        "en": "Claude Code turns off experimental advisor on January 5"
+      },
+      "summary": {
+        "cs": "Anthropic 21. prosince oznámil, že od 5. ledna 2027 se v Claude Code CLI, Claude Desktop a VS Code vypne experimentální funkce advisor, kdy si Claude bral názor druhého modelu. Platí pro Claude Code přes API a aplikace Anthropicu, kromě Claude Enterprise z AWS Marketplace. Zatím ji vrátí proměnná prostředí.",
+        "en": "On December 21, Anthropic said the experimental advisor, which gave Claude a second model’s input, turns off on January 5, 2027 in the Claude Code CLI, Claude Desktop and VS Code via Anthropic’s API and apps, except Claude Enterprise in AWS Marketplace. An environment variable restores it for now."
+      },
+      "why": {
+        "cs": "Podle Anthropicu dnešní modely druhý názor většinou nepotřebují; místo toho požádej Clauda o subagenta se silnějším modelem. Zapnutý advisor se započítává do limitů tarifu, nebo se účtuje.",
+        "en": "Anthropic says today’s models rarely need a second opinion; instead, ask Claude to use a subagent with a stronger model. If kept on, advisor calls count toward plan limits or are billed."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-claude-api-resumable-messages-beta",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-22",
+      "title": {
+        "cs": "Claude API: přerušenou dlouhou odpověď nově dokončíš",
+        "en": "Claude API: finish a long response after it stops"
+      },
+      "summary": {
+        "cs": "Anthropic 22. prosince spustil v API betu Resumable Messages: když se dlouhá odpověď zastaví na limitu max_tokens, na časovém limitu serveru nebo při pauze nástroje, API vrátí token a aplikace s ním nechá Clauda pokračovat. Podle The Next Web token platí 24 hodin a jen pro organizaci a pracovní prostor, které ho dostaly.",
+        "en": "On December 22, Anthropic launched Resumable Messages in beta on its API: when a long response stops at max_tokens, the server timeout or a tool pause, the API returns a token that lets Claude continue. Per The Next Web, tokens last 24 hours and work only for the issuing organization and workspace."
+      },
+      "why": {
+        "cs": "Každý navazující požadavek se účtuje a dřívější výstup se počítá jako vstup, nastav si proto vlastní limit útraty na odpověď. Dávkové úlohy funkci nemají.",
+        "en": "Every resumed request is billed and earlier output counts as input, so set your own spending limit per response. Batch jobs don’t support it."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/anthropic-resumable-messages-beta-claude-api-long-responses"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-tip-m365-copilot-outlook-mobile-voice-catch-up",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-15",
+      "title": {
+        "cs": "Outlook v mobilu: Copilot hlasem projde nepřečtenou poštu",
+        "en": "Outlook mobile: Copilot voice catches up on unread mail"
+      },
+      "summary": {
+        "cs": "Microsoft v poznámkách k vydání z 15. prosince uvádí hlasový režim Copilota v mobilním Outlooku pro Android a iOS: Copilot shrne nepřečtené e-maily a na pokyn hlasem zprávy označí, připne, archivuje, smaže, označí jako přečtené nebo navrhne odpověď.",
+        "en": "Microsoft’s December 15 release notes add a Copilot voice experience to Outlook mobile on Android and iOS: Copilot summarizes unread email and, by voice, flags, pins, archives, deletes, marks as read or drafts replies."
+      },
+      "why": {
+        "cs": "V mobilním Outlooku otevři Copilot a zvol Voice catch-up. Rozhovor můžeš kdykoli přerušit nebo usměrnit.",
+        "en": "In Outlook mobile, open Copilot and select Voice catch-up. You can interrupt or redirect it at any time."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-tip-teams-mobile-facilitator-speaker-attribution",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-16",
+      "title": {
+        "cs": "Teams v mobilu: Facilitator při zápisu rozliší mluvčí",
+        "en": "Teams mobile: Facilitator notes now tell speakers apart"
+      },
+      "summary": {
+        "cs": "Podle roadmapy Microsoft od 16. prosince zavádí v mobilních Teams zápis osobních rozhovorů s Facilitatorem s rozlišením mluvčích: zápis spustíš z telefonu a Facilitator přepíše diskusi a připraví poznámky, shrnutí a úkoly.",
+        "en": "According to the roadmap, from December 16 Microsoft is rolling out speaker attribution for in-person notes taken with Facilitator in Teams mobile: start from your phone and Facilitator transcribes the discussion and prepares notes, summaries and follow-ups."
+      },
+      "why": {
+        "cs": "Facilitator je součástí licence Microsoft 365 Copilot. Přesné kroky v mobilu dokumentace zatím nepopisuje; zápis z mobilu je obecně dostupný, rozlišení mluvčích se teprve zavádí.",
+        "en": "Facilitator comes with a Microsoft 365 Copilot license. Docs don’t yet describe the exact mobile steps; mobile capture is generally available, speaker attribution is still rolling out."
+      },
+      "sources": [
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579864"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/microsoftteams/facilitator-teams"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-tip-workspace-studio-per-step-approvals",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-14",
+      "title": {
+        "cs": "Workspace Studio: krok toku počká na tvé schválení",
+        "en": "Workspace Studio: flow steps can wait for your approval"
+      },
+      "summary": {
+        "cs": "Google 14. prosince přidal do Workspace Studia volbu My approval required: tok se před vybraným krokem zastaví a počká na tvé schválení. Spouštět toky jde nově i vlastními štítky Gmailu a krok Send a webhook přijme vlastní hlavičky HTTP.",
+        "en": "On December 14, Google added a My approval required option to Workspace Studio: a flow pauses before the chosen step until you approve. Flows can now also start from custom Gmail labels, and the Send a webhook step accepts custom HTTP headers."
+      },
+      "why": {
+        "cs": "V konfiguraci kroku zapni My approval required (výchozí vypnuto); krok dostane štítek Approval required. Pro tarify Business a Enterprise, nová nastavení pro správce nepřibyla.",
+        "en": "Turn on My approval required in the step’s configuration (off by default); the step gets an Approval required badge. Business and Enterprise plans; no new admin controls."
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-tip-claude-opus-5-6-prompting-testing-follow-up",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-21",
+      "title": {
+        "cs": "Opus 5.6: řekni předem, kolik má testovat",
+        "en": "Opus 5.6: say how much testing you want"
+      },
+      "summary": {
+        "cs": "Anthropic v návodu z 21. prosince radí, jak pracovat s Opus 5.6: zadej celý úkol i způsob, jak si výsledek ověří, přilož náčrt nebo snímek obrazovky místo popisu a počítej s druhým kolem připomínek. Opus 5.6 ve výchozím stavu víc kontroluje, takže úkoly trvají déle.",
+        "en": "In a December 21 guide, Anthropic explains how to work with Opus 5.6: give it the whole job and a way to check the result, attach the sketch or screenshot instead of describing it, and plan a second round of feedback. By default Opus 5.6 checks more, so tasks take longer."
+      },
+      "why": {
+        "cs": "Napiš, kolik testování chceš, nebo třeba „počítej asi s 60 minutami“. U více podkladů přidej „řekni mi, co si v podkladech odporuje“. Začni na výchozí střední úrovni úsilí.",
+        "en": "Say how much testing you want, or try „aim for about 60 minutes“. With several sources, add „tell me what doesn’t match up“. Start at the default medium effort."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "date": "2026-12-31",
+      "title": {
+        "cs": "Copilot Business: akční ceny přes partnery CSP platí do 31. prosince",
+        "en": "Copilot Business: CSP promotional pricing ends December 31"
+      },
+      "note": {
+        "cs": "Způsobilí zákazníci přes partnery (CSP) mají Copilot Business o 15 % levněji (1–300 licencí, roční předplatné s roční platbou), balíček Business Basic + Copilot Business o 25 %.",
+        "en": "Eligible customers buying through CSP partners get Copilot Business at 15% off (1–300 seats, annual term and billing) and 25% off the Business Basic + Copilot Business bundle."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/partner-center/announcements/2026-october"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-31",
+      "title": {
+        "cs": "Power Apps Vibe: po 31. prosinci aplikace neotevřeš",
+        "en": "Power Apps Vibe: apps become inaccessible after December 31"
+      },
+      "note": {
+        "cs": "Editace skončila 30. 11.; do 31. 12. aplikaci převede do Copilot Studia tlačítko Migrate app (zavádí se postupně, jen pro editory), jinak stáhni kód. Převedená aplikace čerpá Copilot Credits.",
+        "en": "Editing ended November 30; until December 31, Migrate app (rolling out gradually; editors only) moves an app to Copilot Studio, or download the code. Migrated apps draw Copilot Credits."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-apps/vibe/migrate-apps"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-15",
+      "title": {
+        "cs": "Purview: od 15. ledna staré zásady Teams přestanou platit pro interakce Copilota",
+        "en": "Purview: legacy Teams policies stop covering Copilot interactions January 15"
+      },
+      "note": {
+        "cs": "Zásady uchovávání „Teams chats and Copilot interactions“ pokryjí jen Teams, konverzace s Copilotem (i starší) už ne. Správce má zásadu pro Copilot Experiences založit včas: uplatnění trvá až 7 dní.",
+        "en": "‘Teams chats and Copilot interactions’ retention policies become Teams-only, no longer covering Copilot interactions, even earlier ones. Admins: create a Copilot Experiences policy early; applying takes up to a week."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/purview/create-retention-policies"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-15",
+      "title": {
+        "cs": "ChatGPT a Codex končí 15. ledna podporu Maců s Intelem",
+        "en": "ChatGPT and Codex end Intel Mac support January 15"
+      },
+      "note": {
+        "cs": "Desktopová aplikace ChatGPT, Codex CLI a rozšíření Codex do IDE ztratí na Macích s Intelem oficiální podporu; stávající instalace se nevypnou. Na Macu s Apple silicon nahraď Intel verzi nativní.",
+        "en": "The ChatGPT desktop app, Codex CLI and Codex IDE extension lose official support on Intel Macs; existing installations won’t be disabled. Apple silicon Macs: swap Intel builds for native."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "tentative": false
+    }
+  ]
+}

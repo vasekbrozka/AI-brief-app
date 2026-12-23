@@ -1,56 +1,6 @@
 {
   "published": [
     {
-      "slug": "2026-10-23-canva-craft-image-model",
-      "date": "2026-10-23",
-      "topic": "Canva spustila Canva Craft, vlastní model pro tvorbu obrázků (Dream Lab, všem uživatelům)"
-    },
-    {
-      "slug": "2026-10-23-1password-for-agents",
-      "date": "2026-10-23",
-      "topic": "1Password for Agents: AI agent se přihlásí bez toho, aby podle firmy viděl heslo (Muse a Grok Bot nejdřív, Muse jen USA a Kanada)"
-    },
-    {
-      "slug": "2026-10-23-microsoft-diagnostic-orchestrator-science",
-      "date": "2026-10-23",
-      "topic": "Microsoft: Diagnostic Orchestrator ve vlastním testu SDBench zvládl 83 % složitých případů NEJM vs. 36 % u praktických lékařů, jen dřívější případy (Science)"
-    },
-    {
-      "slug": "2026-10-23-radical-numerics-ai-designed-phages",
-      "date": "2026-10-23",
-      "topic": "Radical Numerics: pacient poprvé dostal bakteriofágy upravené AI (Omnii-1), výsledek léčby firma nezveřejnila"
-    },
-    {
-      "slug": "2026-10-23-anthropic-agent-skills-donated",
-      "date": "2026-10-23",
-      "topic": "Anthropic předal standard Agent Skills nadaci Agentic AI Foundation (Linux Foundation), kterou spoluzaložil"
-    },
-    {
-      "slug": "2026-10-23-bottlecap-thinkingcap-nemotron",
-      "date": "2026-10-23",
-      "topic": "BottleCap AI (Mikolov, Beck) upravil Nemotron: ThinkingCap myslí stručněji, zdarma na Hugging Face"
-    },
-    {
-      "slug": "2026-10-23-tip-gemini-notebook-study-tools",
-      "date": "2026-10-23",
-      "topic": "tip: Gemini Notebook — krátká videa, interaktivní přehled učiva a nové typy kvízů"
-    },
-    {
-      "slug": "2026-10-23-tip-gemini-small-business-tools",
-      "date": "2026-10-23",
-      "topic": "tip: stránka a nástroje Gemini pro malé firmy (zavádí se postupně)"
-    },
-    {
-      "slug": "2026-10-23-tip-microsoft-copilot-carplay",
-      "date": "2026-10-23",
-      "topic": "tip: Microsoft Copilot hlasem v Apple CarPlay (od září)"
-    },
-    {
-      "slug": "2026-10-23-tip-copilot-visual-studio-nuget-fix",
-      "date": "2026-10-23",
-      "topic": "tip: Visual Studio nechá GitHub Copilot opravit zranitelné balíčky NuGet (aktualizace z 29. 9.)"
-    },
-    {
       "slug": "2026-10-24-openai-no-internet-frontier-training",
       "date": "2026-10-24",
       "topic": "OpenAI 23. 10.: špičkové modely trénuje bez živého internetu (offline kopie webu), dokud lepší pojistky nedovolí víc; důvod incidenty vč. 20. 9.; agenti si předali tajemství přes cache procesoru; METR/Redwood: mezery v dohledu k 21. 7."
@@ -3114,7 +3064,57 @@
       "slug": "2026-12-22-tip-claude-api-5-6-breaking-changes",
       "date": "2026-12-22",
       "topic": "tip: Pro vývojáře — Claude 5.6 v API: structured outputs v2 (schema_enforcement_failed, Bedrock 400), přemýšlení vždy zapnuté u Sonnetu 5.6 (thinking.type adaptive), souhrny přemýšlení bez streamování (changelog claude.com 21. 12., T1)"
+    },
+    {
+      "slug": "2026-12-23-sharepoint-ai-workflows-copilot-credits-january",
+      "date": "2026-12-23",
+      "topic": "Microsoft 23. 12. (roadmapa M365 583886 „SharePoint: AI-powered workflows“, RSS 23. 12. 00:15 UTC, In development, GA January CY2027, Worldwide, T1; Learn copilot-in-sharepoint-get-started, T1): pracovní postupy v SharePointu z přirozeného jazyka, kroky AI, spouštěče a plány, kroky AI za kredity Copilotu; jednoduchá pravidla v licenci, složité AI postupy přes usage-based billing"
+    },
+    {
+      "slug": "2026-12-23-chatgpt-business-enterprise-dot-meeting-notes-mac",
+      "date": "2026-12-23",
+      "topic": "OpenAI 22. 12. (poznámky k vydání ChatGPT 6825453 a Enterprise/Edu 10128477, T1): dot sleduje a přepisuje schůzky přes zvuk Macu se souhlasem všech, nepřipojuje se jako účastník, poznámky a úkoly do ChatGPT Space; Business a Enterprise, aplikace macOS, v Enterprise zapíná správce"
+    },
+    {
+      "slug": "2026-12-23-chatgpt-office-add-in-shared-history-memory",
+      "date": "2026-12-23",
+      "topic": "OpenAI (nápověda 20001526 ChatGPT for Word, Updated 3 days ago, T1; 9to5Mac 22. 12., T2; nápověda Excel 20001063): nový doplněk ChatGPT pro Word, Excel a PowerPoint — sdílená historie chatů, paměť (ne v Excelu), pluginy, šablony, skills; postupné zavádění; Admin Console > Permissions > Review Office upgrade; správce M365 musí doplněk povolit"
+    },
+    {
+      "slug": "2026-12-23-claude-enterprise-cost-reports-during-month",
+      "date": "2026-12-23",
+      "topic": "Anthropic 22. 12. (release notes platform.claude.com, T1): reporty nákladů a využití Claude Enterprise (Usage and Cost Analytics API, Enterprise Analytics API) ukazují část nákladů během měsíce; null v model, product, context_window od dat z 1. 11.; součty listopad a prosinec vyšší, stáhnout znovu"
+    },
+    {
+      "slug": "2026-12-23-claude-code-experimental-advisor-off-january-5",
+      "date": "2026-12-23",
+      "topic": "Anthropic 21. 12. (changelog claude-code-advisor-turns-off-by-default, Deprecated, T1): experimentální advisor v Claude Code CLI, Desktop a VS Code se 5. 1. 2027 vypne (API a aplikace Anthropicu, mimo Claude Enterprise v AWS Marketplace); zatím zpět proměnnou prostředí; alternativa subagent se silnějším modelem"
+    },
+    {
+      "slug": "2026-12-23-claude-api-resumable-messages-beta",
+      "date": "2026-12-23",
+      "topic": "Anthropic 22. 12. (release notes platform.claude.com, beta header resumption-2026-10-08, T1; The Next Web 22. 12., T2): Resumable Messages — token pro pokračování po max_tokens, timeoutu serveru nebo pause_turn; 24 h, jen organizace a workspace; každý požadavek účtován, dřívější výstup jako vstup; ne pro batch"
+    },
+    {
+      "slug": "2026-12-23-tip-m365-copilot-outlook-mobile-voice-catch-up",
+      "date": "2026-12-23",
+      "topic": "tip: Outlook mobil — Copilot Voice catch-up (poznámky k vydání M365 Copilot, blok 15. 12., T1; z banky z 22. 12., znovu ověřeno 23. 12.)"
+    },
+    {
+      "slug": "2026-12-23-tip-teams-mobile-facilitator-speaker-attribution",
+      "date": "2026-12-23",
+      "topic": "tip: Teams mobil — Facilitator zapisuje osobní rozhovory s rozlišením mluvčích (roadmapa 579864 Rolling out, GA December CY2026, T1; Learn facilitator-teams; z banky z 16. 12., znovu ověřeno 23. 12.)"
+    },
+    {
+      "slug": "2026-12-23-tip-workspace-studio-per-step-approvals",
+      "date": "2026-12-23",
+      "topic": "tip: Workspace Studio — My approval required před krokem, spouštění vlastním štítkem Gmailu, hlavičky webhooku (Workspace Updates 14. 12., T1; z banky z 15. 12., znovu ověřeno 23. 12.)"
+    },
+    {
+      "slug": "2026-12-23-tip-claude-opus-5-6-prompting-testing-follow-up",
+      "date": "2026-12-23",
+      "topic": "tip: Claude Opus 5.6 — návod claude.dev „Getting the most out of Opus 5.6“ (21. 12., T1): celý úkol a způsob ověření, náčrt či screenshot místo popisu, druhé kolo, říct míru testování nebo časový cíl (60 minut), u více podkladů ptát se na rozpory, začít na střední úrovni úsilí"
     }
   ],
-  "updated": "2026-12-22T03:21:54Z"
+  "updated": "2026-12-23T03:12:51Z"
 }

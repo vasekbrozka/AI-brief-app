@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "terms": [
     {
       "id": "quantization",
@@ -3187,6 +3187,54 @@
       "short": {
         "cs": "Funkce API, při níž model vrací odpověď v předem daném tvaru dat (schéma JSON), aby ji aplikace mohla rovnou zpracovat.",
         "en": "An API feature where the model returns its answer in a predefined data shape (a JSON schema) so an app can process it directly."
+      }
+    },
+    {
+      "id": "add-in",
+      "term": {
+        "cs": "Doplněk (add-in)",
+        "en": "Add-in"
+      },
+      "aliases": [
+        "doplňku",
+        "doplněk",
+        "add-in",
+        "add-ins"
+      ],
+      "short": {
+        "cs": "Rozšíření, které do aplikace Office (Word, Excel, Outlook) přidá panel nebo funkce jiné firmy; správce může určit, které doplňky lidé ve firmě uvidí.",
+        "en": "An extension that adds another company’s panel or features to an Office app such as Word, Excel or Outlook; admins can control which add-ins people see."
+      }
+    },
+    {
+      "id": "environment-variable",
+      "term": {
+        "cs": "Proměnná prostředí",
+        "en": "Environment variable"
+      },
+      "aliases": [
+        "proměnná prostředí",
+        "environment variable"
+      ],
+      "short": {
+        "cs": "Pojmenované nastavení v operačním systému, které si program přečte při spuštění; používá se k zapnutí či vypnutí funkcí bez úprav kódu.",
+        "en": "A named setting in the operating system that a program reads when it starts, often used to turn features on or off without changing code."
+      }
+    },
+    {
+      "id": "m365-roadmap",
+      "term": {
+        "cs": "Roadmapa Microsoft 365",
+        "en": "Microsoft 365 roadmap"
+      },
+      "aliases": [
+        "roadmapy Microsoft 365",
+        "roadmapa Microsoft 365",
+        "Microsoft 365 roadmap"
+      ],
+      "short": {
+        "cs": "Veřejný seznam funkcí, které Microsoft chystá nebo zavádí v Microsoft 365, se stavem vývoje a plánovaným měsícem obecné dostupnosti.",
+        "en": "Microsoft’s public list of features it is developing or rolling out in Microsoft 365, with their status and planned general availability month."
       }
     }
   ]
