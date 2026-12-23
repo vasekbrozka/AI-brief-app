@@ -9344,8 +9344,8 @@
         "en": "Microsoft’s December 15 release notes add a Copilot voice experience to Outlook mobile on Android and iOS: Copilot summarizes unread email and, by voice, flags, pins, archives, deletes, marks as read or drafts replies."
       },
       "why": {
-        "cs": "V mobilním Outlooku otevři Copilot a zvol Voice catch-up. Rozhovor můžeš kdykoli přerušit nebo usměrnit.",
-        "en": "In Outlook mobile, open Copilot and select Voice catch-up. You can interrupt or redirect it at any time."
+        "cs": "V mobilním Outlooku otevři Copilot a zvol Voice catch-up; funkce s licencí Microsoft 365 Copilot se zavádí postupně, nemusí ji mít hned všichni. Rozhovor můžeš kdykoli přerušit nebo usměrnit.",
+        "en": "In Outlook mobile, open Copilot and select Voice catch-up; the feature for Microsoft 365 Copilot licenses rolls out gradually, so not everyone has it yet. You can interrupt or redirect it anytime."
       },
       "sources": [
         {
@@ -9354,64 +9354,6 @@
         }
       ],
       "added": "2026-12-22",
-      "used": "2026-12-23"
-    },
-    {
-      "slug": "tip-teams-mobile-facilitator-speaker-attribution",
-      "category": "tools",
-      "theme": "copilot",
-      "verified": true,
-      "eventDate": "2026-12-16",
-      "title": {
-        "cs": "Teams v mobilu: Facilitator při zápisu rozliší mluvčí",
-        "en": "Teams mobile: Facilitator notes now tell speakers apart"
-      },
-      "summary": {
-        "cs": "Podle roadmapy Microsoft od 16. prosince zavádí v mobilních Teams zápis osobních rozhovorů s Facilitatorem s rozlišením mluvčích: zápis spustíš z telefonu a Facilitator přepíše diskusi a připraví poznámky, shrnutí a úkoly.",
-        "en": "According to the roadmap, from December 16 Microsoft is rolling out speaker attribution for in-person notes taken with Facilitator in Teams mobile: start from your phone and Facilitator transcribes the discussion and prepares notes, summaries and follow-ups."
-      },
-      "why": {
-        "cs": "Facilitator je součástí licence Microsoft 365 Copilot. Přesné kroky v mobilu dokumentace zatím nepopisuje; zápis z mobilu je obecně dostupný, rozlišení mluvčích se teprve zavádí.",
-        "en": "Facilitator comes with a Microsoft 365 Copilot license. Docs don’t yet describe the exact mobile steps; mobile capture is generally available, speaker attribution is still rolling out."
-      },
-      "sources": [
-        {
-          "name": "Microsoft",
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579864"
-        },
-        {
-          "name": "Microsoft Learn",
-          "url": "https://learn.microsoft.com/microsoftteams/facilitator-teams"
-        }
-      ],
-      "added": "2026-12-16",
-      "used": "2026-12-23"
-    },
-    {
-      "slug": "tip-workspace-studio-per-step-approvals",
-      "category": "tools",
-      "theme": "gemini",
-      "verified": true,
-      "eventDate": "2026-12-14",
-      "title": {
-        "cs": "Workspace Studio: krok toku počká na tvé schválení",
-        "en": "Workspace Studio: flow steps can wait for your approval"
-      },
-      "summary": {
-        "cs": "Google 14. prosince přidal do Workspace Studia volbu My approval required: tok se před vybraným krokem zastaví a počká na tvé schválení. Spouštět toky jde nově i vlastními štítky Gmailu a krok Send a webhook přijme vlastní hlavičky HTTP.",
-        "en": "On December 14, Google added a My approval required option to Workspace Studio: a flow pauses before the chosen step until you approve. Flows can now also start from custom Gmail labels, and the Send a webhook step accepts custom HTTP headers."
-      },
-      "why": {
-        "cs": "V konfiguraci kroku zapni My approval required (výchozí vypnuto); krok dostane štítek Approval required. Pro tarify Business a Enterprise, nová nastavení pro správce nepřibyla.",
-        "en": "Turn on My approval required in the step’s configuration (off by default); the step gets an Approval required badge. Business and Enterprise plans; no new admin controls."
-      },
-      "sources": [
-        {
-          "name": "Google",
-          "url": "https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html"
-        }
-      ],
-      "added": "2026-12-15",
       "used": "2026-12-23"
     },
     {
@@ -9425,12 +9367,12 @@
         "en": "Opus 5.6: say how much testing you want"
       },
       "summary": {
-        "cs": "Anthropic v návodu z 21. prosince radí, jak pracovat s Opus 5.6: zadej celý úkol i způsob, jak si výsledek ověří, přilož náčrt nebo snímek obrazovky místo popisu a počítej s druhým kolem připomínek. Opus 5.6 ve výchozím stavu víc kontroluje, takže úkoly trvají déle.",
-        "en": "In a December 21 guide, Anthropic explains how to work with Opus 5.6: give it the whole job and a way to check the result, attach the sketch or screenshot instead of describing it, and plan a second round of feedback. By default Opus 5.6 checks more, so tasks take longer."
+        "cs": "Anthropic v návodu z 21. prosince radí, jak pracovat s Opus 5.6: zadej celý úkol i způsob, jak si výsledek ověří, přilož náčrt nebo snímek obrazovky místo popisu a počítej s druhým kolem připomínek. Opus 5.6 kontroluje víc než Opus 5.5, takže úkoly trvají déle.",
+        "en": "In a December 21 guide, Anthropic explains how to work with Opus 5.6: give it the whole job and a way to check the result, attach the sketch or screenshot instead of describing it, and plan a second round of feedback. Opus 5.6 checks more than Opus 5.5, so tasks take longer."
       },
       "why": {
-        "cs": "Napiš, kolik testování chceš, nebo třeba „počítej asi s 60 minutami“. U více podkladů přidej „řekni mi, co si v podkladech odporuje“. Začni na výchozí střední úrovni úsilí.",
-        "en": "Say how much testing you want, or try „aim for about 60 minutes“. With several sources, add „tell me what doesn’t match up“. Start at the default medium effort."
+        "cs": "Napiš, kolik testování chceš, nebo Claudovi zadej třeba „vejdi se zhruba do 60 minut“; pár úloh pak skončilo nedokončených. U více podkladů přidej „řekni mi, co si odporuje“. Začni na výchozí střední úrovni úsilí.",
+        "en": "Say how much testing you want, or tell Claude “aim for about 60 minutes”; a few tasks then stopped unfinished. With several sources, add “what doesn’t match up?”. Start at the default medium effort."
       },
       "sources": [
         {
@@ -9466,6 +9408,64 @@
         }
       ],
       "added": "2026-12-23",
+      "used": null
+    },
+    {
+      "slug": "tip-teams-mobile-facilitator-speaker-attribution",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-12-16",
+      "title": {
+        "cs": "Teams v mobilu: Facilitator při zápisu rozliší mluvčí",
+        "en": "Teams mobile: Facilitator notes now tell speakers apart"
+      },
+      "summary": {
+        "cs": "Podle roadmapy Microsoft od 16. prosince zavádí v mobilních Teams zápis osobních rozhovorů s Facilitatorem s rozlišením mluvčích: zápis spustíš z telefonu a Facilitator přepíše diskusi a připraví poznámky, shrnutí a úkoly.",
+        "en": "According to the roadmap, from December 16 Microsoft is rolling out speaker attribution for in-person notes taken with Facilitator in Teams mobile: start from your phone and Facilitator transcribes the discussion and prepares notes, summaries and follow-ups."
+      },
+      "why": {
+        "cs": "Facilitator je součástí licence Microsoft 365 Copilot. Přesné kroky v mobilu dokumentace zatím nepopisuje; zápis z mobilu je obecně dostupný, rozlišení mluvčích se teprve zavádí.",
+        "en": "Facilitator comes with a Microsoft 365 Copilot license. Docs don’t yet describe the exact mobile steps; mobile capture is generally available, speaker attribution is still rolling out."
+      },
+      "sources": [
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579864"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/microsoftteams/facilitator-teams"
+        }
+      ],
+      "added": "2026-12-16",
+      "used": null
+    },
+    {
+      "slug": "tip-workspace-studio-per-step-approvals",
+      "category": "tools",
+      "theme": "gemini",
+      "verified": true,
+      "eventDate": "2026-12-14",
+      "title": {
+        "cs": "Workspace Studio: krok toku počká na tvé schválení",
+        "en": "Workspace Studio: flow steps can wait for your approval"
+      },
+      "summary": {
+        "cs": "Google 14. prosince přidal do Workspace Studia volbu My approval required: tok se před vybraným krokem zastaví a počká na tvé schválení. Spouštět toky jde nově i vlastními štítky Gmailu a krok Send a webhook přijme vlastní hlavičky HTTP.",
+        "en": "On December 14, Google added a My approval required option to Workspace Studio: a flow pauses before the chosen step until you approve. Flows can now also start from custom Gmail labels, and the Send a webhook step accepts custom HTTP headers."
+      },
+      "why": {
+        "cs": "V konfiguraci kroku zapni My approval required (výchozí vypnuto); krok dostane štítek Approval required. Pro tarify Business a Enterprise, nová nastavení pro správce nepřibyla.",
+        "en": "Turn on My approval required in the step’s configuration (off by default); the step gets an Approval required badge. Business and Enterprise plans; no new admin controls."
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html"
+        }
+      ],
+      "added": "2026-12-15",
       "used": null
     }
   ]
