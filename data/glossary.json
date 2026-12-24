@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "terms": [
     {
       "id": "quantization",
@@ -3236,6 +3236,44 @@
       "short": {
         "cs": "Veřejný seznam funkcí, které Microsoft chystá nebo zavádí v Microsoft 365, se stavem vývoje a plánovaným měsícem obecné dostupnosti.",
         "en": "Microsoft’s public list of features it is developing or rolling out in Microsoft 365, with their status and planned general availability month."
+      }
+    },
+    {
+      "id": "capacity-pack",
+      "term": {
+        "cs": "Balíček kapacity (Capacity Pack)",
+        "en": "Capacity pack"
+      },
+      "aliases": [
+        "Capacity Pack",
+        "Capacity Packs",
+        "capacity pack",
+        "capacity packs",
+        "balíčků",
+        "balíčky",
+        "balíčku"
+      ],
+      "short": {
+        "cs": "Předplacená měsíční zásoba kreditů Copilota pro celý tenant; firma ji koupí dopředu místo placení každého kreditu zvlášť.",
+        "en": "A prepaid monthly allowance of Copilot Credits for the whole tenant, bought up front instead of paying for each credit as it’s used."
+      }
+    },
+    {
+      "id": "identity-provider",
+      "term": {
+        "cs": "Poskytovatel identity (IdP)",
+        "en": "Identity provider (IdP)"
+      },
+      "aliases": [
+        "poskytovatelů identity",
+        "poskytovatele identity",
+        "poskytovatel identity",
+        "identity providers",
+        "identity provider"
+      ],
+      "short": {
+        "cs": "Služba, která ověřuje přihlášení zaměstnanců do firemních aplikací, třeba Microsoft Entra ID nebo Okta.",
+        "en": "A service that verifies employees’ sign-ins to company apps, such as Microsoft Entra ID or Okta."
       }
     }
   ]
