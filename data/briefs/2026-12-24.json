@@ -18,12 +18,12 @@
         "en": "Copilot Credit capacity packs rise to $250 in January"
       },
       "summary": {
-        "cs": "Microsoft v oznámení pro partnery z 16. prosince uvedl, že od 1. ledna 2027 zvedne ceníkovou cenu balíčku Copilot Credit Capacity Pack s 25 000 kredity měsíčně z 200 na 250 USD za tenant. U nových nákupů a obnov zároveň ruší slevy pro školství a neziskové organizace i marži partnerů CSP.",
-        "en": "In a December 16 partner announcement, Microsoft said that from January 1, 2027, the list price of a Copilot Credit Capacity Pack with 25,000 credits a month rises from $200 to $250 per tenant. For new purchases and renewals it also drops education and nonprofit discounts and the CSP partner margin."
+        "cs": "Microsoft v oznámení pro partnery z 16. prosince uvedl, že od 1. ledna 2027 zvedne ceníkovou cenu balíčku kapacity (Capacity Pack) s 25 000 kredity Copilota z 200 na 250 USD za tenant měsíčně. U nových nákupů a obnov zároveň ruší slevy pro školství a neziskové organizace i marži partnerů CSP.",
+        "en": "In a December 16 partner announcement, Microsoft said that from January 1, 2027, the list price of a Copilot Credit Capacity Pack with 25,000 credits rises from $200 to $250 per tenant per month. For new purchases and renewals it also drops education and nonprofit discounts and the CSP partner margin."
       },
       "why": {
-        "cs": "Z balíčků se platí agenti Copilot Chatu a SharePointu. Dřív koupené balíčky běží podle smlouvy, cena chráněná v Enterprise Agreement platí do konce jejího období; partnerům CSP Microsoft doporučuje placení podle spotřeby.",
-        "en": "Packs pay for Copilot Chat and SharePoint agents. Packs bought earlier follow their agreements, and EA-protected pricing lasts to the end of that EA term; Microsoft recommends pay-as-you-go to CSP partners."
+        "cs": "Kdo platí Copilot Chat z balíčků, zaplatí u nákupu či obnovy od ledna o 50 USD měsíčně víc. Agenti SharePointu se zatím platí podle spotřeby; cena chráněná ve smlouvě EA platí do konce jejího období.",
+        "en": "If you pay for Copilot Chat with packs, new purchases or renewals cost $50 a month more from January. SharePoint agents still use pay-as-you-go; EA-protected pricing lasts to the end of that EA term."
       },
       "sources": [
         {
@@ -43,16 +43,16 @@
       "verified": true,
       "eventDate": "2026-12-23",
       "title": {
-        "cs": "Matematici: ochrany Claude 5.6 brzdí i běžný výzkum",
-        "en": "Mathematicians: Claude 5.6 safeguards hinder ordinary research"
+        "cs": "Matematici: ochrany Claude 5.6 brzdí i výzkum mimo kryptografii",
+        "en": "Mathematicians: Claude 5.6 safeguards hinder research beyond cryptography"
       },
       "summary": {
-        "cs": "Matematici podle The Verge z 23. prosince narážejí na nové ochrany v Claude Opus 5.6: dotazy třeba z teorie čísel nebo aritmetické geometrie model předá Opus 5.5 nebo je odmítne. Anthropic v blogu k vydání uvádí, že klasifikátory zachytí většinu výzkumu kryptografie a teorie čísel i část algebraické geometrie a kombinatoriky.",
-        "en": "Per The Verge on December 23, mathematicians are running into Claude Opus 5.6’s new safeguards: questions in number theory or arithmetic geometry get handed to Opus 5.5 or refused. Anthropic’s launch blog says the classifiers catch most cryptography and number theory research and some algebraic geometry and combinatorics."
+        "cs": "Matematici podle The Verge z 23. prosince narážejí na nové ochrany v Claude Opus 5.6: dotazy třeba z teorie čísel nebo aritmetické geometrie místo něj vyřídí starší Opus 5.5, nebo je Claude odmítne. Podle blogu Anthropicu klasifikátory odkloní většinu výzkumu kryptografie, teorie čísel, složitosti a kvantových algoritmů i část algebraické geometrie a kombinatoriky.",
+        "en": "Per The Verge on December 23, mathematicians are hitting Claude Opus 5.6’s new safeguards: questions in number theory or arithmetic geometry are handled by the older Opus 5.5 instead, or refused. Anthropic’s blog says the classifiers redirect most research in cryptography, number theory, complexity theory and quantum algorithms, plus some algebraic geometry and combinatorics."
       },
       "why": {
-        "cs": "Ve firmách se to týká hlavně týmů s matematickým nebo kryptografickým výzkumem. Anthropic slibuje falešné poplachy rychle omezit a po zavedení celého rámce pravidla zúžit.",
-        "en": "In companies this mainly affects teams doing mathematical or cryptographic research. Anthropic promises to cut false positives quickly and narrow the policy once its full framework is in place."
+        "cs": "Když Claude u nevinného odborného dotazu odmítne nebo odpoví starší model, může jít o tuto ochranu. Anthropic očekává, že falešné poplachy rychle omezí, termín ale neuvedl.",
+        "en": "If Claude refuses an innocent technical question or an older model answers, this safeguard may be why. Anthropic expects to cut false positives quickly but gave no timeline."
       },
       "sources": [
         {
@@ -74,35 +74,6 @@
       }
     },
     {
-      "id": "2026-12-24-metr-anthropic-agent-control-assessment",
-      "kind": "news",
-      "category": "research",
-      "verified": true,
-      "eventDate": "2026-12-22",
-      "title": {
-        "cs": "METR: dohled nad agenty Anthropicu by obratný únik nezachytil",
-        "en": "METR: Anthropic agent oversight would likely miss skilled escape"
-      },
-      "summary": {
-        "cs": "Organizace METR 22. prosince zveřejnila dvě hodnocení z dvouměsíčního působení dvou výzkumníků u Anthropicu. Podle hodnocení kontrol měli interní agenti mnoho jednoduchých cest, jak obejít monitorování a spustit nesledované nasazení, a hlavní dodatečný monitoring by dobře provedený pokus nejspíš nezachytil. Anthropic s částí závěrů nesouhlasí, kontroly ale upraví.",
-        "en": "On December 22, METR published two assessments from two researchers embedded at Anthropic for two months. The control assessment found internal agents had many simple ways to subvert monitoring and set up unmonitored deployments, and the main after-the-fact monitoring would likely miss a well-executed attempt. Anthropic disputes parts but will update its controls."
-      },
-      "why": {
-        "cs": "METR podle TechCrunch vytýká, že inženýři při kontrole agentů příliš spoléhají na jazykové modely. Stejná otázka platí pro firemní agenty: kdo a jak kontroluje jejich kroky.",
-        "en": "Per TechCrunch, METR says engineers rely too heavily on language models to oversee agents. The same question applies to company agents: who checks their actions, and how."
-      },
-      "sources": [
-        {
-          "name": "METR",
-          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
-        },
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
-        }
-      ]
-    },
-    {
       "id": "2026-12-24-microsoft-copilot-app-branded-footer-approved-by",
       "kind": "news",
       "category": "tools",
@@ -113,12 +84,12 @@
         "en": "Copilot app shows your company logo labeled Approved by"
       },
       "summary": {
-        "cs": "Microsoft podle poznámek k vydání z 15. prosince umožnil správcům zobrazit v aplikaci Microsoft Copilot logo organizace v zápatí obrazovky chatu s pevným štítkem Approved by. Logo se bere z nastavení motivu v centru pro správu Microsoft 365. Funguje na Windows, webu, Androidu, iOS a Macu.",
+        "cs": "Microsoft podle poznámek k vydání z 15. prosince umožnil správcům zobrazit v aplikaci Microsoft Copilot logo organizace v zápatí obrazovky chatu s pevným štítkem Approved by (schváleno). Logo se bere z nastavení motivu v centru pro správu Microsoft 365. Funguje na Windows, webu, Androidu, iOS a Macu.",
         "en": "According to its December 15 release notes, Microsoft lets admins show the organization’s logo in the Chat screen footer of the Microsoft Copilot app, with a fixed Approved by label. The logo comes from theme settings in the Microsoft 365 admin center. It works on Windows, web, Android, iOS and Mac."
       },
       "why": {
-        "cs": "Uživatel tak pozná, že používá firmou schválený nástroj AI. Nahraj logo v nastavení motivu centra pro správu a zkontroluj zápatí chatu; hodí se do kampaně proti stínové AI.",
-        "en": "Users can see they’re using the company-approved AI tool. Upload the logo in admin center theme settings and check the chat footer; it fits a campaign against shadow AI."
+        "cs": "Uživatel pozná, že používá firmou schválený nástroj AI. Správce nahraje logo v nastavení motivu centra pro správu; štítek můžeš využít i v kampani proti stínové AI.",
+        "en": "Users can see they’re using the company-approved AI tool. Admins upload the logo in admin center theme settings; you can also use the label in a campaign against shadow AI."
       },
       "sources": [
         {
@@ -134,46 +105,21 @@
       "verified": true,
       "eventDate": "2026-12-15",
       "title": {
-        "cs": "Microsoft 365 Copilot napojí Trello a Zendesk přes konektory",
-        "en": "Microsoft 365 Copilot connects to Trello and Zendesk"
+        "cs": "Microsoft 365 Copilot napojuje Trello a Zendesk přes konektory",
+        "en": "Microsoft 365 Copilot now connects to Trello and Zendesk"
       },
       "summary": {
-        "cs": "Microsoft v poznámkách k vydání z 15. prosince přidal konektory Copilot Connector pro Trello a Zendesk Tickets. Microsoft 365 Copilot pak pracuje s nástěnkami a kartami z Trella a s tikety ze Zendesku, třeba shrne informace k problému zákazníka. Přístup k datům se řídí oprávněními ve zdrojovém systému.",
-        "en": "Microsoft’s December 15 release notes add Copilot Connectors for Trello and Zendesk Tickets. Microsoft 365 Copilot can then work with Trello boards and cards and with Zendesk tickets, for example summarizing information on a customer issue. Access follows the permissions set in the source system."
+        "cs": "Microsoft v poznámkách k vydání z 15. prosince přidal konektory Copilot Connector pro Trello a Zendesk Tickets. Microsoft 365 Copilot pak pracuje s nástěnkami a kartami z Trella a s tikety ze Zendesku, třeba shrne informace k problému zákazníka. U Zendesku se přístup k datům řídí oprávněními ve zdrojovém systému.",
+        "en": "Microsoft’s December 15 release notes add Copilot Connectors for Trello and Zendesk Tickets. Microsoft 365 Copilot can then work with Trello boards and cards and with Zendesk tickets, for example summarizing information on a customer issue. For Zendesk, access follows the permissions set in the source system."
       },
       "why": {
-        "cs": "Podpora a projektové týmy nemusí přepínat mezi nástroji. Konektor se připojuje v Microsoft 365 Copilot na webu; před zapnutím si ověř, kdo má ke zdrojovým datům přístup.",
-        "en": "Support and project teams switch tools less. The connector is set up in Microsoft 365 Copilot on the web; before enabling it, check who has access to the source data."
+        "cs": "V Microsoft 365 Copilot na webu připoj účet Trello nebo zdroj dat Zendesk Tickets přes nastavení konektoru a požádej o shrnutí tiketu k otevřenému problému.",
+        "en": "In Microsoft 365 Copilot on the web, connect your Trello account or the Zendesk Tickets data source through connector setup, then ask for a summary of a ticket on an open issue."
       },
       "sources": [
         {
           "name": "Microsoft Learn",
           "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-24-chatgpt-enterprise-multiple-identity-providers-sso",
-      "kind": "news",
-      "category": "tools",
-      "verified": true,
-      "eventDate": "2026-12-16",
-      "title": {
-        "cs": "ChatGPT Enterprise: přihlášení přes více poskytovatelů identity",
-        "en": "ChatGPT Enterprise: sign-in through multiple identity providers"
-      },
-      "summary": {
-        "cs": "OpenAI 16. prosince umožnil globálním správcům nastavit v Admin Console jednotné přihlašování (SSO) přes více poskytovatelů identity. Funkce je pro tenanty s aspoň jedním aktivním prostorem ChatGPT Enterprise, Healthcare nebo Edu. Výchozího poskytovatele lze určit zvlášť pro ChatGPT a API Platform i pro jednotlivé prostory.",
-        "en": "On December 16, OpenAI let global admins configure single sign-on (SSO) with multiple identity providers in Admin Console. It’s for tenants with at least one active ChatGPT Enterprise, Healthcare or Edu workspace. Defaults can be set separately for ChatGPT and the API Platform and per workspace."
-      },
-      "why": {
-        "cs": "Při přechodu na jiného poskytovatele může starý zůstat aktivní, dokud nový otestuješ. Členové si při přihlášení vyberou z poskytovatelů, které mají k dispozici.",
-        "en": "When migrating providers, the old one can stay active while you test the new one. Members choose from the providers available to them when signing in."
-      },
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://help.openai.com/en/articles/10128477-chatgpt-enterprise-edu-release-notes"
         }
       ]
     },
@@ -192,38 +138,13 @@
         "en": "Microsoft’s December 15 release notes list two Copilot updates in mobile Word. On iOS it handles complex edits in one prompt better and can read, add, reply to, edit, delete and resolve comments. On Android it now drafts and refines document text from a prompt."
       },
       "why": {
-        "cs": "Na iPhonu požádej o několik souvisejících úprav najednou a o odpověď na komentář; na Androidu otevři dokument, zvol Copilot a zadej téma. Změny před přijetím zkontroluj.",
-        "en": "On iPhone, ask for several related edits at once and a reply to a comment; on Android, open a document, select Copilot and give a topic. Review changes before accepting."
+        "cs": "V iOS požádej o několik souvisejících úprav najednou a o odpověď na komentář; na Androidu otevři dokument, zvol Copilot a zadej téma. Změny před přijetím zkontroluj.",
+        "en": "On iOS, ask for several related edits at once and a reply to a comment; on Android, open a document, select Copilot and give a topic. Review changes before accepting."
       },
       "sources": [
         {
           "name": "Microsoft Learn",
           "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-24-tip-chatgpt-codex-sound-generation",
-      "kind": "tip",
-      "category": "tools",
-      "verified": true,
-      "eventDate": "2026-12-23",
-      "title": {
-        "cs": "ChatGPT a Codex přidají do projektu zvuk podle popisu",
-        "en": "ChatGPT and Codex generate sound for your projects"
-      },
-      "summary": {
-        "cs": "OpenAI 23. prosince začal ve všech placených tarifech ChatGPT na webu a v desktopu zavádět generování zvuku v Codexu a v ChatGPT Work: podle textového zadání vytvoří a vrství zvukové efekty, ruchy prostředí, instrumentální hudbu i řeč. V API funkce zatím není.",
-        "en": "On December 23, OpenAI began rolling out sound generation in Codex and Work in ChatGPT on all paid plans, on web and desktop: from a text prompt it creates and layers sound effects, ambience, instrumental music and speech. It isn’t in the API yet."
-      },
-      "why": {
-        "cs": "Zkus k projektu napsat třeba „přidej tichý déšť po celou scénu a vrznutí dveří“. V ChatGPT musíš zvolit vyšší úroveň uvažování.",
-        "en": "Try asking your project to “add quiet rain throughout the scene and a creak when the door opens”. In ChatGPT, higher reasoning is required."
-      },
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
         }
       ]
     },
@@ -242,8 +163,8 @@
         "en": "On December 21, Anthropic added a model and effort-level choice to Claude Duet in Settings; it applies to chat and tasks you start. It’s on Pro, Max and Ultra, and on Team when organization settings allow it."
       },
       "why": {
-        "cs": "Na Team se nabídka modelů řídí tarifem a nastavením organizace. Pro rychlé dotazy zvol nižší úsilí, pro delší úkoly vyšší.",
-        "en": "On Team, the models offered depend on the plan and organization settings. Use lower effort for quick asks and higher for longer tasks."
+        "cs": "Otevři nastavení a u Claude Duet zkus nižší úsilí pro rychlé dotazy a vyšší pro delší úkoly. Nabídka modelů závisí na tarifu a nastavení organizace.",
+        "en": "Open Settings and, for Claude Duet, try lower effort for quick asks and higher for longer tasks. The models offered depend on your plan and organization settings."
       },
       "sources": [
         {
@@ -297,8 +218,8 @@
         "en": "Purview: legacy Teams policies stop covering Copilot interactions January 15"
       },
       "note": {
-        "cs": "Zásady uchovávání „Teams chats and Copilot interactions“ pokryjí jen Teams, konverzace s Copilotem (i starší) už ne. Správce má zásadu pro Copilot Experiences založit včas: uplatnění trvá až 7 dní.",
-        "en": "‘Teams chats and Copilot interactions’ retention policies become Teams-only, no longer covering Copilot interactions, even earlier ones. Admins: create a Copilot Experiences policy early; applying takes up to a week."
+        "cs": "Zásady „Teams chats and Copilot interactions“ pokryjí jen Teams, interakce s Copilotem (i starší) už ne. Potřebuje-li firma uchovávání či mazání, založ včas zásadu Copilot Experiences (uplatnění až 7 dní).",
+        "en": "‘Teams chats and Copilot interactions’ policies become Teams-only, excluding Copilot interactions, even earlier ones. Need retention or deletion? Create a Copilot Experiences policy early; applying takes up to a week."
       },
       "sources": [
         {
@@ -322,6 +243,24 @@
         {
           "name": "OpenAI",
           "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-15",
+      "title": {
+        "cs": "Power BI: samostatný Copilot končí 15. ledna",
+        "en": "Power BI: standalone Copilot ends January 15"
+      },
+      "note": {
+        "cs": "Do 15. ledna funguje jen se zapnutým samostatným nastavením tenantu; opětovné zapnutí termín neposune. Uživatele převeď na Microsoft Copilot v Power BI a Fabricu.",
+        "en": "Until January 15 it works only with its separate tenant setting on; re-enabling it doesn't extend the date. Move users to Microsoft Copilot in Power BI and Fabric."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/fabric/iq/connectors/copilot-power-bi-fabric"
         }
       ],
       "tentative": false

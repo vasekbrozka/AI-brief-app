@@ -9348,8 +9348,8 @@
         "en": "Microsoft’s December 15 release notes list two Copilot updates in mobile Word. On iOS it handles complex edits in one prompt better and can read, add, reply to, edit, delete and resolve comments. On Android it now drafts and refines document text from a prompt."
       },
       "why": {
-        "cs": "Na iPhonu požádej o několik souvisejících úprav najednou a o odpověď na komentář; na Androidu otevři dokument, zvol Copilot a zadej téma. Změny před přijetím zkontroluj.",
-        "en": "On iPhone, ask for several related edits at once and a reply to a comment; on Android, open a document, select Copilot and give a topic. Review changes before accepting."
+        "cs": "V iOS požádej o několik souvisejících úprav najednou a o odpověď na komentář; na Androidu otevři dokument, zvol Copilot a zadej téma. Změny před přijetím zkontroluj.",
+        "en": "On iOS, ask for several related edits at once and a reply to a comment; on Android, open a document, select Copilot and give a topic. Review changes before accepting."
       },
       "sources": [
         {
@@ -9358,6 +9358,33 @@
         }
       ],
       "added": "2026-12-24",
+      "used": "2026-12-24"
+    },
+    {
+      "slug": "tip-claude-duet-choose-model-effort",
+      "category": "tools",
+      "theme": "claude",
+      "verified": true,
+      "eventDate": "2026-12-21",
+      "title": {
+        "cs": "Claude Duet: model a úsilí si vybereš v nastavení",
+        "en": "Claude Duet: choose model and effort in Settings"
+      },
+      "summary": {
+        "cs": "Anthropic 21. prosince přidal do Claude Duet volbu modelu a úrovně úsilí v nastavení; volba platí pro chat i úkoly, které spustíš. Funkce je v tarifech Pro, Max a Ultra a v tarifu Team, pokud to nastavení organizace dovolí.",
+        "en": "On December 21, Anthropic added a model and effort-level choice to Claude Duet in Settings; it applies to chat and tasks you start. It’s on Pro, Max and Ultra, and on Team when organization settings allow it."
+      },
+      "why": {
+        "cs": "Otevři nastavení a u Claude Duet zkus nižší úsilí pro rychlé dotazy a vyšší pro delší úkoly. Nabídka modelů závisí na tarifu a nastavení organizace.",
+        "en": "Open Settings and, for Claude Duet, try lower effort for quick asks and higher for longer tasks. The models offered depend on your plan and organization settings."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans"
+        }
+      ],
+      "added": "2026-12-23",
       "used": "2026-12-24"
     },
     {
@@ -9385,34 +9412,7 @@
         }
       ],
       "added": "2026-12-24",
-      "used": "2026-12-24"
-    },
-    {
-      "slug": "tip-claude-duet-choose-model-effort",
-      "category": "tools",
-      "theme": "claude",
-      "verified": true,
-      "eventDate": "2026-12-21",
-      "title": {
-        "cs": "Claude Duet: model a úsilí si vybereš v nastavení",
-        "en": "Claude Duet: choose model and effort in Settings"
-      },
-      "summary": {
-        "cs": "Anthropic 21. prosince přidal do Claude Duet volbu modelu a úrovně úsilí v nastavení; volba platí pro chat i úkoly, které spustíš. Funkce je v tarifech Pro, Max a Ultra a v tarifu Team, pokud to nastavení organizace dovolí.",
-        "en": "On December 21, Anthropic added a model and effort-level choice to Claude Duet in Settings; it applies to chat and tasks you start. It’s on Pro, Max and Ultra, and on Team when organization settings allow it."
-      },
-      "why": {
-        "cs": "Na Team se nabídka modelů řídí tarifem a nastavením organizace. Pro rychlé dotazy zvol nižší úsilí, pro delší úkoly vyšší.",
-        "en": "On Team, the models offered depend on the plan and organization settings. Use lower effort for quick asks and higher for longer tasks."
-      },
-      "sources": [
-        {
-          "name": "Anthropic",
-          "url": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans"
-        }
-      ],
-      "added": "2026-12-23",
-      "used": "2026-12-24"
+      "used": null
     }
   ]
 }
