@@ -18,12 +18,12 @@
         "en": "Copilot Cowork adds Claude Opus 5.6 and Sonnet 5.6"
       },
       "summary": {
-        "cs": "Microsoft 24. prosince doplnil do výběru modelů v Copilot Cowork Claude Opus 5.6 a Sonnet 5.6. Oba modely podle dokumentace nejsou hostované v EU, takže Cowork jejich zadání a odpovědi zpracuje mimo hranici dat EU. Opus 5.6 může vyžadovat uchovávání dat u Anthropicu; takový model musí správce nejdřív povolit.",
-        "en": "On December 24, Microsoft added Claude Opus 5.6 and Sonnet 5.6 to the Copilot Cowork model picker. Per the documentation, neither is hosted in the EU, so Cowork processes their prompts and responses outside the EU Data Boundary. Opus 5.6 may require data retention by Anthropic, and an admin must opt in first."
+        "cs": "Microsoft v prosinci doplnil do výběru modelů v Copilot Cowork Claude Opus 5.6 a Sonnet 5.6, dokumentace je z 24. prosince. Oba podle ní nejsou hostované v EU, takže je Copilot Cowork zpracuje mimo hranici dat EU. Opus 5.6 může vyžadovat uchovávání dat u Anthropicu mimo smluvní záruky Microsoftu; takový model musí správce nejdřív povolit.",
+        "en": "In December, Microsoft added Claude Opus 5.6 and Sonnet 5.6 to the Copilot Cowork model picker, per documentation dated December 24. Neither is hosted in the EU, so Copilot Cowork processes them outside the EU Data Boundary. Opus 5.6 may require retention by Anthropic outside Microsoft’s commitments; an admin must opt in first."
       },
       "why": {
-        "cs": "Před povolením to posuď s pověřencem pro ochranu dat: model s retencí ukládá vstupy a výstupy u Anthropicu až 30 dní mimo podmínky Microsoftu. Claude lze vypnout v Copilot > Settings.",
-        "en": "Check with your data protection officer before enabling: a retention model stores inputs and outputs at Anthropic for up to 30 days outside Microsoft’s terms. Claude can be turned off under Copilot > Settings."
+        "cs": "Kdo Claude povolil před 9. 12., má zapnuté modely mimo EU; v EU běží jen Opus a Sonnet 5.5. Model s retencí drží většinu dat u Anthropicu až 30 dní, při podezření na zneužití déle.",
+        "en": "If you enabled Claude before December 9, non-EU models are on; only Opus and Sonnet 5.5 run in the EU. Retention models keep most data at Anthropic up to 30 days, longer on suspected misuse."
       },
       "sources": [
         {
@@ -55,16 +55,16 @@
       "verified": true,
       "eventDate": "2026-12-11",
       "title": {
-        "cs": "Teams Workflows: AI sestaví tok podle popisu",
-        "en": "Teams Workflows: AI builds a flow from your description"
+        "cs": "Teams Workflows: tok má od února vzniknout z popisu",
+        "en": "Teams Workflows: build flows by description from February"
       },
       "summary": {
-        "cs": "Microsoft podle roadmapy z 11. prosince chystá v aplikaci Workflows v Teams tvorbu toku od nuly popisem: AI navrhne kroky, které pak zkontroluješ a upravíš; obecná dostupnost má přijít v únoru 2027. Už v lednu má AI podle zadání v přirozeném jazyce doplňovat hodnoty polí z předchozích kroků.",
-        "en": "Per its December 11 roadmap entry, Microsoft plans to let you build a flow from scratch in the Teams Workflows app by describing it: AI drafts steps you review and refine, with general availability due in February 2027. From January, AI is to fill field values from earlier steps based on a plain-language prompt."
+        "cs": "Microsoft podle roadmapy z 11. prosince chystá v aplikaci Workflows v Teams tvorbu automatizace (toku) popisem: AI navrhne kroky, které zkontroluješ a upravíš; obecná dostupnost má přijít v únoru 2027. Blog Teams ze 4. prosince už ohlásil, že AI vyplní údaje v kroku z dřívějších kroků; roadmapa u toho uvádí leden.",
+        "en": "Per its December 11 roadmap entry, Microsoft plans to let you build an automation (flow) in Teams Workflows by describing it: AI drafts steps you review and refine, with general availability in February 2027. A December 4 Teams blog already announced AI filling step values from earlier steps; the roadmap says January."
       },
       "why": {
-        "cs": "Obě funkce jsou podle roadmapy zatím ve vývoji; tvorba popisem má být na počítači a Macu, hodnoty polí i na webu. Než přijdou, domluv s týmy, které opakované úkoly chtějí automatizovat.",
-        "en": "Per the roadmap both are still in development; building by description is for desktop and Mac, field values also for web. Before they arrive, agree with teams which repetitive tasks they want to automate."
+        "cs": "Sepiš si opakované úkoly, které chceš automatizovat. Podle roadmapy jsou obě funkce zatím ve vývoji; tvorba popisem má být na počítači a Macu, vyplňování údajů i na webu.",
+        "en": "List the repetitive tasks you want to automate. Per the roadmap both are still in development; building by description is for desktop and Mac, value filling also for web."
       },
       "sources": [
         {
@@ -88,16 +88,16 @@
       "verified": true,
       "eventDate": "2026-12-16",
       "title": {
-        "cs": "Teams v mobilu: Facilitator při zápisu rozliší mluvčí",
-        "en": "Teams mobile: Facilitator notes now tell speakers apart"
+        "cs": "Teams v mobilu: Facilitator v zápisu pomůže rozlišit mluvčí",
+        "en": "Teams mobile: Facilitator notes help show who spoke"
       },
       "summary": {
-        "cs": "Podle roadmapy Microsoft od 16. prosince zavádí v mobilních Teams zápis osobních rozhovorů s Facilitatorem s rozlišením mluvčích: zápis spustíš z telefonu a Facilitator přepíše diskusi a připraví poznámky, shrnutí a úkoly.",
-        "en": "According to the roadmap, from December 16 Microsoft is rolling out speaker attribution for in-person notes taken with Facilitator in Teams mobile: start from your phone and Facilitator transcribes the discussion and prepares notes, summaries and follow-ups."
+        "cs": "Microsoft podle roadmapy v prosinci zavádí v mobilních Teams zápis rozhovorů naživo s Facilitatorem, agentem Copilota pro poznámky ze schůzek, s rozlišením mluvčích: zápis spustíš z telefonu a Facilitator přepíše diskusi, pomůže ukázat, kdo co řekl, a připraví poznámky, shrnutí a úkoly.",
+        "en": "Per the roadmap, Microsoft is rolling out in December note-taking for in-person conversations in Teams mobile with Facilitator, Copilot’s meeting-notes agent, with speaker attribution: start from your phone and Facilitator transcribes the discussion, helps show who said what, and drafts notes, summaries and tasks."
       },
       "why": {
-        "cs": "Facilitator je součástí licence Microsoft 365 Copilot. Přesné kroky v mobilu dokumentace zatím nepopisuje; zápis z mobilu je obecně dostupný, rozlišení mluvčích se teprve zavádí.",
-        "en": "Facilitator comes with a Microsoft 365 Copilot license. Docs don’t yet describe the exact mobile steps; mobile capture is generally available, speaker attribution is still rolling out."
+        "cs": "Facilitator je součástí licence Microsoft Copilot (potřebuješ i základní licenci Microsoft 365 a Teams). Přesné kroky v mobilu dokumentace zatím nepopisuje a rozlišení mluvčích se teprve zavádí.",
+        "en": "Facilitator is included with a Microsoft Copilot license (you also need eligible Microsoft 365 and Teams licenses). Docs don’t yet describe the mobile steps, and speaker attribution is still rolling out."
       },
       "sources": [
         {
@@ -107,6 +107,10 @@
         {
           "name": "Microsoft Learn",
           "url": "https://learn.microsoft.com/microsoftteams/facilitator-teams"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://techcommunity.microsoft.com/blog/MicrosoftTeamsBlog/whats-new-in-microsoft-teams--october---december-2026/4572650"
         }
       ]
     },
@@ -121,8 +125,8 @@
         "en": "For builders: Copilot Studio adds agent nodes to workflows"
       },
       "summary": {
-        "cs": "Podle poznámek k vydání Microsoft 365 Copilot z 17. listopadu (změny z 3. 11. až 17. 11.) mohou workflows v Copilot Studiu obsahovat agent node: jeden krok, který nad daty uvažuje, volá nástroje a vrací odpověď, místo několika ručně provázaných kroků. Jen web.",
-        "en": "Per the Microsoft 365 Copilot release notes of November 17 (changes from November 3 to 17), workflows in Copilot Studio can include an agent node: one step that reasons over data, calls tools, and returns a response instead of several manually linked steps. Web only."
+        "cs": "Podle poznámek k vydání Microsoft 365 Copilot z 17. listopadu (změny z 3. 11. až 17. 11.) mohou workflows v Microsoft 365 Copilot Studiu obsahovat agent node: jeden krok, který nad daty uvažuje, volá nástroje a vrací odpověď, místo několika ručně provázaných kroků. Funguje jen na webu.",
+        "en": "Per the Microsoft 365 Copilot release notes of November 17 (changes from November 3 to 17), workflows in Microsoft 365 Copilot Studio can include an agent node: one step that reasons over data, calls tools, and returns a response instead of several manually linked steps. It works on the web only."
       },
       "why": {
         "cs": "V Copilot Studiu přidej do workflow agent node, nastav mu nástroje a data a workflow spusť. Poznámky neuvádějí licenci ani přesné datum zavedení.",
@@ -142,12 +146,12 @@
       "verified": true,
       "eventDate": "2026-12-08",
       "title": {
-        "cs": "Pro vývojáře: Claude Code zamkne úroveň úsilí celé firmě",
-        "en": "For developers: lock Claude Code’s effort level org-wide"
+        "cs": "Pro správce: Claude Code zamkne úroveň úsilí celé firmě",
+        "en": "For admins: Claude Code locks effort level company-wide"
       },
       "summary": {
-        "cs": "Anthropic 8. prosince umožnil správcům zamknout v Claude Code jednu úroveň úsilí pro celou organizaci přes spravovaná nastavení (managed settings). Zámek funguje od Claude Code 2.1.340.",
-        "en": "On December 8, Anthropic let admins lock one effort level for their whole organization in Claude Code through managed settings. The lock works in Claude Code 2.1.340 and later."
+        "cs": "Anthropic 8. prosince umožnil správcům na tarifech Team a Enterprise zamknout v Claude Code jednu úroveň úsilí pro celou organizaci přes spravovaná nastavení (managed settings). Zámek funguje od Claude Code 2.1.340.",
+        "en": "On December 8, Anthropic let admins on Team and Enterprise plans lock one effort level for their whole organization in Claude Code through managed settings. The lock works from Claude Code 2.1.340."
       },
       "why": {
         "cs": "Do spravovaných nastavení přidej lockedEffortLevel s úrovní, kterou mají všichni používat, a zkontroluj, že lidé mají Claude Code 2.1.340 nebo novější.",
@@ -157,31 +161,6 @@
         {
           "name": "Anthropic",
           "url": "https://claude.com/changelog/lock-effort-level"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-25-tip-google-chat-agents-section",
-      "kind": "tip",
-      "category": "tools",
-      "verified": true,
-      "eventDate": "2026-12-18",
-      "title": {
-        "cs": "Google Chat seskupí všechny AI agenty do sekce Agents",
-        "en": "Google Chat gathers AI agents in one section"
-      },
-      "summary": {
-        "cs": "Google 18. prosince přidal do Google Chatu na počítači, Androidu i iOS sekci Agents: na jednom místě najdeš rozhovory s agentem Gemini, týmovými minis i s vlastními a externími agenty. Oblíbené agenty připneš a sekci můžeš řadit, filtrovat a měnit jí velikost jako ostatní sekce.",
-        "en": "On December 18, Google added an Agents section to Google Chat on desktop, Android and iOS: conversations with the Gemini agent, team minis and custom or third-party agents sit in one place. Pin favorite agents and sort, filter or resize the section like any other."
-      },
-      "why": {
-        "cs": "Sekce se objeví sama, jakmile máš aspoň jednoho agenta; v mobilu aktualizuj Chat nebo Gmail. Správce ji nevypne, dostupné agenty dál určuje nastavení Gemini a instalace agentů.",
-        "en": "The section appears once you have at least one agent; on mobile, update Chat or Gmail. Admins can’t turn it off; Gemini and agent installation settings still decide which agents appear."
-      },
-      "sources": [
-        {
-          "name": "Google",
-          "url": "http://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html"
         }
       ]
     }
@@ -212,8 +191,8 @@
         "en": "Power Apps Vibe: apps become inaccessible after December 31"
       },
       "note": {
-        "cs": "Editace skončila 30. 11.; do 31. 12. aplikaci převede do Copilot Studia tlačítko Migrate app (zavádí se postupně, jen pro editory), jinak stáhni kód. Převedená aplikace čerpá Copilot Credits.",
-        "en": "Editing ended November 30; until December 31, Migrate app (rolling out gradually; editors only) moves an app to Copilot Studio, or download the code. Migrated apps draw Copilot Credits."
+        "cs": "Editace skončila 30. 11.; do 31. 12. aplikaci převede do Copilot Studia tlačítko Migrate app (jen ve Vibe preview, jen pro editory), jinak stáhni kód. Převedená aplikace čerpá Copilot Credits.",
+        "en": "Editing ended November 30; until December 31, Migrate app (only in Vibe preview, editors only) moves an app to Copilot Studio, or download the code. Migrated apps draw Copilot Credits."
       },
       "sources": [
         {
@@ -266,8 +245,8 @@
         "en": "Power BI: standalone Copilot ends January 15"
       },
       "note": {
-        "cs": "Do 15. ledna funguje jen se zapnutým samostatným nastavením tenantu; opětovné zapnutí termín neposune. Uživatele převeď na Microsoft Copilot v Power BI a Fabricu.",
-        "en": "Until January 15 it works only with its separate tenant setting on; re-enabling it doesn't extend the date. Move users to Microsoft Copilot in Power BI and Fabric."
+        "cs": "Do 15. ledna funguje jen se zapnutým samostatným nastavením tenantu; opětovné zapnutí termín neposune. Uživatele převeď na Microsoft Copilot v Power BI a Fabricu (zatím preview).",
+        "en": "Until January 15 it works only with its separate tenant setting on; re-enabling it doesn't extend the date. Move users to Microsoft Copilot in Power BI and Fabric (preview)."
       },
       "sources": [
         {
