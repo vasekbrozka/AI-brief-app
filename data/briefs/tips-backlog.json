@@ -1,87 +1,6 @@
 {
   "tips": [
     {
-      "slug": "tip-chatgpt-voice-work-mobile",
-      "category": "tools",
-      "theme": "chatgpt",
-      "verified": true,
-      "eventDate": "2026-09-23",
-      "title": {
-        "cs": "ChatGPT Work na mobilu teď umí i mluvený režim",
-        "en": "ChatGPT Work on mobile now has a voice mode"
-      },
-      "summary": {
-        "cs": "OpenAI 23. září přidalo do Work na webu i mobilu živý hlasový režim — mluvíš nahlas, agenta můžeš přerušit uprostřed věty a on dál pracuje s appkami, tvoří dokumenty, prezentace i tabulky. Když hovor ukončíš dřív, než úkol doběhne, pokračuje dál jako text. Zatím pro placené plány kromě Free a Go.",
-        "en": "OpenAI added a live voice mode to Work on web and mobile on September 23 — you talk out loud, can interrupt mid-sentence, and the agent keeps working across apps, building documents, presentations, and spreadsheets. Ending the call early lets the task continue as text. Available on paid plans except Free and Go."
-      },
-      "why": {
-        "cs": "Otevři appku ChatGPT, přepni na Work a klikni na ikonu hlasu — hodí se, když chceš zadat delší úkol za jízdy nebo bez psaní.",
-        "en": "Open the ChatGPT app, switch to Work, and tap the voice icon — useful when you want to hand off a longer task on the go or without typing."
-      },
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://help.openai.com/en/articles/20001274-chatgpt-voice"
-        }
-      ],
-      "added": "2026-09-25",
-      "used": "2026-09-25"
-    },
-    {
-      "slug": "tip-copilot-dev-containers-agents",
-      "category": "tools",
-      "theme": "copilot",
-      "verified": true,
-      "eventDate": "2026-09-18",
-      "title": {
-        "cs": "Copilot agenti teď běží i ve tvých Dev Containers",
-        "en": "Copilot agents now run in your Dev Containers"
-      },
-      "summary": {
-        "cs": "GitHub 18. září přidalo do okna agentů podporu pro lokální Dev Containers — agent Copilota běží přímo s nástroji a závislostmi tvého projektu, ne v obecném prostředí. Podpora se zatím postupně zapíná a vyžaduje Docker i funkční konfiguraci Dev Container v repozitáři.",
-        "en": "GitHub added local Dev Containers support to the Agents window on September 18 — a Copilot agent now runs directly with your project's own tools and dependencies, instead of a generic environment. Support is rolling out gradually and requires Docker plus a working Dev Container configuration in your repository."
-      },
-      "why": {
-        "cs": "Pokud projekt už má nastavený Dev Container, nic dalšího dělat nemusíš — Copilot ho v okně agentů použije sám, jen potřebuješ mít nainstalovaný Docker.",
-        "en": "If your project already has a Dev Container set up, there is nothing extra to do — Copilot picks it up automatically in the Agents window, you just need Docker installed."
-      },
-      "sources": [
-        {
-          "name": "GitHub",
-          "url": "https://github.blog/changelog/2026-09-18-github-copilot-weekly-releases-september-14/"
-        }
-      ],
-      "added": "2026-09-25",
-      "used": "2026-09-25"
-    },
-    {
-      "slug": "tip-gemini-connected-apps-mcp-partners",
-      "category": "tools",
-      "theme": "gemini",
-      "verified": true,
-      "eventDate": "2026-09-23",
-      "title": {
-        "cs": "Gemini propojíš s dalšími 14 appkami jako Adobe či Linear",
-        "en": "Gemini connects to 14 more apps, including Adobe, Linear"
-      },
-      "summary": {
-        "cs": "Google 23. září rozšířilo Connected Apps v Gemini o 14 nových partnerů — mezi nimi Airtable, Linear, Zoho, Adobe, Picsart, Squarespace, Webflow nebo Peloton a SeatGeek. Propojení funguje přes otevřený standard Model Context Protocol, stejný, co používají i konektory Claude a ChatGPT.",
-        "en": "Google expanded Connected Apps in Gemini with 14 new partners on September 23 — including Airtable, Linear, Zoho, Adobe, Picsart, Squarespace, Webflow, Peloton, and SeatGeek. The integrations run on Model Context Protocol, the same open standard behind Claude's and ChatGPT's connectors."
-      },
-      "why": {
-        "cs": "Zapneš to v nastavení appky Gemini pod Connected Apps — díky propojení zvládneš úkoly v appkách třetích stran rovnou z konverzace, bez přepínání.",
-        "en": "Turn it on in the Gemini app's settings under Connected Apps — once linked, you can handle tasks in third-party apps right from the conversation, without switching."
-      },
-      "sources": [
-        {
-          "name": "Google",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-connected-apps-gemini/"
-        }
-      ],
-      "added": "2026-09-25",
-      "used": "2026-09-25"
-    },
-    {
       "slug": "tip-claude-cowork-builtin-browser",
       "category": "tools",
       "theme": "claude",
@@ -6611,33 +6530,6 @@
       "used": null
     },
     {
-      "slug": "tip-m365-copilot-studio-agent-node",
-      "category": "tools",
-      "theme": "copilot",
-      "verified": true,
-      "eventDate": "2026-11-17",
-      "title": {
-        "cs": "Pro tvůrce: Copilot Studio vloží agenta do workflow",
-        "en": "For builders: Copilot Studio adds agent nodes to workflows"
-      },
-      "summary": {
-        "cs": "Podle poznámek k vydání Microsoft 365 Copilot z 17. listopadu (změny z 3. 11. až 17. 11.) mohou workflows v Copilot Studiu obsahovat agent node: jeden krok, který nad daty uvažuje, volá nástroje a vrací odpověď, místo několika ručně provázaných kroků. Jen web.",
-        "en": "Per the Microsoft 365 Copilot release notes of November 17 (changes from November 3 to 17), workflows in Copilot Studio can include an agent node: one step that reasons over data, calls tools, and returns a response instead of several manually linked steps. Web only."
-      },
-      "why": {
-        "cs": "V Copilot Studiu přidej do workflow agent node, nastav mu nástroje a data a workflow spusť. Poznámky neuvádějí licenci ani přesné datum zavedení.",
-        "en": "In Copilot Studio, add an agent node to a workflow, give it tools and data, and run the workflow. The notes don’t state the license or the exact rollout date."
-      },
-      "sources": [
-        {
-          "name": "Microsoft Learn",
-          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes"
-        }
-      ],
-      "added": "2026-11-30",
-      "used": null
-    },
-    {
       "slug": "tip-cursor-environment-mcp-limits",
       "category": "tools",
       "theme": "cursor",
@@ -8928,33 +8820,6 @@
       "used": null
     },
     {
-      "slug": "tip-google-chat-agents-section",
-      "category": "tools",
-      "theme": "gemini",
-      "verified": true,
-      "eventDate": "2026-12-18",
-      "title": {
-        "cs": "Google Chat seskupí všechny AI agenty do sekce Agents",
-        "en": "Google Chat gathers AI agents in one section"
-      },
-      "summary": {
-        "cs": "Google 18. prosince přidal do Google Chatu na počítači, Androidu i iOS sekci Agents: na jednom místě najdeš rozhovory s agentem Gemini, týmovými minis i s vlastními a externími agenty. Oblíbené agenty připneš a sekci můžeš řadit, filtrovat a měnit jí velikost jako ostatní sekce.",
-        "en": "On December 18, Google added an Agents section to Google Chat on desktop, Android and iOS: conversations with the Gemini agent, team minis and custom or third-party agents sit in one place. Pin favorite agents and sort, filter or resize the section like any other."
-      },
-      "why": {
-        "cs": "Sekce se objeví sama, jakmile máš aspoň jednoho agenta; v mobilu aktualizuj Chat nebo Gmail. Správce ji nevypne, dostupné agenty dál určuje nastavení Gemini a instalace agentů.",
-        "en": "The section appears once you have at least one agent; on mobile, update Chat or Gmail. Admins can’t turn it off; Gemini and agent installation settings still decide which agents appear."
-      },
-      "sources": [
-        {
-          "name": "Google",
-          "url": "http://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html"
-        }
-      ],
-      "added": "2026-12-19",
-      "used": null
-    },
-    {
       "slug": "tip-claude-voice-dictation-czech-language",
       "category": "tools",
       "theme": "claude",
@@ -9077,33 +8942,6 @@
       ],
       "added": "2026-12-21",
       "used": "2026-12-21"
-    },
-    {
-      "slug": "tip-claude-code-lock-effort-level",
-      "category": "tools",
-      "theme": "claude",
-      "verified": true,
-      "eventDate": "2026-12-08",
-      "title": {
-        "cs": "Pro vývojáře: Claude Code zamkne úroveň úsilí celé firmě",
-        "en": "For developers: lock Claude Code’s effort level org-wide"
-      },
-      "summary": {
-        "cs": "Anthropic 8. prosince umožnil správcům zamknout v Claude Code jednu úroveň úsilí pro celou organizaci přes spravovaná nastavení (managed settings). Zámek funguje od Claude Code 2.1.340.",
-        "en": "On December 8, Anthropic let admins lock one effort level for their whole organization in Claude Code through managed settings. The lock works in Claude Code 2.1.340 and later."
-      },
-      "why": {
-        "cs": "Do spravovaných nastavení přidej lockedEffortLevel s úrovní, kterou mají všichni používat, a zkontroluj, že lidé mají Claude Code 2.1.340 nebo novější.",
-        "en": "Add lockedEffortLevel with the level everyone should use to your managed settings, and check people run Claude Code 2.1.340 or later."
-      },
-      "sources": [
-        {
-          "name": "Anthropic",
-          "url": "https://claude.com/changelog/lock-effort-level"
-        }
-      ],
-      "added": "2026-12-13",
-      "used": null
     },
     {
       "slug": "tip-m365-copilot-researcher-export-powerpoint-pdf-audio",
@@ -9276,37 +9114,6 @@
       "used": "2026-12-23"
     },
     {
-      "slug": "tip-teams-mobile-facilitator-speaker-attribution",
-      "category": "tools",
-      "theme": "copilot",
-      "verified": true,
-      "eventDate": "2026-12-16",
-      "title": {
-        "cs": "Teams v mobilu: Facilitator při zápisu rozliší mluvčí",
-        "en": "Teams mobile: Facilitator notes now tell speakers apart"
-      },
-      "summary": {
-        "cs": "Podle roadmapy Microsoft od 16. prosince zavádí v mobilních Teams zápis osobních rozhovorů s Facilitatorem s rozlišením mluvčích: zápis spustíš z telefonu a Facilitator přepíše diskusi a připraví poznámky, shrnutí a úkoly.",
-        "en": "According to the roadmap, from December 16 Microsoft is rolling out speaker attribution for in-person notes taken with Facilitator in Teams mobile: start from your phone and Facilitator transcribes the discussion and prepares notes, summaries and follow-ups."
-      },
-      "why": {
-        "cs": "Facilitator je součástí licence Microsoft 365 Copilot. Přesné kroky v mobilu dokumentace zatím nepopisuje; zápis z mobilu je obecně dostupný, rozlišení mluvčích se teprve zavádí.",
-        "en": "Facilitator comes with a Microsoft 365 Copilot license. Docs don’t yet describe the exact mobile steps; mobile capture is generally available, speaker attribution is still rolling out."
-      },
-      "sources": [
-        {
-          "name": "Microsoft",
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579864"
-        },
-        {
-          "name": "Microsoft Learn",
-          "url": "https://learn.microsoft.com/microsoftteams/facilitator-teams"
-        }
-      ],
-      "added": "2026-12-16",
-      "used": null
-    },
-    {
       "slug": "tip-workspace-studio-per-step-approvals",
       "category": "tools",
       "theme": "gemini",
@@ -9413,6 +9220,118 @@
       ],
       "added": "2026-12-24",
       "used": null
+    },
+    {
+      "slug": "tip-teams-mobile-facilitator-speaker-attribution",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-12-16",
+      "title": {
+        "cs": "Teams v mobilu: Facilitator při zápisu rozliší mluvčí",
+        "en": "Teams mobile: Facilitator notes now tell speakers apart"
+      },
+      "summary": {
+        "cs": "Podle roadmapy Microsoft od 16. prosince zavádí v mobilních Teams zápis osobních rozhovorů s Facilitatorem s rozlišením mluvčích: zápis spustíš z telefonu a Facilitator přepíše diskusi a připraví poznámky, shrnutí a úkoly.",
+        "en": "According to the roadmap, from December 16 Microsoft is rolling out speaker attribution for in-person notes taken with Facilitator in Teams mobile: start from your phone and Facilitator transcribes the discussion and prepares notes, summaries and follow-ups."
+      },
+      "why": {
+        "cs": "Facilitator je součástí licence Microsoft 365 Copilot. Přesné kroky v mobilu dokumentace zatím nepopisuje; zápis z mobilu je obecně dostupný, rozlišení mluvčích se teprve zavádí.",
+        "en": "Facilitator comes with a Microsoft 365 Copilot license. Docs don’t yet describe the exact mobile steps; mobile capture is generally available, speaker attribution is still rolling out."
+      },
+      "sources": [
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579864"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/microsoftteams/facilitator-teams"
+        }
+      ],
+      "added": "2026-12-16",
+      "used": "2026-12-25"
+    },
+    {
+      "slug": "tip-m365-copilot-studio-agent-node",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-11-17",
+      "title": {
+        "cs": "Pro tvůrce: Copilot Studio vloží agenta do workflow",
+        "en": "For builders: Copilot Studio adds agent nodes to workflows"
+      },
+      "summary": {
+        "cs": "Podle poznámek k vydání Microsoft 365 Copilot z 17. listopadu (změny z 3. 11. až 17. 11.) mohou workflows v Copilot Studiu obsahovat agent node: jeden krok, který nad daty uvažuje, volá nástroje a vrací odpověď, místo několika ručně provázaných kroků. Jen web.",
+        "en": "Per the Microsoft 365 Copilot release notes of November 17 (changes from November 3 to 17), workflows in Copilot Studio can include an agent node: one step that reasons over data, calls tools, and returns a response instead of several manually linked steps. Web only."
+      },
+      "why": {
+        "cs": "V Copilot Studiu přidej do workflow agent node, nastav mu nástroje a data a workflow spusť. Poznámky neuvádějí licenci ani přesné datum zavedení.",
+        "en": "In Copilot Studio, add an agent node to a workflow, give it tools and data, and run the workflow. The notes don’t state the license or the exact rollout date."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes"
+        }
+      ],
+      "added": "2026-11-30",
+      "used": "2026-12-25"
+    },
+    {
+      "slug": "tip-claude-code-lock-effort-level",
+      "category": "tools",
+      "theme": "claude",
+      "verified": true,
+      "eventDate": "2026-12-08",
+      "title": {
+        "cs": "Pro vývojáře: Claude Code zamkne úroveň úsilí celé firmě",
+        "en": "For developers: lock Claude Code’s effort level org-wide"
+      },
+      "summary": {
+        "cs": "Anthropic 8. prosince umožnil správcům zamknout v Claude Code jednu úroveň úsilí pro celou organizaci přes spravovaná nastavení (managed settings). Zámek funguje od Claude Code 2.1.340.",
+        "en": "On December 8, Anthropic let admins lock one effort level for their whole organization in Claude Code through managed settings. The lock works in Claude Code 2.1.340 and later."
+      },
+      "why": {
+        "cs": "Do spravovaných nastavení přidej lockedEffortLevel s úrovní, kterou mají všichni používat, a zkontroluj, že lidé mají Claude Code 2.1.340 nebo novější.",
+        "en": "Add lockedEffortLevel with the level everyone should use to your managed settings, and check people run Claude Code 2.1.340 or later."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/lock-effort-level"
+        }
+      ],
+      "added": "2026-12-13",
+      "used": "2026-12-25"
+    },
+    {
+      "slug": "tip-google-chat-agents-section",
+      "category": "tools",
+      "theme": "gemini",
+      "verified": true,
+      "eventDate": "2026-12-18",
+      "title": {
+        "cs": "Google Chat seskupí všechny AI agenty do sekce Agents",
+        "en": "Google Chat gathers AI agents in one section"
+      },
+      "summary": {
+        "cs": "Google 18. prosince přidal do Google Chatu na počítači, Androidu i iOS sekci Agents: na jednom místě najdeš rozhovory s agentem Gemini, týmovými minis i s vlastními a externími agenty. Oblíbené agenty připneš a sekci můžeš řadit, filtrovat a měnit jí velikost jako ostatní sekce.",
+        "en": "On December 18, Google added an Agents section to Google Chat on desktop, Android and iOS: conversations with the Gemini agent, team minis and custom or third-party agents sit in one place. Pin favorite agents and sort, filter or resize the section like any other."
+      },
+      "why": {
+        "cs": "Sekce se objeví sama, jakmile máš aspoň jednoho agenta; v mobilu aktualizuj Chat nebo Gmail. Správce ji nevypne, dostupné agenty dál určuje nastavení Gemini a instalace agentů.",
+        "en": "The section appears once you have at least one agent; on mobile, update Chat or Gmail. Admins can’t turn it off; Gemini and agent installation settings still decide which agents appear."
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "http://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html"
+        }
+      ],
+      "added": "2026-12-19",
+      "used": "2026-12-25"
     }
   ]
 }

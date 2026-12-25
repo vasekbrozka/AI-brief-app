@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "terms": [
     {
       "id": "quantization",
@@ -2809,7 +2809,9 @@
       "aliases": [
         "EU Data Boundary",
         "EUDB",
-        "Microsoft EU Data Boundary"
+        "Microsoft EU Data Boundary",
+        "hranici dat EU",
+        "hranice dat EU"
       ],
       "short": {
         "cs": "Smluvní závazek Microsoftu ukládat a zpracovávat data zákazníků z EU a EFTA (Norsko, Island, Lichtenštejnsko, Švýcarsko) ve službách jako Microsoft 365 jen tam, automaticky a zdarma. Výjimky (část modelů Claude, flex routing) uvádí v dokumentaci.",
@@ -3274,6 +3276,40 @@
       "short": {
         "cs": "Služba, která ověřuje přihlášení zaměstnanců do firemních aplikací, třeba Microsoft Entra ID nebo Okta.",
         "en": "A service that verifies employees’ sign-ins to company apps, such as Microsoft Entra ID or Okta."
+      }
+    },
+    {
+      "id": "managed-settings",
+      "term": {
+        "cs": "Spravovaná nastavení (managed settings)",
+        "en": "Managed settings"
+      },
+      "aliases": [
+        "spravovaná nastavení",
+        "spravovaných nastavení",
+        "spravovanými nastaveními",
+        "managed settings"
+      ],
+      "short": {
+        "cs": "Nastavení, která správce rozešle všem ve firmě a uživatel je sám nezmění, třeba povolené nástroje nebo úroveň úsilí v Claude Code.",
+        "en": "Settings an admin pushes to everyone in the company that users can’t change themselves, such as allowed tools or the effort level in Claude Code."
+      }
+    },
+    {
+      "id": "data-retention",
+      "term": {
+        "cs": "Uchovávání dat (data retention)",
+        "en": "Data retention"
+      },
+      "aliases": [
+        "uchovávání dat",
+        "uchovávat data",
+        "s retencí",
+        "data retention"
+      ],
+      "short": {
+        "cs": "Doba, po kterou poskytovatel AI drží zadání a odpovědi u sebe, než je smaže, například kvůli kontrole zneužití.",
+        "en": "How long an AI provider keeps prompts and responses before deleting them, for example to check for misuse."
       }
     }
   ]

@@ -1,56 +1,6 @@
 {
   "published": [
     {
-      "slug": "2026-10-25-uk-ai-biosecurity-lab-100m",
-      "date": "2026-10-25",
-      "topic": "Británie 24. 10. (GOV.UK) zřizuje AI Biosecurity Lab — nezávislá nezisková organizace; 100 mil. liber od státu, OpenAI a Anthropic kredity a podpora až za 200 mil.; podle BBC součást rozpočtu, navíc 120 mil. pro AISI a 60 mil. na kybernetický štít"
-    },
-    {
-      "slug": "2026-10-25-symantec-skynet-llmjacking-agent",
-      "date": "2026-10-25",
-      "topic": "Symantec 21. 10.: pokyny útočného agenta zachycené na honeypotu (léto 2026) — hijackuje nezabezpečené AI servery (LLMjacking), až 100 000 kroků bez člověka; skutečné útoky nedoloženy; rada: žádné AI API/MCP bez ověření"
-    },
-    {
-      "slug": "2026-10-25-mit-claude-agents-island-play",
-      "date": "2026-10-25",
-      "topic": "MIT (zprávy 19. 10.): 13 agentů Eko (Claude Opus 4.7) na 30 h samotných na simulovaném ostrově bez cíle vymýšlelo hry a pak většinou zvládlo úlohy lépe než nové kopie; preprint, vědkyně z Berkeley pochybuje, že šlo o hru"
-    },
-    {
-      "slug": "2026-10-25-deepmind-forty-forest-types-map",
-      "date": "2026-10-25",
-      "topic": "DeepMind+WRI+IIASA 22. 10.: mapa typů lesů ForTy 2020 (10 m, šest typů, 90 % správně na 9 000 místech) a předběžná časová řada 2017–2025, zdarma v Earth Engine; podklad pro EUDR"
-    },
-    {
-      "slug": "2026-10-25-anthropic-distillation-defenses",
-      "date": "2026-10-25",
-      "topic": "Anthropic 12. 10.: nová obrana proti destilaci Claude (klasifikátor, preserved thinking) — odhadem 10–100× méně vytěženého uvažování, desetitisíce účtů zablokováno, falešné poplachy <0,1 %, blokované žádosti se od 24. 9. účtují"
-    },
-    {
-      "slug": "2026-10-25-reflection-beam-weights-update",
-      "date": "2026-10-25",
-      "topic": "Reflection AI 16. 10. zveřejnila na Hugging Face otevřené váhy modelu Beam (501B MoE, 23B aktivních, 1M kontext, Apache 2.0, ~1 TB; poskytovatelé Baseten, Fireworks, Together); navazuje na díl z 7. 10."
-    },
-    {
-      "slug": "2026-10-25-tip-perplexity-ultrafast-computer",
-      "date": "2026-10-25",
-      "topic": "tip: Perplexity Computer — režim Ultrafast pro GPT-6 Astra a 6.1 Sol (jen web, předplatitelé Max, 19. 10.)"
-    },
-    {
-      "slug": "2026-10-25-tip-gemini-mac-antigravity",
-      "date": "2026-10-25",
-      "topic": "tip: Gemini pro macOS s modelem Gemini 4 Argon — Antigravity jedním tlačítkem (od 13. 10., chce Ultra), přepínač chat/úkoly"
-    },
-    {
-      "slug": "2026-10-25-tip-chatgpt-appshots-windows",
-      "date": "2026-10-25",
-      "topic": "tip: ChatGPT pro Windows — Appshots (obě klávesy Alt) pošle snímek a text okna do chatu (týden 7.–11. 9.; pozor na citlivý obsah)"
-    },
-    {
-      "slug": "2026-10-25-tip-m365-copilot-vision",
-      "date": "2026-10-25",
-      "topic": "tip: Vision v Microsoft 365 Copilotu — sdílená obrazovka a kamera telefonu (poznámky k vydání z 23. 9.; licenci zdroj neuvádí)"
-    },
-    {
       "slug": "2026-10-26-google-ai-plus-loses-pro-update",
       "date": "2026-10-26",
       "topic": "Google AI Plus: podle e-mailu citovaného 9to5Google (14. 10.) od 13. 11. jen Flash-Lite a Flash, výběr Pro od AI Pro výš; oprava k 10. 10.: účty zdarma mají podle nápovědy Google automatický výběr modelu (většina dotazů Flash-Lite, těžší Flash/Pro)"
@@ -3079,7 +3029,37 @@
       "slug": "2026-12-24-tip-claude-duet-choose-model-effort",
       "date": "2026-12-24",
       "topic": "tip: Claude Duet — výběr modelu a úrovně úsilí v nastavení (changelog claude.com 21. 12., T1; z banky z 23. 12., znovu ověřeno 24. 12.)"
+    },
+    {
+      "slug": "2026-12-25-microsoft-copilot-cowork-claude-opus-sonnet-5-6-outside-eu",
+      "date": "2026-12-25",
+      "topic": "Microsoft 24. 12. (Learn cowork-models, ms.date 24. 12., updated_at 25. 12. 01:03 UTC; Learn Cowork whats-new December 2026; Learn connect-to-ai-subprocessor, ms.date 23. 12.; T1; followsUp 22. 12.): Claude Opus 5.6 a Sonnet 5.6 ve výběru modelů Copilot Cowork, oba nehostované v EU (zpracování mimo EU Data Boundary), Opus 5.6 může vyžadovat retenci u Anthropicu (opt-in správce, banner, až 30 dní mimo Product Terms a DPA; pro některé organizace jako subprocesor), Claude lze vypnout v Copilot > Settings"
+    },
+    {
+      "slug": "2026-12-25-microsoft-teams-workflows-build-from-description-ai-fields",
+      "date": "2026-12-25",
+      "topic": "Microsoft 11. 12. (roadmapa M365 583104 Build workflows from scratch with natural language, In development, GA únor 2027, Desktop a Mac; 582564 Generate workflow field values with AI, 4. 12., GA leden 2027, i web; blog Teams Q4 2026 ze 4. 12.; T1): tvorba toku ve Workflows popisem a AI hodnoty polí"
+    },
+    {
+      "slug": "2026-12-25-tip-teams-mobile-facilitator-speaker-attribution",
+      "date": "2026-12-25",
+      "topic": "tip: Teams v mobilu — Facilitator zapíše osobní rozhovor s rozlišením mluvčích (roadmapa 579864 Rolling out, GA prosinec; Learn facilitator-teams; z banky z 16. 12., znovu ověřeno 25. 12.)"
+    },
+    {
+      "slug": "2026-12-25-tip-m365-copilot-studio-agent-node",
+      "date": "2026-12-25",
+      "topic": "tip: Copilot Studio — agent node ve workflows (poznámky k vydání M365 Copilot, blok 17. 11., web; z banky z 30. 11., znovu ověřeno 25. 12.)"
+    },
+    {
+      "slug": "2026-12-25-tip-claude-code-lock-effort-level",
+      "date": "2026-12-25",
+      "topic": "tip: Claude Code — lockedEffortLevel ve spravovaných nastaveních zamkne úroveň úsilí pro celou organizaci, od 2.1.340 (changelog claude.com 8. 12., T1; z banky z 13. 12., znovu ověřeno 25. 12.)"
+    },
+    {
+      "slug": "2026-12-25-tip-google-chat-agents-section",
+      "date": "2026-12-25",
+      "topic": "tip: Google Chat — sekce Agents (Gemini agent, team minis, vlastní a externí agenti; desktop, Android, iOS; bez nastavení pro správce; Workspace Updates 18. 12., T1; z banky z 19. 12., znovu ověřeno 25. 12.)"
     }
   ],
-  "updated": "2026-12-24T03:15:46Z"
+  "updated": "2026-12-25T03:15:52Z"
 }
