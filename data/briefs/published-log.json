@@ -1,61 +1,6 @@
 {
   "published": [
     {
-      "slug": "2026-10-26-google-ai-plus-loses-pro-update",
-      "date": "2026-10-26",
-      "topic": "Google AI Plus: podle e-mailu citovaného 9to5Google (14. 10.) od 13. 11. jen Flash-Lite a Flash, výběr Pro od AI Pro výš; oprava k 10. 10.: účty zdarma mají podle nápovědy Google automatický výběr modelu (většina dotazů Flash-Lite, těžší Flash/Pro)"
-    },
-    {
-      "slug": "2026-10-26-claude-designs-quantum-circuits",
-      "date": "2026-10-26",
-      "topic": "Anthropic+Harvard+QuEra 16. 10.: Claude Mythos 5 navrhl kvantové obvody pro 8 úloh a program ověřoval, že fungují; podle Anthropicu menší i rychlejší než publikované, někdy 10× a víc (studie: 7 úloh, u osmé nová architektura); vlastní výsledky, nezávisle nepotvrzeno"
-    },
-    {
-      "slug": "2026-10-26-deepseek-v4-1-flash-1017-update",
-      "date": "2026-10-26",
-      "topic": "DeepSeek 17. 10. vydal V4.1-Flash-1017 (drobná aktualizace, váhy MIT na Hugging Face; podle firmy lepší, rychlejší, stručnější); Search/Fetch přes serverové nástroje v DeepSeek Harness, Claude Code a Codexu zdarma do 31. 10. (16:00 UTC), pak placené"
-    },
-    {
-      "slug": "2026-10-26-flux-3-image-klein-open-weights",
-      "date": "2026-10-26",
-      "topic": "Black Forest Labs 15. 10.: FLUX.3 Image Klein (5,6B, otevřené váhy, tvorba i úpravy obrázků, až 10 referencí, rozložení rámečky jen přibližně; FLUX Kommunity License — komerčně jen uživatelé s tržbami pod 5 mil. USD); bez pomocného modelu na rozšíření promptu (9B) se nedoporučuje"
-    },
-    {
-      "slug": "2026-10-26-china-ai-export-rules-deepseek-minimax",
-      "date": "2026-10-26",
-      "topic": "Čína (polovina 10.) navrhla vývozní omezení 23 AI technologií (modely, agenti, clustery; open-source výjimka); podle státních médií (The Register 26. 10., SCMP 23. 10.) DeepSeek a MiniMax 22.–23. 10. dokončily vývozní registraci a smějí dál vyvážet; Peking může zastavit vývoz strategické AI"
-    },
-    {
-      "slug": "2026-10-26-elvis-presley-rights-holders-sue-anthropic",
-      "date": "2026-10-26",
-      "topic": "Authentic Brands Group a další držitelé práv k Elvisovi žalují Anthropic (23. 10., federální soud v San Franciscu): 274 písní, podle Guardianu 150 000 USD za skladbu; Anthropic se hodlá bránit — highlight"
-    },
-    {
-      "slug": "2026-10-26-anthropic-expectations-gap-survey",
-      "date": "2026-10-26",
-      "topic": "Anthropic 16. 10.: očekávání o AI — 91 % zaměstnanců (interní anketa) vs 39 % dospělých Američanů čeká Nobelův objev AI do 2030, 75 % vs 28 % vlastní práce; zpráva ke studii o zaměstnání z 19. 10.; zaměstnanci nejsou reprezentativní vzorek"
-    },
-    {
-      "slug": "2026-10-26-tip-ollama-phonon-speech",
-      "date": "2026-10-26",
-      "topic": "tip: Ollama Phonon — čtení textu nahlas lokálně na Macu s Apple Silicon (24. 10., ollama pull phonon; phonon anglicky, fr/de/es/pt jen varianty 40m nekomerčně, česky ne)"
-    },
-    {
-      "slug": "2026-10-26-tip-gemini-sheets-bigquery",
-      "date": "2026-10-26",
-      "topic": "tip: Gemini v Google Sheets nad daty z BigQuery (od 19. 10.; Connected Sheets, boční panel Gemini; Business/Enterprise Standard+, AI Pro/Ultra)"
-    },
-    {
-      "slug": "2026-10-26-tip-chatgpt-voice-files-projects",
-      "date": "2026-10-26",
-      "topic": "tip: ChatGPT Voice se soubory a Projekty (od srpna, týden 3.–7. 8.; desktopová appka, plány Plus a výš)"
-    },
-    {
-      "slug": "2026-10-26-tip-github-copilot-teams",
-      "date": "2026-10-26",
-      "topic": "tip: GitHub v Microsoft Teams — @github z hlášení chyby udělá pull request (23. 10.; starší appka GitHub končí 16. 11.; chce placený plán Copilotu a zápis do repozitáře)"
-    },
-    {
       "slug": "2026-10-27-anthropic-s1-ipo-filing",
       "date": "2026-10-27",
       "topic": "Anthropic 26. 10. podal u SEC přihlášku S-1 k IPO (Nasdaq, značka ANT; počet akcií a cena neurčeny, registrace ještě neúčinná); H1 2026 tržby 16,3 mld. USD, čistá ztráta 80,7 mld. USD (z toho 72,4 mld. přecenění konvertibilního dluhu bez výdaje peněz); zakladatelé 50,1 % hlasů; část údajů (Q3) chybí — highlight"
@@ -3054,7 +2999,37 @@
       "slug": "2026-12-25-tip-claude-code-lock-effort-level",
       "date": "2026-12-25",
       "topic": "tip: Claude Code — lockedEffortLevel ve spravovaných nastaveních zamkne úroveň úsilí pro celou organizaci, od 2.1.340 (changelog claude.com 8. 12., T1; z banky z 13. 12., znovu ověřeno 25. 12.) | po kontrole: Pro správce, tarify Team a Enterprise"
+    },
+    {
+      "slug": "2026-12-26-microsoft-copilot-studio-gpt-6-3-astra-ga",
+      "date": "2026-12-26",
+      "topic": "Microsoft 16. 12. (Learn authoring-agent-model-availability, ms.date 21. 12., T1): GPT-6.3 Astra v Copilot Studiu GA od 16. 12.; cíl držet GA model šest měsíců a hlásit vyřazení 60 dní předem; GPT-6 Sol končí 15. 2. 2027 → GPT-6.2 Sol; modely GPT od OpenAI jen se zapnutým subprocesorem, v EU v hranici dat EU (navazuje na 12. 12., kdy Studio model nemělo; Word/Excel/Cowork podle Neowin a UC Today neověřeno v T1 — Learn Cowork models stále GPT 6.2 Astra); 5c: titulek kolem vyřazení Sol, „zpravidla“ šest měsíců, EU až na výjimky"
+    },
+    {
+      "slug": "2026-12-26-openai-chatgpt-enterprise-live-1-2-screen-sharing",
+      "date": "2026-12-26",
+      "topic": "OpenAI 18. 12. (poznámky ChatGPT Enterprise & Edu 10128477, T1; Voice FAQ 8400625): Live 1.2 v Enterprise a Edu pro hlas v Chatu a Work, sdílení kamery a obrazovky jen iOS/Android a podle oprávnění prostoru, správce vypne Share screen and video in Voice bez vypnutí hlasu; nedostupné pro rezidenci inference v SAE; ceny hlasu 1,25 kreditu/min, v USD 0,05/min plus tokeny; 5c: „může vypnout“, video navíc 0,02 USD/min"
+    },
+    {
+      "slug": "2026-12-26-microsoft-copilot-studio-defender-blocking-rules-retired",
+      "date": "2026-12-26",
+      "topic": "Microsoft 23. 12. (Learn ai-agent-real-time-protection, updated_at 20. 12., T1; stopa UC Today 24. 12.): konec starého připojení Copilot Studia k ochraně v reálném čase v Defenderu, blokování se nepřeneslo, agenti bez zapnutého pravidla v režimu auditu; ochrana zatím hodnotí jen volání nástrojů; 5c: highlight (všichni tři), titulek „nastavit znovu“, termín jako ohlášený, preview + PPAC"
+    },
+    {
+      "slug": "2026-12-26-microsoft-graph-copilot-agent-usage-reports-beta",
+      "date": "2026-12-26",
+      "topic": "Microsoft 16. 12. (Learn extensibility whats-new December 2026; Learn copilotpackagedetail-agentusage, ms.date 16. 12., T1): funkce agentUsage v Graph beta — využití jednoho balíčku po uživatelích a agenti jednoho uživatele, nedostupné vs. nula, jména jen na vyžádání; licence Agent 365, Reports.Read.All, beta nepodporovaná v produkci"
+    },
+    {
+      "slug": "2026-12-26-tip-m365-copilot-workspaces-add-search-results",
+      "date": "2026-12-26",
+      "topic": "tip: Microsoft 365 Copilot app — výsledek hledání přidat do Copilot Workspaces přes (...) > Add to > Workspaces, web (poznámky k vydání M365 Copilot, blok 15. 12., T1; nový, do banky jako použitý)"
+    },
+    {
+      "slug": "2026-12-26-tip-claude-enterprise-plugins-api",
+      "date": "2026-12-26",
+      "topic": "tip: Pro vývojáře: Plugins API pro Claude Enterprise (changelog claude.com 14. 12., docs plugins-api; z banky z 15. 12., znovu ověřeno 26. 12.)"
     }
   ],
-  "updated": "2026-12-25T03:21:10Z"
+  "updated": "2026-12-26T03:21:34Z"
 }

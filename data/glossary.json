@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "terms": [
     {
       "id": "quantization",
@@ -3310,6 +3310,54 @@
       "short": {
         "cs": "Doba, po kterou poskytovatel AI drží zadání a odpovědi u sebe, než je smaže, například kvůli kontrole zneužití.",
         "en": "How long an AI provider keeps prompts and responses before deleting them, for example to check for misuse."
+      }
+    },
+    {
+      "id": "copilot-studio",
+      "term": {
+        "cs": "Copilot Studio",
+        "en": "Copilot Studio"
+      },
+      "aliases": [
+        "Copilot Studio",
+        "Copilot Studia",
+        "Copilot Studiu",
+        "Copilot Studiem"
+      ],
+      "short": {
+        "cs": "Nástroj Microsoftu, ve kterém si firmy skládají vlastní agenty nad Copilotem a vybírají pro ně AI model, data a akce.",
+        "en": "Microsoft’s tool where companies build their own agents on top of Copilot and choose the AI model, data and actions for them."
+      }
+    },
+    {
+      "id": "audit-mode",
+      "term": {
+        "cs": "Režim auditu (audit mode)",
+        "en": "Audit mode"
+      },
+      "aliases": [
+        "režimu auditu",
+        "režim auditu",
+        "audit mode"
+      ],
+      "short": {
+        "cs": "Bezpečnostní pravidlo podezřelou akci jen zaznamená a pošle výstrahu, ale nezastaví ji.",
+        "en": "A security rule only records a suspicious action and raises an alert, without stopping it."
+      }
+    },
+    {
+      "id": "microsoft-graph",
+      "term": {
+        "cs": "Microsoft Graph",
+        "en": "Microsoft Graph"
+      },
+      "aliases": [
+        "Microsoft Graph",
+        "Microsoft Graphu"
+      ],
+      "short": {
+        "cs": "Jednotné rozhraní (API), přes které aplikace a skripty čtou a mění data Microsoftu 365, třeba uživatele, soubory nebo přehledy využití.",
+        "en": "A single interface (API) apps and scripts use to read and change Microsoft 365 data, such as users, files or usage reports."
       }
     }
   ]

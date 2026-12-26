@@ -1,114 +1,6 @@
 {
   "tips": [
     {
-      "slug": "tip-claude-cowork-builtin-browser",
-      "category": "tools",
-      "theme": "claude",
-      "verified": true,
-      "eventDate": "2026-08-26",
-      "title": {
-        "cs": "Claude Cowork má vlastní vestavěný prohlížeč",
-        "en": "Claude Cowork gets its own built-in browser"
-      },
-      "summary": {
-        "cs": "Anthropic 26. srpna přidal do Claude Cowork na desktopu vestavěný prohlížeč — nic se neinstaluje, běží v postranním panelu a nesahá na tvé vlastní záložky ani přihlášení. Claude si během Cowork úkolů pamatuje přihlášení na webech mezi jednotlivými relacemi, takže se nemusíš přihlašovat pořád znovu. Je dostupný na Pro, Max a Team plánech.",
-        "en": "Anthropic added a built-in browser to Claude Cowork on desktop on August 26 — nothing to install, running in a side panel that never touches your own tabs or logins. Claude remembers your website logins across Cowork sessions, so you do not sign in again each time. Available on Pro, Max, and Team plans."
-      },
-      "why": {
-        "cs": "Zapneš ho v appce Claude Desktop pod Settings → Cowork → Preferred browser — vyber si vestavěný prohlížeč místo Claude v Chrome, když chceš mít webovou část úkolu oddělenou od vlastního prohlížení.",
-        "en": "Turn it on in the Claude Desktop app under Settings, then Cowork, then Preferred browser — pick the built-in browser instead of Claude in Chrome when you want the web part of a task kept separate from your own browsing."
-      },
-      "sources": [
-        {
-          "name": "Anthropic",
-          "url": "https://claude.com/blog/cowork-built-in-browser"
-        }
-      ],
-      "added": "2026-09-26",
-      "used": "2026-09-26"
-    },
-    {
-      "slug": "tip-chatgpt-live-plugins",
-      "category": "tools",
-      "theme": "chatgpt",
-      "verified": true,
-      "eventDate": "2026-09-23",
-      "title": {
-        "cs": "ChatGPT Live teď během hovoru umí použít pluginy",
-        "en": "ChatGPT Live can now use plugins during a call"
-      },
-      "summary": {
-        "cs": "OpenAI 23. září umožnilo appce Live na webu, iOS i Androidu používat pluginy a propojené appky přímo v hovoru — psané odpovědi sleduješ v chatu zároveň s tím, jak Live mluví. Akce potřebující schválení appka nechá potvrdit na obrazovce, hlasové schválení nejde. Dostupnost a oprávnění zůstávají stejné.",
-        "en": "OpenAI enabled Live on web, iOS, and Android to use plugins and connected apps during a voice call on September 23 — you can follow written responses in the chat as Live talks. Actions needing approval get confirmed on screen, since spoken approval is not supported. App availability and permissions stay the same."
-      },
-      "why": {
-        "cs": "V appce ChatGPT si během hovoru s Live řekni, ať použije konkrétní plugin nebo propojenou appku — pokud ji ještě nemáš připojenou, appka tě před použitím vyzve k přihlášení.",
-        "en": "During a Live call in the ChatGPT app, just ask it to use a specific plugin or connected app — if you have not connected it yet, the app will prompt you to sign in before using it."
-      },
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://help.openai.com/en/articles/20001274-chatgpt-voice"
-        }
-      ],
-      "added": "2026-09-26",
-      "used": "2026-09-26"
-    },
-    {
-      "slug": "tip-perplexity-hybrid-compute-mac",
-      "category": "tools",
-      "theme": "local",
-      "verified": true,
-      "eventDate": "2026-09-01",
-      "title": {
-        "cs": "Perplexity Computer umí počítat i lokálně na Macu",
-        "en": "Perplexity Computer can now run tasks locally on Mac"
-      },
-      "summary": {
-        "cs": "Perplexity 1. září spustilo Hybrid Compute na Macu — Computer si stáhne lokální model a část úkolů zpracuje přímo na počítači místo v cloudu. Na výběr jsou tři modely: Gemma 4 E4B, Qwen3.6 35B-A3B a vlastní model Perplexity. Funguje na Macu s Apple Silicon, macOS 15+, aspoň 24 GB paměti, pro Pro, Max a Enterprise.",
-        "en": "Perplexity launched Hybrid Compute on Mac on September 1 — Computer downloads a local model and handles part of a task on your machine instead of the cloud. Three models: Gemma 4 E4B, Qwen3.6 35B-A3B, and a Perplexity model. It needs Apple Silicon, macOS 15+, and 24GB memory, for Pro, Max, and Enterprise."
-      },
-      "why": {
-        "cs": "Zapneš to v nastavení appky Perplexity Computer — hodí se, když chceš citlivá data zpracovat na vlastním hardwaru místo posílání do cloudu.",
-        "en": "Turn it on in Perplexity Computer's settings — useful when you want sensitive data processed on your own hardware instead of sent to the cloud."
-      },
-      "sources": [
-        {
-          "name": "Perplexity",
-          "url": "https://www.perplexity.ai/hub/blog/introducing-hybrid-compute-on-mac"
-        }
-      ],
-      "added": "2026-09-26",
-      "used": "2026-09-26"
-    },
-    {
-      "slug": "tip-gemini-notebook-code-execution",
-      "category": "tools",
-      "theme": "notebooklm",
-      "verified": true,
-      "eventDate": "2026-07-16",
-      "title": {
-        "cs": "Gemini Notebook teď umí psát a spouštět kód",
-        "en": "Gemini Notebook can now write and run code"
-      },
-      "summary": {
-        "cs": "Google 16. července dal každému notebooku v Gemini Notebook vlastní zabezpečený cloudový počítač — umí psát a spouštět kód nad tvými zdroji pro hlubší analýzu dat. Platí to pro předplatitele Google AI Ultra a firemní účty s AI Ultra nebo AI Expanded přístupem, na běžné Pro účty na webu se to rozšíří v dalších týdnech.",
-        "en": "Google gave every notebook in Gemini Notebook its own secure cloud computer on July 16 — it can now write and run code against your sources for deeper analysis. It is available to AI Ultra subscribers and business accounts with AI Ultra or AI Expanded access, rolling out to Pro accounts on the web soon."
-      },
-      "why": {
-        "cs": "Pokud máš Google AI Ultra, zkus do Gemini Notebook nahrát datový soubor a požádat o analýzu — notebook si sám napíše a spustí kód, aniž bys cokoli instaloval.",
-        "en": "If you have Google AI Ultra, try uploading a data file to Gemini Notebook and asking for an analysis — the notebook writes and runs the code itself, nothing to install."
-      },
-      "sources": [
-        {
-          "name": "Google",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/"
-        }
-      ],
-      "added": "2026-09-26",
-      "used": "2026-09-26"
-    },
-    {
       "slug": "tip-claude-code-doctor-prompt-audit",
       "category": "tools",
       "theme": "claude",
@@ -8433,33 +8325,6 @@
       "used": "2026-12-14"
     },
     {
-      "slug": "tip-m365-copilot-studio-mistral-independent-processor",
-      "category": "tools",
-      "theme": "copilot",
-      "verified": true,
-      "eventDate": "2026-11-23",
-      "title": {
-        "cs": "Copilot Studio: Mistral Medium 3.5 běží mimo podmínky Microsoftu",
-        "en": "Copilot Studio: Mistral Medium 3.5 runs outside Microsoft’s terms"
-      },
-      "summary": {
-        "cs": "Microsoft 23. listopadu zpřístupnil v Copilot Studiu modely Mistral AI, zatím jen Mistral Medium 3.5 ve veřejném náhledu. Data zpracovává Mistral mimo prostředí Microsoftu, takže neplatí Product Terms ani dodatek o zpracování dat (DPA) a výstupy nemusí nést označení AI. Uživatelé potřebují licenci Microsoft 365 Copilot.",
-        "en": "On November 23, Microsoft made Mistral AI models available in Copilot Studio, for now only Mistral Medium 3.5 in public preview. Mistral processes the data outside Microsoft’s environments, so the Product Terms and Data Processing Addendum (DPA) don’t apply, and outputs may not be marked as AI-generated. Users need a Microsoft 365 Copilot license."
-      },
-      "why": {
-        "cs": "Zapíná ho AI nebo globální správce v centru pro správu Microsoft 365 > Copilot > Settings > AI providers operating as independent processors, pro vybrané uživatele či skupiny. Předtím to projdi s compliance.",
-        "en": "An AI or Global Administrator turns it on in Microsoft 365 admin center > Copilot > Settings > AI providers operating as independent processors, for chosen users or groups. Review it with compliance first."
-      },
-      "sources": [
-        {
-          "name": "Microsoft Learn",
-          "url": "https://learn.microsoft.com/en-us/copilot/implement/connect-mistral-ai-models"
-        }
-      ],
-      "added": "2026-12-14",
-      "used": null
-    },
-    {
       "slug": "tip-m365-copilot-chat-blocked-custom-policy-link",
       "category": "tools",
       "theme": "copilot",
@@ -8555,37 +8420,6 @@
       ],
       "added": "2026-12-15",
       "used": "2026-12-15"
-    },
-    {
-      "slug": "tip-claude-enterprise-plugins-api",
-      "category": "tools",
-      "theme": "claude",
-      "verified": true,
-      "eventDate": "2026-12-14",
-      "title": {
-        "cs": "Pro vývojáře: pluginy Claude Enterprise spravuješ přes API",
-        "en": "For developers: manage Claude Enterprise plugins via API"
-      },
-      "summary": {
-        "cs": "Anthropic 14. prosince uvolnil Plugins API pro Claude Enterprise (obecně dostupné): správci nahrají pluginy a jejich verze ze svých nástrojů a pipeline, zvolí verzi pro členy, určí, kdo smí plugin používat, a stáhnou soubory ke kontrole. Nejde v Claude Platform ani u organizací s HIPAA.",
-        "en": "On December 14, Anthropic made the Plugins API generally available for Claude Enterprise: admins upload plugins and versions from their own tools and pipelines, choose the version members get, control who can use each plugin and download files for review. It isn’t available on Claude Platform or with HIPAA."
-      },
-      "why": {
-        "cs": "Klíč Enterprise Admin API vytvoří primární vlastník v Organization settings > API, s oprávněním read:plugins nebo write:plugins. Pluginy přidané ručně v claude.ai se v inventáři objeví také.",
-        "en": "The Primary Owner creates an Enterprise Admin API key in Organization settings > API, with read:plugins or write:plugins scope. Plugins added manually in claude.ai also show up in the inventory."
-      },
-      "sources": [
-        {
-          "name": "Anthropic",
-          "url": "https://platform.claude.com/docs/en/manage-claude/plugins-api"
-        },
-        {
-          "name": "Anthropic",
-          "url": "https://claude.com/changelog/plugins-api-is-generally-available"
-        }
-      ],
-      "added": "2026-12-15",
-      "used": null
     },
     {
       "slug": "tip-teams-recording-transcription-audio-announcement",
@@ -9336,6 +9170,64 @@
       ],
       "added": "2026-12-13",
       "used": "2026-12-25"
+    },
+    {
+      "slug": "tip-m365-copilot-workspaces-add-search-results",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-12-15",
+      "title": {
+        "cs": "Výsledek hledání přidáš rovnou do Copilot Workspaces",
+        "en": "Add a search result straight to Copilot Workspaces"
+      },
+      "summary": {
+        "cs": "V aplikaci Microsoft 365 Copilot na webu jde výsledek hledání přidat jako odkaz do Copilot Workspaces: u výsledku otevři nabídku (...), zvol Add to > Workspaces a vyber pracovní prostor. Odkaz pak zůstane mezi podklady, se kterými Copilot v daném prostoru pracuje.",
+        "en": "In the Microsoft 365 Copilot app on the web, you can add a search result to Copilot Workspaces as a reference: open the (...) menu next to the result, choose Add to > Workspaces and pick a workspace. The reference then stays among the sources Copilot uses in that workspace."
+      },
+      "why": {
+        "cs": "Hodí se při přípravě podkladů k projektu: zdroj nemusíš hledat znovu. Funkce Copilota se zavádějí postupně, takže ji někteří uživatelé ve firmě uvidí dřív než jiní.",
+        "en": "Handy when gathering material for a project: you don’t have to find the source again. Copilot features roll out gradually, so some people in your company will see it before others."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes"
+        }
+      ],
+      "added": "2026-12-26",
+      "used": "2026-12-26"
+    },
+    {
+      "slug": "tip-claude-enterprise-plugins-api",
+      "category": "tools",
+      "theme": "claude",
+      "verified": true,
+      "eventDate": "2026-12-14",
+      "title": {
+        "cs": "Pro správce: pluginy Claude Enterprise spravuješ přes API",
+        "en": "For admins: manage Claude Enterprise plugins via API"
+      },
+      "summary": {
+        "cs": "Anthropic 14. prosince uvolnil Plugins API pro způsobilé organizace Claude Enterprise (obecně dostupné): správci nahrají pluginy a jejich verze ze svých nástrojů, zvolí verzi pro členy, určí, kdo smí plugin používat, a stáhnou soubory ke kontrole. Nejde v Claude Platform ani se zapnutou HIPAA readiness.",
+        "en": "On December 14, Anthropic made the Plugins API generally available for eligible Claude Enterprise organizations: admins upload plugins and versions from their own tools, choose the version members get, control who can use each plugin and download files for review. It isn’t available on Claude Platform or with HIPAA readiness on."
+      },
+      "why": {
+        "cs": "Klíč Enterprise Admin API vytvoří primární vlastník v Organization settings > API, s oprávněním jen ke čtení, nebo i k publikování. Pluginy přidané ručně v claude.ai se v přehledu objeví také.",
+        "en": "The Primary Owner creates an Enterprise Admin API key in Organization settings > API, with read-only or publishing scope. Plugins added manually in claude.ai also show up in the list."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://platform.claude.com/docs/en/manage-claude/plugins-api"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/plugins-api-is-generally-available"
+        }
+      ],
+      "added": "2026-12-15",
+      "used": "2026-12-26"
     }
   ]
 }
