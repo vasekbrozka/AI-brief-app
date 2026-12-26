@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-26",
+  "sample": false,
+  "headline": {
+    "cs": "Copilot Studio má GPT-6.3 Astra jako obecně dostupný model",
+    "en": "Copilot Studio lists GPT-6.3 Astra as generally available"
+  },
+  "items": [
+    {
+      "id": "2026-12-26-microsoft-copilot-studio-gpt-6-3-astra-ga",
+      "kind": "news",
+      "category": "tools",
+      "highlight": true,
+      "verified": true,
+      "eventDate": "2026-12-16",
+      "title": {
+        "cs": "Copilot Studio má GPT-6.3 Astra jako obecně dostupný model",
+        "en": "Copilot Studio lists GPT-6.3 Astra as generally available"
+      },
+      "summary": {
+        "cs": "Microsoft v seznamu modelů Copilot Studia uvádí GPT-6.3 Astra jako obecně dostupný od 16. prosince. Podle dokumentace chce Microsoft každý obecně dostupný model v Copilot Studiu držet šest měsíců a o vyřazení dát vědět 60 dní předem. Starší GPT-6 Sol skončí 15. února 2027, nahradí ho GPT-6.2 Sol.",
+        "en": "Microsoft’s Copilot Studio model list shows GPT-6.3 Astra as generally available since December 16. Per the documentation, Microsoft aims to keep each generally available model for six months and give 60 days’ notice before retirement. The older GPT-6 Sol retires on February 15, 2027, replaced by GPT-6.2 Sol."
+      },
+      "why": {
+        "cs": "Agenty na GPT-6 Sol otestuj s GPT-6.2 Sol do 15. února. Modely GPT provozované OpenAI jdou použít jen se zapnutým nastavením OpenAI jako subprocesora; v EU spadají modely GPT do hranice dat EU.",
+        "en": "Test agents on GPT-6 Sol with GPT-6.2 Sol before February 15. GPT models operated by OpenAI work only with the OpenAI subprocessor setting on; in the EU, GPT models fall within the EU Data Boundary."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/microsoft-copilot-studio/agents-experience/authoring-agent-model-availability"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-openai-chatgpt-enterprise-live-1-2-screen-sharing",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-18",
+      "title": {
+        "cs": "ChatGPT Enterprise dostává Live 1.2 se sdílením obrazovky",
+        "en": "ChatGPT Enterprise gets Live 1.2 with screen sharing"
+      },
+      "summary": {
+        "cs": "OpenAI 18. prosince začala zavádět hlasový model Live 1.2 do způsobilých pracovních prostorů ChatGPT Enterprise a Edu, pro hlas v Chatu i ve Work. Pokud to oprávnění prostoru dovolí, členové můžou při hovoru sdílet kameru nebo obrazovku, zatím jen v aplikacích pro iOS a Android.",
+        "en": "On December 18, OpenAI began rolling out the Live 1.2 voice model to eligible ChatGPT Enterprise and Edu workspaces, for voice in Chat and Work. If workspace permissions allow, members can share their camera or screen during a call, for now only in the iOS and Android apps."
+      },
+      "why": {
+        "cs": "Správce Enterprise vypne Share screen and video in Voice, aniž by vypnul hlas. Při placení kredity stojí hlas 1,25 kreditu za minutu, při účtování v dolarech 0,05 USD za minutu plus tokeny.",
+        "en": "Enterprise admins can turn off Share screen and video in Voice without turning off audio. On credit pricing, voice costs 1.25 credits per minute; on USD billing, $0.05 per minute plus tokens."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/10128477-chatgpt-enterprise-edu-release-notes"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/8400625-voice-chat-faq"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-microsoft-copilot-studio-defender-blocking-rules-retired",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-23",
+      "title": {
+        "cs": "Copilot Studio: staré blokování v Defenderu skončilo 23. prosince",
+        "en": "Copilot Studio: old Defender blocking setup retired December 23"
+      },
+      "summary": {
+        "cs": "Microsoft 23. prosince ukončil dosavadní připojení agentů Copilot Studia k ochraně v reálném čase v Microsoft Defenderu. Stávající nastavení blokování se automaticky nepřeneslo: agenti, na které nemíří zapnuté pravidlo blokování v nové ochraně, běží v režimu auditu, tedy hlásí výstrahy, ale akce neblokují.",
+        "en": "On December 23, Microsoft retired the old way of connecting Copilot Studio agents to real-time protection in Microsoft Defender. Existing blocking settings did not migrate automatically: agents not covered by an enabled blocking rule in the new protection run in audit mode, raising alerts without blocking actions."
+      },
+      "why": {
+        "cs": "Ověř se správcem zabezpečení, že starou integraci vypnul a pravidla blokování znovu vytvořil v Defenderu. U agentů Copilot Studia ochrana zatím hodnotí jen volání nástrojů.",
+        "en": "Check with your security admin that the old integration is off and blocking rules were re-created in Defender. For Copilot Studio agents, protection currently evaluates only tool calls."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/defender-xdr/security-for-ai/ai-agent-real-time-protection"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-microsoft-graph-copilot-agent-usage-reports-beta",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-16",
+      "title": {
+        "cs": "Graph v betě ukáže využití jednotlivých agentů Copilotu",
+        "en": "Graph beta reports usage of individual Copilot agents"
+      },
+      "summary": {
+        "cs": "Microsoft podle dokumentace z 16. prosince přidal do rozhraní Package Management API pro Copilot přehledy využití (náhled, jen v betě Microsoft Graph). Pro jeden balíček či agenta vrátí aktivitu jednotlivých uživatelů, pro jednoho uživatele zase agenty, které používal. Odliší nedostupný údaj od naměřené nuly a jména uživatelů vrátí jen na vyžádání.",
+        "en": "Per documentation dated December 16, Microsoft added usage reports to the Copilot package management API (preview, Microsoft Graph beta only). For one package or agent they return per-user activity; for one user, the agents they used. They separate unavailable counts from a measured zero and return user names only on request."
+      },
+      "why": {
+        "cs": "Hodí se k měření adopce konkrétních agentů. Potřebuješ licenci Microsoft Agent 365 a oprávnění Reports.Read.All; beta API Microsoft v produkčních aplikacích nepodporuje.",
+        "en": "Useful for measuring adoption of specific agents. You need a Microsoft Agent 365 license and the Reports.Read.All permission; Microsoft doesn’t support beta APIs in production apps."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/microsoft-365/copilot/extensibility/whats-new"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackagedetail-agentusage"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-tip-m365-copilot-workspaces-add-search-results",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-15",
+      "title": {
+        "cs": "Výsledek hledání přidáš rovnou do Copilot Workspaces",
+        "en": "Add a search result straight to Copilot Workspaces"
+      },
+      "summary": {
+        "cs": "V aplikaci Microsoft 365 Copilot na webu jde výsledek hledání přidat jako odkaz do Copilot Workspaces: u výsledku otevři nabídku (...), zvol Add to > Workspaces a vyber pracovní prostor. Dřív bylo potřeba podklady sbírat a třídit ručně mimo tento postup.",
+        "en": "In the Microsoft 365 Copilot app on the web, you can add a search result to Copilot Workspaces as a reference: open the (...) menu next to the result, choose Add to > Workspaces and pick a workspace. Before, you had to gather and organize sources by hand outside this flow."
+      },
+      "why": {
+        "cs": "Hodí se při přípravě podkladů pro tým: zdroj skončí rovnou ve sdíleném prostoru, se kterým Copilot pracuje. Poznámky k vydání uvádějí jen web.",
+        "en": "Handy when preparing material for a team: the source lands straight in the shared workspace Copilot works with. The release notes list only the web."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-tip-claude-enterprise-plugins-api",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-14",
+      "title": {
+        "cs": "Pro vývojáře: pluginy Claude Enterprise spravuješ přes API",
+        "en": "For developers: manage Claude Enterprise plugins via API"
+      },
+      "summary": {
+        "cs": "Anthropic 14. prosince uvolnil Plugins API pro Claude Enterprise (obecně dostupné): správci nahrají pluginy a jejich verze ze svých nástrojů a pipeline, zvolí verzi pro členy, určí, kdo smí plugin používat, a stáhnou soubory ke kontrole. Nejde v Claude Platform ani u organizací s HIPAA.",
+        "en": "On December 14, Anthropic made the Plugins API generally available for Claude Enterprise: admins upload plugins and versions from their own tools and pipelines, choose the version members get, control who can use each plugin and download files for review. It isn’t available on Claude Platform or with HIPAA."
+      },
+      "why": {
+        "cs": "Klíč Enterprise Admin API vytvoří primární vlastník v Organization settings > API, s oprávněním read:plugins nebo write:plugins. Pluginy přidané ručně v claude.ai se v inventáři objeví také.",
+        "en": "The Primary Owner creates an Enterprise Admin API key in Organization settings > API, with read:plugins or write:plugins scope. Plugins added manually in claude.ai also show up in the inventory."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://platform.claude.com/docs/en/manage-claude/plugins-api"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/plugins-api-is-generally-available"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-tip-workspace-studio-per-step-approvals",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-14",
+      "title": {
+        "cs": "Workspace Studio: krok toku počká na tvé schválení",
+        "en": "Workspace Studio: flow steps can wait for your approval"
+      },
+      "summary": {
+        "cs": "Google 14. prosince přidal do Workspace Studia volbu My approval required: tok se před vybraným krokem zastaví a počká na tvé schválení. Spouštět toky jde nově i vlastními štítky Gmailu a krok Send a webhook přijme vlastní hlavičky HTTP.",
+        "en": "On December 14, Google added a My approval required option to Workspace Studio: a flow pauses before the chosen step until you approve. Flows can now also start from custom Gmail labels, and the Send a webhook step accepts custom HTTP headers."
+      },
+      "why": {
+        "cs": "V konfiguraci kroku zapni My approval required (výchozí vypnuto); krok dostane štítek Approval required. Pro tarify Business a Enterprise, nová nastavení pro správce nepřibyla.",
+        "en": "Turn on My approval required in the step’s configuration (off by default); the step gets an Approval required badge. Business and Enterprise plans; no new admin controls."
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "date": "2026-12-31",
+      "title": {
+        "cs": "Copilot Business: akční ceny přes partnery CSP platí do 31. prosince",
+        "en": "Copilot Business: CSP promotional pricing ends December 31"
+      },
+      "note": {
+        "cs": "Způsobilí zákazníci přes partnery (CSP) mají Copilot Business o 15 % levněji (1–300 licencí, roční předplatné s roční platbou), balíček Business Basic + Copilot Business o 25 %.",
+        "en": "Eligible customers buying through CSP partners get Copilot Business at 15% off (1–300 seats, annual term and billing) and 25% off the Business Basic + Copilot Business bundle."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/partner-center/announcements/2026-october"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2026-12-31",
+      "title": {
+        "cs": "Power Apps Vibe: po 31. prosinci aplikace neotevřeš",
+        "en": "Power Apps Vibe: apps become inaccessible after December 31"
+      },
+      "note": {
+        "cs": "Editace skončila 30. 11.; do 31. 12. aplikaci převede do Copilot Studia tlačítko Migrate app (jen ve Vibe preview, jen pro editory), jinak stáhni kód. Převedená aplikace čerpá Copilot Credits.",
+        "en": "Editing ended November 30; until December 31, Migrate app (only in Vibe preview, editors only) moves an app to Copilot Studio, or download the code. Migrated apps draw Copilot Credits."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-apps/vibe/migrate-apps"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-15",
+      "title": {
+        "cs": "Purview: od 15. ledna staré zásady Teams přestanou platit pro interakce Copilota",
+        "en": "Purview: legacy Teams policies stop covering Copilot interactions January 15"
+      },
+      "note": {
+        "cs": "Zásady „Teams chats and Copilot interactions“ pokryjí jen Teams, interakce s Copilotem (i starší) už ne. Potřebuje-li firma uchovávání či mazání, založ včas zásadu Copilot Experiences (uplatnění až 7 dní).",
+        "en": "‘Teams chats and Copilot interactions’ policies become Teams-only, excluding Copilot interactions, even earlier ones. Need retention or deletion? Create a Copilot Experiences policy early; applying takes up to a week."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/purview/create-retention-policies"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-15",
+      "title": {
+        "cs": "ChatGPT a Codex končí 15. ledna podporu Maců s Intelem",
+        "en": "ChatGPT and Codex end Intel Mac support January 15"
+      },
+      "note": {
+        "cs": "Desktopová aplikace ChatGPT, Codex CLI a rozšíření Codex do IDE ztratí na Macích s Intelem oficiální podporu; stávající instalace se nevypnou. Na Macu s Apple silicon nahraď Intel verzi nativní.",
+        "en": "The ChatGPT desktop app, Codex CLI and Codex IDE extension lose official support on Intel Macs; existing installations won’t be disabled. Apple silicon Macs: swap Intel builds for native."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-15",
+      "title": {
+        "cs": "Power BI: samostatný Copilot končí 15. ledna",
+        "en": "Power BI: standalone Copilot ends January 15"
+      },
+      "note": {
+        "cs": "Do 15. ledna funguje jen se zapnutým samostatným nastavením tenantu; opětovné zapnutí termín neposune. Uživatele převeď na Microsoft Copilot v Power BI a Fabricu (zatím preview).",
+        "en": "Until January 15 it works only with its separate tenant setting on; re-enabling it doesn't extend the date. Move users to Microsoft Copilot in Power BI and Fabric (preview)."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/fabric/iq/connectors/copilot-power-bi-fabric"
+        }
+      ],
+      "tentative": false
+    }
+  ]
+}
