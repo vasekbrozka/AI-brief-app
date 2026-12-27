@@ -2,8 +2,8 @@
   "date": "2026-12-27",
   "sample": false,
   "headline": {
-    "cs": "Copilot Business: 15% sleva přes CSP prodloužena do června",
-    "en": "Copilot Business: 15% CSP discount extended to June"
+    "cs": "Copilot Business: sleva až 15 % do 30. června",
+    "en": "Copilot Business: up to 15% off through June 30"
   },
   "items": [
     {
@@ -14,16 +14,16 @@
       "verified": true,
       "eventDate": "2026-12-16",
       "title": {
-        "cs": "Copilot Business: 15% sleva přes CSP prodloužena do června",
-        "en": "Copilot Business: 15% CSP discount extended to June"
+        "cs": "Copilot Business: sleva až 15 % do 30. června",
+        "en": "Copilot Business: up to 15% off through June 30"
       },
       "summary": {
-        "cs": "Microsoft 16. prosince v oznámení pro partnery prodloužil akční slevu až 15 % na Microsoft 365 Copilot Business přes CSP do 30. června 2027; původně měla skončit 31. prosince. Nová akce pro Microsoft 365 E7 dává při nákupu aspoň 300 nových licencí do 31. března kredity Copilota za 7 500 USD na šest měsíců.",
-        "en": "In a December 16 partner announcement, Microsoft extended the up-to-15% promotion on Microsoft 365 Copilot Business through CSP partners to June 30, 2027; the October announcement had it ending December 31. A new Microsoft 365 E7 offer gives customers buying at least 300 new licenses by March 31 $7,500 in Copilot Credits for six months."
+        "cs": "Microsoft 16. prosince v oznámení pro partnery prodloužil slevu až 15 % na Copilot Business přes CSP do 30. června 2027, místo 31. prosince. Neziskové organizace podle oznámení ze 17. prosince nově můžou spojit komerční akce 15, 20 nebo 30 % s 15% neziskovou slevou na Microsoft 365 Copilot; 40% akce končí 31. prosince.",
+        "en": "In a December 16 partner announcement, Microsoft extended the up-to-15% Microsoft 365 Copilot Business promotion through CSP to June 30, 2027, instead of December 31. Per December 17, eligible nonprofits can now combine 15%, 20% or 30% commercial promotions with the 15% nonprofit offer on Microsoft 365 Copilot; the 40% promotion ends December 31."
       },
       "why": {
-        "cs": "Nabídky Copilot Business přes CSP můžeš i po Novém roce kalkulovat se slevou. Balíček Business Basic s Copilot Business za −25 % prosincové oznámení neprodlužuje, podle říjnového platí do 31. prosince.",
-        "en": "You can keep pricing Copilot Business CSP quotes with the discount after New Year. The December notice doesn’t extend the 25%-off Business Basic plus Copilot Business bundle, which per October runs to December 31."
+        "cs": "Sleva platí pro způsobilé zákazníky; podmínky ověř v Copilot Business Promo FAQ a uveď správné Promo ID. Balíček Business Basic s Copilot Business za −25 % prosinec nezmiňuje, podle října končí 31. prosince.",
+        "en": "It applies to eligible customers; check the Copilot Business Promo FAQ and quote the right Promo ID. December doesn’t mention the 25%-off Business Basic plus Copilot Business bundle, which per October ends December 31."
       },
       "sources": [
         {
@@ -47,12 +47,12 @@
         "en": "See Copilot Credits across many tenants at once (preview)"
       },
       "summary": {
-        "cs": "Microsoft 18. prosince oznámil partnerům veřejný náhled správy nákladů přes více tenantů v centru pro správu Microsoft 365. V rozsahu All tenants vidí partner přes GDAP nebo firma s více tenanty spotřebu kreditů Copilota po tenantech, uživatelích, skupinách a službách a šablonou založí zásadu útraty v každém vybraném tenantu.",
+        "cs": "Microsoft 18. prosince oznámil partnerům veřejný náhled správy nákladů přes více tenantů v centru pro správu Microsoft 365. Partner, který zákazníky spravuje přes GDAP, i firma s více tenanty v rozsahu All tenants vidí spotřebu kreditů Copilota po tenantech, uživatelích, skupinách a službách a šablonou založí výdajovou zásadu ve vybraných tenantech.",
         "en": "On December 18, Microsoft announced to partners a public preview of multi-tenant cost management in the Microsoft 365 admin center. In the All tenants scope, a partner using GDAP or a multi-tenant company sees Copilot Credit use by tenant, user, group and service, and a template creates spending policies in selected tenants."
       },
       "why": {
-        "cs": "Přehled ukáže tenanty bez zásady útraty nebo bez vynutitelného limitu. Šablona se se zásadou nepropojí, pozdější úpravy se nepřenesou; částky a faktury dál hledej v Azure nebo Partner Center.",
-        "en": "The overview flags tenants with no spending policy or no enforceable limit. A template doesn’t stay linked to the policies, so later edits don’t carry over; amounts and invoices remain in Azure or Partner Center."
+        "cs": "Přehled ukáže tenanty bez výdajové zásady nebo bez nastavených limitů. Zásady ze šablony s ní nezůstanou propojené, pozdější změny se nepřenesou. Dostupnost se podle Microsoftu liší podle způsobilosti a fáze zavádění.",
+        "en": "The overview flags tenants with no spending policy or no limits set. Template-made policies don’t stay linked, so later edits don’t carry over. Availability varies by eligibility and rollout status, Microsoft says."
       },
       "sources": [
         {
@@ -72,16 +72,16 @@
       "verified": true,
       "eventDate": "2026-12-22",
       "title": {
-        "cs": "Claude Desktop přes Bedrock: servery MCP zablokuje nový klíč",
-        "en": "Claude Desktop via Bedrock: new key blocks MCP servers"
+        "cs": "Claude Desktop (Bedrock, Foundry): nový klíč odřízne servery MCP z Claude Code",
+        "en": "Claude Desktop (Bedrock, Foundry): new key cuts Claude Code MCP servers"
       },
       "summary": {
-        "cs": "Anthropic 22. prosince vydal Claude Desktop 19.56994.1 pro nasazení s modely od vlastního poskytovatele, třeba Amazon Bedrock nebo Microsoft Foundry. Servery MCP ze souborů Claude Code uživatelů a repozitářů nově zablokuje klíč strictPluginOnlyCustomization. Dosavadní ochrana přes managedMcpServers podle poznámek k vydání přestane platit nejdříve 6. ledna 2027.",
-        "en": "On December 22, Anthropic released Claude Desktop 19.56994.1 for deployments using models from a provider of your choice, such as Amazon Bedrock or Microsoft Foundry. A new strictPluginOnlyCustomization key blocks MCP servers from users’ and repositories’ Claude Code files. Per the release notes, protection via managedMcpServers ends January 6, 2027 at the earliest."
+        "cs": "Anthropic 22. prosince vydal Claude Desktop 19.56994.1 pro nasazení s modely od vlastního poskytovatele, třeba Amazon Bedrock nebo Microsoft Foundry. Servery MCP ze souborů Claude Code uživatelů a projektů nově zablokuje klíč strictPluginOnlyCustomization s hodnotou mcp. Dosavadní ochrana přes managedMcpServers podle poznámek k vydání skončí nejdříve 6. ledna 2027.",
+        "en": "On December 22, Anthropic released Claude Desktop 19.56994.1 for deployments using models from a provider of your choice, such as Amazon Bedrock or Microsoft Foundry. Setting strictPluginOnlyCustomization to mcp now blocks MCP servers from users’ and projects’ Claude Code files. Per the release notes, protection via managedMcpServers ends January 6, 2027 at the earliest."
       },
       "why": {
-        "cs": "Spoléháš-li na managedMcpServers, aktualizuj všechna zařízení na 19.56994.1 a teprve pak klíč nastav. Nová verze se také jednou za server zeptá, než pošle či uloží první soubor.",
-        "en": "If you rely on managedMcpServers, update every device to 19.56994.1 first, then set the key. The new version also asks once per server before it sends or saves the first file."
+        "cs": "Spoléháš-li na managedMcpServers, aktualizuj nejdřív všechna zařízení na 19.56994.1, pak klíč nastav. Se zapnutými přenosy souborů u spravovaných serverů MCP se nová verze u každého serveru jednou zeptá před prvním souborem.",
+        "en": "If you rely on managedMcpServers, update every device to 19.56994.1 first, then set the key. With file transfers to managed MCP servers on, the new version asks once per server before the first file."
       },
       "sources": [
         {
@@ -101,21 +101,25 @@
       "verified": true,
       "eventDate": "2026-11-17",
       "title": {
-        "cs": "Business Analytics ukáže náklady i přínos AI (Frontier)",
-        "en": "Business Analytics shows AI cost and value (Frontier)"
+        "cs": "Business Analytics ukáže náklady a využití AI (Frontier)",
+        "en": "Business Analytics shows AI cost and usage (Frontier)"
       },
       "summary": {
-        "cs": "Microsoft 17. listopadu na Ignite spustil v programu Frontier aplikaci Agent 365 Business Analytics. Na jednom místě ukazuje využití, náklady a prognózu útraty u Microsoft 365 Copilota, Copilot Coworku, agentů a GitHub Copilotu, i to, k čemu lidé AI používají. Stránka Agents spojuje dřívější Copilot Agent Dashboard a Agent 365 Dashboard.",
+        "cs": "Microsoft 17. listopadu na Ignite začal v programu Frontier zavádět aplikaci Agent 365 Business Analytics. Na jednom místě ukazuje využití, náklady a prognózu útraty u Microsoft 365 Copilota, Copilot Coworku, agentů a GitHub Copilotu, i to, k čemu lidé AI používají. Stránka Agents spojuje dřívější Copilot Agent Dashboard a Agent 365 Dashboard.",
         "en": "At Ignite on November 17, Microsoft began rolling out the Agent 365 Business Analytics app in Frontier. It shows usage, cost and spend forecasts for Microsoft 365 Copilot, Copilot Cowork, agents and GitHub Copilot in one place, plus what people use AI for. Its Agents page merges the Copilot Agent Dashboard and Agent 365 Dashboard."
       },
       "why": {
-        "cs": "Otevřeš ji na aka.ms/a365analytics. Podle dokumentace chce tenant aspoň 50 přidělených licencí Copilota, náklady ukáže jen u služeb se zásadou útraty a data cizích agentů vyžadují licenci Agent 365.",
-        "en": "Open it at aka.ms/a365analytics. Per the documentation, the tenant needs at least 50 assigned Copilot licenses, costs appear only for services with a spending policy, and third-party agent data needs an Agent 365 license."
+        "cs": "Na aka.ms/a365analytics k ní mají výchozí přístup tři nejvyšší úrovně vedení a globální správci, ostatním ho přidělí správce. Tenant podle dokumentace vyžaduje aspoň 50 licencí Copilota, náklady ukáže jen u služeb s výdajovou zásadou.",
+        "en": "At aka.ms/a365analytics, the top three leadership layers and global admins get access by default; admins assign others. The tenant needs 50 Copilot licenses per the docs; costs show only for services with a spending policy."
       },
       "sources": [
         {
           "name": "Microsoft Learn",
           "url": "https://learn.microsoft.com/microsoft-agent-365/business-analytics/introduction"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/microsoft-agent-365/business-analytics/services/agents"
         },
         {
           "name": "Microsoft",
@@ -130,16 +134,16 @@
       "verified": true,
       "eventDate": "2026-12-22",
       "title": {
-        "cs": "Claude Desktop přes Bedrock hledá i ve starších chatech",
-        "en": "Claude Desktop via Bedrock searches earlier chats too"
+        "cs": "Claude Desktop (Bedrock, Foundry) čte starší chaty, jde to vypnout",
+        "en": "Claude Desktop (Bedrock, Foundry) reads earlier chats, can be turned off"
       },
       "summary": {
-        "cs": "Claude Desktop 19.56994.0 a novější z 22. prosince, nasazený s modely od vlastního poskytovatele, umí hledat a číst uživatelovy dřívější chaty a úlohy na zařízení, když se na ně v rozhovoru odvoláš. Podle dokumentace se předem neptá; relace Code nečte.",
-        "en": "Claude Desktop 19.56994.0 and later, from December 22 and deployed with models from your own provider, can search and read a user’s earlier chats and tasks on the device when you refer to them. Per the documentation, it doesn’t ask first; it doesn’t read Code sessions."
+        "cs": "Podle poznámek k vydání z 22. prosince umí Claude Desktop od verze 19.56994.0, nasazený s modely od vlastního poskytovatele, hledat a číst tvoje dřívější chaty a úlohy na zařízení, když se na ně odvoláš. Podle dokumentace se předem neptá; relace Claude Code nečte.",
+        "en": "Per December 22 release notes, Claude Desktop 19.56994.0 and later, deployed with models from your own provider, can search and read your earlier chats and tasks on the device when you refer to them. Per the docs, it doesn’t ask first and doesn’t read Claude Code sessions."
       },
       "why": {
-        "cs": "Uživatel to vypne v Nastavení volbou Search and reference chats. Správce to vypne všem přidáním dvou vestavěných nástrojů session_info do disabledBuiltinTools, tím ale vypne i hlavní chaty projektů.",
-        "en": "Users turn it off in Settings with Search and reference chats. Admins turn it off for everyone by adding the two built-in session_info tools to disabledBuiltinTools, which also turns off projects’ main chats."
+        "cs": "Uživatel to vypne v Nastavení volbou Search and reference chats. Správce všem přidáním mcp__session_info__list_sessions a mcp__session_info__read_transcript do disabledBuiltinTools; vypne tím ale i hlavní chaty projektů.",
+        "en": "Users turn it off in Settings with Search and reference chats. Admins do so for everyone by adding mcp__session_info__list_sessions and mcp__session_info__read_transcript to disabledBuiltinTools, which also turns off projects’ main chats."
       },
       "sources": [
         {
@@ -149,31 +153,6 @@
         {
           "name": "Anthropic",
           "url": "https://claude.com/docs/third-party/claude-desktop/chat"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-27-tip-google-chat-agents-section",
-      "kind": "tip",
-      "category": "tools",
-      "verified": true,
-      "eventDate": "2026-12-18",
-      "title": {
-        "cs": "Google Chat seskupí všechny AI agenty do sekce Agents",
-        "en": "Google Chat gathers AI agents in one section"
-      },
-      "summary": {
-        "cs": "Google 18. prosince přidal do Google Chatu na počítači, Androidu i iOS sekci Agents: na jednom místě najdeš rozhovory s agentem Gemini, týmovými minis i s vlastními a externími agenty. Oblíbené agenty připneš a sekci můžeš řadit, filtrovat a měnit jí velikost jako ostatní sekce.",
-        "en": "On December 18, Google added an Agents section to Google Chat on desktop, Android and iOS: conversations with the Gemini agent, team minis and custom or third-party agents sit in one place. Pin favorite agents and sort, filter or resize the section like any other."
-      },
-      "why": {
-        "cs": "Sekce se objeví sama, jakmile máš aspoň jednoho agenta; v mobilu aktualizuj Chat nebo Gmail. Správce ji nevypne, dostupné agenty dál určuje nastavení Gemini a instalace agentů.",
-        "en": "The section appears once you have at least one agent; on mobile, update Chat or Gmail. Admins can’t turn it off; Gemini and agent installation settings still decide which agents appear."
-      },
-      "sources": [
-        {
-          "name": "Google",
-          "url": "http://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html"
         }
       ]
     }
@@ -222,8 +201,8 @@
         "en": "ChatGPT and Codex end Intel Mac support January 15"
       },
       "note": {
-        "cs": "Desktopová aplikace ChatGPT, Codex CLI a rozšíření Codex do IDE ztratí na Macích s Intelem oficiální podporu; stávající instalace se nevypnou. Na Macu s Apple silicon nainstaluj nativní verzi.",
-        "en": "The ChatGPT desktop app, Codex CLI and Codex IDE extension lose official support on Intel Macs; existing installations won’t be disabled. Apple silicon Macs: swap Intel builds for native."
+        "cs": "Desktopová aplikace ChatGPT, Codex CLI a rozšíření Codex do IDE ztratí na Macích s Intelem oficiální podporu; stávající instalace se nevypnou. Na Macu s Apple Silicon nainstaluj nativní verzi.",
+        "en": "The ChatGPT desktop app, Codex CLI and Codex IDE extension lose official support on Intel Macs; existing installations won’t be disabled. Apple Silicon Macs: swap Intel builds for native."
       },
       "sources": [
         {
@@ -240,8 +219,8 @@
         "en": "Power BI: standalone Copilot ends January 15"
       },
       "note": {
-        "cs": "Do 15. ledna funguje jen se zapnutým samostatným nastavením organizace (tenantu); opětovné zapnutí termín neposune. Uživatele převeď na Microsoft Copilot v Power BI a Fabricu (zatím v náhledu).",
-        "en": "Until January 15 it works only with its separate tenant setting on; re-enabling it doesn't extend the date. Move users to Microsoft Copilot in Power BI and Fabric (preview)."
+        "cs": "Do 15. ledna funguje jen se zapnutým samostatným nastavením organizace (tenantu); opětovné zapnutí termín neposune. Uživatele převeď na Copilot v Power BI a Fabricu (náhled); Copilot v panelu sestavy zůstává.",
+        "en": "Until January 15 it needs its separate tenant setting on; re-enabling doesn't extend the date. Move users to Copilot in Power BI and Fabric (preview); the report-pane Copilot stays."
       },
       "sources": [
         {
@@ -273,8 +252,8 @@
         "en": "Copilot Cowork adds Claude Opus 5.6 and Sonnet 5.6"
       },
       "note": {
-        "cs": "Claude 5.6 se během pár dní dostal i do Copilot Coworku, ovšem mimo hranici dat EU a po povolení správcem.",
-        "en": "Claude 5.6 reached Copilot Cowork within days, though outside the EU Data Boundary and only after an admin opts in."
+        "cs": "Claude 5.6 se během pár dní dostal i do Copilot Coworku, ovšem mimo hranici dat EU; Opus 5.6 až po povolení správcem.",
+        "en": "Claude 5.6 reached Copilot Cowork within days, though outside the EU Data Boundary; Opus 5.6 only after an admin opts in."
       }
     },
     {
@@ -321,8 +300,8 @@
         "en": "ChatGPT Business and Enterprise: dot assistant takes meeting notes"
       },
       "note": {
-        "cs": "OpenAI přidal firemním tarifům ChatGPT zapisování schůzek na Macu, se souhlasem všech účastníků.",
-        "en": "OpenAI added meeting notes on the Mac to ChatGPT business plans, with every participant’s consent."
+        "cs": "OpenAI začal firemním tarifům ChatGPT zavádět zapisování schůzek na Macu, se souhlasem všech účastníků.",
+        "en": "OpenAI began rolling out Mac meeting notes to ChatGPT business plans, with every participant’s consent."
       }
     }
   ]

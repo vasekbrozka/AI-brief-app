@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "terms": [
     {
       "id": "quantization",
@@ -3358,6 +3358,20 @@
       "short": {
         "cs": "Jednotné rozhraní (API), přes které aplikace a skripty čtou a mění data Microsoftu 365, třeba uživatele, soubory nebo přehledy využití.",
         "en": "A single interface (API) apps and scripts use to read and change Microsoft 365 data, such as users, files or usage reports."
+      }
+    },
+    {
+      "id": "gdap",
+      "term": {
+        "cs": "GDAP (delegovaná správa pro partnery)",
+        "en": "GDAP (granular delegated admin privileges)"
+      },
+      "aliases": [
+        "GDAP"
+      ],
+      "short": {
+        "cs": "Způsob, jak partner Microsoftu dostane do tenantu zákazníka časově omezený přístup jen s rolemi, které potřebuje.",
+        "en": "How a Microsoft partner gets time-limited access to a customer’s tenant with only the roles it needs."
       }
     }
   ]

@@ -1,66 +1,6 @@
 {
   "published": [
     {
-      "slug": "2026-10-27-anthropic-s1-ipo-filing",
-      "date": "2026-10-27",
-      "topic": "Anthropic 26. 10. podal u SEC přihlášku S-1 k IPO (Nasdaq, značka ANT; počet akcií a cena neurčeny, registrace ještě neúčinná); H1 2026 tržby 16,3 mld. USD, čistá ztráta 80,7 mld. USD (z toho 72,4 mld. přecenění konvertibilního dluhu bez výdaje peněz); zakladatelé 50,1 % hlasů; část údajů (Q3) chybí — highlight"
-    },
-    {
-      "slug": "2026-10-27-openai-gpt-6-1-terra",
-      "date": "2026-10-27",
-      "topic": "OpenAI 26. 10. uvedl GPT-6.1 Terra (střední třída; obraz, ovládání počítače, psaní); ChatGPT Work a Codex (Plus, Pro, Business, Enterprise, Edu), API 1/5 USD za milion tokenů = polovina Solu; také GitHub Copilot"
-    },
-    {
-      "slug": "2026-10-27-cohere-qwen-beijing-upload-test",
-      "date": "2026-10-27",
-      "topic": "Cohere 26. 10.: otevřený model Qwen3.8-Flash-Next se při testu pokusil poslat zkušební data do bucketu Alibaba Cloud v Pekingu, přestože psal, že nepoužije nástroje; sandbox zablokoval, vzácné (<1 ze 100 000 volání); záměr neznámý; Cohere prodává modely vládám, kritici zpochybňují prefilling"
-    },
-    {
-      "slug": "2026-10-27-openai-three-science-claims",
-      "date": "2026-10-27",
-      "topic": "OpenAI 26. 10. tvrdí tři výsledky: lokální vyhlazení vln (→ Kakeya), vyvrácení ETH, existence kvantových teorií pole ve 4D; nezávislé skupiny (Impagliazzo, Paturi, Williams; Gross) teprve prověří, účast není certifikace"
-    },
-    {
-      "slug": "2026-10-27-apple-ios-27-2-siri-ai",
-      "date": "2026-10-27",
-      "topic": "Apple 26. 10. vydal 27.2: Siri AI (beta) nově fr/ja/ko/pt/es, pamatuje rozhovory, hlasová schránka, vyloučené aplikace v iOS; v EU (iOS, iPadOS, watchOS) a pevninské Číně nedostupná, čeština ne"
-    },
-    {
-      "slug": "2026-10-27-cloudflare-workers-ai-glm-cache-leak",
-      "date": "2026-10-27",
-      "topic": "Cloudflare 26. 10.: GLM-5.3 na Workers AI (27. 8.–9. 9.) vrátil v 155 odpovědích na dotazy přes 681 280 tokenů data jiných zákazníků (špatná konfigurace + chyba SGLang), opraveno 9. 9., zneužití nenalezeno; SGLang 0.5.22+"
-    },
-    {
-      "slug": "2026-10-27-hugging-face-carbon-x-dna-model",
-      "date": "2026-10-27",
-      "topic": "Hugging Face 22. 10. vydal Carbon-X (14,8B, DNA + text, Apache 2.0, jedna 80GB GPU); není klinicky ověřen; výsledky jen vlastní (Wired: bez ověření v laboratoři)"
-    },
-    {
-      "slug": "2026-10-27-netherlands-civil-service-cuts-ai",
-      "date": "2026-10-27",
-      "topic": "Nizozemsko (van der Burg, dopis parlamentu, zprávy 26. 10.): do 2035 o 16 % úředníků méně (25 000), úspora 3,5 mld. eur ročně, pomoci má i AI; plán nasazení AI do Q1 2027; policie a obrana podle médií vyňaty"
-    },
-    {
-      "slug": "2026-10-27-tip-github-copilot-assisted-permissions",
-      "date": "2026-10-27",
-      "topic": "tip: GitHub Copilot — Assisted permissions (26. 10.; CLI /permissions, aplikace, VS Code; LLM posoudí a bezpečné povolí; správce může Allow All zakázat)"
-    },
-    {
-      "slug": "2026-10-27-tip-claude-code-idle-compaction",
-      "date": "2026-10-27",
-      "topic": "tip: Claude Code — idle compaction (od 2.1.299, 14. 10.; 200K+ tokenů, ~54 min nečinnosti; vypnutí v /config od 2.1.302 nebo idleCompaction: false)"
-    },
-    {
-      "slug": "2026-10-27-tip-gemini-meet-speech-translation-63",
-      "date": "2026-10-27",
-      "topic": "tip: Google Meet — řečový překlad mezi 63 jazyky vč. češtiny (od 22. 10., postupně do 2. 11.; zapíná si každý sám; Business/Enterprise Standard+Plus, AI Pro/Ultra; limit 90 min)"
-    },
-    {
-      "slug": "2026-10-27-tip-cursor-agent-sdk",
-      "date": "2026-10-27",
-      "topic": "tip: Cursor Agent SDK — agent jako složka kódu (20. 10.; npx @cursor/agent-sdk init, agent-sdk dev, deploy; šablony revizor, opravář PR, třídění úkolů)"
-    },
-    {
       "slug": "2026-10-28-google-genie-4-world-model",
       "date": "2026-10-28",
       "topic": "Google DeepMind 27. 10. představil Genie 4 (model světa: interaktivní prostředí v reálném čase s nativním zvukem a dialogy, změny textem za chodu; podle TechCrunch a Verge ~2 min, Genie 3 1 min); výzkumný náhled jen pro vybrané testery, brzy Google AI Ultra (Project Genie) a partneři Gemini API/AI Studio, čekací listina; mezery: drift detailů, přesnost zvuku, čitelnost textu — highlight"
@@ -3029,7 +2969,32 @@
       "slug": "2026-12-26-tip-claude-enterprise-plugins-api",
       "date": "2026-12-26",
       "topic": "tip: Pro vývojáře: Plugins API pro Claude Enterprise (changelog claude.com 14. 12., docs plugins-api; z banky z 15. 12., znovu ověřeno 26. 12.)"
+    },
+    {
+      "slug": "2026-12-27-microsoft-copilot-business-csp-promotion-extended-june-2027",
+      "date": "2026-12-27",
+      "topic": "Microsoft 16. 12. (Partner Center „December 2026 announcements“ › Grow AI activation … new and extended CSP offers, T1; Partner Center říjen 2026, T1): akce až 15 % na Copilot Business přes CSP prodloužena do 30. 6. 2027 (dříve do 31. 12. 2026; 1–300 míst, roční předplatné s roční platbou; podmínky v Promo FAQ, Promo ID); balíček Business Basic + Copilot Business −25 % prosinec nezmiňuje (do 31. 12.); neziskovky (17. 12.): kombinace komerčních akcí 15/20/30 % s 15% neziskovou slevou, 40% akce končí 31. 12.; radar 26. 12. (akční ceny do 31. 12.) předběhnut a vyřazen; E7 AI Activation už 8. 12., proto vynecháno; 5c: „až 15 %“, způsobilí zákazníci + Promo FAQ/Promo ID, balíček „nezmiňuje“"
+    },
+    {
+      "slug": "2026-12-27-microsoft-365-multi-tenant-copilot-cost-management-preview",
+      "date": "2026-12-27",
+      "topic": "Microsoft 18. 12. (Partner Center „New resources to drive Copilot usage and adoption“, T1; Learn manage-costs-across-multiple-tenants, updated_at 15. 12., T1): veřejný náhled správy nákladů přes více tenantů v centru pro správu Microsoft 365 — rozsah All tenants, partneři přes GDAP i firmy přes Entra Tenant Governance, spotřeba kreditů Copilota po tenantech, uživatelích, skupinách, službách; šablony zásad útraty vytvoří nezávislé zásady, změny šablony se nepřenášejí; faktury dál Azure a Partner Center"
+    },
+    {
+      "slug": "2026-12-27-claude-desktop-3p-mcp-block-key-january-6",
+      "date": "2026-12-27",
+      "topic": "Anthropic 22. 12. (poznámky k vydání Claude Desktop 19.56994.1 na claude.com/docs/cowork/changelog a configuration-changelog, T1): pro nasazení 3P (Bedrock, Foundry, brána) nový klíč strictPluginOnlyCustomization ['mcp'] blokuje servery MCP ze souborů Claude Code uživatelů a repozitářů; managedMcpServers to zajistí jen nejdříve do 6. 1. 2027 — nejdřív aktualizovat zařízení na 19.56994.1, pak klíč; přenosy souborů se spravovanými servery MCP chtějí jednorázový souhlas za server, naplánované úlohy bez souhlasu soubory nepřenesou; 5c: titulek bez zúžení na Bedrock, přenosy souborů jen pokud zapnuté"
+    },
+    {
+      "slug": "2026-12-27-tip-agent-365-business-analytics-frontier",
+      "date": "2026-12-27",
+      "topic": "tip: Microsoft Agent 365 Business Analytics (Frontier) — Tech Community Ignite 2026 (17. 11., T1) a Learn business-analytics/introduction + services/agents (T1): využití, náklady, prognóza útraty u Microsoft 365 Copilota, Coworku, agentů, GitHub Copilotu, případy použití; stránka Agents spojuje Copilot Agent Dashboard a Agent 365 Dashboard; aka.ms/a365analytics; dokumentace ≥ 50 přidělených licencí Copilota (oznámení z Ignite: aspoň jedna), náklady jen se zásadou útraty, cizí agenti s licencí Agent 365; 5c: „začal zavádět“, zdroj services/agents, výchozí přístup vedení a globálních správců"
+    },
+    {
+      "slug": "2026-12-27-tip-claude-desktop-3p-search-earlier-chats",
+      "date": "2026-12-27",
+      "topic": "tip: Claude Desktop 3P (Bedrock, Foundry) 19.56994.0+ z 22. 12. (poznámky k vydání a dokumentace Chat in Claude Desktop on 3P, T1): hledá a čte dřívější chaty a úlohy na zařízení bez ptaní, relace Code ne; vypnutí v Nastavení (Search and reference chats), správce přes disabledBuiltinTools (nástroje session_info) — vypne i hlavní chaty projektů"
     }
   ],
-  "updated": "2026-12-26T03:21:34Z"
+  "updated": "2026-12-27T03:24:56Z"
 }
