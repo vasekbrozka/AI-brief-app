@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-28",
+  "sample": false,
+  "headline": {
+    "cs": "Claude 5.6 míří do Copilot Chatu, Wordu i Excelu",
+    "en": "Claude 5.6 heads to Copilot Chat, Word and Excel"
+  },
+  "items": [
+    {
+      "id": "2026-12-28-microsoft-copilot-chat-word-excel-claude-opus-sonnet-5-6",
+      "kind": "news",
+      "category": "tools",
+      "highlight": true,
+      "verified": true,
+      "eventDate": "2026-12-22",
+      "title": {
+        "cs": "Claude 5.6 míří do Copilot Chatu, Wordu i Excelu",
+        "en": "Claude 5.6 heads to Copilot Chat, Word and Excel"
+      },
+      "summary": {
+        "cs": "Microsoft 22. prosince začal zavádět Claude Opus 5.6 a Sonnet 5.6 do Copilot Chatu, Wordu, Excelu, PowerPointu a Copilot Studia, nejen do Coworku. Sonnet 5.6 běží s Anthropicem jako subprocesorem, takže platí podmínky a DPA Microsoftu a Anthropic data neuchovává. Opus 5.6 takto dostanou jen způsobilé organizace, ostatní musí povolit uchovávání dat.",
+        "en": "On December 22, Microsoft began rolling out Claude Opus 5.6 and Sonnet 5.6 to Copilot Chat, Word, Excel, PowerPoint and Copilot Studio, beyond Cowork. Sonnet 5.6 runs under Microsoft’s terms and DPA, with Anthropic as a subprocessor keeping no data. Opus 5.6 gets that only for eligible organizations; others must opt in to data retention."
+      },
+      "why": {
+        "cs": "Sonnet 5.6 tedy jde zapnout bez souhlasu s uchováváním dat. V hranici dat EU dál běží jen Opus a Sonnet 5.5; přístup k modelům Anthropicu řídíš v centru pro správu Microsoft 365.",
+        "en": "So Sonnet 5.6 can be turned on without opting in to data retention. Within the EU Data Boundary only Opus and Sonnet 5.5 run; you control Anthropic model access in the Microsoft 365 admin center."
+      },
+      "sources": [
+        {
+          "name": "Microsoft",
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-anthropics-claude-opus-5-6-and-claude-sonnet-5-6-in-microsoft-co/4584239"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connect-to-ai-subprocessor"
+        }
+      ],
+      "followsUp": {
+        "date": "2026-12-25",
+        "id": "2026-12-25-microsoft-copilot-cowork-claude-opus-sonnet-5-6-outside-eu",
+        "title": {
+          "cs": "Copilot Cowork nabízí Claude Opus 5.6 a Sonnet 5.6",
+          "en": "Copilot Cowork adds Claude Opus 5.6 and Sonnet 5.6"
+        }
+      }
+    },
+    {
+      "id": "2026-12-28-mckinsey-ai-token-spend-dashboard-no-cap",
+      "kind": "news",
+      "category": "business",
+      "verified": false,
+      "eventDate": "2026-12-23",
+      "title": {
+        "cs": "McKinsey hlídá útratu za AI přehledem, ne stropem",
+        "en": "McKinsey curbs AI spend with dashboards, not caps"
+      },
+      "summary": {
+        "cs": "Podle Financial Times z 23. prosince, jak je cituje The Next Web, finanční ředitel McKinsey a šéfka technologií obvolávají nejsilnější procento uživatelů AI, zda by nemohli méně. Pevný strop firma nezavedla; přehled ukazuje každému konzultantovi spotřebu, cenu a srovnání s kolegy. Tokenů za leden až září přibylo zhruba 30×, účet stoupl asi 6×.",
+        "en": "Per the Financial Times on December 23, cited by The Next Web, McKinsey’s CFO and tech leader are calling the top 1% of AI users to ask them to use less. No hard cap; a dashboard shows each consultant usage, cost and peer comparison. Tokens rose about 30× in January–September, the bill about 6×."
+      },
+      "why": {
+        "cs": "Případovka pro vlastní zavádění: místo limitu viditelnost nákladů a výuka levnějších modelů. Accenture podle The Next Web v říjnu omezil útratu za Claude na 29 USD měsíčně na osobu.",
+        "en": "A case study for your own rollout: cost visibility and coaching on cheaper models instead of a cap. Per The Next Web, Accenture capped Claude spending at $29 a month per person in October."
+      },
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/mckinsey-ai-spending-cfo-calls-top-users-ft"
+        },
+        {
+          "name": "Business Insider",
+          "url": "https://www.businessinsider.com/mckinsey-spotify-wrapped-recap-of-employees-ai-use-2026-12"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-tip-copilot-studio-agent-memory-portal",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-11",
+      "title": {
+        "cs": "Copilot Studio: agent ukáže, co si o tobě pamatuje",
+        "en": "Copilot Studio: agents show what they remember about you"
+      },
+      "summary": {
+        "cs": "Agenti z Copilot Studia postavení na Microsoft Copilot harness mají od listopadu obecně dostupnou paměť: pamatují si roli, preference a opravy každého uživatele zvlášť. Co o tobě agent ví, zjistíš dotazem „What do you remember about me?“ nebo v portálu paměti, kde jednotlivé záznamy smažeš.",
+        "en": "Since November, Copilot Studio agents built on the Microsoft Copilot harness have generally available memory: they remember each user’s role, preferences and corrections separately. Ask „What do you remember about me?“ or open the memory portal, where you can delete individual memories."
+      },
+      "why": {
+        "cs": "Portál otevřeš z úvodního upozornění Manage memories v Teams nebo Copilotu. Paměť se smaže po 28 dnech nečinnosti; agent s vlastním účtem má paměť sdílenou se všemi, kdo s ním pracují.",
+        "en": "Open the portal from the Manage memories first-run notice in Teams or Copilot. Memories are deleted after 28 days of inactivity; an agent with its own account shares memory with everyone who works with it."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/microsoft-copilot-studio/agents-experience/memory-manage-privacy"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/microsoft-copilot-studio/agents-experience/memory-overview"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/microsoft-copilot-studio/whats-new"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-tip-copilot-studio-knowledge-sources-admin-control",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-10-21",
+      "title": {
+        "cs": "Pro správce: Copilot Studio omezí zdroje znalostí agentů",
+        "en": "For admins: Copilot Studio limits agents’ knowledge sources"
+      },
+      "summary": {
+        "cs": "V centru pro správu Power Platform je od října v náhledu nastavení Knowledge sources for agents. Pro prostředí nebo skupinu prostředí určíš, zda agenti smějí čerpat ze SharePointu a OneDrivu, z veřejných webů a z nahraných dokumentů; u webů a SharePointu jde povolit či zakázat konkrétní adresy.",
+        "en": "Since October, the Power Platform admin center has a Knowledge sources for agents setting in preview. For an environment or environment group, you decide whether agents may use SharePoint and OneDrive, public websites and uploaded documents; for websites and SharePoint you can allow or deny specific URLs."
+      },
+      "why": {
+        "cs": "Najdeš ho v Security > Data and privacy. Zákaz nahrávání dokumentů nebrání přidat soubory ze SharePointu; nastavení skupiny prostředí v jednotlivém prostředí nezměníš.",
+        "en": "Find it under Security > Data and privacy. Blocking document uploads doesn’t stop adding files from SharePoint; a setting made for an environment group can’t be changed in a single environment."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-platform/admin/knowledge-sources-for-agents-rule"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/choose-knowledge-sources"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-tip-claude-api-mcp-connector-tool-images",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-18",
+      "title": {
+        "cs": "Pro vývojáře: Claude v API vidí obrázky z nástrojů MCP",
+        "en": "For developers: Claude on the API sees images from MCP tools"
+      },
+      "summary": {
+        "cs": "Anthropic 18. prosince spustil v betě Messages API změnu konektoru MCP: když nástroj na vzdáleném serveru MCP vrátí obrázek, Claude dostane skutečný obrázek místo řádku textu o tom, že nástroj obrázek vrátil.",
+        "en": "On December 18, Anthropic put an MCP connector change in beta on the Messages API: when a tool on a remote MCP server returns an image, Claude now gets the actual image instead of a line of text saying an image was returned."
+      },
+      "why": {
+        "cs": "Pro vývojáře, kteří připojují vzdálené servery MCP přímo z Messages API: pošli jako jedinou beta hlavičku MCP mcp-client-2026-11-21.",
+        "en": "For developers connecting remote MCP servers directly from the Messages API: send mcp-client-2026-11-21 as your only MCP beta header."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/mcp-tool-images-on-the-messages-api"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-connector"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "date": "2026-12-31",
+      "title": {
+        "cs": "Power Apps Vibe: po 31. prosinci aplikace neotevřeš",
+        "en": "Power Apps Vibe: apps become inaccessible after December 31"
+      },
+      "note": {
+        "cs": "Editace skončila 30. 11.; do 31. 12. převede aplikaci do Copilot Studia Migrate app (Vibe preview, editoři), jinak stáhni kód a přestav ji ve Studiu či Coworku. Čerpá Copilot Credits.",
+        "en": "Editing ended Nov 30; until Dec 31, Migrate app moves it to Copilot Studio (Vibe preview, editors), or download the code and rebuild in Studio or Cowork. Uses Copilot Credits."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-apps/vibe/migrate-apps"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-15",
+      "title": {
+        "cs": "Purview: od 15. ledna staré zásady Teams přestanou platit pro interakce Copilota",
+        "en": "Purview: legacy Teams policies stop covering Copilot interactions January 15"
+      },
+      "note": {
+        "cs": "Zásady „Teams chats and Copilot interactions“ pokryjí jen Teams, interakce s Copilotem (i starší) už ne. Potřebuje-li firma uchovávání či mazání, založ včas zásadu Copilot Experiences (uplatnění až 7 dní).",
+        "en": "‘Teams chats and Copilot interactions’ policies become Teams-only, excluding Copilot interactions, even earlier ones. Need retention or deletion? Create a Copilot Experiences policy early; applying takes up to a week."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/purview/create-retention-policies"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-15",
+      "title": {
+        "cs": "ChatGPT a Codex končí 15. ledna podporu Maců s Intelem",
+        "en": "ChatGPT and Codex end Intel Mac support January 15"
+      },
+      "note": {
+        "cs": "Desktopová aplikace ChatGPT, Codex CLI a rozšíření Codex do IDE ztratí na Macích s Intelem oficiální podporu; stávající instalace se nevypnou. Na Macu s Apple Silicon nainstaluj nativní verzi.",
+        "en": "The ChatGPT desktop app, Codex CLI and Codex IDE extension lose official support on Intel Macs; existing installations won’t be disabled. Apple Silicon Macs: swap Intel builds for native."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-15",
+      "title": {
+        "cs": "Power BI: samostatný Copilot končí 15. ledna",
+        "en": "Power BI: standalone Copilot ends January 15"
+      },
+      "note": {
+        "cs": "Do 15. ledna funguje jen se zapnutým samostatným nastavením organizace (tenantu); opětovné zapnutí termín neposune. Uživatele převeď na Copilot v Power BI a Fabricu (náhled); Copilot v panelu sestavy zůstává.",
+        "en": "Until January 15 it needs its separate tenant setting on; re-enabling doesn't extend the date. Move users to Copilot in Power BI and Fabric (preview); the report-pane Copilot stays."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/fabric/iq/connectors/copilot-power-bi-fabric"
+        }
+      ],
+      "tentative": false
+    }
+  ]
+}
