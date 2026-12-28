@@ -1,61 +1,6 @@
 {
   "published": [
     {
-      "slug": "2026-10-28-google-genie-4-world-model",
-      "date": "2026-10-28",
-      "topic": "Google DeepMind 27. 10. představil Genie 4 (model světa: interaktivní prostředí v reálném čase s nativním zvukem a dialogy, změny textem za chodu; podle TechCrunch a Verge ~2 min, Genie 3 1 min); výzkumný náhled jen pro vybrané testery, brzy Google AI Ultra (Project Genie) a partneři Gemini API/AI Studio, čekací listina; mezery: drift detailů, přesnost zvuku, čitelnost textu — highlight"
-    },
-    {
-      "slug": "2026-10-28-anthropic-claude-eth-refutation",
-      "date": "2026-10-28",
-      "topic": "Anthropic zveřejnila (GitHub anthropics/formal-math; práce datovaná 26. 10.) vlastní důkaz vyvrácení ETH (deterministický algoritmus 2^o(n) pro 3-SAT; podle Anthropicu objevil interní model Claude, Lean 4 napsaly modely AI; čistě asymptotický; nikdo strojově nehlídá, že zadání v Leanu odpovídá článku); TechCrunch: hodiny po Alpögeho námitce proti OpenAI; verified:false (jediné T2 + vlastní repozitář = T3); navazuje na openai-three-science-claims"
-    },
-    {
-      "slug": "2026-10-28-anthropic-drug-development-progress",
-      "date": "2026-10-28",
-      "topic": "Anthropic 27. 10.: první výsledky Claude ve vývoji léků u šesti partnerů (BigHat, Bristol Myers Squibb, Divergence, Enveda, Generate, The Column Group), koupila jednočlennou firmu Mithril Medicine (dvě vzácné svalové dystrofie, testy na lidech nejdřív koncem 2028); převážně před testy na lidech, příklady vybrala Anthropic (Enveda −89 % času kontroly v testu na 1 061 stranách); Wired: přihláška k IPO opatrnější (SEC přihlášky bývají vždy)"
-    },
-    {
-      "slug": "2026-10-28-liquid-ai-lfm3-small-open-models",
-      "date": "2026-10-28",
-      "topic": "Liquid AI 27. 10. vydala LFM3: šest modelů ~2B (text 1,7B, obraz, zvuk, omni, rozhodovací d1) s otevřenými váhami na Hugging Face; text se vejde do ~1 GB ve 4 bitech, kontext 256K, doladění na jedné GPU; návody pro vývojáře (Python); výsledky jen vlastní"
-    },
-    {
-      "slug": "2026-10-28-apple-creator-studio-ai-assistants",
-      "date": "2026-10-28",
-      "topic": "Apple 27. 10.: Creator Studio — asistent (beta) v Keynote/Pages/Numbers (modely Apple a OpenAI; iOS/iPadOS/macOS 27), asistent v Logic Pro a MCP (jen macOS 27), Pixelmator Pro Generate Fill; v listopadu zdarma pro stávající předplatitele (nový 12,99 USD/měs. v USA); jen americká angličtina, Apple Intelligence"
-    },
-    {
-      "slug": "2026-10-28-opera-webai-local-ai-browser",
-      "date": "2026-10-28",
-      "topic": "Opera 27. 10.: WebAI (navrhovaný webový standard) v Opera One jako předběžná verze — weby a rozšíření používají lokální AI modely (Google Gemma, na Macu model Apple); dobrovolné, uživatel řídí, které weby smějí; další prohlížeče Opery následují"
-    },
-    {
-      "slug": "2026-10-28-delaware-ai-run-companies-house-probe",
-      "date": "2026-10-28",
-      "topic": "Comer (předseda výboru pro dohled americké Sněmovny) 26. 10. žádá Delaware o dokumenty k plánu AIC (firmy řízené AI agentem, ochrana vlastníka před odpovědností s výjimkami podvod/úmysl/podkapitalizace/jednání mimo účel; sandbox 30 měsíců); lhůta 9. 11.; Delaware dopis posuzuje; návrh má být podle zpráv předložen příští rok"
-    },
-    {
-      "slug": "2026-10-28-tip-chatgpt-icloud-mail-calendar",
-      "date": "2026-10-28",
-      "topic": "tip: ChatGPT — pluginy iCloud Mail a Kalendář (27. 10.; podle OpenAI web, desktop, iOS; všechny plány vč. bezplatného; přihlášení Apple účtem + heslo pro aplikaci; čtení a správa pošty a událostí)"
-    },
-    {
-      "slug": "2026-10-28-tip-claude-code-ultrathink-xhigh",
-      "date": "2026-10-28",
-      "topic": "tip: Claude Code — slovo ultrathink pustí zadání na úrovni xhigh (od 2.1.311, 26. 10.; dřív high od 2.1.68; Opus 5.5, Sonnet 5.5, Haiku 5.5, Fable 5.1 přes API Anthropicu; claude --version)"
-    },
-    {
-      "slug": "2026-10-28-tip-gemini-docs-live-mobile-workspace",
-      "date": "2026-10-28",
-      "topic": "tip: Docs Live v mobilních Dokumentech Google (21. 10.; hlasem sestaví strukturovaný návrh z e-mailů, chatů, Disku; zatím jen angličtina; Android + › Create with voice; Business/Enterprise Standard+Plus mj., Google AI Pro/Ultra)"
-    },
-    {
-      "slug": "2026-10-28-tip-m365-copilot-powerpoint-attach-deck-style",
-      "date": "2026-10-28",
-      "topic": "tip: PowerPoint (Windows, web) — Copilot při tvorbě nové prezentace převezme motiv a styly z přiložené prezentace, jde přiložit i obrázek (poznámky k vydání Microsoft 365 Copilot z 27. 10., vydání 13.–27. 10.; postupné zavádění)"
-    },
-    {
       "slug": "2026-10-29-google-gemini-4-carbon",
       "date": "2026-10-29",
       "topic": "Google 28. 10. oznámil Gemini 4 Carbon (nástupce Argonu po ~2 týdnech; v textu bez cen a bodů): podle Googlu (i Artificial Analysis) #1 v Artificial Analysis Intelligence Index v5.0 (59), SEC-bench Pro 88,2 %, ExploitGym 54,8 %, CWE-bench 71,0 % (bez ochran), WebDev Arena +89 Elo (#4); zatím jen vybraní kyberobránci přes Fairwind Program, pak vývojáři/firmy/spotřebitelé „co nejdřív“ (bez data); úvodní cena 2/10 USD za milion tokenů (pak 4/20); Ars: v podstatě trochu lepší Argon — highlight"
@@ -2994,7 +2939,27 @@
       "slug": "2026-12-27-tip-claude-desktop-3p-search-earlier-chats",
       "date": "2026-12-27",
       "topic": "tip: Claude Desktop 3P (Bedrock, Foundry) 19.56994.0+ z 22. 12. (poznámky k vydání a dokumentace Chat in Claude Desktop on 3P, T1): hledá a čte dřívější chaty a úlohy na zařízení bez ptaní, relace Code ne; vypnutí v Nastavení (Search and reference chats), správce přes disabledBuiltinTools (nástroje session_info) — vypne i hlavní chaty projektů"
+    },
+    {
+      "slug": "2026-12-28-microsoft-copilot-chat-word-excel-claude-opus-sonnet-5-6",
+      "date": "2026-12-28",
+      "topic": "Microsoft 22. 12. (blog Tech Community Microsoft Copilot „Available today: Anthropic's Claude Opus 5.6 and Claude Sonnet 5.6 in Microsoft Copilot“, T1; Learn connect-to-ai-subprocessor, ms.date 23. 12., T1; followsUp 25. 12.): Opus 5.6 a Sonnet 5.6 se zavádějí do Copilot Coworku, Copilot Studia, Copilot Chatu, Wordu, Excelu a PowerPointu (způsobilí uživatelé, liší se podle regionu a organizace, přístup řídí centrum pro správu Microsoft 365); Sonnet 5.6 s Anthropicem jako subprocesorem bez uchovávání dat (Product Terms a DPA Microsoftu), Opus 5.6 tak jen pro způsobilé organizace, ostatní opt-in k uchovávání dat (ve výchozím stavu vypnuto); v hranici dat EU jen Opus a Sonnet 5.5 | po kontrole 5c: postupně způsobilým uživatelům a podle regionu, kdo zapíná (AI nebo globální správce, Copilot > Settings > View all), s volbou Models hosted within the EU jen verze 5.5"
+    },
+    {
+      "slug": "2026-12-28-mckinsey-ai-token-spend-dashboard-no-cap",
+      "date": "2026-12-28",
+      "topic": "Podle FT 23. 12. přes The Next Web 27. 12. (T2; FT 403, necitováno) a Business Insider 6. 12. (T2): McKinsey — finanční ředitel Yuval Atsmon a Kate Smaje volají nejsilnějšímu 1 % uživatelů AI; bez pevného stropu, přehled spotřeby, ceny a srovnání s kolegy pro každého konzultanta, málokdo nad 1 000 USD měsíčně; tokeny leden–září asi 30×, účet asi 6×, příští rok zdvojnásobení; výuka levnějších modelů; BI: přes 35 000 zaměstnanců dostalo roční osobní přehled využití AI; Accenture v říjnu strop 29 USD měsíčně na Claude (TNW) — verified false (anonymní zdroje FT, originál nepřečten) | po kontrole 5c: FT v titulku, nejmenované zdroje, čísla TNW neověřila, Accenture vypuštěn, věta z Business Insideru"
+    },
+    {
+      "slug": "2026-12-28-tip-copilot-studio-agent-memory-portal",
+      "date": "2026-12-28",
+      "topic": "tip: Copilot Studio — paměť agentů na Microsoft Copilot harness (What's new in Copilot Studio, listopad 2026: GA se zavádí, v některých regionech ještě náhled; Learn memory-overview a memory-manage-privacy, ms.date 11. 12., T1): role, preference a opravy zvlášť pro každého uživatele, dotaz What do you remember about me?, portál paměti z upozornění Manage memories v Teams a Copilotu, mazání jednotlivě i všeho, smazání po 28 dnech nečinnosti bez prodloužení, agent s vlastním účtem má sdílenou paměť, tvůrce paměť zapíná | po kontrole 5c: paměť zapíná tvůrce, GA se zavádí, portál přes Searched your memory, kredity Copilota"
+    },
+    {
+      "slug": "2026-12-28-tip-copilot-studio-knowledge-sources-admin-control",
+      "date": "2026-12-28",
+      "topic": "tip: Pro správce — Copilot Studio, nastavení Knowledge sources for agents v centru pro správu Power Platform (náhled; What's new in Copilot Studio, říjen 2026; Learn knowledge-sources-for-agents-rule, ms.date 21. 10., a choose-knowledge-sources, T1): Security > Data and privacy, prostředí i skupina prostředí (nastavení skupiny v prostředí nejde změnit), SharePoint + OneDrive a veřejné weby None / All / Custom s Allow či Deny pro URL, nahrané dokumenty Yes / No; zákaz nahrávání nebrání souborům ze SharePointu | po kontrole 5c: účel nastavení, zákaz nahrávání nebrání ani OneDrivu"
     }
   ],
-  "updated": "2026-12-27T03:24:56Z"
+  "updated": "2026-12-28T03:23:03Z"
 }

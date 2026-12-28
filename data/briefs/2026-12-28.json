@@ -18,12 +18,12 @@
         "en": "Claude 5.6 heads to Copilot Chat, Word and Excel"
       },
       "summary": {
-        "cs": "Microsoft 22. prosince začal zavádět Claude Opus 5.6 a Sonnet 5.6 do Copilot Chatu, Wordu, Excelu, PowerPointu a Copilot Studia, nejen do Coworku. Sonnet 5.6 běží s Anthropicem jako subprocesorem, takže platí podmínky a DPA Microsoftu a Anthropic data neuchovává. Opus 5.6 takto dostanou jen způsobilé organizace, ostatní musí povolit uchovávání dat.",
-        "en": "On December 22, Microsoft began rolling out Claude Opus 5.6 and Sonnet 5.6 to Copilot Chat, Word, Excel, PowerPoint and Copilot Studio, beyond Cowork. Sonnet 5.6 runs under Microsoft’s terms and DPA, with Anthropic as a subprocessor keeping no data. Opus 5.6 gets that only for eligible organizations; others must opt in to data retention."
+        "cs": "Microsoft už 22. prosince začal postupně zavádět Claude Opus 5.6 a Sonnet 5.6 způsobilým uživatelům Copilot Chatu, Wordu, Excelu, PowerPointu a Copilot Studia; dostupnost se liší podle regionu. Sonnet 5.6 běží s Anthropicem jako subprocesorem pod podmínkami Microsoftu včetně DPA, bez uchovávání dat. Opus 5.6 tak dostanou jen způsobilé organizace, ostatní musí povolit uchovávání dat.",
+        "en": "On December 22, Microsoft began rolling out Claude Opus 5.6 and Sonnet 5.6 to eligible users of Copilot Chat, Word, Excel, PowerPoint and Copilot Studio; availability varies by region. Sonnet 5.6 runs under Microsoft’s terms and DPA, keeping no data at Anthropic. Only eligible organizations get Opus 5.6 so; others must opt in to retention."
       },
       "why": {
-        "cs": "Sonnet 5.6 tedy jde zapnout bez souhlasu s uchováváním dat. V hranici dat EU dál běží jen Opus a Sonnet 5.5; přístup k modelům Anthropicu řídíš v centru pro správu Microsoft 365.",
-        "en": "So Sonnet 5.6 can be turned on without opting in to data retention. Within the EU Data Boundary only Opus and Sonnet 5.5 run; you control Anthropic model access in the Microsoft 365 admin center."
+        "cs": "Zapíná je správce (AI nebo globální) v Copilot > Settings > View all. S volbou Models hosted within the EU uvidí firmy jen verze 5.5; verze 5.6 běží mimo hranici dat EU.",
+        "en": "An AI or Global admin enables them under Copilot > Settings > View all. With Models hosted within the EU, users see only 5.5; the 5.6 models run outside the EU Data Boundary."
       },
       "sources": [
         {
@@ -51,16 +51,16 @@
       "verified": false,
       "eventDate": "2026-12-23",
       "title": {
-        "cs": "McKinsey hlídá útratu za AI přehledem, ne stropem",
-        "en": "McKinsey curbs AI spend with dashboards, not caps"
+        "cs": "FT: McKinsey hlídá útratu za AI přehledem, ne stropem",
+        "en": "FT: McKinsey curbs AI spend with dashboards, not caps"
       },
       "summary": {
-        "cs": "Podle Financial Times z 23. prosince, jak je cituje The Next Web, finanční ředitel McKinsey a šéfka technologií obvolávají nejsilnější procento uživatelů AI, zda by nemohli méně. Pevný strop firma nezavedla; přehled ukazuje každému konzultantovi spotřebu, cenu a srovnání s kolegy. Tokenů za leden až září přibylo zhruba 30×, účet stoupl asi 6×.",
-        "en": "Per the Financial Times on December 23, cited by The Next Web, McKinsey’s CFO and tech leader are calling the top 1% of AI users to ask them to use less. No hard cap; a dashboard shows each consultant usage, cost and peer comparison. Tokens rose about 30× in January–September, the bill about 6×."
+        "cs": "Podle FT z 23. prosince, které cituje The Next Web a odvolává se na nejmenované zdroje, finanční ředitel McKinsey a šéfka technologií obvolávají 1 % uživatelů s nejvyšší spotřebou AI. Strop není; přehled ukazuje konzultantům spotřebu, cenu a srovnání s kolegy. Tokenů za leden až září přibylo asi 30×, účet asi 6×; TNW čísla neověřila.",
+        "en": "Per the FT on December 23, cited by The Next Web and based on unnamed sources, McKinsey’s CFO and tech leader are calling the top 1% of AI users. No cap; a dashboard shows consultants usage, cost and peer comparison. Tokens rose about 30× in January–September, the bill about 6×; TNW didn’t verify the figures."
       },
       "why": {
-        "cs": "Případovka pro vlastní zavádění: místo limitu viditelnost nákladů a výuka levnějších modelů. Accenture podle The Next Web v říjnu omezil útratu za Claude na 29 USD měsíčně na osobu.",
-        "en": "A case study for your own rollout: cost visibility and coaching on cheaper models instead of a cap. Per The Next Web, Accenture capped Claude spending at $29 a month per person in October."
+        "cs": "Příklad pro řízení spotřeby, třeba kreditů Copilota: místo limitu ukázat náklady a učit lidi volit levnější modely. Osobní roční přehled využití AI dostalo podle Business Insideru přes 35 000 zaměstnanců.",
+        "en": "An example for managing consumption, such as Copilot Credits: show costs and teach people to pick cheaper models instead of capping. Per Business Insider, over 35,000 employees got a personal yearly AI usage recap."
       },
       "sources": [
         {
@@ -84,12 +84,12 @@
         "en": "Copilot Studio: agents show what they remember about you"
       },
       "summary": {
-        "cs": "Agenti z Copilot Studia postavení na Microsoft Copilot harness mají od listopadu obecně dostupnou paměť: pamatují si roli, preference a opravy každého uživatele zvlášť. Co o tobě agent ví, zjistíš dotazem „What do you remember about me?“ nebo v portálu paměti, kde jednotlivé záznamy smažeš.",
-        "en": "Since November, Copilot Studio agents built on the Microsoft Copilot harness have generally available memory: they remember each user’s role, preferences and corrections separately. Ask „What do you remember about me?“ or open the memory portal, where you can delete individual memories."
+        "cs": "Agenti z Copilot Studia na Microsoft Copilot harness mohou mít paměť; zapíná ji tvůrce agenta, obecná dostupnost se od listopadu zavádí. Agent si pamatuje roli, preference a opravy každého uživatele zvlášť. Co o tobě ví, zjistíš dotazem „What do you remember about me?“ nebo v portálu paměti, kde záznamy smažeš.",
+        "en": "Copilot Studio agents on the Microsoft Copilot harness can have memory; the agent’s maker turns it on, and general availability has been rolling out since November. It remembers each user’s role, preferences and corrections. Ask “What do you remember about me?” or open the memory portal to delete memories."
       },
       "why": {
-        "cs": "Portál otevřeš z úvodního upozornění Manage memories v Teams nebo Copilotu. Paměť se smaže po 28 dnech nečinnosti; agent s vlastním účtem má paměť sdílenou se všemi, kdo s ním pracují.",
-        "en": "Open the portal from the Manage memories first-run notice in Teams or Copilot. Memories are deleted after 28 days of inactivity; an agent with its own account shares memory with everyone who works with it."
+        "cs": "V Microsoft Copilotu otevřeš portál přes Memory portal v aktivitě Searched your memory. Paměť mizí po 28 dnech nečinnosti; agent s vlastním účtem pamatuje společně pro všechny kolegy. Agent čerpá kredity Copilota.",
+        "en": "In Microsoft Copilot, open the portal via Memory portal in the Searched your memory activity. Memories go after 28 idle days; an agent with its own account shares memory across colleagues. Agents use Copilot Credits."
       },
       "sources": [
         {
@@ -121,8 +121,8 @@
         "en": "Since October, the Power Platform admin center has a Knowledge sources for agents setting in preview. For an environment or environment group, you decide whether agents may use SharePoint and OneDrive, public websites and uploaded documents; for websites and SharePoint you can allow or deny specific URLs."
       },
       "why": {
-        "cs": "Najdeš ho v Security > Data and privacy. Zákaz nahrávání dokumentů nebrání přidat soubory ze SharePointu; nastavení skupiny prostředí v jednotlivém prostředí nezměníš.",
-        "en": "Find it under Security > Data and privacy. Blocking document uploads doesn’t stop adding files from SharePoint; a setting made for an environment group can’t be changed in a single environment."
+        "cs": "Správce tak určí, odkud smějí firemní agenti brát odpovědi; najde to v Security > Data and privacy. Zákaz nahrávání nebrání souborům ze SharePointu ani OneDrivu; nastavení skupiny prostředí jednotlivé prostředí nezmění.",
+        "en": "Admins decide where company agents may draw answers from, under Security > Data and privacy. Blocking uploads doesn’t stop SharePoint or OneDrive files; an environment group setting can’t be changed per environment."
       },
       "sources": [
         {
@@ -132,35 +132,6 @@
         {
           "name": "Microsoft Learn",
           "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/choose-knowledge-sources"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-tip-claude-api-mcp-connector-tool-images",
-      "kind": "tip",
-      "category": "tools",
-      "verified": true,
-      "eventDate": "2026-12-18",
-      "title": {
-        "cs": "Pro vývojáře: Claude v API vidí obrázky z nástrojů MCP",
-        "en": "For developers: Claude on the API sees images from MCP tools"
-      },
-      "summary": {
-        "cs": "Anthropic 18. prosince spustil v betě Messages API změnu konektoru MCP: když nástroj na vzdáleném serveru MCP vrátí obrázek, Claude dostane skutečný obrázek místo řádku textu o tom, že nástroj obrázek vrátil.",
-        "en": "On December 18, Anthropic put an MCP connector change in beta on the Messages API: when a tool on a remote MCP server returns an image, Claude now gets the actual image instead of a line of text saying an image was returned."
-      },
-      "why": {
-        "cs": "Pro vývojáře, kteří připojují vzdálené servery MCP přímo z Messages API: pošli jako jedinou beta hlavičku MCP mcp-client-2026-11-21.",
-        "en": "For developers connecting remote MCP servers directly from the Messages API: send mcp-client-2026-11-21 as your only MCP beta header."
-      },
-      "sources": [
-        {
-          "name": "Anthropic",
-          "url": "https://claude.com/changelog/mcp-tool-images-on-the-messages-api"
-        },
-        {
-          "name": "Anthropic",
-          "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-connector"
         }
       ]
     }
