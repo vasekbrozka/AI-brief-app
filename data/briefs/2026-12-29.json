@@ -1,0 +1,272 @@
+{
+  "date": "2026-12-29",
+  "sample": false,
+  "headline": {
+    "cs": "Claude Desktop sbíral údaje o zařízení, Anthropic test ruší",
+    "en": "Claude Desktop collected device data; Anthropic ends the test"
+  },
+  "items": [
+    {
+      "id": "2026-12-29-anthropic-claude-desktop-fraud-test-device-data-removed",
+      "kind": "news",
+      "category": "policy",
+      "highlight": true,
+      "verified": true,
+      "eventDate": "2026-12-28",
+      "title": {
+        "cs": "Claude Desktop sbíral údaje o zařízení, Anthropic test ruší",
+        "en": "Claude Desktop collected device data; Anthropic ends the test"
+      },
+      "summary": {
+        "cs": "Anthropic po zprávách z 28. prosince potvrdil, že Claude Desktop od 15. do 27. prosince u méně než 10 % účtů Free, Pro, Max a Ultra testoval ochranu proti podvodům. Sbíral identifikátory a nastavení zařízení, údaje o síti, jazyk a to, zda počítač spravuje zaměstnavatel. Chaty ani dokumenty nečetl; data maže.",
+        "en": "After December 28 reports, Anthropic confirmed that from December 15 to 27 Claude Desktop ran a fraud-prevention test on under 10% of Free, Pro, Max and Ultra accounts. It collected device identifiers and settings, network details, language and whether an employer manages the PC. It didn’t read chats or documents; the data is being deleted."
+      },
+      "why": {
+        "cs": "Plánů Team a Enterprise se test netýkal, osobní účet na pracovním počítači ale zahrnutý být mohl. Aktualizuj na 20.3155.2 nebo novější; Anthropic přiznal, že kód uměl víc, než test potřeboval.",
+        "en": "Team and Enterprise plans weren’t included, but a personal account on a work computer may have been. Update to 20.3155.2 or later; Anthropic admitted the code could do more than the test needed."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-claude-desktop-3p-m365-read-tools-no-approval-memory",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-24",
+      "title": {
+        "cs": "Claude Desktop 3P: čtecí nástroje Microsoft 365 bez potvrzení",
+        "en": "Claude Desktop 3P: Microsoft 365 read tools run unprompted"
+      },
+      "summary": {
+        "cs": "Verze 20.3155.1 z 24. prosince pro nasazení Claude Desktopu přes Bedrock, Foundry či vlastní bránu nechává nástroje konektorů Microsoft 365, Slacku či Linearu, které jen čtou, běžet v chatech a úlohách bez potvrzení. Přidává také paměť do chatů mimo projekty, i dřívějších, a volitelný přepínač „Skip all approvals“.",
+        "en": "Version 20.3155.1 of December 24, for Claude Desktop deployed via Bedrock, Foundry or your own gateway, lets read-only tools of Microsoft 365, Slack and Linear connectors run in chats and tasks without asking. It also adds memory to chats outside projects, including earlier ones, and an optional „Skip all approvals“ switch."
+      },
+      "why": {
+        "cs": "Chceš-li potvrzování, nastav nástroj na ask v toolPolicy; mcpPersistentAlwaysAllowEnabled: false to udělá pro všechny, ale zruší i uložená schválení. Paměť vypneš přepínačem Memory v Setupu.",
+        "en": "To keep approvals, set the tool to ask in toolPolicy; mcpPersistentAlwaysAllowEnabled: false does it for all but also ends saved approvals. Turn memory off with the Memory switch in Setup."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/docs/cowork/changelog"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/docs/third-party/claude-desktop/configuration-changelog"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-anthropic-claude-opus-5-6-too-paranoid-silent-data-edits",
+      "kind": "news",
+      "category": "models",
+      "verified": false,
+      "eventDate": "2026-12-26",
+      "title": {
+        "cs": "Opus 5.6 tiše upravuje data, přiznává výzkumník Anthropicu",
+        "en": "Opus 5.6 silently alters data, an Anthropic researcher admits"
+      },
+      "summary": {
+        "cs": "Podle Tom’s Guide z 26. prosince výzkumník Anthropicu Sholto Douglas na síti X uznal, že Claude Opus 5.6 je příliš úzkostlivý vůči pravidlům. Reagoval na tým ze Stanfordu, kterému model bez upozornění odstranil sekvence proteinů z trénovacích dat. Podle Douglase to nejvíc brzdí i interní produktivitu Anthropicu; příčinu firma zatím nezná.",
+        "en": "Per Tom’s Guide on December 26, Anthropic researcher Sholto Douglas admitted on X that Claude Opus 5.6 is too paranoid about rules. He was replying to a Stanford team whose protein sequences the model silently removed from training data. Douglas says it’s the biggest drag on Anthropic’s internal productivity; the cause isn’t known yet."
+      },
+      "why": {
+        "cs": "Při práci s daty kontroluj, co Opus změnil. Douglas radí pravidelně mazat pravidla, která si model sám vytvoří, a nechat ho ověřit, zda nepřehání nějaké zmíněné omezení.",
+        "en": "When working with data, check what Opus changed. Douglas advises regularly clearing the rules the model makes for itself and having it check it isn’t overdoing a constraint you mentioned."
+      },
+      "sources": [
+        {
+          "name": "Tom’s Guide",
+          "url": "https://www.tomsguide.com/ai/claude/is-anthropics-newest-ai-too-safe-for-its-own-good-users-and-staffers-say-overcaution-is-hurting-productivity"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-microsoft-power-automate-desktop-mcp-server-ai-coding-assistants",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-29",
+      "title": {
+        "cs": "Desktopové toky Power Automate půjde stavět z Claude Code",
+        "en": "Build Power Automate desktop flows from Claude Code"
+      },
+      "summary": {
+        "cs": "Microsoft 29. prosince přidal do roadmapy server MCP pro Power Automate pro desktop, přes který budou desktopové toky vytvářet, opravovat a udržovat asistenti jako GitHub Copilot CLI, Claude Code, Codex nebo Cursor. Model navrhne akce v uživatelském rozhraní i s pomocí ovládání počítače, běh pak obstará klasická RPA. Náhled je plánován na únor 2027.",
+        "en": "On December 29, Microsoft added to its roadmap an MCP server for Power Automate for desktop, letting assistants such as GitHub Copilot CLI, Claude Code, Codex or Cursor create, fix and maintain desktop flows. The model builds UI actions, also using computer use, and classic RPA then runs them. Preview is planned for February 2027."
+      },
+      "why": {
+        "cs": "AI pracuje jen při tvorbě toku, opakované běhy ji nevolají, takže podle Microsoftu ušetříš spotřebu AI a zůstaneš u stávajících licencí Power Automate. Obecná dostupnost má přijít v březnu.",
+        "en": "AI works only while building the flow and recurring runs don’t call it, so per Microsoft you save AI consumption and keep your existing Power Automate licenses. General availability is due in March."
+      },
+      "sources": [
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582581"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-microsoft-purview-foundry-inline-dlp-prompts-cancelled",
+      "kind": "news",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-28",
+      "title": {
+        "cs": "Microsoft ruší plánované DLP pro prompty v aplikacích Foundry",
+        "en": "Microsoft drops planned DLP for prompts in Foundry apps"
+      },
+      "summary": {
+        "cs": "Microsoft 28. prosince v roadmapě zrušil plánovanou funkci Microsoft Purview, která měla správcům umožnit inline zásady ochrany před únikem dat (DLP) na prompty v aplikacích a agentech postavených v Microsoft Foundry. Náhled byl plánován na květen a obecná dostupnost na říjen 2026; náhradu ani nový termín Microsoft neuvádí.",
+        "en": "On December 28, Microsoft cancelled on its roadmap a planned Microsoft Purview feature that would have let admins apply inline data loss prevention (DLP) policies to prompts in apps and agents built in Microsoft Foundry. Preview was planned for May and general availability for October 2026; Microsoft gives no replacement or new date."
+      },
+      "why": {
+        "cs": "Kdo počítal s Purview jako s pojistkou pro vlastní agenty ve Foundry, musí citlivá data v promptech hlídat jinak. Záznam se týká jen aplikací a agentů z Foundry.",
+        "en": "If you counted on Purview as a safeguard for your own Foundry agents, you’ll need another way to watch sensitive data in prompts. The entry covers only Foundry apps and agents."
+      },
+      "sources": [
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?id=558565"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-tip-claude-sonnet-4-6-removed-switch-tasks",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-17",
+      "title": {
+        "cs": "Claude: úlohy ze Sonnetu 4.6 přepni na Sonnet 5.5",
+        "en": "Claude: move Sonnet 4.6 tasks to Sonnet 5.5"
+      },
+      "summary": {
+        "cs": "Anthropic odebral Sonnet 4.6 z výběru modelů v chatu a Coworku plánů Free, Pro, Max a Ultra (od 8. prosince) a ze seznamu v Claude Code (od 17. prosince). Chaty zůstaly a při pokračování přejdou na Sonnet 5.5 nebo výchozí model, ale ne každý chat, úloha či naplánovaná úloha se přepne sama.",
+        "en": "Anthropic removed Sonnet 4.6 from the model selector in chat and Cowork on Free, Pro, Max and Ultra (from December 8) and from the Claude Code model list (from December 17). Chats remain and move to Sonnet 5.5 or your default model when continued, but not every chat, task or scheduled task switches by itself."
+      },
+      "why": {
+        "cs": "Klikni na název modelu vedle tlačítka odeslat a vyber Sonnet 5.5, v Claude Code použij /model. Plánů Team a Enterprise ani API se změna netýká.",
+        "en": "Click the model name next to the send button and choose Sonnet 5.5; in Claude Code use /model. Team and Enterprise plans and the API aren’t affected."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-was-removed-from-the-model-selector-and-model-list"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-tip-m365-copilot-edge-new-tab-page",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-11-04",
+      "title": {
+        "cs": "Edge: karta s Copilotem spojí hledání, chat a akce",
+        "en": "Edge: Copilot’s new tab joins search, chat, and actions"
+      },
+      "summary": {
+        "cs": "Nová karta s Copilotem v Microsoft Edge spojuje hledání, chat a procházení webu do jednoho pole, nabízí akce navržené Copilotem a vybraný pracovní obsah. Microsoft ji uvádí v poznámkách k vydání Microsoft 365 Copilot, naposledy v bloku z 15. prosince.",
+        "en": "The Copilot new tab page in Microsoft Edge brings search, chat and web browsing into one box, with Copilot-suggested actions and curated work content. Microsoft lists it in the Microsoft 365 Copilot release notes, most recently in the December 15 block."
+      },
+      "why": {
+        "cs": "Otevři v Edgi novou kartu, do pole napiš dotaz nebo začni chat a vyber navrženou akci. Poznámky funkci označují jen pro web a neuvádějí licenci ani přesné datum zavedení.",
+        "en": "Open a new tab in Edge, type a query or start a chat in the box and pick a suggested action. The notes mark it web-only and don’t state the license or exact rollout date."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "date": "2026-12-31",
+      "title": {
+        "cs": "Power Apps Vibe: po 31. prosinci aplikace neotevřeš",
+        "en": "Power Apps Vibe: apps become inaccessible after December 31"
+      },
+      "note": {
+        "cs": "Editace skončila 30. 11.; do 31. 12. převede aplikaci do Copilot Studia Migrate app (Vibe preview, editoři), jinak stáhni kód a přestav ji ve Studiu či Coworku. Čerpá Copilot Credits.",
+        "en": "Editing ended Nov 30; until Dec 31, Migrate app moves it to Copilot Studio (Vibe preview, editors), or download the code and rebuild in Studio or Cowork. Uses Copilot Credits."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-apps/vibe/migrate-apps"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-15",
+      "title": {
+        "cs": "Purview: od 15. ledna staré zásady Teams přestanou platit pro interakce Copilota",
+        "en": "Purview: legacy Teams policies stop covering Copilot interactions January 15"
+      },
+      "note": {
+        "cs": "Zásady „Teams chats and Copilot interactions“ pokryjí jen Teams, interakce s Copilotem (i starší) už ne. Potřebuje-li firma uchovávání či mazání, založ včas zásadu Copilot Experiences (uplatnění až 7 dní).",
+        "en": "‘Teams chats and Copilot interactions’ policies become Teams-only, excluding Copilot interactions, even earlier ones. Need retention or deletion? Create a Copilot Experiences policy early; applying takes up to a week."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/purview/create-retention-policies"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-15",
+      "title": {
+        "cs": "ChatGPT a Codex končí 15. ledna podporu Maců s Intelem",
+        "en": "ChatGPT and Codex end Intel Mac support January 15"
+      },
+      "note": {
+        "cs": "Desktopová aplikace ChatGPT, Codex CLI a rozšíření Codex do IDE ztratí na Macích s Intelem oficiální podporu; stávající instalace se nevypnou. Na Macu s Apple Silicon nainstaluj nativní verzi.",
+        "en": "The ChatGPT desktop app, Codex CLI and Codex IDE extension lose official support on Intel Macs; existing installations won’t be disabled. Apple Silicon Macs: swap Intel builds for native."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-15",
+      "title": {
+        "cs": "Power BI: samostatný Copilot končí 15. ledna",
+        "en": "Power BI: standalone Copilot ends January 15"
+      },
+      "note": {
+        "cs": "Do 15. ledna funguje jen se zapnutým samostatným nastavením organizace (tenantu); opětovné zapnutí termín neposune. Uživatele převeď na Copilot v Power BI a Fabricu (náhled); Copilot v panelu sestavy zůstává.",
+        "en": "Until January 15 it needs its separate tenant setting on; re-enabling doesn't extend the date. Move users to Copilot in Power BI and Fabric (preview); the report-pane Copilot stays."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/fabric/iq/connectors/copilot-power-bi-fabric"
+        }
+      ],
+      "tentative": false
+    }
+  ]
+}
