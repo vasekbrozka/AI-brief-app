@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-29",
   "terms": [
     {
       "id": "quantization",
@@ -3372,6 +3372,36 @@
       "short": {
         "cs": "Způsob, jak partner Microsoftu dostane do tenantu zákazníka časově omezený přístup jen s rolemi, které potřebuje.",
         "en": "How a Microsoft partner gets time-limited access to a customer’s tenant with only the roles it needs."
+      }
+    },
+    {
+      "id": "microsoft-purview",
+      "term": {
+        "cs": "Microsoft Purview",
+        "en": "Microsoft Purview"
+      },
+      "aliases": [
+        "Microsoft Purview",
+        "Purview"
+      ],
+      "short": {
+        "cs": "Nástroje Microsoftu pro správu a ochranu firemních dat: štítky citlivosti, DLP, uchovávání a audit.",
+        "en": "Microsoft’s tools for governing and protecting company data: sensitivity labels, DLP, retention and audit."
+      }
+    },
+    {
+      "id": "microsoft-foundry",
+      "term": {
+        "cs": "Microsoft Foundry",
+        "en": "Microsoft Foundry"
+      },
+      "aliases": [
+        "Microsoft Foundry",
+        "Foundry"
+      ],
+      "short": {
+        "cs": "Platforma Microsoftu v Azure pro stavbu vlastních AI aplikací a agentů nad modely různých výrobců.",
+        "en": "Microsoft’s Azure platform for building your own AI apps and agents on models from various makers."
       }
     }
   ]

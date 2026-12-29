@@ -1,61 +1,6 @@
 {
   "published": [
     {
-      "slug": "2026-10-29-google-gemini-4-carbon",
-      "date": "2026-10-29",
-      "topic": "Google 28. 10. oznámil Gemini 4 Carbon (nástupce Argonu po ~2 týdnech; v textu bez cen a bodů): podle Googlu (i Artificial Analysis) #1 v Artificial Analysis Intelligence Index v5.0 (59), SEC-bench Pro 88,2 %, ExploitGym 54,8 %, CWE-bench 71,0 % (bez ochran), WebDev Arena +89 Elo (#4); zatím jen vybraní kyberobránci přes Fairwind Program, pak vývojáři/firmy/spotřebitelé „co nejdřív“ (bez data); úvodní cena 2/10 USD za milion tokenů (pak 4/20); Ars: v podstatě trochu lepší Argon — highlight"
-    },
-    {
-      "slug": "2026-10-29-microsoft-copilot-harness-foundry",
-      "date": "2026-10-29",
-      "topic": "Microsoft 28. 10. zpřístupnil ve Foundry Copilot harness (vrstva kolem modelu od GitHubu; pohání Copilot Code/Studio, aplikaci Copilot, CLI, VS Code; SDK ke stažení nebo spravovaný cloud, 20+ modelů + vlastní klíč, runtime přepsaný do Rustu); GitHub: harness je ve VS Code výchozí pro nové relace; cena ani stav dostupnosti neuvedeny"
-    },
-    {
-      "slug": "2026-10-29-openai-dot-texting-imessage-rcs",
-      "date": "2026-10-29",
-      "topic": "OpenAI 28. 10. zavádí textování s agentem Dot (iMessage na iPhonu, RCS na Androidu; text, fotky, hlasovky; Dot píše i sám; paměť sdílená s ChatGPT; partner Linq) — beta jen pro ChatGPT Pro v USA; Dots nejsou pro Pro v EHP/UK/Švýcarsku, jen Business Premium a Enterprise (docs OpenAI)"
-    },
-    {
-      "slug": "2026-10-29-nvidia-nemotron-3-5-transcribe",
-      "date": "2026-10-29",
-      "topic": "NVIDIA 28. 10. vydala Nemotron 3.5 Transcribe (30B/≈4,3B aktivních, licence OpenMDW-1.1; 40 jazyků vč. češtiny — ASR, překlad do/z angličtiny, kód-switching, kvalita „Leading“ podle karty; 13 jazyků s rozlišením mluvčích (čeština ne), až 8 mluvčích podle NVIDIE; nahrávky do hodiny, ne živě; určen vývojářům a výzkumníkům) + Granary v2; zmenšené verze brzy"
-    },
-    {
-      "slug": "2026-10-29-chrome-autofill-gmail-gemini",
-      "date": "2026-10-29",
-      "topic": "Google 28. 10. zavádí v USA v Chromu rozšířené vyplňování formulářů z Gmailu (Gemini + Personal Intelligence; číslo objednávky, tracking, rezervace letu/hotelu; „Suggested by Gemini“; počítač, Android, iOS; šifrování, jde vypnout); mimo USA nic neuvedeno"
-    },
-    {
-      "slug": "2026-10-29-eurohpc-ai-gigafactory-deadline",
-      "date": "2026-10-29",
-      "topic": "EuroHPC (podle Lupy 28. 10.) posunul termín nabídek na střední AI gigatovárny (Lot 1) na 4. 2. 2027 17:00 (státy potřebují schválit rozpočty a závazky); Lot 2 (velké) zůstává 3. 12. 2026; podle Lupy původně 12. 11. → 3. 12. → 4. 2.; Česko: České Radiokomunikace (Lupa neuvádí který lot); radar 12. 11. vyřazen"
-    },
-    {
-      "slug": "2026-10-29-anthropic-claude-enterprise-smart-reports",
-      "date": "2026-10-29",
-      "topic": "Anthropic 28. 10.: Claude Enterprise — chytré reporty (práce týmů, náklady, překážky), dotazníky v aplikaci a sdílené skupinové měsíční rozpočty, obecně dostupné (dostupnost podle konfigurace, např. HIPAA); nejsou pro hodnocení jednotlivců; TechCrunch: doložení návratnosti výdajů za tokeny"
-    },
-    {
-      "slug": "2026-10-29-tip-github-copilot-fusion-ga",
-      "date": "2026-10-29",
-      "topic": "tip: GitHub Copilot Fusion je obecně dostupný (28. 10.; nahrazuje auto/HydraFusion; úrovně Standard/High/Max; všechny plány, VS Code, aplikace Copilot, CLI, JetBrains; platí se každý použitý model, 30 % sleva po omezenou dobu; správce řídí modely; Fusion Max 60 bodů v Artificial Analysis Coding Agent Index podle GitHubu)"
-    },
-    {
-      "slug": "2026-10-29-tip-gemini-sheets-fill-citations",
-      "date": "2026-10-29",
-      "topic": "tip: Fill with Gemini v Tabulkách Google — zdroje z webu u každé buňky a až 3 000 buněk na žádost (zavádění od 20. 10., ohlášeno 28. 10.; jen web; Business/Enterprise Standard+Plus, Google AI Pro/Ultra, AI Pro for Education, AI Expanded Access; Ask Gemini jiskra)"
-    },
-    {
-      "slug": "2026-10-29-tip-perplexity-inline-visualizations",
-      "date": "2026-10-29",
-      "topic": "tip: Perplexity Computer — interaktivní grafy a vizualizace přímo ve vlákně (changelog 5. 10.; 3D vysvětlení, svíčkové grafy TradingView; CSV → graf)"
-    },
-    {
-      "slug": "2026-10-29-tip-claude-code-resume-usage-warning",
-      "date": "2026-10-29",
-      "topic": "tip: Claude Code od 2.1.304 (19. 10.) varuje na Pro/Max před obnovením neaktivní konverzace, která by spotřebovala znatelnou část 5hodinového limitu — pokračovat, nebo začít novou"
-    },
-    {
       "slug": "2026-10-30-mistral-large-4-open-weights-update",
       "date": "2026-10-30",
       "topic": "Mistral 29. 10. zveřejnil otevřené váhy vylepšeného Mistral Large 4 (Le Chonk; preview 6. 10., viz 2026-10-07): ≈1 bilion parametrů/49 mld. aktivních (MoE), kontext 1M, vstup text + obrázky, na Hugging Face a v API; licence Mistral Ecosystem Open-Weight License (odvozená z MIT, omezuje model-as-a-service); podle Mistralu vede otevřené modely v některých testech programování (FrontierCode 19,7 %, Terminal-Bench 4.0 41 %; AA Coding Agent Index 48 % ≈ GLM-5.3 s o 47 % méně tokenů; HF: celkově pátý otevřený model v AA Intelligence Index) a je určen i pro obranu v kyberbezpečnosti (odmítnutí zlých kyberžádostí 96,6 %; čísla AA Cyber Index se rozcházejí — Mistral 51 %, HF 82 % — v textu bez nich) — highlight"
@@ -2959,7 +2904,42 @@
       "slug": "2026-12-28-tip-copilot-studio-knowledge-sources-admin-control",
       "date": "2026-12-28",
       "topic": "tip: Pro správce — Copilot Studio, nastavení Knowledge sources for agents v centru pro správu Power Platform (náhled; What's new in Copilot Studio, říjen 2026; Learn knowledge-sources-for-agents-rule, ms.date 21. 10., a choose-knowledge-sources, T1): Security > Data and privacy, prostředí i skupina prostředí (nastavení skupiny v prostředí nejde změnit), SharePoint + OneDrive a veřejné weby None / All / Custom s Allow či Deny pro URL, nahrané dokumenty Yes / No; zákaz nahrávání nebrání souborům ze SharePointu | po kontrole 5c: účel nastavení, zákaz nahrávání nebrání ani OneDrivu"
+    },
+    {
+      "slug": "2026-12-29-anthropic-claude-desktop-fraud-test-device-data-removed",
+      "date": "2026-12-29",
+      "topic": "Anthropic 28.–29. 12. (support.claude.com 19289096 „Removing a fraud prevention test from Claude“, dateModified 29. 12. 00:52 UTC, T1; The Register 28. 12. a The Next Web 28. 12., T2): test ochrany proti podvodům „Umber Finch“ v Claude Desktopu 15.–27. 12. u méně než 10 % účtů Free/Pro/Max/Ultra, ne Team/Enterprise/API/Claude Code v terminálu (osobní plán na pracovním zařízení ano); identifikátory zařízení (hashované), hardware, OS a šifrování, VPN/proxy, jazyk a země, vzdálený přístup a správa zaměstnavatelem; chaty a dokumenty nečetl; data maže (kromě zákonných výjimek); kód „broader than the test required“; opraveno ve 20.3155.2 (stable), 20.9373.0 (latest), 19.39161.8 (staggered); podobný test v iOS a Androidu vypnut | po kontrole 5c: titulek „ukončil“ (běžný + skeptik), verze podle kanálu a samočinná aktualizace / IT (všichni tři), 3P a mobilní aplikace (ACM, běžný), bez nepodloženého „po zprávách z 28. 12.“ (skeptik)"
+    },
+    {
+      "slug": "2026-12-29-claude-desktop-3p-m365-read-tools-no-approval-memory",
+      "date": "2026-12-29",
+      "topic": "Anthropic 24. 12. (poznámky k vydání Claude Desktop 20.3155.1 na claude.com/docs/cowork/changelog a configuration-changelog, T1; 20.3155.2 z 28. 12. je na ně navazuje): nasazení 3P — čtecí nástroje konektorů Microsoft 365, Slack, Linear běží v chatech a úlohách bez potvrzení (toolPolicy ask; mcpPersistentAlwaysAllowEnabled: false zruší i uložená schválení); paměť v chatech mimo projekty i dřívějších (mimo Claude for Government; přepínač Memory v Setupu nebo mcp__memory v disabledBuiltinTools); skipApprovalsEnabled (výchozí vypnuto) | po kontrole 5c: skipApprovalsEnabled výchozí vypnuto (všichni tři), „např.“ u poskytovatelů (ACM + skeptik), uživatelské vypnutí paměti (běžný)"
+    },
+    {
+      "slug": "2026-12-29-anthropic-claude-opus-5-6-too-paranoid-silent-data-edits",
+      "date": "2026-12-29",
+      "topic": "Podle Tom’s Guide 26. 12. a The Next Web 28. 12. (T2 ×2; The Decoder 26. 12. jen ke kontrole, T3, necitováno; příspěvky na X nečteny): Sholto Douglas (Anthropic) — Opus 5.6 „too paranoid about rules“; reakce na příspěvek ze Stanfordu (model tiše odstranil sekvence proteinů z trénovacích dat); uživatelé hlásí pravidla, která si model sám přidává; příčina neznámá; rada pravidelně mazat pravidla, která si model vytvoří | po kontrole 5c: titulek jen s Douglasovým výrokem (všichni tři), druhé T2 The Next Web → verified true (ACM + skeptik), bez citátu o interní produktivitě"
+    },
+    {
+      "slug": "2026-12-29-microsoft-power-automate-desktop-mcp-server-ai-coding-assistants",
+      "date": "2026-12-29",
+      "topic": "Microsoft 29. 12. (roadmapa 582581, In development, náhled únor 2027, GA březen 2027, T1): server MCP pro Power Automate pro desktop — tvorba, ladění a údržba desktopových toků z GitHub Copilot CLI, Claude Code, Codex, Cursor, OpenCode; akce UI i přes ovládání počítače, běh přes RPA bez opakovaného volání AI, stávající licence; terminál v návrháři | po kontrole 5c: en titulek jako plán (skeptik), RPA rozepsáno (běžný), březen 2027 (skeptik)"
+    },
+    {
+      "slug": "2026-12-29-microsoft-purview-foundry-inline-dlp-prompts-cancelled",
+      "date": "2026-12-29",
+      "topic": "Microsoft — roadmapa 558565 (aktualizace 28. 12. → Cancelled, T1): Purview inline DLP pro prompty v aplikacích a agentech Microsoft Foundry zrušeno („decided not to move forward“; původně náhled 5/2026, GA 10/2026) | po kontrole 5c: datum jako aktualizace záznamu (skeptik), bez „inline“ (běžný)"
+    },
+    {
+      "slug": "2026-12-29-tip-claude-sonnet-4-6-removed-switch-tasks",
+      "date": "2026-12-29",
+      "topic": "tip: Claude — Sonnet 4.6 odebrán z výběru modelů (chat a Cowork Free/Pro/Max/Ultra od 8. 12., Claude Code Pro/Max/Ultra od 17. 12.; support.claude.com 18537562, aktualizováno 17. 12., T1): ne každý chat, úloha a naplánovaná úloha se přepne sám, vyber Sonnet 5.5 nebo /model; Team, Enterprise a API beze změny | po kontrole 5c: Claude Code jen Pro/Max/Ultra (běžný + ACM), Team/Enterprise na začátek why (běžný + ACM)"
+    },
+    {
+      "slug": "2026-12-29-tip-m365-copilot-edge-new-tab-page",
+      "date": "2026-12-29",
+      "topic": "tip: Microsoft Edge — nová karta s Copilotem (jedno pole pro hledání, chat a web, navržené akce, pracovní obsah; release notes M365 Copilot 4. 11. a znovu 15. 12., T1; z banky z 30. 11.) | po kontrole 5c: místo „jen pro web“ postupné zavádění (všichni tři; ACM)"
     }
   ],
-  "updated": "2026-12-28T03:23:03Z"
+  "updated": "2026-12-29T03:25:42Z"
 }
