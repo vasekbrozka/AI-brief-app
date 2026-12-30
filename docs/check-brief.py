@@ -117,7 +117,7 @@ CANONICAL_NAMES = {
     # 2. 12.: primární zdroje subjektů zpráv (CISA, vláda Kanady, britská vláda a AISI, Gray Swan) a doplnění jmen, která se dosud psala volně
     "cisa.gov": "CISA", "canada.ca": "Government of Canada", "gov.uk": "UK Government", "aisi.gov.uk": "UK AI Security Institute",
     "grayswan.ai": "Gray Swan", "aboutamazon.com": "Amazon", "9to5google.com": "9to5Google", "9to5mac.com": "9to5Mac",
-    "engadget.com": "Engadget", "perplexity.ai": "Perplexity", "github.blog": "GitHub", "raycast.com": "Raycast",
+    "engadget.com": "Engadget", "perplexity.ai": "Perplexity", "github.blog": "GitHub", "blog.github.com": "GitHub", "raycast.com": "Raycast",
     "darioamodei.com": "Dario Amodei",
     # 5. 12.: primární zdroje subjektů zpráv a jména, která se dosud psala volně
     "mozilla.org": "Mozilla", "doordash.com": "DoorDash", "granola.ai": "Granola", "openeurollm.eu": "OpenEuroLLM",
@@ -144,7 +144,7 @@ T1_DOMAINS = [
     "anthropic.com", "claude.com", "claude.ai", "claude.dev",
     "openai.com", "chatgpt.com",
     "google.com", "blog.google", "deepmind.google", "ai.google", "googleblog.com", "google.dev",
-    "microsoft.com", "windows.com", "github.blog", "docs.github.com",
+    "microsoft.com", "windows.com", "github.blog", "blog.github.com", "docs.github.com",
     "nvidia.com", "meta.com", "fb.com", "huggingface.co", "mistral.ai", "x.ai",
     "perplexity.ai", "amazon.com", "aboutamazon.com", "apple.com", "deepseek.com",
     "qwen.ai", "alibabacloud.com", "cohere.com", "stability.ai", "cursor.com",
