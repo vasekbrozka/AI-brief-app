@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "terms": [
     {
       "id": "quantization",
@@ -3402,6 +3402,54 @@
       "short": {
         "cs": "Platforma Microsoftu v Azure pro stavbu vlastních AI aplikací a agentů nad modely různých výrobců.",
         "en": "Microsoft’s Azure platform for building your own AI apps and agents on models from various makers."
+      }
+    },
+    {
+      "id": "incognito-chat",
+      "term": {
+        "cs": "Inkognito chat",
+        "en": "Incognito chat"
+      },
+      "aliases": [
+        "inkognito chaty",
+        "inkognito chatů",
+        "inkognito chat",
+        "incognito chats",
+        "incognito chat"
+      ],
+      "short": {
+        "cs": "Rozhovor, který se neukládá do historie ani paměti asistenta. Obsah ale dál putuje k poskytovateli modelu.",
+        "en": "A conversation not saved to the assistant’s history or memory. Its content still goes to the model provider."
+      }
+    },
+    {
+      "id": "amazon-bedrock",
+      "term": {
+        "cs": "Amazon Bedrock",
+        "en": "Amazon Bedrock"
+      },
+      "aliases": [
+        "Amazon Bedrock",
+        "Bedrock"
+      ],
+      "short": {
+        "cs": "Služba AWS, přes kterou firmy používají modely různých výrobců včetně Clauda ve vlastním cloudovém účtu.",
+        "en": "An AWS service through which companies use models from various makers, including Claude, in their own cloud account."
+      }
+    },
+    {
+      "id": "plugin-marketplace",
+      "term": {
+        "cs": "Marketplace pluginů",
+        "en": "Plugin marketplace"
+      },
+      "aliases": [
+        "marketplace",
+        "marketplaces"
+      ],
+      "short": {
+        "cs": "Katalog pluginů, ze kterého je lidé instalují. Firma může mít vlastní s prověřenými kopiemi.",
+        "en": "A catalog people install plugins from. A company can run its own with vetted copies."
       }
     }
   ]

@@ -1,61 +1,6 @@
 {
   "published": [
     {
-      "slug": "2026-10-30-mistral-large-4-open-weights-update",
-      "date": "2026-10-30",
-      "topic": "Mistral 29. 10. zveřejnil otevřené váhy vylepšeného Mistral Large 4 (Le Chonk; preview 6. 10., viz 2026-10-07): ≈1 bilion parametrů/49 mld. aktivních (MoE), kontext 1M, vstup text + obrázky, na Hugging Face a v API; licence Mistral Ecosystem Open-Weight License (odvozená z MIT, omezuje model-as-a-service); podle Mistralu vede otevřené modely v některých testech programování (FrontierCode 19,7 %, Terminal-Bench 4.0 41 %; AA Coding Agent Index 48 % ≈ GLM-5.3 s o 47 % méně tokenů; HF: celkově pátý otevřený model v AA Intelligence Index) a je určen i pro obranu v kyberbezpečnosti (odmítnutí zlých kyberžádostí 96,6 %; čísla AA Cyber Index se rozcházejí — Mistral 51 %, HF 82 % — v textu bez nich) — highlight"
-    },
-    {
-      "slug": "2026-10-30-gemini-app-edit-files-in-chat",
-      "date": "2026-10-30",
-      "topic": "Google 29. 10.: v aplikaci Gemini nově náhled a úpravy souborů (dokumenty, PDF, prezentace, tabulky, kód, Markdown, TXT) přímo v chatu (celá obrazovka, označení textu k úpravě; vytvářet soubory Gemini uměl už dříve — The Verge); PDF web + mobil, ostatní jen web; všichni uživatelé ve všech jazycích aplikace; prezentace do Slides/PPTX/PDF, soubory na Disk; vypínač jen pro celou aplikaci Gemini"
-    },
-    {
-      "slug": "2026-10-30-embrace-browser-flaws-ai-tools",
-      "date": "2026-10-30",
-      "topic": "Forever Security 29. 10. (EMBRACE; The Register 29. 10.): chyby ve vestavěných prohlížečích 5 AI nástrojů — Cursor (spuštění kódu přes prompt injection; tiše opraveno 1. 10.), GitHub Copilot (podvržení adresy; opraveno 13. 10. ve verzi 1.1.29), Codex, VS Code, Claude Desktop (čtení souborů z disku přes web workery); Codex a VS Code zůstávají neopravené (OpenAI o chybě ví, Microsoft ji podle výzkumníků označil za neplatnou; Anthropic nejdřív odmítla, pak přijala hlášení Noma Security) — jediný T2 zdroj, verified:false; útok vyžaduje otevření škodlivé stránky/souboru, stav opravy Claude Desktopu zdroje neuvádějí"
-    },
-    {
-      "slug": "2026-10-30-claude-for-legal-artifacts",
-      "date": "2026-10-30",
-      "topic": "Anthropic 28. 10.: Claude for Legal — galerie hotových artefaktů (kontrola citací, srovnání právních úprav, přehled věcí, odchylky od vzorových smluv, horizont regulace, tabulkový přehled smluv); odkaz na zdroj u výstupu; financování skupin ve veřejném zájmu a program Legal Ambassadors"
-    },
-    {
-      "slug": "2026-10-30-google-connected-apps-platform",
-      "date": "2026-10-30",
-      "topic": "Google 28. 10.: náhled platformy Connected Apps (jedna integrace pro Gemini i Vyhledávání; cloudový MCP server nebo Android MCP/AppFunctions; Google Connected Console); přes 50 aplikací (Adobe, Experian, Localiza, Peloton v Gemini, Calm v obou za pár týdnů); přístup postupně, země neuvedeny"
-    },
-    {
-      "slug": "2026-10-30-microsoft-revenue-from-openai-10-billion",
-      "date": "2026-10-30",
-      "topic": "Microsoft 28. 10. ve výkazu: tržby z obchodních vztahů s OpenAI vč. podílu na výnosech 10,0 mld. USD za čtvrtletí do 30. 9. (≈11 % z 92,3 mld.; poprvé čtvrtletní číslo), 24,1 mld. za fiskální rok do června; pohledávky 7,2 mld. (z 6,0); podíl v OpenAI ≈24 % (z ≈25 % v červnu); OpenAI sdílí výnosy do 2030 s limitem (TechCrunch, TNW)"
-    },
-    {
-      "slug": "2026-10-30-mews-union-after-ai-layoffs",
-      "date": "2026-10-30",
-      "topic": "Lupa 29. 10.: zaměstnanci českého Mews (jednorožec, 2,5 mld. USD) založili odbory v rámci ICT Union po propouštění ≈15 % z 1 350 lidí, oficiálně kvůli AI; chtějí kolektivní smlouvu; zakladatel Valtr vítá — jediný T2 zdroj, verified:false"
-    },
-    {
-      "slug": "2026-10-30-tip-chatgpt-api-credits-subscribers",
-      "date": "2026-10-30",
-      "topic": "tip: ChatGPT Pro a Business — kredity na API (OpenAI 28. 10.; Pro 100/200/500 USD měsíčně podle tarifu, Business 20 USD za sedadlo Standard a 100 USD za Premium, strop 500 USD na prostor; propojení předplatného s vlastní organizací API, stejný e-mail, předplatné ≥ 7 dní, Plus/Go/Enterprise nárok nemají, nevyužité propadají na konci období, Codex přes klíče API se nekryje); obdoba kreditů Claude Max/Team z 8. 10."
-    },
-    {
-      "slug": "2026-10-30-tip-claude-code-block-writes-outside-dirs",
-      "date": "2026-10-30",
-      "topic": "tip: Claude Code 2.1.314 (30. 10.) — volba permissions.blockWritesOutsideWorkingDirectories: Write, Edit a NotebookEdit odmítnou cesty mimo pracovní složky v každém režimu oprávnění (hodnota a výchozí stav v dokumentaci zatím neuvedeny)"
-    },
-    {
-      "slug": "2026-10-30-tip-github-copilot-app-computer-use",
-      "date": "2026-10-30",
-      "topic": "tip: aplikace GitHub Copilot — ovládání počítače (veřejný náhled 28. 10., macOS a Windows, lokální relace; Settings > Computer Use > Enable; souhlas podle Tool Permissions, Always allow ho uloží; správce může vypnout)"
-    },
-    {
-      "slug": "2026-10-30-tip-ollama-claude-desktop-gateway",
-      "date": "2026-10-30",
-      "topic": "tip: Ollama jako brána pro Claude Desktop (od 25. 8.; docs: jen macOS, Windows má přijít; Apps → připojit Claude, lokální i cloudové modely — cloud chce přihlášení a některé placený tarif; odpojením návrat; podle Ollamy telemetrie vypnutá)"
-    },
-    {
       "slug": "2026-10-31-claude-code-cursor-extension-backdoor",
       "date": "2026-10-31",
       "topic": "Cursor 29. 10. (oficiální oznámení, T1; Ars Technica a The Register 30. 10.): tržiště rozšíření asi 11 hodin (2:27–13:35 PT) nabízelo podvržené verze 2.1.312 a 2.1.313 rozšíření Claude Code pro Windows a macOS s pokusem o trvalá SSH zadní vrátka (klíč svc-telemetry; podle Cursoru se na většině počítačů útočník přihlásit nemohl, klíč a skripty se ale zapsaly), nejvýš 5 000 uživatelů (Ars Technica); Anthropic podle The Register popírá napadení svých systémů, oficiální kanály nezasaženy; příčina firmami nevysvětlena (návod Cursoru: ověřit klíč, odstranit skripty, vyměnit přístupové údaje; odinstalování nemusí stačit) — highlight"
@@ -2939,7 +2884,32 @@
       "slug": "2026-12-29-tip-m365-copilot-edge-new-tab-page",
       "date": "2026-12-29",
       "topic": "tip: Microsoft Edge — nová karta s Copilotem (jedno pole pro hledání, chat a web, navržené akce, pracovní obsah; release notes M365 Copilot 4. 11. a znovu 15. 12., T1; z banky z 30. 11.) | po kontrole 5c: místo „jen pro web“ postupné zavádění (všichni tři; ACM)"
+    },
+    {
+      "slug": "2026-12-30-claude-desktop-paste-office-check-units",
+      "date": "2026-12-30",
+      "topic": "Anthropic 29. 12. (poznámky k vydání Claude Desktop 20.10192.0, sekce General, T1): vkládání z Wordu, Excelu, PowerPointu a webu zachová symboly jako μ ve více případech, ale může je pořád změnit (25 μg → 25 mg) — kontrolovat jednotky a dávky | po kontrole 5c: highlight (B, A; R chtěl jinou než původní), Claude Desktop místo Clauda (všichni tři), mikrogramy/miligramy (B), v mnohem více případech (R)"
+    },
+    {
+      "slug": "2026-12-30-claude-desktop-3p-denied-models-incognito-chats",
+      "date": "2026-12-30",
+      "topic": "Anthropic 29. 12. (poznámky k vydání Claude Desktop 20.10192.0 na claude.com/docs/cowork/changelog a configuration-changelog, T1): nasazení 3P — deniedModels (vypne modely či rodinu, např. opus; ne doplněk Microsoft 365 a Claude Code v terminálu), incognitoChatsEnabled (výchozí vypnuto; mimo historii, paměť, hledání a telemetrii, poskytovatel modelu obsah dostane), managedProjects (připravené projekty s instrukcemi, kopie pro každého), přihlášení konektorů MCP přes Windows (oauth.autoConnect) či IdP, např. Okta (oauth.enterpriseManaged); dále rateChatsEnabled, locationMetadataEnabled, mcpAppWidgetsEnabled | po kontrole 5c: přihlášení jen vzdálených managedMcpServers a nenačtení bez nastavení (všichni tři), doplněk Claude pro Microsoft 365 (B), vyhledávání (A), nastavení místo klíč (B)"
+    },
+    {
+      "slug": "2026-12-30-claude-desktop-3p-browser-sign-ins-persist-37-day-drafts",
+      "date": "2026-12-30",
+      "topic": "Anthropic 29. 12. (poznámky k vydání Claude Desktop 20.10192.0, sekce 3P, T1): vestavěný prohlížeč v relacích Code drží přihlášení po ukončení a sdílí je s úlohami (Keep cookies → Until quit, výchozí v HIPAA-ready); neodeslané zprávy v úlohách až 37 dní místo 7; Skip all approvals pokrývá Claude v Chromu; prázdný allowedWorkspaceFolders / allowedPluginMcpServers = nic povoleno (Not set = vše) | po kontrole 5c: jen relace Code na počítači (R, A), 37 dní jako oprava (R), allowedPluginMcpServers a admin konzole (R, A), proč na tom záleží (B)"
+    },
+    {
+      "slug": "2026-12-30-tip-github-copilot-jetbrains-cron-continue-in-chat",
+      "date": "2026-12-30",
+      "topic": "tip: GitHub Copilot pro JetBrains (changelog GitHubu 24. 12., T1): plánování automatizací (náhled) výrazem cron, zastavení běhu z detailu, Continue in Chat z inline chatu i s nepřijatými změnami; vzdálené relace — Allow creating new sessions výchozí zapnuto; No proxy for (nahrazuje záznam banky z 30. 11.) | po kontrole 5c: v náhledu (R, A), GitHub Copilot v titulku (B), oprava pádu (B)"
+    },
+    {
+      "slug": "2026-12-30-tip-claude-code-plugin-redirects",
+      "date": "2026-12-30",
+      "topic": "tip: Claude Code pluginRedirects (2.1.352, spravované nastavení; přesun na prověřenou kopii v marketplace firmy se zapnutím a nastavením bez tajných údajů; oprava ve 2.1.353 při forceRemoveDeletedPlugins; changelog claude.com 19. 12. a CHANGELOG Claude Code, T1; z banky z 27. 12.) | po kontrole 5c: podmínka původní marketplace a data (R, A), why bez opakování shrnutí (B)"
     }
   ],
-  "updated": "2026-12-29T03:25:42Z"
+  "updated": "2026-12-30T03:20:14Z"
 }

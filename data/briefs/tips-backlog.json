@@ -1,60 +1,6 @@
 {
   "tips": [
     {
-      "slug": "tip-copilot-gpt-6-1-sol",
-      "category": "tools",
-      "theme": "copilot",
-      "verified": true,
-      "eventDate": "2026-09-29",
-      "title": {
-        "cs": "Model GPT-6.1 Sol dorazil i do GitHub Copilota",
-        "en": "GPT-6.1 Sol has arrived in GitHub Copilot too"
-      },
-      "summary": {
-        "cs": "GitHub 29. září zpřístupnilo model GPT-6.1 Sol v Copilotovi pro agentní programování i práci v terminálu. V raných testech spolehlivě dokončuje úkoly s výrazně méně tokeny a kroky než modely z rodiny GPT-6 a GPT-5.6. Dostupný je pro plány Copilot Pro+, Max, Business a Enterprise.",
-        "en": "GitHub made GPT-6.1 Sol available in Copilot on September 29 for agentic coding and terminal work. In early testing, it reliably completes tasks using noticeably fewer tokens and steps than models from the GPT-6 and GPT-5.6 families. It's available on Copilot Pro+, Max, Business, and Enterprise plans."
-      },
-      "why": {
-        "cs": "Vyber si ho v nabídce modelů Copilota, když řešíš delší agentní úkol nebo práci v terminálu — má šanci ho zvládnout na méně kroků a levněji než starší modely.",
-        "en": "Pick it from Copilot's model picker when you're tackling a longer agentic task or terminal work — it has a good shot at finishing it in fewer steps and more cheaply than older models."
-      },
-      "sources": [
-        {
-          "name": "GitHub",
-          "url": "https://github.blog/changelog/2026-09-29-gpt-6-1-sol-in-github-copilot/"
-        }
-      ],
-      "added": "2026-09-30",
-      "used": "2026-09-30"
-    },
-    {
-      "slug": "tip-codex-cli-voice-control",
-      "category": "tools",
-      "theme": "chatgpt",
-      "verified": true,
-      "eventDate": "2026-09-29",
-      "title": {
-        "cs": "Codex CLI teď umí ovládat úkoly i hlasem",
-        "en": "Codex CLI can now steer tasks by voice"
-      },
-      "summary": {
-        "cs": "OpenAI 29. září na DevDay přidalo do Codex CLI hlasové ovládání — úkol nahlas zadáš i za běhu upřesníš, aniž bys musel psát. Doplňuje to placený rychlostní tarif Ultrafast, co v Codexu zrychlí generování textu až 8krát, na 300 tokenů za sekundu.",
-        "en": "OpenAI added voice control to Codex CLI at DevDay on September 29 — start a task by speaking and steer it further mid-run without typing. It's paired with the paid Ultrafast speed tier, which speeds up Codex's text generation up to 8x, to 300 tokens per second."
-      },
-      "why": {
-        "cs": "Vyzkoušej to přímo v terminálu s Codex CLI — hodí se, když chceš zadat nebo doladit úkol za jízdy, bez rukou na klávesnici.",
-        "en": "Try it directly in the terminal with Codex CLI — handy when you want to set up or adjust a task on the go, hands off the keyboard."
-      },
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/devday-2026-recap/"
-        }
-      ],
-      "added": "2026-09-30",
-      "used": "2026-09-30"
-    },
-    {
       "slug": "tip-gemini-skills-replace-gems",
       "category": "tools",
       "theme": "gemini",
@@ -6206,33 +6152,6 @@
       "used": "2026-12-01"
     },
     {
-      "slug": "tip-github-copilot-jetbrains-automation",
-      "category": "tools",
-      "theme": "copilot",
-      "verified": true,
-      "eventDate": "2026-11-30",
-      "title": {
-        "cs": "Pro vývojáře: Copilot v JetBrains spouští úlohy podle rozvrhu",
-        "en": "For developers: JetBrains Copilot runs scheduled tasks"
-      },
-      "summary": {
-        "cs": "GitHub 30. listopadu vydal novou verzi pluginu Copilot pro JetBrains: ve funkci Automation (náhled) lze vytvořit automatizované úlohy a spouštět je pravidelně. Agent navíc umí modely z Microsoft Foundry a Azure OpenAI s volbou úsilí a relaci z aplikace Copilot otevřeš rovnou v IntelliJ IDEA.",
-        "en": "On November 30, GitHub released a new Copilot plugin for JetBrains: in the Automation feature (preview), you can create automated tasks and run them on a regular schedule. The agent also supports Microsoft Foundry and Azure OpenAI models with a thinking-effort choice, and a Copilot app session opens directly in IntelliJ IDEA."
-      },
-      "why": {
-        "cs": "Aktualizuj plugin GitHub Copilot. Changelog neuvádí, kde se úlohy zakládají ani které tarify Automation zahrnuje, hledej ji proto v nastavení pluginu. Copilot už nepodporuje IDE 2025.2; potřebuješ verzi 2025.3 nebo novější.",
-        "en": "Update the GitHub Copilot plugin. The changelog doesn’t say where tasks are created or which plans include Automation, so look in the plugin’s settings. Copilot no longer supports IDE 2025.2; you need 2025.3 or later."
-      },
-      "sources": [
-        {
-          "name": "GitHub",
-          "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains"
-        }
-      ],
-      "added": "2026-12-01",
-      "used": null
-    },
-    {
       "slug": "tip-perplexity-filing-citations",
       "category": "tools",
       "theme": "perplexity",
@@ -8891,37 +8810,6 @@
       "used": "2026-12-27"
     },
     {
-      "slug": "tip-claude-code-plugin-redirects",
-      "category": "tools",
-      "theme": "claude",
-      "verified": true,
-      "eventDate": "2026-12-19",
-      "title": {
-        "cs": "Pro správce: Claude Code přesune lidi na prověřenou kopii pluginu",
-        "en": "For admins: Claude Code moves people to a vetted plugin copy"
-      },
-      "summary": {
-        "cs": "Anthropic v přehledu z 19. prosince uvedl, že spravované nastavení pluginRedirects v Claude Code přesune uživatele z pluginu na prověřenou kopii v marketplace, kterou firma spravuje. Zachová, zda byl plugin zapnutý, i jeho nastavení kromě tajných údajů.",
-        "en": "In a December 19 roundup, Anthropic said the pluginRedirects managed setting in Claude Code moves users from a plugin to a vetted copy in a marketplace the company manages. It keeps whether the plugin was enabled and its non-secret options."
-      },
-      "why": {
-        "cs": "Hodí se, když firma převezme veřejný plugin do vlastní marketplace. Přesný zápis klíče dokumentace nastavení zatím nepopisuje, vyzkoušej ho nejdřív na testovacím zařízení.",
-        "en": "Useful when a company takes a public plugin into its own marketplace. The settings documentation doesn’t yet describe the key’s exact format, so try it on a test device first."
-      },
-      "sources": [
-        {
-          "name": "Anthropic",
-          "url": "https://claude.com/changelog/also-shipped-december-14-2026"
-        },
-        {
-          "name": "Anthropic",
-          "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md"
-        }
-      ],
-      "added": "2026-12-27",
-      "used": null
-    },
-    {
       "slug": "tip-copilot-studio-agent-memory-portal",
       "category": "tools",
       "theme": "copilot",
@@ -9040,6 +8928,64 @@
       ],
       "added": "2026-11-30",
       "used": "2026-12-29"
+    },
+    {
+      "slug": "tip-github-copilot-jetbrains-cron-continue-in-chat",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-12-24",
+      "title": {
+        "cs": "Pro vývojáře: GitHub Copilot v JetBrains plánuje úlohy cronem",
+        "en": "For developers: GitHub Copilot in JetBrains schedules cron tasks"
+      },
+      "summary": {
+        "cs": "GitHub 24. prosince vydal novou verzi pluginu GitHub Copilot pro JetBrains: automatizace (v náhledu) naplánuješ výrazem cron na konkrétní časy a běžící běh zastavíš z jeho detailu. Volba Continue in Chat přesune rozhovor z inline chatu do Copilot Chatu i s nepřijatými změnami.",
+        "en": "On December 24, GitHub released a new GitHub Copilot plugin for JetBrains: you schedule automations (in preview) at specific times with a cron trigger and stop an active run from its details. Continue in Chat moves a conversation from inline chat to Copilot Chat, unaccepted changes included."
+      },
+      "why": {
+        "cs": "Aktualizuj plugin GitHub Copilot; pro jaký tarif to platí, GitHub neuvádí. Pozor: při zapnutém vzdáleném přístupu mohou jiní klienti Copilotu spouštět relace na tvém počítači, volba Allow creating new sessions je výchozí zapnutá.",
+        "en": "Update the GitHub Copilot plugin; GitHub doesn’t say which plans get it. Note: with remote access on, other Copilot clients can start sessions on your computer, and Allow creating new sessions is on by default."
+      },
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"
+        }
+      ],
+      "added": "2026-12-30",
+      "used": "2026-12-30"
+    },
+    {
+      "slug": "tip-claude-code-plugin-redirects",
+      "category": "tools",
+      "theme": "claude",
+      "verified": true,
+      "eventDate": "2026-12-19",
+      "title": {
+        "cs": "Pro správce: Claude Code přesune lidi na prověřený plugin",
+        "en": "For admins: Claude Code redirects users to vetted plugins"
+      },
+      "summary": {
+        "cs": "Anthropic v přehledu z 19. prosince uvedl, že spravované nastavení pluginRedirects v Claude Code přesune uživatele z pluginu na prověřenou kopii v marketplace, kterou firma spravuje. Zachová, zda byl plugin zapnutý, i jeho nastavení kromě tajných údajů.",
+        "en": "In a December 19 roundup, Anthropic said the pluginRedirects managed setting in Claude Code moves users from a plugin to a vetted copy in a marketplace the company manages. It keeps whether the plugin was enabled and its non-secret options."
+      },
+      "why": {
+        "cs": "Použij Claude Code 2.1.353 nebo novější: dřív se při zapnutém forceRemoveDeletedPlugins mohla nastavení, tajné údaje i data pluginu smazat ještě před přesunem, když ho původní marketplace přestala nabízet.",
+        "en": "Use Claude Code 2.1.353 or later: before that, with forceRemoveDeletedPlugins on, a plugin’s settings, secrets and data could be deleted before the move once its old marketplace stopped listing it."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/also-shipped-december-14-2026"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md"
+        }
+      ],
+      "added": "2026-12-27",
+      "used": "2026-12-30"
     }
   ]
 }

@@ -2,15 +2,40 @@
   "date": "2026-12-30",
   "sample": false,
   "headline": {
-    "cs": "Claude Desktop 3P: správce zakáže modely, povolí inkognito chaty",
-    "en": "Claude Desktop 3P: admins block models, allow incognito chats"
+    "cs": "Claude Desktop: po vložení z Office zkontroluj jednotky",
+    "en": "Claude Desktop: check units after pasting from Office"
   },
   "items": [
+    {
+      "id": "2026-12-30-claude-desktop-paste-office-check-units",
+      "kind": "news",
+      "category": "tools",
+      "highlight": true,
+      "verified": true,
+      "eventDate": "2026-12-29",
+      "title": {
+        "cs": "Claude Desktop: po vložení z Office zkontroluj jednotky",
+        "en": "Claude Desktop: check units after pasting from Office"
+      },
+      "summary": {
+        "cs": "Anthropic v poznámkách k verzi 20.10192.0 Claude Desktopu z 29. prosince uvádí, že vkládání z Wordu, Excelu, PowerPointu a webových stránek nově v mnohem více případech zachová symboly jako μ. Některá vložení je ale pořád změní, například 25 μg (mikrogramů) na 25 mg (miligramů), a firma radí kontrolovat jednotky a dávky.",
+        "en": "In its notes for Claude Desktop 20.10192.0 of December 29, Anthropic says pasting from Word, Excel, PowerPoint and web pages now keeps symbols such as μ right in many more cases. Some pastes still change them, for example 25 μg (micrograms) into 25 mg (milligrams), so the company advises checking units and doses."
+      },
+      "why": {
+        "cs": "Týká se každého, kdo do Claude Desktopu vkládá tabulky či zprávy s jednotkami, třeba ceníky, technickou dokumentaci nebo zdravotnické údaje. Před odesláním zkontroluj vložený text a varování dej do školení uživatelů.",
+        "en": "It matters for anyone pasting tables or reports with units into Claude Desktop, like price lists, technical documents or medical data. Check pasted text before sending, and add the warning to user courses."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/docs/cowork/changelog"
+        }
+      ]
+    },
     {
       "id": "2026-12-30-claude-desktop-3p-denied-models-incognito-chats",
       "kind": "news",
       "category": "tools",
-      "highlight": true,
       "verified": true,
       "eventDate": "2026-12-29",
       "title": {
@@ -18,12 +43,12 @@
         "en": "Claude Desktop 3P: admins block models, allow incognito chats"
       },
       "summary": {
-        "cs": "Verze 20.10192.0 z 29. prosince pro nasazení Claude Desktopu např. přes Bedrock, Foundry či vlastní bránu přidává správcům klíč deniedModels, který vypne jednotlivé modely nebo celou rodinu, třeba opus. Nový incognitoChatsEnabled (výchozí vypnuto) povolí chaty mimo historii, paměť a telemetrii, managedProjects rozdá připravené projekty s instrukcemi.",
-        "en": "Version 20.10192.0 of December 29, for Claude Desktop deployed via e.g. Bedrock, Foundry or a gateway, gives admins a deniedModels key that turns off single models or a whole family, such as opus. A new incognitoChatsEnabled (off by default) allows chats outside history, memory and telemetry; managedProjects hands out ready-made projects with instructions."
+        "cs": "Verze 20.10192.0 z 29. prosince pro nasazení Claude Desktopu např. přes Bedrock, Foundry či vlastní bránu přidává správcům nastavení deniedModels, které vypne jednotlivé modely nebo celou rodinu, třeba Opus. Nové incognitoChatsEnabled (výchozí vypnuto) povolí chaty mimo historii, paměť, vyhledávání a sběr dat o používání; managedProjects rozdá připravené projekty s instrukcemi.",
+        "en": "Version 20.10192.0 of December 29, for Claude Desktop deployed via e.g. Bedrock, Foundry or a gateway, gives admins a deniedModels setting that turns off single models or a whole family, such as Opus. A new incognitoChatsEnabled (off by default) allows chats outside history, memory, search and telemetry; managedProjects hands out ready-made projects."
       },
       "why": {
-        "cs": "Zákaz modelů neplatí pro doplněk Microsoft 365 ani Claude Code v terminálu a inkognito chaty dostane poskytovatel modelu dál. Konektory MCP nově přihlásí účet Windows nebo poskytovatel identity, třeba Okta.",
-        "en": "The block doesn’t cover the Microsoft 365 add-in or Claude Code in a terminal; your model provider still gets incognito chats. MCP connectors can sign in via Windows or identity providers such as Okta."
+        "cs": "Zákaz modelů neplatí pro doplněk Claude pro Microsoft 365 ani Claude Code v terminálu; inkognito chaty dál dostává poskytovatel modelu. Vzdálené konektory z managedMcpServers přihlásí účet Windows či Okta, bez potřebných údajů se nenačtou.",
+        "en": "The block skips Claude’s Microsoft 365 add-in and Claude Code in a terminal; incognito chats still reach your model provider. Remote managedMcpServers connectors sign in via Windows or Okta and won’t load without needed settings."
       },
       "sources": [
         {
@@ -47,37 +72,12 @@
         "en": "Claude Desktop 3P: website sign-ins now outlast quitting"
       },
       "summary": {
-        "cs": "Verze 20.10192.0 z 29. prosince mění u nasazení Claude Desktopu přes cloudové poskytovatele výchozí chování: vestavěný prohlížeč v relacích Code drží přihlášení na webech i po ukončení Clauda a sdílí je s úlohami. Neodeslané zprávy v úlohách zůstanou v počítači až 37 dní místo 7, někdy i po smazání úlohy.",
-        "en": "Version 20.10192.0 of December 29 changes defaults for Claude Desktop deployed via cloud providers: the built-in browser in Code sessions keeps website sign-ins after Claude quits and shares them with tasks. Unsent messages in tasks now stay on the computer for up to 37 days, not 7, sometimes even after the task is deleted."
+        "cs": "Verze 20.10192.0 z 29. prosince mění u nasazení Claude Desktopu přes cloudové poskytovatele výchozí chování vestavěného prohlížeče: v relacích Code na počítači uživatele drží přihlášení na webech i po ukončení Clauda a sdílí je s úlohami. Opravou navíc neodeslané zprávy v úlohách zůstanou v počítači až 37 dní místo 7.",
+        "en": "Version 20.10192.0 of December 29 changes a default for Claude Desktop deployed via cloud providers: in Code sessions on the user’s computer, the built-in browser keeps website sign-ins after Claude quits and shares them with tasks. A fix also keeps unsent task messages on the computer for up to 37 days, not 7."
       },
       "why": {
-        "cs": "Původní chování vrátí volba Keep cookies na Until quit, v organizacích připravených na HIPAA zůstává výchozí. Smažeš-li v Setupu poslední složku z allowedWorkspaceFolders, seznam nově nepovolí žádnou; pro všechny zvol Not set.",
-        "en": "Set Keep cookies to Until quit to restore the old behavior; it stays the default in HIPAA-ready organizations. Removing the last folder from allowedWorkspaceFolders in Setup now allows none; pick Not set to allow all."
-      },
-      "sources": [
-        {
-          "name": "Anthropic",
-          "url": "https://claude.com/docs/cowork/changelog"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-30-claude-desktop-paste-office-check-units",
-      "kind": "news",
-      "category": "tools",
-      "verified": true,
-      "eventDate": "2026-12-29",
-      "title": {
-        "cs": "Claude Desktop: po vložení z Office zkontroluj jednotky",
-        "en": "Claude Desktop: check units after pasting from Office"
-      },
-      "summary": {
-        "cs": "Anthropic v poznámkách k verzi 20.10192.0 Claude Desktopu z 29. prosince uvádí, že vkládání z Wordu, Excelu, PowerPointu a webových stránek nově ve více případech zachová symboly jako μ. Některá vložení je ale pořád mohou změnit, například 25 μg na 25 mg, a firma proto radí kontrolovat jednotky a dávky.",
-        "en": "In its notes for Claude Desktop 20.10192.0 of December 29, Anthropic says pasting from Word, Excel, PowerPoint and web pages now keeps symbols such as μ right in many more cases. Some pastes can still change them, for example 25 μg into 25 mg, so the company advises checking units and doses."
-      },
-      "why": {
-        "cs": "Týká se každého, kdo do Clauda vkládá tabulky či zprávy s jednotkami, třeba ve zdravotnictví nebo v laboratoři. Před odesláním zkontroluj vložený text a varování dej do školení uživatelů.",
-        "en": "It matters for anyone pasting tables or reports with units into Claude, for example in healthcare or a lab. Check the pasted text before sending, and include the warning in courses for users."
+        "cs": "Data tak zůstanou v počítači déle. Původní chování vrátí Keep cookies na Until quit (výchozí u organizací připravených na HIPAA). Prázdný allowedWorkspaceFolders či allowedPluginMcpServers v Setupu i admin konzoli nepovolí nic, vše povolí Not set.",
+        "en": "Data stays on the computer longer. Until quit under Keep cookies restores the old default, kept in HIPAA-ready organizations. Empty allowedWorkspaceFolders or allowedPluginMcpServers lists in Setup or admin console allow none; Not set allows all."
       },
       "sources": [
         {
@@ -93,16 +93,16 @@
       "verified": true,
       "eventDate": "2026-12-24",
       "title": {
-        "cs": "Pro vývojáře: Copilot v JetBrains plánuje úlohy výrazem cron",
-        "en": "For developers: Copilot for JetBrains schedules tasks with cron"
+        "cs": "Pro vývojáře: GitHub Copilot v JetBrains plánuje úlohy cronem",
+        "en": "For developers: GitHub Copilot in JetBrains schedules cron tasks"
       },
       "summary": {
-        "cs": "GitHub 24. prosince vydal novou verzi pluginu Copilot pro JetBrains: automatizované úlohy naplánuješ výrazem cron na konkrétní časy a běžící běh zastavíš z jeho detailu. Volba Continue in Chat přesune rozhovor z inline chatu do Copilot Chatu i s nepřijatými změnami.",
-        "en": "On December 24, GitHub released a new Copilot plugin for JetBrains: you schedule automated tasks at specific times with a cron trigger and stop an active run from its details. Continue in Chat moves a conversation from inline chat to Copilot Chat, unaccepted changes included."
+        "cs": "GitHub 24. prosince vydal novou verzi pluginu GitHub Copilot pro JetBrains: automatizace (v náhledu) naplánuješ výrazem cron na konkrétní časy a běžící běh zastavíš z jeho detailu. Volba Continue in Chat přesune rozhovor z inline chatu do Copilot Chatu i s nepřijatými změnami.",
+        "en": "On December 24, GitHub released a new GitHub Copilot plugin for JetBrains: you schedule automations (in preview) at specific times with a cron trigger and stop an active run from its details. Continue in Chat moves a conversation from inline chat to Copilot Chat, unaccepted changes included."
       },
       "why": {
-        "cs": "Aktualizuj plugin GitHub Copilot; tarif changelog neuvádí. Pozor: při zapnutém vzdáleném přístupu mohou jiné klienty Copilotu zakládat relace na tvém počítači, volba Allow creating new sessions je výchozí zapnutá.",
-        "en": "Update the GitHub Copilot plugin; the changelog names no plan. Note: with remote access on, other Copilot clients can start sessions on your computer, and Allow creating new sessions is on by default."
+        "cs": "Aktualizuj plugin GitHub Copilot; pro jaký tarif to platí, GitHub neuvádí. Pozor: při zapnutém vzdáleném přístupu mohou jiní klienti Copilotu spouštět relace na tvém počítači, volba Allow creating new sessions je výchozí zapnutá.",
+        "en": "Update the GitHub Copilot plugin; GitHub doesn’t say which plans get it. Note: with remote access on, other Copilot clients can start sessions on your computer, and Allow creating new sessions is on by default."
       },
       "sources": [
         {
@@ -126,8 +126,8 @@
         "en": "In a December 19 roundup, Anthropic said the pluginRedirects managed setting in Claude Code moves users from a plugin to a vetted copy in a marketplace the company manages. It keeps whether the plugin was enabled and its non-secret options."
       },
       "why": {
-        "cs": "Hodí se, když firma převezme veřejný plugin do vlastní marketplace. Použij Claude Code 2.1.353 nebo novější: dřív mohl zapnutý forceRemoveDeletedPlugins smazat nastavení a tajné údaje pluginu ještě před přesunem.",
-        "en": "Useful when a company takes a public plugin into its own marketplace. Use Claude Code 2.1.353 or later: before that, forceRemoveDeletedPlugins could delete the plugin’s settings and secrets before the move."
+        "cs": "Použij Claude Code 2.1.353 nebo novější: dřív se při zapnutém forceRemoveDeletedPlugins mohla nastavení, tajné údaje i data pluginu smazat ještě před přesunem, když ho původní marketplace přestala nabízet.",
+        "en": "Use Claude Code 2.1.353 or later: before that, with forceRemoveDeletedPlugins on, a plugin’s settings, secrets and data could be deleted before the move once its old marketplace stopped listing it."
       },
       "sources": [
         {
@@ -137,31 +137,6 @@
         {
           "name": "Anthropic",
           "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-30-tip-google-workspace-ai-discovery-hub",
-      "kind": "tip",
-      "category": "tools",
-      "verified": true,
-      "eventDate": "2026-12-15",
-      "title": {
-        "cs": "Google Workspace: centrum AI ukáže, které nástroje máš zapnuté",
-        "en": "Google Workspace: AI discovery hub lists your AI tools"
-      },
-      "summary": {
-        "cs": "Google od 15. prosince zavádí ve Workspace centrum AI discovery hub: uživatel na jedné stránce vidí aplikace AI, funkce AI ve Workspace i dostupné modely a aplikace odtud spustí. Hlavní správce v Google Admin console navíc uvidí, co je zapnuté v celé organizaci.",
-        "en": "From December 15, Google is rolling out the AI discovery hub in Workspace: one page where users see the AI apps, Workspace AI features and models available to them, and launch the apps. Super admins also get an organization-wide view of active AI tools in the Google Admin console."
-      },
-      "why": {
-        "cs": "U edic Business a Enterprise stačí přihlášení firemním účtem, nic se nezapíná. Pohled pro správce má jen přímý zákazník s ověřenou doménou; firmy kupující přes prodejce dostanou jen uživatelský pohled.",
-        "en": "On Business and Enterprise editions, signing in with a work account is enough; nothing to enable. Only direct customers with a verified domain get the admin view; resellers’ customers get a read-only user view."
-      },
-      "sources": [
-        {
-          "name": "Google",
-          "url": "http://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html"
         }
       ]
     }
@@ -228,8 +203,8 @@
         "en": "Power BI: standalone Copilot ends January 15"
       },
       "note": {
-        "cs": "Do 15. ledna funguje jen se zapnutým samostatným nastavením organizace (tenantu); opětovné zapnutí termín neposune. Uživatele převeď na Copilot v Power BI a Fabricu (náhled); Copilot v panelu sestavy zůstává.",
-        "en": "Until January 15 it needs its separate tenant setting on; re-enabling doesn't extend the date. Move users to Copilot in Power BI and Fabric (preview); the report-pane Copilot stays."
+        "cs": "Samostatný Copilot i App Copilot končí; do 15. ledna jen se zapnutým nastavením tenantu, opětovné zapnutí termín neposune. Uživatele převeď na Copilot v Power BI a Fabricu; panel sestavy zůstává.",
+        "en": "Standalone Copilot and App Copilot retire January 15; until then they need the tenant setting, re-enabling won’t extend it. Use Copilot in Power BI and Fabric; report pane stays."
       },
       "sources": [
         {
