@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-31",
+  "sample": false,
+  "headline": {
+    "cs": "Edge: každá karta dostane vlastní konverzaci s Copilotem",
+    "en": "Edge: every tab gets its own Copilot conversation"
+  },
+  "items": [
+    {
+      "id": "2026-12-31-microsoft-edge-copilot-separate-conversations-per-tab",
+      "kind": "news",
+      "category": "tools",
+      "highlight": true,
+      "verified": true,
+      "eventDate": "2026-12-18",
+      "title": {
+        "cs": "Edge: každá karta dostane vlastní konverzaci s Copilotem",
+        "en": "Edge: every tab gets its own Copilot conversation"
+      },
+      "summary": {
+        "cs": "Microsoft 18. prosince přidal do roadmapy Microsoft 365 samostatné konverzace s Copilotem pro jednotlivé karty Edge, zatím ve vývoji, obecná dostupnost je plánovaná na leden 2027. Po přepnutí karty Edge ukáže konverzaci, která k ní patří, a karty otevřené z ní nebo z konverzace s Copilotem ji převezmou.",
+        "en": "On December 18, Microsoft added separate Copilot conversations per Edge tab to the Microsoft 365 roadmap, still in development, with general availability planned for January 2027. Switching tabs shows the conversation that belongs to that tab, and tabs opened from it or from a Copilot conversation keep it."
+      },
+      "why": {
+        "cs": "Uživatelé povedou víc úloh najednou, aniž by se jim míchal kontext, ale konverzace se rozdělí podle karet. Práce s obsahem stránky se podle Microsoftu nemění; do školení to přidej až po spuštění.",
+        "en": "Users can run several tasks at once without mixing context, but conversations split by tab. Per Microsoft, working with page content doesn’t change; add it to user courses once it rolls out."
+      },
+      "sources": [
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583361"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-anthropic-waiting-period-pilot-model-8-results",
+      "kind": "news",
+      "category": "policy",
+      "verified": true,
+      "eventDate": "2026-12-21",
+      "title": {
+        "cs": "Anthropic: čekací lhůta pro nový model splnila cíl",
+        "en": "Anthropic: new-model waiting period met its goal"
+      },
+      "summary": {
+        "cs": "Anthropic 21. prosince vyhodnotil první 14denní čekací lhůtu: interní Model 8, dotrénovaný 3. prosince, směli zaměstnanci používat na bezpečnostní práci, ne na výzkum, který zlepšuje další modely. Podle předběžných čísel na takový výzkum šlo 0,3 % výpočetního výkonu modelu, u předchozího modelu za prvních 14 dní asi 12 %.",
+        "en": "On December 21, Anthropic reviewed its first 14-day waiting period: staff could use Model 8, an internal model finished December 3, for safety work but not research that improves future models. Preliminary figures say 0.3% of its compute went to such research, versus about 12% for the previous model in its first 14 days."
+      },
+      "why": {
+        "cs": "Jde o vlastní pravidla a měření Anthropicu, ne o zákon; firma chce ukázat, že by zákonná lhůta byla proveditelná. Na Claude, který používáš, se nic nemění a kdy Model 8 vyjde, článek neuvádí.",
+        "en": "These are Anthropic’s own rules and measurements, not law; it wants to show a legal waiting period could work. Nothing changes in the Claude you use, and the post doesn’t say when Model 8 ships."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-tip-m365-copilot-app-builder-vibe-migrate-last-day",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-12-04",
+      "title": {
+        "cs": "Dnes naposledy převeď aplikace z App Builderu a Vibe",
+        "en": "Last day to migrate App Builder and Vibe apps"
+      },
+      "summary": {
+        "cs": "Po 31. prosinci už aplikace z agenta App Builder ani z Power Apps Vibe neotevřeš. Kdo je smí upravovat, obvykle autor, je dnes převede tlačítkem Migrate app: z App Builderu do Copilot Coworku, z Vibe do Copilot Studia. Data v seznamech SharePointu a tabulkách Dataverse zůstanou na místě a propojení se obnoví.",
+        "en": "After December 31, you can no longer open apps from the App Builder agent or Power Apps Vibe. Whoever can edit them, usually the author, moves them today with Migrate app: App Builder to Copilot Cowork, Vibe to Copilot Studio. Data in SharePoint lists and Dataverse tables stays in place, and connections are restored."
+      },
+      "why": {
+        "cs": "Sdílení a odkazy se nepřenesou, novou aplikaci znovu publikuj a nasdílej. Stavba v novém místě čerpá Copilot Credits; když migrace nejde, stáhni dnes aspoň zdrojový kód.",
+        "en": "Sharing and links don’t carry over, so publish and share the new app again. Building it consumes Copilot Credits; if migration fails, at least download the source code today."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/copilot/manage/app-builder-migration"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-apps/vibe/migrate-apps"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "date": "2027-01-15",
+      "title": {
+        "cs": "Purview: od 15. ledna staré zásady Teams přestanou platit pro interakce Copilota",
+        "en": "Purview: legacy Teams policies stop covering Copilot interactions January 15"
+      },
+      "note": {
+        "cs": "Zásady „Teams chats and Copilot interactions“ pokryjí jen Teams, interakce s Copilotem (i starší) už ne. Potřebuje-li firma uchovávání či mazání, založ včas zásadu Copilot Experiences (uplatnění až 7 dní).",
+        "en": "‘Teams chats and Copilot interactions’ policies become Teams-only, excluding Copilot interactions, even earlier ones. Need retention or deletion? Create a Copilot Experiences policy early; applying takes up to a week."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/purview/create-retention-policies"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-15",
+      "title": {
+        "cs": "ChatGPT a Codex končí 15. ledna podporu Maců s Intelem",
+        "en": "ChatGPT and Codex end Intel Mac support January 15"
+      },
+      "note": {
+        "cs": "Desktopová aplikace ChatGPT, Codex CLI a rozšíření Codex do IDE ztratí na Macích s Intelem oficiální podporu; stávající instalace se nevypnou. Na Macu s Apple Silicon nainstaluj nativní verzi.",
+        "en": "The ChatGPT desktop app, Codex CLI and Codex IDE extension lose official support on Intel Macs; existing installations won’t be disabled. Apple Silicon Macs: swap Intel builds for native."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-15",
+      "title": {
+        "cs": "Power BI: samostatný Copilot končí 15. ledna",
+        "en": "Power BI: standalone Copilot ends January 15"
+      },
+      "note": {
+        "cs": "Samostatný Copilot i App Copilot končí; do 15. ledna jen se zapnutým nastavením tenantu, opětovné zapnutí termín neposune. Uživatele převeď na Copilot v Power BI a Fabricu; panel sestavy zůstává.",
+        "en": "Standalone Copilot and App Copilot retire January 15; until then they need the tenant setting, re-enabling won’t extend it. Use Copilot in Power BI and Fabric; report pane stays."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/fabric/iq/connectors/copilot-power-bi-fabric"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-15",
+      "title": {
+        "cs": "Viva Insights: náhled Copilot Agent Dashboard končí 15. ledna",
+        "en": "Viva Insights: Copilot Agent Dashboard preview ends January 15"
+      },
+      "note": {
+        "cs": "Pohled s adopcí agentů a spotřebou Copilot Credits po 15. lednu zmizí i s exportem. Historická data vyexportuj předem, hlášení o agentech zůstane v Agent 365 Dashboard.",
+        "en": "The view of agent adoption and Copilot Credits use disappears with its export after January 15. Export historical data first; agent reporting stays in the Agent 365 Dashboard."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/viva/insights/org-team-insights/agent-dashboard"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-25",
+      "title": {
+        "cs": "Copilot: staré naplánované prompty přestanou 25. ledna běžet",
+        "en": "Copilot: legacy scheduled prompts stop running January 25"
+      },
+      "note": {
+        "cs": "Prompty běžící přes Power Platform skončí. Kdo chce plán zachovat, založí ho znovu jako naplánovanou úlohu (nejvýš 10 aktivních, 50 celkem); dřívější odpovědi zůstanou v historii.",
+        "en": "Prompts running via Power Platform end. To keep a schedule, recreate it as a scheduled task (up to 10 active, 50 total); earlier responses stay in history."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/copilot/manage/scheduled-prompts"
+        }
+      ],
+      "tentative": false
+    }
+  ]
+}
