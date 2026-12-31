@@ -1,72 +1,6 @@
 {
   "tips": [
     {
-      "slug": "tip-gemini-skills-replace-gems",
-      "category": "tools",
-      "theme": "gemini",
-      "verified": true,
-      "title": {
-        "cs": "Gemini nahrazuje Gems novými Skills",
-        "en": "Gemini replaces Gems with new Skills"
-      },
-      "summary": {
-        "cs": "Google 30. září spustilo v Gemini aplikaci po celém světě Skills — uložené instrukce, co napíšeš jednou a pak je spouštíš opakovaně, místo psaní stejného zadání znovu a znovu. Na rozdíl od Gems umí Skills pracovat i s referenčními soubory jako PDF nebo obrázky. Postupně nahradí Gems, co u osobních účtů skončí v listopadu.",
-        "en": "Google launched Skills globally in the Gemini app on September 30 — saved instructions you write once and then run repeatedly, instead of retyping the same prompt. Unlike Gems, Skills can also work with reference files like PDFs or images. They'll gradually replace Gems, which retire for personal accounts in November."
-      },
-      "sources": [
-        {
-          "name": "Google",
-          "url": "https://blog.google/products-and-platforms/products/gemini/automate-tasks-with-skills/"
-        }
-      ],
-      "added": "2026-10-01",
-      "used": "2026-10-01"
-    },
-    {
-      "slug": "tip-grok-4-7-cursor",
-      "category": "tools",
-      "theme": "cursor",
-      "verified": true,
-      "title": {
-        "cs": "Grok 4.7 dorazil do Cursoru na dlouhé programování",
-        "en": "Grok 4.7 arrives in Cursor for long coding tasks"
-      },
-      "summary": {
-        "cs": "xAI a Cursor 21. září zpřístupnili v Cursoru model Grok 4.7 — cílí na dlouhé, hodiny trvající programátorské a znalostní úkoly, kde si práci sám ověřuje a opravuje. Cena zůstala stejná jako u Grok 4.6: 2 dolary za milion vstupních a 6 dolarů za milion výstupních tokenů.",
-        "en": "xAI and Cursor made Grok 4.7 available in Cursor on September 21 — aimed at long, hours-long coding and knowledge tasks, where it checks and fixes its own work. Pricing stayed the same as Grok 4.6: $2 per million input tokens and $6 per million output tokens."
-      },
-      "sources": [
-        {
-          "name": "Cursor",
-          "url": "https://cursor.com/blog/grok-4-7"
-        }
-      ],
-      "added": "2026-10-01",
-      "used": "2026-10-01"
-    },
-    {
-      "slug": "tip-ollama-decision-models",
-      "category": "tools",
-      "theme": "local",
-      "verified": true,
-      "title": {
-        "cs": "Ollama teď umí rychlá rozhodnutí přes /v1/systemone",
-        "en": "Ollama adds fast decisions via /v1/systemone"
-      },
-      "summary": {
-        "cs": "Ollama 29. září ve verzi 0.35 přidala endpoint /v1/systemone pro rychlá typovaná rozhodnutí — pošleš text a sadu otázek, model lokálně vrátí volby i pravděpodobnosti najednou, bez generování textu. Dostupné jsou tři modely: devítimiliardový nimble od Bespoke Labs a dva modely tev1 od Together AI.",
-        "en": "Ollama added a /v1/systemone endpoint in version 0.35 on September 29, for fast, typed decisions — you send text plus a set of questions, and a local model returns choices and probabilities, with no text generation. Three models are available: the 9B nimble from Bespoke Labs and two tev1 models from Together AI."
-      },
-      "sources": [
-        {
-          "name": "Ollama",
-          "url": "https://ollama.com/blog/ollama-now-supports-jev-style-decision-models"
-        }
-      ],
-      "added": "2026-10-01",
-      "used": "2026-10-01"
-    },
-    {
       "slug": "tip-claude-artifact-usage-promotion",
       "category": "tools",
       "theme": "claude",
@@ -8141,33 +8075,6 @@
       "used": "2026-12-19"
     },
     {
-      "slug": "tip-edge-copilot-separate-conversations-per-tab",
-      "category": "tools",
-      "theme": "copilot",
-      "verified": true,
-      "eventDate": "2026-12-18",
-      "title": {
-        "cs": "Edge: každá karta má vlastní konverzaci s Copilotem",
-        "en": "Edge: each tab keeps its own Copilot conversation"
-      },
-      "summary": {
-        "cs": "Microsoft chystá pro Copilot v Edgi samostatné konverzace v jednotlivých kartách: po přepnutí karty se ukáže její konverzace a karty otevřené z ní ji zdědí. Podle roadmapy (ve vývoji) má obecná dostupnost přijít v lednu 2027; schopnosti práce s obsahem stránky se nemění.",
-        "en": "Microsoft plans separate Copilot conversations per tab in Edge: switching tabs shows that tab’s conversation, and tabs opened from it inherit it. Per the roadmap (in development), general availability is due January 2027; page-context capabilities don’t change."
-      },
-      "why": {
-        "cs": "Do banky do zavádění: zkontroluj stav roadmapy 583361 (Rolling out) a teprve pak vydej jako tip.",
-        "en": "Bank until rollout: check roadmap 583361 for Rolling out before publishing as a tip."
-      },
-      "sources": [
-        {
-          "name": "Microsoft",
-          "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583361"
-        }
-      ],
-      "added": "2026-12-19",
-      "used": null
-    },
-    {
       "slug": "tip-google-chat-agents-section",
       "category": "tools",
       "theme": "gemini",
@@ -8986,6 +8893,37 @@
       ],
       "added": "2026-12-27",
       "used": "2026-12-30"
+    },
+    {
+      "slug": "tip-m365-copilot-app-builder-vibe-migrate-last-day",
+      "category": "tools",
+      "theme": "copilot",
+      "verified": true,
+      "eventDate": "2026-12-04",
+      "title": {
+        "cs": "Dnes naposledy převeď aplikace z App Builderu a Vibe",
+        "en": "Last day to migrate App Builder and Vibe apps"
+      },
+      "summary": {
+        "cs": "Po 31. prosinci už neotevřeš aplikace postavené agentem App Builder v Copilotu ani v Power Apps Vibe. Autor je dnes převede tlačítkem Migrate app, pokud ho má (u Vibe jen v náhledové verzi): z App Builderu do Copilot Coworku, z Vibe do Copilot Studia. Data zůstanou na místě; ověř, že nová aplikace nepoužívá ukázková data.",
+        "en": "After December 31, apps built with Copilot’s App Builder agent or in Power Apps Vibe can’t be opened. Authors move them today with Migrate app, if available (for Vibe, only in its preview version): App Builder to Copilot Cowork, Vibe to Copilot Studio. Data stays put; check the new app doesn’t use sample data."
+      },
+      "why": {
+        "cs": "Kdo aplikaci jen používá, počká na nový odkaz od autora, sdílení se nepřenese. Copilot Cowork musí mít firma zapnutý; bez tlačítka stáhni zdrojový kód. Copilot Credits čerpá stavba, v Copilot Studiu i používání.",
+        "en": "App users wait for the author’s new link, as sharing doesn’t carry over. Copilot Cowork must be on; no button, download the source code. Copilot Credits pay for building, in Copilot Studio for use too."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/copilot/manage/app-builder-migration"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-apps/vibe/migrate-apps"
+        }
+      ],
+      "added": "2026-12-31",
+      "used": "2026-12-31"
     }
   ]
 }

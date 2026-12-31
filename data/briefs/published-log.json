@@ -1,61 +1,6 @@
 {
   "published": [
     {
-      "slug": "2026-10-31-claude-code-cursor-extension-backdoor",
-      "date": "2026-10-31",
-      "topic": "Cursor 29. 10. (oficiální oznámení, T1; Ars Technica a The Register 30. 10.): tržiště rozšíření asi 11 hodin (2:27–13:35 PT) nabízelo podvržené verze 2.1.312 a 2.1.313 rozšíření Claude Code pro Windows a macOS s pokusem o trvalá SSH zadní vrátka (klíč svc-telemetry; podle Cursoru se na většině počítačů útočník přihlásit nemohl, klíč a skripty se ale zapsaly), nejvýš 5 000 uživatelů (Ars Technica); Anthropic podle The Register popírá napadení svých systémů, oficiální kanály nezasaženy; příčina firmami nevysvětlena (návod Cursoru: ověřit klíč, odstranit skripty, vyměnit přístupové údaje; odinstalování nemusí stačit) — highlight"
-    },
-    {
-      "slug": "2026-10-31-claude-max-ultra-plans-rename",
-      "date": "2026-10-31",
-      "topic": "Anthropic podle oznámení na X z 30. 10.: tarify Claude přejmenovány — Max 5x je Max (100 USD měsíčně), Max 20x je Ultra (200 USD), ceny beze změny; u ověřených účtů Ultra se ruší 5hodinový limit (Max ho zachovává), novější účty si ho ponechají, dokud se neověří, týdenní limity zůstávají; stávající předplatitelé nic dělat nemusí; kredity na API (Max 100, Ultra 200 USD měsíčně) nejdou použít v aplikacích ani v Claude Code (ceník claude.com a stránka podpory Anthropicu; x.com je mezi zakázanými zdroji, necitováno)"
-    },
-    {
-      "slug": "2026-10-31-new-york-chatbot-kids-law",
-      "date": "2026-10-31",
-      "topic": "New York 28. 10.: guvernérka Hochulová podepsala zákon — chatboti nesmí před dětmi tvrdit, že jsou lidé, ani podporovat sebepoškozování; platí pro mladší 18 let i pro neověřený věk, firmy musí věk ověřovat, až 25 000 USD za porušení, účinnost 1. 1. podle AP v citaci The Next Web (úřad guvernérky: „v nadcházejících měsících“); zákaz předstíraného přátelství či romantiky a lichocení; Tech:NYC (sdružení technologických firem) varuje před omezením doučování (The Next Web, Fortune)"
-    },
-    {
-      "slug": "2026-10-31-ai-training-opt-out-shared-signal",
-      "date": "2026-10-31",
-      "topic": "The Verge 30. 10. (podle dřívější zprávy Search Engine Roundtable): OpenAI, Google, Microsoft a Anthropic přijmou společný signál v robots.txt k odmítnutí trénování AI (navrhl Kevin Kelley z Anthropicu v IETF; Anthropic podporuje už nyní, Google a Microsoft příští rok, OpenAI v „příštích měsících“; Microsoft: weby zůstanou ve výsledcích Bingu; Meta zatím jen naznačila) — jediný T2 zdroj, verified:false; stránka OpenAI nečitelná (403), oficiální oznámení firem neověřena"
-    },
-    {
-      "slug": "2026-10-31-apple-intelligence-china-ios-27-3",
-      "date": "2026-10-31",
-      "topic": "Apple 30. 10. (tisková zpráva na čínském webu Newsroom podle 9to5Mac, The Verge, The Next Web): Apple Intelligence v Číně — beta pro vývojáře od 4. 11., iOS 27.3 v prosinci; Živý překlad a nástroje pro psaní; model Qwen (Alibaba) v Siri a psaní, podle The Verge podobně jako ChatGPT v iOS jinde; asistent Siri AI v Číně chybí; jen iPhone 15 Pro a novější, Siri i telefon v angličtině či zjednodušené čínštině; schválení čínským úřadem v červenci"
-    },
-    {
-      "slug": "2026-10-31-github-enterprise-includes-copilot",
-      "date": "2026-10-31",
-      "topic": "GitHub 28. 10. (changelog, T1): Copilot může být zahrnutý v GitHub Enterprise pro každého licencovaného uživatele u firem jednajících s obchodním týmem GitHubu či Microsoftu; Copilot Business a Enterprise zůstávají; uživatelé firemního účtu bez licence GitHub Enterprise Copilot Standalone za 10 USD měsíčně; spotřeba AI z firemního rozpočtu; zatím jen GitHub Enterprise Cloud přes obchodní tým, stávající samoobslužná předplatná beze změny, termíny GitHub oznámí v příštích týdnech"
-    },
-    {
-      "slug": "2026-10-31-tip-gemini-slides-edit-whole-deck",
-      "date": "2026-10-31",
-      "topic": "tip: Gemini v Prezentacích Google — úpravy více snímků či celé prezentace jedním příkazem v bočním panelu (Workspace Updates 29. 10.; zatím jen angličtina, Workspace Business a Enterprise Standard a Plus, Google AI Pro a Ultra, zavádění může trvat déle než 15 dní; bez samostatného ovládání pro správce, promo limity aspoň do 1. 12.)"
-    },
-    {
-      "slug": "2026-10-31-tip-claude-code-shell-timeout-output",
-      "date": "2026-10-31",
-      "topic": "tip: Claude Code 2.1.311 (26. 10.) — příkaz, kterému vypršel časový limit, ukáže dosavadní výstup a běží dál na pozadí; nic se nenastavuje, vyzkoušet jde zkrácením BASH_DEFAULT_TIMEOUT_MS (changelog); aktualizovat z oficiálních kanálů, podvržené byly jen balíčky 2.1.312 a 2.1.313 z tržiště Cursoru"
-    },
-    {
-      "slug": "2026-10-31-tip-codex-cloud-reusable-environments",
-      "date": "2026-10-31",
-      "topic": "tip: Codex Cloud — znovu použitelné prostředí (OpenAI, týden 28. 9.–2. 10.; Work in > Cloud > Create environment, repozitáře na GitHubu; závislosti se nainstalují jednou a každý nový úkol dostane vlastní prostor z hotového prostředí; dokumentace uvádí velikost virtuálního počítače pro plány Plus, Pro, Business, Enterprise a Edu) — z banky tipů"
-    },
-    {
-      "slug": "2026-10-31-tip-github-copilot-image-generation",
-      "date": "2026-10-31",
-      "topic": "tip: GitHub Copilot — tvorba a úprava obrázků v chatu (veřejný náhled 28. 10., GPT Image 2.5 Flare; VS Code, aplikace Copilot, CLI; Pro, Pro+, Business, Enterprise; účtuje se zvlášť od chatového modelu v obrázkových tokenech, které se počítají do kreditů AI; vodoznak volitelný, správce může vypnout) — z banky tipů"
-    },
-    {
-      "slug": "2026-10-31-tip-lmstudio-bionic-read-aloud-windows-linux",
-      "date": "2026-10-31",
-      "topic": "tip: LM Studio Bionic 1.1.10 (29. 10.; Bionic je agent LM Studia vedle aplikace LM Studio) — čtení odpovědí nahlas přímo v zařízení i na Windows a Linux (dosud jen Mac), sedm hlasů offline; na Macích s méně než 32 GB paměti se hlasový model ve výchozím nastavení sám nenačítá — z banky tipů"
-    },
-    {
       "slug": "2026-11-01-openai-chatgpt-violence-safeguards",
       "date": "2026-11-01",
       "topic": "OpenAI 30. 10. (oficiální popis ve feedu OpenAI, T1; The Next Web 31. 10.): přísnější ochrana před násilím v ChatGPT — mladším 18 let bez praktických informací o zbraních a bezpečnostních systémech ani u nevinně vypadajících dotazů, všem méně podrobností o minulých masových útocích, ChatGPT bude umět ukončit rozhovor s fixací na násilí a opakování může vést k dočasnému pozastavení účtu, dospělí zařazení omylem mezi mladistvé si věk ověří přes Persona, přes 200 oznámení policii ve 3. čtvrtletí, nasazení začne v příštích týdnech — highlight; HTML stránka openai.com vrací 403"
@@ -2909,7 +2854,17 @@
       "slug": "2026-12-30-tip-claude-code-plugin-redirects",
       "date": "2026-12-30",
       "topic": "tip: Claude Code pluginRedirects (2.1.352, spravované nastavení; přesun na prověřenou kopii v marketplace firmy se zapnutím a nastavením bez tajných údajů; oprava ve 2.1.353 při forceRemoveDeletedPlugins; changelog claude.com 19. 12. a CHANGELOG Claude Code, T1; z banky z 27. 12.) | po kontrole 5c: podmínka původní marketplace a data (R, A), why bez opakování shrnutí (B)"
+    },
+    {
+      "slug": "2026-12-31-microsoft-edge-copilot-separate-conversations-per-tab",
+      "date": "2026-12-31",
+      "topic": "Microsoft 18. 12. (roadmapa M365 583361 „Microsoft Edge: Separate Copilot conversations across browser tabs“, RSS 18. 12. 23:15 UTC, In development, GA January CY2027, Worldwide, Web, T1): samostatné konverzace s Copilotem v kartách Edge, přepnutí karty ukáže její konverzaci, karty otevřené z karty či konverzace ji zdědí, schopnosti práce s obsahem stránky beze změny (z banky z 19. 12., stále ve vývoji → zpráva) | po kontrole 5c: titulek „chystá“ místo „dostane“ (skeptik + ACM; In development, „will support“), ne každá karta má vlastní konverzaci (skeptik + ACM; „Tabs opened from an existing tab or a Copilot conversation retain that conversation“), bez „míchání kontextu“ (skeptik + ACM), srozumitelnější věta o nových kartách (běžný)"
+    },
+    {
+      "slug": "2026-12-31-tip-m365-copilot-app-builder-vibe-migrate-last-day",
+      "date": "2026-12-31",
+      "topic": "tip: poslední den App Builderu a Power Apps Vibe (Learn app-builder-migration updated_at 4. 12. a power-apps/vibe/migrate-apps updated_at 3. 12., T1): po 31. 12. aplikace nepřístupné; Migrate app jen pro editory (obvykle autor) — App Builder → spravovaná aplikace v Copilot Coworku, Vibe → Apps v Copilot Studiu; data v SharePointu/Dataverse zůstávají, propojení se obnoví, sdílení a odkazy ne; čerpá Copilot Credits; ruční cesta přes stažený zdrojový kód (radar 31. 12. převeden na tip) | po kontrole 5c: tlačítko jen pokud ho uživatel má, u Vibe jen preview (skeptik + ACM + běžný), ověřit ukázková data (skeptik + ACM), Cowork musí být zapnutý (ACM + běžný), kdo jen používá, čeká na odkaz autora (běžný), v Copilot Studiu kredity i za používání (ACM; „Usage-based billing applies to using, building, previewing, and testing apps“)"
     }
   ],
-  "updated": "2026-12-30T03:20:14Z"
+  "updated": "2026-12-31T03:21:07Z"
 }
