@@ -2,8 +2,8 @@
   "date": "2027-01-01",
   "sample": false,
   "headline": {
-    "cs": "Claude Desktop opravuje chybné regrese, starší výsledky ověř",
-    "en": "Claude Desktop fixes wrong regressions; recheck earlier results"
+    "cs": "Claude Desktop opravuje chybné regresní výpočty, výsledky dál ověřuj",
+    "en": "Claude Desktop fixes faulty regression results; keep checking them"
   },
   "items": [
     {
@@ -14,16 +14,16 @@
       "verified": true,
       "eventDate": "2026-12-31",
       "title": {
-        "cs": "Claude Desktop opravuje chybné regrese, starší výsledky ověř",
-        "en": "Claude Desktop fixes wrong regressions; recheck earlier results"
+        "cs": "Claude Desktop opravuje chybné regresní výpočty, výsledky dál ověřuj",
+        "en": "Claude Desktop fixes faulty regression results; keep checking them"
       },
       "summary": {
-        "cs": "Anthropic 31. prosince vydal Claude Desktop 20.12914.0. Opravuje mnoho regresí (statistických modelů), které v úlohách na počítači, nejčastěji na Macu, s knihovnou numpy vycházely bez chybové hlášky zcela špatně, když jeden sloupec opakoval jiné. Úlohy na Windows už většinou neztratí soubor uložený jen v cloudu, třeba v OneDrivu.",
-        "en": "Claude Desktop 20.12914.0 from December 31 fixes many regressions (statistical models) that came out wildly wrong, without an error, in tasks on your computer, most often on a Mac, when Claude used numpy and one column repeated others. Windows tasks mostly stop losing files kept only in the cloud, like OneDrive."
+        "cs": "Anthropic 31. prosince vydal Claude Desktop 20.12914.0. Opravuje mnoho regresí (statistických modelů), které v úlohách běžících na počítači, nejčastěji na Macu, vycházely bez chybové hlášky špatně, když Claude počítal s knihovnou numpy a jeden sloupec opakoval jiné. Opravuje i většinu případů, kdy úlohy na Windows ztratily soubor jen v cloudu (OneDrive) či na síťovém disku.",
+        "en": "Claude Desktop 20.12914.0 (December 31) fixes many regressions (statistical models) that came out wildly wrong, with no error, in tasks on your computer, mostly on Macs, when Claude used numpy and one column repeated others. It also fixes most Windows tasks losing files kept only in the cloud (OneDrive) or on network drives."
       },
       "why": {
-        "cs": "Anthropic přiznává, že některé takové výpočty mohou vycházet špatně dál: uživatelům, kteří s Claudem počítají statistiku, řekni, ať výsledky, i ty starší, ověří jinak. Aktualizaci doporuč hlavně lidem s OneDrivem na Windows.",
-        "en": "Anthropic says some such calculations can still go wrong: tell users who run statistics with Claude to check results, including earlier ones, another way. Recommend the update especially to people using OneDrive on Windows."
+        "cs": "Anthropic uvádí, že některé takové výpočty mohou vycházet špatně i dál: kdo nechává Clauda počítat regrese, ať výsledky, i starší, ověří jiným způsobem. Aktualizaci doporuč hlavně jim a lidem s OneDrivem na Windows.",
+        "en": "Anthropic says some such calculations can still go wrong: anyone who has Claude run regressions should check results, including earlier ones, another way. Recommend the update to them and to OneDrive users on Windows."
       },
       "sources": [
         {
@@ -43,12 +43,12 @@
         "en": "Copilot Chat: retry an answer or switch models"
       },
       "summary": {
-        "cs": "Microsoft 6. října v poznámkách k vydání Microsoft 365 Copilota uvedl pro Copilot Chat na webu akci Regenerate. Místo nového zadání stačí pod odpovědí zvolit Try Again pro jinou odpověď, nebo Switch Model, a na stejný prompt odpoví jiný model AI.",
-        "en": "In its October 6 Microsoft 365 Copilot release notes, Microsoft introduced the Regenerate action for Copilot Chat on the web. Instead of retyping, choose Try Again under a response for a different answer, or Switch Model to have another AI model answer the same prompt."
+        "cs": "Poznámky k vydání Microsoft 365 Copilota z 6. října (aktualizace od 22. září) uvedly pro Copilot Chat na webu akci Regenerate. Na konci poslední odpovědi otevřeš nabídku More options a zvolíš Try Again pro jinou odpověď, nebo Switch Model, a na stejný prompt odpoví jiný model AI.",
+        "en": "Microsoft 365 Copilot release notes from October 6 (updates since September 22) introduced the Regenerate action for Copilot Chat on the web. At the end of the latest response, open More options and pick Try Again for a different answer, or Switch Model to have another AI model answer the same prompt."
       },
       "why": {
-        "cs": "Na konci odpovědi otevři nabídku More options a zvol Try Again nebo Switch Model. Které modely uvidíš, závisí na licenci a nastavení; modely Anthropicu nemají ve výchozím stavu všichni.",
-        "en": "At the end of a response, open More options and pick Try Again or Switch Model. Which models you see depends on licensing and settings; Anthropic models aren’t available to everyone by default."
+        "cs": "Když je odpověď mimo, nepřepisuj zadání; na školení ukážeš, jak se odpovědi dvou modelů liší. Funkce se zavádí postupně; modely Anthropicu jsou jen v některých licencích a ve výchozím stavu je nemají všichni.",
+        "en": "When an answer misses, don’t retype the prompt; in a workshop, show how two models’ answers differ. It rolls out gradually; Anthropic models come only with some licenses and aren’t on for everyone by default."
       },
       "sources": [
         {
@@ -70,31 +70,13 @@
         "en": "Purview: legacy Teams policies stop covering Copilot interactions January 15"
       },
       "note": {
-        "cs": "Zásady „Teams chats and Copilot interactions“ pokryjí jen Teams, interakce s Copilotem (i starší) už ne. Potřebuje-li firma uchovávání či mazání, založ včas zásadu Copilot Experiences (uplatnění až 7 dní).",
-        "en": "‘Teams chats and Copilot interactions’ policies become Teams-only, excluding Copilot interactions, even earlier ones. Need retention or deletion? Create a Copilot Experiences policy early; applying takes up to a week."
+        "cs": "Zásady „Teams chats and Copilot interactions“ pokryjí jen Teams, interakce s Copilotem (i starší) ne. Kvůli uchovávání či mazání založ zásadu Microsoft Copilot Experiences (projeví se až za 7 dní).",
+        "en": "‘Teams chats and Copilot interactions’ policies become Teams-only, excluding Copilot interactions, even earlier ones. Need retention or deletion? Create a Microsoft Copilot Experiences policy early; it can take a week."
       },
       "sources": [
         {
           "name": "Microsoft Learn",
           "url": "https://learn.microsoft.com/purview/create-retention-policies"
-        }
-      ],
-      "tentative": false
-    },
-    {
-      "date": "2027-01-15",
-      "title": {
-        "cs": "ChatGPT a Codex končí 15. ledna podporu Maců s Intelem",
-        "en": "ChatGPT and Codex end Intel Mac support January 15"
-      },
-      "note": {
-        "cs": "ChatGPT pro počítač, Codex CLI a rozšíření Codex do IDE ztratí oficiální podporu Maců s Intelem, instalace se nevypnou. Na Macu s Apple Silicon a verzí pro Intel nainstaluj nativní.",
-        "en": "The ChatGPT desktop app, Codex CLI and Codex IDE extension lose official Intel Mac support; installs keep working. Apple silicon Mac on an Intel build? Install the native one."
-      },
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
         }
       ],
       "tentative": false
@@ -142,8 +124,8 @@
         "en": "Copilot: legacy scheduled prompts stop running January 25"
       },
       "note": {
-        "cs": "Starší naplánované prompty v Copilotu přestanou běžet. Kdo chce plán zachovat, založí ho sám znovu jako naplánovanou úlohu (na uživatele 10 aktivních, 50 celkem); dřívější odpovědi zůstanou v historii.",
-        "en": "Older Copilot scheduled prompts stop running. To keep a schedule, users recreate it themselves as a scheduled task (per user 10 active, 50 total); earlier responses stay in history."
+        "cs": "Naplánované prompty na Power Platform přestanou běžet. Chceš-li plán zachovat, založ ho do 25. ledna znovu jako naplánovanou úlohu (na uživatele 10 aktivních, 50 celkem); starší odpovědi zůstanou v historii.",
+        "en": "Power Platform scheduled prompts stop running. To keep a schedule, recreate it before January 25 as a scheduled task (per user 10 active, 50 total); earlier responses stay in history."
       },
       "sources": [
         {

@@ -1,56 +1,6 @@
 {
   "published": [
     {
-      "slug": "2026-11-01-openai-chatgpt-violence-safeguards",
-      "date": "2026-11-01",
-      "topic": "OpenAI 30. 10. (oficiální popis ve feedu OpenAI, T1; The Next Web 31. 10.): přísnější ochrana před násilím v ChatGPT — mladším 18 let bez praktických informací o zbraních a bezpečnostních systémech ani u nevinně vypadajících dotazů, všem méně podrobností o minulých masových útocích, ChatGPT bude umět ukončit rozhovor s fixací na násilí a opakování může vést k dočasnému pozastavení účtu, dospělí zařazení omylem mezi mladistvé si věk ověří přes Persona, přes 200 oznámení policii ve 3. čtvrtletí, nasazení začne v příštích týdnech — highlight; HTML stránka openai.com vrací 403"
-    },
-    {
-      "slug": "2026-11-01-volta-infostealer-ai-victim-ranking",
-      "date": "2026-11-01",
-      "topic": "Cisco Talos 31. 10. (Wired 31. 10.): infostealer Volta-Autodoxer (Windows, samomazací) po krádeži hesel, relací, peněženek a klíčů pošle data přes OpenRouter jazykovému modelu, který oběť seřadí podle zpeněžitelnosti; podle Wired výchozí Claude Opus 4.6, při odmítnutí Kimi K2 a Gemini 2.5 Flash; Talos nesledoval nasazení v praxi; rady Talosu: zrušit tokeny, změnit hesla, frázi peněženky uloženou v souboru považovat za prozrazenou; doména talosintelligence.com přidána mezi T1 v kontrole"
-    },
-    {
-      "slug": "2026-11-01-house-democrats-press-openai-whistleblowers",
-      "date": "2026-11-01",
-      "topic": "The Next Web 31. 10.: dopis 20 demokratických členů Sněmovny USA (vede Greg Casar) z 29. 10. — OpenAI má slíbit nepropouštět oznamovatele a do 13. 11. odpovědět na 11 sad otázek; podle dopisu pozastavila trénink, testování a používání nástrojů u nejschopnějších modelů; firma tvrdí, že tři výzkumníky (Korbak, Balesni, Wang) propustila pro porušení pravidel o citlivých informacích, ti to popírají; dopis sám se nenašel, v textu otevřeně uvedeno; upozorněno na rozpor s 24. 10. (trénink 1. 10. pokračoval) — jediný T2 zdroj, verified:false; navazuje na 2026-10-24. NEPUBLIKOVÁNO: příspěvek OpenAI z 29. 10. o monitorování (replay incidentu v Hugging Face, výstraha o víc než 30 hodin dřív)"
-    },
-    {
-      "slug": "2026-11-01-claude-platform-google-cloud-ga",
-      "date": "2026-11-01",
-      "topic": "Anthropic 22. 10. (claude.com, T1): Claude Models on Google Cloud (Anthropic managed) v ostrém provozu — celá Claude Platform pro firmy s Google Cloudem, přihlášení i jedna faktura přes Google, spotřeba se počítá do závazku u Googlu, nové funkce ve stejný den, koncové body USA a Global; varianta spravovaná Googlem zůstává (pro zpracovatele dat Google a regionální uložení dat); rychlý režim Opusu 5.5 za 8 USD vstup a 40 USD výstup za milion tokenů; modely Fable 5.1, Opus 5.5, Sonnet 5.5, Haiku 5.5"
-    },
-    {
-      "slug": "2026-11-01-xreal-aura-android-xr-glasses",
-      "date": "2026-11-01",
-      "topic": "Google 28. 10. (T1): XREAL AURA — první kabelové brýle s Android XR (Gemini, kapesní modul se Snapdragon Reality Elite, zorné pole 70°, pod 95 g); objednávky USA, Kanada, Korea, od 2. 11. Japonsko, od 18 let, úvodní cena od 1 099 USD do konce roku; Best Buy posílá od poloviny listopadu; Evropa mezi zeměmi není; notebook přes USB-C kabel s videovýstupem"
-    },
-    {
-      "slug": "2026-11-01-tip-claude-code-idle-compaction-vscode-desktop",
-      "date": "2026-11-01",
-      "topic": "tip: Claude Code 2.1.314 (30. 10.) — shrnutí dlouhého nečinného rozhovoru (přes 200 000 tokenů) i ve VS Code a na záložce Code v Claude Desktopu, v terminálu od 2.1.299; na Bedrocku, Vertexu, Foundry a bránách až po zapnutí hodinové cache zadání; v terminálu jde vypnout v /config — z banky tipů"
-    },
-    {
-      "slug": "2026-11-01-tip-openai-api-12-hour-prompt-cache",
-      "date": "2026-11-01",
-      "topic": "tip: OpenAI API — 12hodinová cache zadání (20. 10.; Responses API, GPT-5.6 a novější; minimální doba uložení 12 h místo 30 min; zápis 2,5× ceny vstupu místo 1,25×; ttl „12h“ nastavit jen breakpointu stálého začátku (prompt_cache_breakpoint.ttl), ttl celého požadavku platí i pro měnící se konec; prompt aspoň 1 024 tokenů)"
-    },
-    {
-      "slug": "2026-11-01-tip-gemini-chat-meeting-recaps",
-      "date": "2026-11-01",
-      "topic": "tip: Gemini — shrnutí schůzek rovnou v Google Chatu (od 16. 10. Rapid Release, od 27. 10. plánované vydání; Take notes for me; Workspace Business Standard a Plus, Enterprise Standard a Plus, Frontline Plus se zapnutým Gemini; žádné nastavení) — z banky tipů"
-    },
-    {
-      "slug": "2026-11-01-tip-m365-copilot-notebooks-web-links",
-      "date": "2026-11-01",
-      "topic": "tip: Microsoft 365 Copilot — Copilot Notebooks přijmou jako referenci i odkaz na web (poznámky k vydání za 13.–27. 10., jen web)"
-    },
-    {
-      "slug": "2026-11-01-tip-perplexity-wiley-sources",
-      "date": "2026-11-01",
-      "topic": "tip: Perplexity — citace knih a časopisů Wiley bez samostatného předplatného (changelog z 5. 10., všechny plány) — z banky tipů"
-    },
-    {
       "slug": "2026-11-02-chatgpt-codex-shared-usage-allowance",
       "date": "2026-11-02",
       "topic": "OpenAI (nápověda, T1 — obsah z citací ve výsledcích vyhledávání a čtyřech webech; BleepingComputer 1. 11., e-mail předplatitelům): od prosince jedna sdílená zásoba využití ChatGPT a Codexu u Plus, Pro a Business (Instant se nepočítá; Settings > Usage; velikost zásoby a den začátku neuvedeny); v příštích týdnech test spojení Chat a Work na malé skupině; Work a Codex u Pro 100/200/500 zdvojnásobeny 29. 10. — highlight; help.openai.com vrací 403. NEPUBLIKOVÁNO: limity počtu předplatných na kartu a zařízení (nápověda OpenAI + The Decoder)"
@@ -2864,7 +2814,17 @@
       "slug": "2026-12-31-tip-m365-copilot-app-builder-vibe-migrate-last-day",
       "date": "2026-12-31",
       "topic": "tip: poslední den App Builderu a Power Apps Vibe (Learn app-builder-migration updated_at 4. 12. a power-apps/vibe/migrate-apps updated_at 3. 12., T1): po 31. 12. aplikace nepřístupné; Migrate app jen pro editory (obvykle autor) — App Builder → spravovaná aplikace v Copilot Coworku, Vibe → Apps v Copilot Studiu; data v SharePointu/Dataverse zůstávají, propojení se obnoví, sdílení a odkazy ne; čerpá Copilot Credits; ruční cesta přes stažený zdrojový kód (radar 31. 12. převeden na tip) | po kontrole 5c: tlačítko jen pokud ho uživatel má, u Vibe jen preview (skeptik + ACM + běžný), ověřit ukázková data (skeptik + ACM), Cowork musí být zapnutý (ACM + běžný), kdo jen používá, čeká na odkaz autora (běžný), v Copilot Studiu kredity i za používání (ACM; „Usage-based billing applies to using, building, previewing, and testing apps“)"
+    },
+    {
+      "slug": "2027-01-01-claude-desktop-numpy-regressions-onedrive-files-fix",
+      "date": "2027-01-01",
+      "topic": "Anthropic 31. 12. (poznámky k vydání Claude Desktop 20.12914.0 na claude.com/docs/cowork/changelog, General, T1): opravené regrese s opakujícím se sloupcem (např. intercept vedle sloupce pro každý region), které s numpy v úlohách na počítači, nejčastěji na Macu, vycházely tiše špatně — některé mohou dál, výsledky i starší ověřit jinak; úlohy na Windows většinou neztratí soubor jen v cloudu (OneDrive) či na síťovém disku | po kontrole 5c: titulek bez dvojznačného „regrese“ a s „dál ověřuj“ (všichni tři; zdroj „Some still can“), numpy použil Claude + úlohy na počítači (B, A, R), síťové disky (A, R), aktualizace i pro počítající regrese (všichni tři), „uvádí“ místo „přiznává“ a zúžení na regrese (R)"
+    },
+    {
+      "slug": "2027-01-01-tip-m365-copilot-chat-regenerate-try-again-switch-model",
+      "date": "2027-01-01",
+      "topic": "tip: Copilot Chat na webu — Regenerate: Try Again a Switch Model pod odpovědí v nabídce More options (poznámky k vydání M365 Copilota 6. 10., T1; Learn copilot-overview: výběr modelů, Anthropic ne všem ve výchozím stavu) | po kontrole 5c: why bez opakování postupu (B, R), postupné zavádění (A; úvod stránky), poznámky z 6. 10. za 22. 9.–6. 10. (A, R), licence bez neověřeného „nastavení“ (A, R), poslední odpověď (R)"
     }
   ],
-  "updated": "2026-12-31T03:21:07Z"
+  "updated": "2027-01-01T03:15:32Z"
 }
