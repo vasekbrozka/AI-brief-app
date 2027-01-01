@@ -1,0 +1,157 @@
+{
+  "date": "2027-01-01",
+  "sample": false,
+  "headline": {
+    "cs": "Claude Desktop opravuje chybné regrese, starší výsledky ověř",
+    "en": "Claude Desktop fixes wrong regressions; recheck earlier results"
+  },
+  "items": [
+    {
+      "id": "2027-01-01-claude-desktop-numpy-regressions-onedrive-files-fix",
+      "kind": "news",
+      "category": "tools",
+      "highlight": true,
+      "verified": true,
+      "eventDate": "2026-12-31",
+      "title": {
+        "cs": "Claude Desktop opravuje chybné regrese, starší výsledky ověř",
+        "en": "Claude Desktop fixes wrong regressions; recheck earlier results"
+      },
+      "summary": {
+        "cs": "Anthropic 31. prosince vydal Claude Desktop 20.12914.0. Opravuje mnoho regresí (statistických modelů), které v úlohách na počítači, nejčastěji na Macu, s knihovnou numpy vycházely bez chybové hlášky zcela špatně, když jeden sloupec opakoval jiné. Úlohy na Windows už většinou neztratí soubor uložený jen v cloudu, třeba v OneDrivu.",
+        "en": "Claude Desktop 20.12914.0 from December 31 fixes many regressions (statistical models) that came out wildly wrong, without an error, in tasks on your computer, most often on a Mac, when Claude used numpy and one column repeated others. Windows tasks mostly stop losing files kept only in the cloud, like OneDrive."
+      },
+      "why": {
+        "cs": "Anthropic přiznává, že některé takové výpočty mohou vycházet špatně dál: uživatelům, kteří s Claudem počítají statistiku, řekni, ať výsledky, i ty starší, ověří jinak. Aktualizaci doporuč hlavně lidem s OneDrivem na Windows.",
+        "en": "Anthropic says some such calculations can still go wrong: tell users who run statistics with Claude to check results, including earlier ones, another way. Recommend the update especially to people using OneDrive on Windows."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/docs/cowork/changelog"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-tip-m365-copilot-chat-regenerate-try-again-switch-model",
+      "kind": "tip",
+      "category": "tools",
+      "verified": true,
+      "eventDate": "2026-10-06",
+      "title": {
+        "cs": "Copilot Chat: odpověď zkusíš znovu nebo jiným modelem",
+        "en": "Copilot Chat: retry an answer or switch models"
+      },
+      "summary": {
+        "cs": "Microsoft 6. října v poznámkách k vydání Microsoft 365 Copilota uvedl pro Copilot Chat na webu akci Regenerate. Místo nového zadání stačí pod odpovědí zvolit Try Again pro jinou odpověď, nebo Switch Model, a na stejný prompt odpoví jiný model AI.",
+        "en": "In its October 6 Microsoft 365 Copilot release notes, Microsoft introduced the Regenerate action for Copilot Chat on the web. Instead of retyping, choose Try Again under a response for a different answer, or Switch Model to have another AI model answer the same prompt."
+      },
+      "why": {
+        "cs": "Na konci odpovědi otevři nabídku More options a zvol Try Again nebo Switch Model. Které modely uvidíš, závisí na licenci a nastavení; modely Anthropicu nemají ve výchozím stavu všichni.",
+        "en": "At the end of a response, open More options and pick Try Again or Switch Model. Which models you see depends on licensing and settings; Anthropic models aren’t available to everyone by default."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes"
+        },
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/copilot/plan/copilot-overview"
+        }
+      ]
+    }
+  ],
+  "radar": [
+    {
+      "date": "2027-01-15",
+      "title": {
+        "cs": "Purview: od 15. ledna staré zásady Teams přestanou platit pro interakce Copilota",
+        "en": "Purview: legacy Teams policies stop covering Copilot interactions January 15"
+      },
+      "note": {
+        "cs": "Zásady „Teams chats and Copilot interactions“ pokryjí jen Teams, interakce s Copilotem (i starší) už ne. Potřebuje-li firma uchovávání či mazání, založ včas zásadu Copilot Experiences (uplatnění až 7 dní).",
+        "en": "‘Teams chats and Copilot interactions’ policies become Teams-only, excluding Copilot interactions, even earlier ones. Need retention or deletion? Create a Copilot Experiences policy early; applying takes up to a week."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/purview/create-retention-policies"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-15",
+      "title": {
+        "cs": "ChatGPT a Codex končí 15. ledna podporu Maců s Intelem",
+        "en": "ChatGPT and Codex end Intel Mac support January 15"
+      },
+      "note": {
+        "cs": "ChatGPT pro počítač, Codex CLI a rozšíření Codex do IDE ztratí oficiální podporu Maců s Intelem, instalace se nevypnou. Na Macu s Apple Silicon a verzí pro Intel nainstaluj nativní.",
+        "en": "The ChatGPT desktop app, Codex CLI and Codex IDE extension lose official Intel Mac support; installs keep working. Apple silicon Mac on an Intel build? Install the native one."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-15",
+      "title": {
+        "cs": "Power BI: samostatný Copilot končí 15. ledna",
+        "en": "Power BI: standalone Copilot ends January 15"
+      },
+      "note": {
+        "cs": "Končí samostatný Copilot i App Copilot, do té doby fungují jen se zapnutým nastavením tenantu. Převeď lidi na Microsoft Copilot v Power BI a Fabricu (preview), panel sestavy zůstává.",
+        "en": "Standalone Copilot and App Copilot retire; until then they need the tenant setting. Move users to Microsoft Copilot in Power BI and Fabric (preview); the report pane stays."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/fabric/iq/connectors/copilot-power-bi-fabric"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-15",
+      "title": {
+        "cs": "Viva Insights: náhled Copilot Agent Dashboard končí 15. ledna",
+        "en": "Viva Insights: Copilot Agent Dashboard preview ends January 15"
+      },
+      "note": {
+        "cs": "Pohled s adopcí agentů a spotřebou Copilot Credits zmizí i s exportem. Agent 365 Dashboard kredity neukazuje a historii má až od přijetí podmínek Agent 365: vyexportuj data předem.",
+        "en": "The view of agent adoption and Copilot Credits use disappears with its export. The Agent 365 Dashboard shows no credits, with history only from accepting Agent 365 terms: export first."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/viva/insights/org-team-insights/agent-dashboard"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-25",
+      "title": {
+        "cs": "Copilot: staré naplánované prompty přestanou 25. ledna běžet",
+        "en": "Copilot: legacy scheduled prompts stop running January 25"
+      },
+      "note": {
+        "cs": "Starší naplánované prompty v Copilotu přestanou běžet. Kdo chce plán zachovat, založí ho sám znovu jako naplánovanou úlohu (na uživatele 10 aktivních, 50 celkem); dřívější odpovědi zůstanou v historii.",
+        "en": "Older Copilot scheduled prompts stop running. To keep a schedule, users recreate it themselves as a scheduled task (per user 10 active, 50 total); earlier responses stay in history."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/copilot/manage/scheduled-prompts"
+        }
+      ],
+      "tentative": false
+    }
+  ]
+}
