@@ -2,8 +2,8 @@
   "date": "2027-01-02",
   "sample": false,
   "headline": {
-    "cs": "Claude omylem posílal názvy chatů protipodvodové firmě Sift",
-    "en": "Claude mistakenly sent chat titles to anti-fraud vendor Sift"
+    "cs": "Anthropic: Claude neúmyslně posílal názvy chatů firmě Sift",
+    "en": "Anthropic says Claude unintentionally sent chat titles to Sift"
   },
   "items": [
     {
@@ -14,16 +14,16 @@
       "verified": true,
       "eventDate": "2027-01-01",
       "title": {
-        "cs": "Claude omylem posílal názvy chatů protipodvodové firmě Sift",
-        "en": "Claude mistakenly sent chat titles to anti-fraud vendor Sift"
+        "cs": "Anthropic: Claude neúmyslně posílal názvy chatů firmě Sift",
+        "en": "Anthropic says Claude unintentionally sent chat titles to Sift"
       },
       "summary": {
-        "cs": "Anthropic 1. ledna uvedl, že Claude na webu a v Claude Desktopu od června 2024 do prosince 2026 ve všech tarifech omylem posílal názvy chatů, projektů a artefaktů firmě Sift, která mu hlídá falešné účty. Názvy mohou doslova citovat zadání, celé konverzace neodešly. Mobilní aplikace občas sdílela i polohu.",
-        "en": "On January 1, Anthropic said Claude on the web and Claude Desktop mistakenly sent chat, project and artifact titles to Sift, its fake-account detection vendor, on all plans from June 2024 to December 2026. Titles can quote prompts word for word; full conversations weren’t sent. The mobile app sometimes shared location too."
+        "cs": "Anthropic 1. ledna uvedl, že Claude na webu a v Claude Desktopu od června 2024 do prosince 2026 ve všech tarifech neúmyslně posílal názvy chatů, projektů a artefaktů firmě Sift, která pro něj odhaluje falešné účty. Názvy mohou doslova citovat zadání, celé konverzace neodešly. Mobilní aplikace mohla při povolené poloze předat i polohu.",
+        "en": "On January 1, Anthropic said Claude on the web and Desktop unintentionally sent chat, project and artifact titles to Sift, its fake-account detection vendor, on all plans from June 2024 to December 2026. Titles can quote prompts word for word; full conversations weren’t sent. With location on, the mobile app may have shared it."
       },
       "why": {
-        "cs": "Týká se i Team a Enterprise, dej vědět pověřenci pro ochranu osobních údajů. Uživatelům řekni, ať obnoví otevřené karty, restartují Claude Desktop a mobilní aplikaci aktualizují na 1.260709 či novější.",
-        "en": "It covers Team and Enterprise too, so tell your data protection officer. Ask users to refresh open tabs, restart Claude Desktop and update the mobile app to 1.260709 or later."
+        "cs": "Údaje ze zadání mohly skončit v názvech chatů, informuj pověřence pro ochranu osobních údajů. Netýká se API, Claude Code v terminálu ani Foundry. Ať uživatelé restartují Claude Desktop a aktualizují mobilní aplikaci (1.260709+).",
+        "en": "Prompt details may sit in chat titles, so tell your data protection officer. The API, Claude Code CLI and Foundry weren’t affected. Have users restart Claude Desktop and update the mobile app (1.260709+)."
       },
       "sources": [
         {
@@ -53,7 +53,7 @@
         "en": "Purview: legacy Teams policies stop covering Copilot interactions January 15"
       },
       "note": {
-        "cs": "Zásady „Teams chats and Copilot interactions“ pokryjí jen Teams, interakce s Copilotem (i starší) ne. Kvůli uchovávání či mazání založ zásadu Microsoft Copilot Experiences (projeví se až za 7 dní).",
+        "cs": "Zásady „Teams chats and Copilot interactions“ pokryjí jen Teams, ne interakce s Copilotem (ani dřívější). Pro uchovávání i mazání založ zásadu Microsoft Copilot Experiences, účinná může být až za týden.",
         "en": "‘Teams chats and Copilot interactions’ policies become Teams-only, excluding Copilot interactions, even earlier ones. Need retention or deletion? Create a Microsoft Copilot Experiences policy early; it can take a week."
       },
       "sources": [
@@ -104,11 +104,11 @@
       "date": "2027-01-21",
       "title": {
         "cs": "Claude Team a Enterprise: skills ze serverů MCP se 21. ledna zapnou",
-        "en": "Claude Team and Enterprise: MCP server skills turn on January 21"
+        "en": "Claude Team, Enterprise: MCP server skills turn on by default January 21"
       },
       "note": {
-        "cs": "Návody (skills), které servery MCP dodávají k nástrojům, se oprávněným členům zapnou samy. Nechceš-li, zvolí vlastník Keep disabled v Organization settings > Connectors; v Claude Code nastav disableDirectMcpSkills.",
-        "en": "Skills that MCP servers ship with tools turn on for eligible members. To prevent it, an Owner picks Keep disabled in Organization settings > Connectors; for Claude Code, set disableDirectMcpSkills."
+        "cs": "Návody (skills) od serverů MCP se zapnou (ne při HIPAA, ZDR či vlastních klíčích). K vypnutí nastav obojí: Keep disabled (Organization settings > Connectors) a disableDirectMcpSkills true ve spravovaném nastavení.",
+        "en": "MCP server skills turn on (not with HIPAA, ZDR or customer keys). To keep them off, do both: Keep disabled (Organization settings > Connectors) and disableDirectMcpSkills true in managed settings."
       },
       "sources": [
         {
@@ -125,12 +125,12 @@
     {
       "date": "2027-01-21",
       "title": {
-        "cs": "Copilot: modely Grok se 21. ledna zapnou firmám mimo EU Data Boundary",
-        "en": "Copilot: Grok models turn on January 21 outside the EU Data Boundary"
+        "cs": "Copilot: Grok od SpaceXSI se 21. ledna zapne, když správce nic nezvolí",
+        "en": "Copilot: SpaceXSI’s Grok turns on January 21 unless admins choose"
       },
       "note": {
-        "cs": "Způsobilým firmám, které do té doby nic nezvolí, se SpaceXSI jako subprocesor zapne všem uživatelům. Zákazníci v EU Data Boundary zůstanou ve výchozím stavu vypnutí; jinak rozhodne AI Administrator.",
-        "en": "Eligible organizations that make no choice by then get SpaceXSI enabled as a subprocessor for all users. EU Data Boundary customers stay off by default; otherwise an AI Administrator decides."
+        "cs": "Způsobilým firmám mimo EU Data Boundary se SpaceXSI jako subprocesor zapne všem uživatelům, v EU Data Boundary zůstává vypnutý. Volbu udělá AI nebo globální správce v Microsoft 365 admin center.",
+        "en": "Outside the EU Data Boundary, eligible organizations get SpaceXSI as a subprocessor on for all users; inside, it stays off. An AI or Global Administrator chooses in the admin center."
       },
       "sources": [
         {

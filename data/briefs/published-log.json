@@ -1,56 +1,6 @@
 {
   "published": [
     {
-      "slug": "2026-11-02-chatgpt-codex-shared-usage-allowance",
-      "date": "2026-11-02",
-      "topic": "OpenAI (nápověda, T1 — obsah z citací ve výsledcích vyhledávání a čtyřech webech; BleepingComputer 1. 11., e-mail předplatitelům): od prosince jedna sdílená zásoba využití ChatGPT a Codexu u Plus, Pro a Business (Instant se nepočítá; Settings > Usage; velikost zásoby a den začátku neuvedeny); v příštích týdnech test spojení Chat a Work na malé skupině; Work a Codex u Pro 100/200/500 zdvojnásobeny 29. 10. — highlight; help.openai.com vrací 403. NEPUBLIKOVÁNO: limity počtu předplatných na kartu a zařízení (nápověda OpenAI + The Decoder)"
-    },
-    {
-      "slug": "2026-11-02-claude-code-game-recreation-rule",
-      "date": "2026-11-02",
-      "topic": "Anthropic: pravidlo v instrukcích Clauda proti vytváření kopií konkrétních existujících her (Engadget 1. 11.: potvrdil Addy Osmani na X; TNW a Tom's Hardware: odmítnutí v Claude Code hlásí vývojáři od konce října, jeden i u zakázky pro majitele her; Anthropic nic neoznámil, v seznamu změn nic; „Opus 5.5“ a „27. 10.“ jsou jen tvrzení uživatelů)"
-    },
-    {
-      "slug": "2026-11-02-deepseek-super-agent-prototype",
-      "date": "2026-11-02",
-      "topic": "DeepSeek 31. 10.: open-source prototyp Super-agent (MIT) — kódovací agent pro jeden repozitář na GitHubu, naslouchá GitHubu a volitelně Feishu (pracovní chat ByteDance), na pokyn oprávněné osoby založí úkol a odpoví pull requestem; výzkumný prototyp (TNW podle Bloombergu, SCMP; README repozitáře: jedná jen na pokyn nebo podle pravidla týmu)"
-    },
-    {
-      "slug": "2026-11-02-cma-meta-ai-terms-investigation",
-      "date": "2026-11-02",
-      "topic": "Britský CMA 30. 10. (GOV.UK, TNW) zahájil šetření obchodních podmínek Mety (obsah z webů vydavatelů a firem pro vlastní produkty vč. AI); Meta podmínky 28. 10. pozastavila do konzultace (měly platit od 20. 11., původně od 30. 10.), dominantní postavení se teprve zkoumá; navazuje na 2026-10-21; z radaru proto odpadl termín 20. 11."
-    },
-    {
-      "slug": "2026-11-02-android-bench-sonnet-5-5-leads",
-      "date": "2026-11-02",
-      "topic": "Google 26. 10. aktualizoval Android Bench (30 úloh; dvojice model + nástroj): Claude Sonnet 5.5 (max) 40,0 %, cena celého testu 1 574,90 USD, Opus 5.5 37,3 %, GPT-6.1 Sol 29,3 % za 99,50 USD, Gemini 4 Argon (high) až šestý (21,3 %); intervaly spolehlivosti se překrývají; oficiální žebříček developer.android.com/bench + 9to5Google (ten Argon chybně uvádí jako pátý); doména android.com přidána mezi T1 v kontrole"
-    },
-    {
-      "slug": "2026-11-02-openai-post-midterm-policy-push",
-      "date": "2026-11-02",
-      "topic": "Axios + TechCrunch 1. 11.: OpenAI (Chris Lehane) chystá po volbách do Kongresu 3. 11. politickou a PR kampaň — AI „rychlostní limity“ (podle Axiosu povinná opatření pro nejvýkonnější AI), datová centra jako „AI compute campuses“, podle Axiosu start od 9. 11.; zatím plán z rozhovoru, ne zveřejněné návrhy"
-    },
-    {
-      "slug": "2026-11-02-tip-gemini-immersive-explorations",
-      "date": "2026-11-02",
-      "topic": "tip: Gemini — knihovna „immersive explorations“ (28. 10.; interaktivní scény po vrstvách; gemini.google.com/immersive-explorations nebo Studenti v nabídce; web i mobil, osobní i Workspace účty; angličtina pro češtinu; do chatu později) — z banky tipů"
-    },
-    {
-      "slug": "2026-11-02-tip-m365-copilot-onenote-android-multimodal",
-      "date": "2026-11-02",
-      "topic": "tip: OneNote na Androidu — zachytávání zvuku, fotek a poznámek najednou v Copilot Notebooks (poznámky k vydání za 13.–27. 10.; platí pro Microsoft 365 Copilot, zavádí se postupně; na iPhonu a iPadu už bylo) — z banky tipů"
-    },
-    {
-      "slug": "2026-11-02-tip-github-copilot-security-extension",
-      "date": "2026-11-02",
-      "topic": "tip: GitHub Copilot app — rozšíření pro zabezpečení (28. 10., veřejný náhled; copilot plugin install github-security@awesome-copilot; varování z code scanning, Explain/Fix v lokální kopii, /security-review; čerpá AI kredity; Business a Enterprise povolí správce, soukromé repozitáře chtějí Code Security) — z banky tipů"
-    },
-    {
-      "slug": "2026-11-02-tip-claude-code-subagent-effort-env",
-      "date": "2026-11-02",
-      "topic": "tip: Claude Code 2.1.316 (31. 10.) — proměnná CLAUDE_CODE_SUBAGENT_EFFORT nastaví výchozí úroveň úsilí subagentů (vlastní úroveň šla zadat už od 2.1.292); povolené hodnoty zdroj neuvádí — z banky tipů"
-    },
-    {
       "slug": "2026-11-03-anthropic-amended-s1-rsi-warning",
       "date": "2026-11-03",
       "topic": "Anthropic 2. 11. doplnila přihlášku S-1/A k IPO: v rizicích (citace TechCrunch) podle interních odhadů a očekávání u budoucích modelů může „imminently“ splnit vlastní definici „dramatically accelerated progress attributable to AI“ (RSP), žádný současný model práh nepřekročil, zvažuje úpravu RSP, aby vývoj modelů dál řídili lidé; tržby za 3. čtvrtletí téměř 17 mld. USD (The Next Web podle Bloombergu); sec.gov dokument pro automat 403, neotevřen; nepublikováno: nákupní závazky 895,4 mld. USD, Nasdaq ANT do konce listopadu — highlight; navazuje na 2026-10-27"
@@ -2824,7 +2774,12 @@
       "slug": "2027-01-01-tip-m365-copilot-chat-regenerate-try-again-switch-model",
       "date": "2027-01-01",
       "topic": "tip: Copilot Chat na webu — Regenerate: Try Again a Switch Model pod odpovědí v nabídce More options (poznámky k vydání M365 Copilota 6. 10., T1; Learn copilot-overview: výběr modelů, Anthropic ne všem ve výchozím stavu) | po kontrole 5c: why bez opakování postupu (B, R), postupné zavádění (A; úvod stránky), poznámky z 6. 10. za 22. 9.–6. 10. (A, R), licence bez neověřeného „nastavení“ (A, R), poslední odpověď (R)"
+    },
+    {
+      "slug": "2027-01-02-anthropic-claude-chat-titles-location-sift-fraud-vendor",
+      "date": "2027-01-02",
+      "topic": "Anthropic 1. 1. (support.claude.com 19350237 „Chat titles and location data erroneously shared with our fraud prevention provider“, dateModified 1. 1. 02:04 UTC, T1; The Verge a Engadget 1. 1., T2): Claude na webu a v Claude Desktopu (všechny tarify, 6/2024–12/2026) omylem posílal názvy chatů, projektů a artefaktů firmě Sift (falešné účty, podvody); Claude Code na webu 1–5/2026, v Desktopu 1–12/2026, Claude Duet 9–12/2026; názvy mohou citovat prompt doslova, celé konverzace ne; adresy stránek s předvyplněným promptem, v Console hledání a filtry; mobilní aplikace 9/2025–7/2026 poloha (při povolení); ne API, Bedrock, Vertex, Foundry, Claude Code CLI, 3P, Claude for Government; Sift maže data, netrénuje; audit ostatních dodavatelů; aplikace iOS/Android 1.260709+, obnovit karty a restartovat Desktop; navazuje na Umber Finch 29. 12. | po kontrole 5c: „neúmyslně“ jako tvrzení Anthropicu (R; unintentionally), poloha jen při povoleném přístupu a „mohla“ (všichni tři; „may have collected“), Sift „pro něj odhaluje“ (B), why začíná dopadem na údaje v zadání (B), nezasažené API, CLI a Foundry (A, R)"
     }
   ],
-  "updated": "2027-01-01T03:15:32Z"
+  "updated": "2027-01-02T03:14:18Z"
 }
