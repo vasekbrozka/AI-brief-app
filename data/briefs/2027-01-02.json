@@ -1,0 +1,162 @@
+{
+  "date": "2027-01-02",
+  "sample": false,
+  "headline": {
+    "cs": "Claude omylem posílal názvy chatů protipodvodové firmě Sift",
+    "en": "Claude mistakenly sent chat titles to anti-fraud vendor Sift"
+  },
+  "items": [
+    {
+      "id": "2027-01-02-anthropic-claude-chat-titles-location-sift-fraud-vendor",
+      "kind": "news",
+      "category": "tools",
+      "highlight": true,
+      "verified": true,
+      "eventDate": "2027-01-01",
+      "title": {
+        "cs": "Claude omylem posílal názvy chatů protipodvodové firmě Sift",
+        "en": "Claude mistakenly sent chat titles to anti-fraud vendor Sift"
+      },
+      "summary": {
+        "cs": "Anthropic 1. ledna uvedl, že Claude na webu a v Claude Desktopu od června 2024 do prosince 2026 ve všech tarifech omylem posílal názvy chatů, projektů a artefaktů firmě Sift, která mu hlídá falešné účty. Názvy mohou doslova citovat zadání, celé konverzace neodešly. Mobilní aplikace občas sdílela i polohu.",
+        "en": "On January 1, Anthropic said Claude on the web and Claude Desktop mistakenly sent chat, project and artifact titles to Sift, its fake-account detection vendor, on all plans from June 2024 to December 2026. Titles can quote prompts word for word; full conversations weren’t sent. The mobile app sometimes shared location too."
+      },
+      "why": {
+        "cs": "Týká se i Team a Enterprise, dej vědět pověřenci pro ochranu osobních údajů. Uživatelům řekni, ať obnoví otevřené karty, restartují Claude Desktop a mobilní aplikaci aktualizují na 1.260709 či novější.",
+        "en": "It covers Team and Enterprise too, so tell your data protection officer. Ask users to refresh open tabs, restart Claude Desktop and update the mobile app to 1.260709 or later."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+        }
+      ],
+      "followsUp": {
+        "date": "2026-12-29",
+        "id": "2026-12-29-anthropic-claude-desktop-fraud-test-device-data-removed",
+        "title": {
+          "cs": "Claude Desktop sbíral údaje o zařízení, Anthropic test ukončil",
+          "en": "Claude Desktop collected device data; Anthropic ended the test"
+        }
+      }
+    }
+  ],
+  "radar": [
+    {
+      "date": "2027-01-15",
+      "title": {
+        "cs": "Purview: od 15. ledna staré zásady Teams přestanou platit pro interakce Copilota",
+        "en": "Purview: legacy Teams policies stop covering Copilot interactions January 15"
+      },
+      "note": {
+        "cs": "Zásady „Teams chats and Copilot interactions“ pokryjí jen Teams, interakce s Copilotem (i starší) ne. Kvůli uchovávání či mazání založ zásadu Microsoft Copilot Experiences (projeví se až za 7 dní).",
+        "en": "‘Teams chats and Copilot interactions’ policies become Teams-only, excluding Copilot interactions, even earlier ones. Need retention or deletion? Create a Microsoft Copilot Experiences policy early; it can take a week."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/purview/create-retention-policies"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-15",
+      "title": {
+        "cs": "Power BI: samostatný Copilot končí 15. ledna",
+        "en": "Power BI: standalone Copilot ends January 15"
+      },
+      "note": {
+        "cs": "Končí samostatný Copilot i App Copilot, do té doby fungují jen se zapnutým nastavením tenantu. Převeď lidi na Microsoft Copilot v Power BI a Fabricu (preview), panel sestavy zůstává.",
+        "en": "Standalone Copilot and App Copilot retire; until then they need the tenant setting. Move users to Microsoft Copilot in Power BI and Fabric (preview); the report pane stays."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/fabric/iq/connectors/copilot-power-bi-fabric"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-15",
+      "title": {
+        "cs": "Viva Insights: náhled Copilot Agent Dashboard končí 15. ledna",
+        "en": "Viva Insights: Copilot Agent Dashboard preview ends January 15"
+      },
+      "note": {
+        "cs": "Pohled s adopcí agentů a spotřebou Copilot Credits zmizí i s exportem. Agent 365 Dashboard kredity neukazuje a historii má až od přijetí podmínek Agent 365: vyexportuj data předem.",
+        "en": "The view of agent adoption and Copilot Credits use disappears with its export. The Agent 365 Dashboard shows no credits, with history only from accepting Agent 365 terms: export first."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/viva/insights/org-team-insights/agent-dashboard"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-21",
+      "title": {
+        "cs": "Claude Team a Enterprise: skills ze serverů MCP se 21. ledna zapnou",
+        "en": "Claude Team and Enterprise: MCP server skills turn on January 21"
+      },
+      "note": {
+        "cs": "Návody (skills), které servery MCP dodávají k nástrojům, se oprávněným členům zapnou samy. Nechceš-li, zvolí vlastník Keep disabled v Organization settings > Connectors; v Claude Code nastav disableDirectMcpSkills.",
+        "en": "Skills that MCP servers ship with tools turn on for eligible members. To prevent it, an Owner picks Keep disabled in Organization settings > Connectors; for Claude Code, set disableDirectMcpSkills."
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/skills-from-mcp-servers-are-generally-available"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://code.claude.com/docs/en/mcp"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-21",
+      "title": {
+        "cs": "Copilot: modely Grok se 21. ledna zapnou firmám mimo EU Data Boundary",
+        "en": "Copilot: Grok models turn on January 21 outside the EU Data Boundary"
+      },
+      "note": {
+        "cs": "Způsobilým firmám, které do té doby nic nezvolí, se SpaceXSI jako subprocesor zapne všem uživatelům. Zákazníci v EU Data Boundary zůstanou ve výchozím stavu vypnutí; jinak rozhodne AI Administrator.",
+        "en": "Eligible organizations that make no choice by then get SpaceXSI enabled as a subprocessor for all users. EU Data Boundary customers stay off by default; otherwise an AI Administrator decides."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/copilot/implement/spacexsi-subprocessor"
+        }
+      ],
+      "tentative": false
+    },
+    {
+      "date": "2027-01-25",
+      "title": {
+        "cs": "Copilot: staré naplánované prompty přestanou 25. ledna běžet",
+        "en": "Copilot: legacy scheduled prompts stop running January 25"
+      },
+      "note": {
+        "cs": "Naplánované prompty na Power Platform přestanou běžet. Chceš-li plán zachovat, založ ho do 25. ledna znovu jako naplánovanou úlohu (na uživatele 10 aktivních, 50 celkem); starší odpovědi zůstanou v historii.",
+        "en": "Power Platform scheduled prompts stop running. To keep a schedule, recreate it before January 25 as a scheduled task (per user 10 active, 50 total); earlier responses stay in history."
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/copilot/manage/scheduled-prompts"
+        }
+      ],
+      "tentative": false
+    }
+  ]
+}
